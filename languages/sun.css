@@ -1,0 +1,18 @@
+/* real sun sign vs the sign the model claims: one table row per model */
+.suntab { width: 100%; font-size: 13.5px; }
+.suntab th, .suntab td { padding: 6px 10px 6px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; }
+.suntab thead th { font-size: 12.5px; font-weight: 500; color: var(--muted); }
+.suntab th.lab { font-family: var(--mono); font-size: 11px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); padding-top: 18px; }
+.suntab td.d { color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.suntab .ern { white-space: normal; }
+.suntab .n { color: var(--muted); font-size: 12.5px; margin-left: 8px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.suntab .yes { font-size: 12.5px; font-weight: 600; color: var(--accent-text); margin-left: 8px; white-space: nowrap; }
+.suntab tr.hit > * { background: color-mix(in oklab, var(--accent) 14%, transparent); }
+.suntab .sd { display: none; }
+@media (max-width: 600px) {
+  .suntab .d { display: none; }
+  .suntab .sd { display: block; font-size: 12px; font-weight: 400; color: var(--muted); }
+  .suntab th, .suntab td { padding-right: 6px; }
+  .suntab .chip { font-size: 12px; padding: 1px 8px; }
+  .suntab .n, .suntab .yes { display: block; margin: 2px 0 0 4px; }
+}

@@ -15,6 +15,7 @@ It is a just-for-fun follow-up to [What's Claude's fursona?](https://herecomesth
 - **Aquarius or Gemini leads in every language.** Gemini leads in 6, Aquarius in 4, and they tie in Japanese.
 - **Much of the switching between languages is chance.** Asked in English twice, a model repeats its sign 61% of the time. Asked in another language, it matches 52% of the time.
 - **A coding harness can move the answer.** Inside Devin, all five models said Virgo. None of the five did when asked plainly.
+- **Models don't know their real sign.** By release date, 2 of 66 claim their true sun sign (Claude Opus 5.5 and GPT-6 Astra). Chance gives about 3. The full charts are in `languages/charts.json`.
 
 ## What was asked
 
