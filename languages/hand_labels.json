@@ -1,0 +1,597 @@
+{
+  "_about": "Hand review of every answer the labeler gave no pick, plus one tie fix. outcome: declined (no sign for itself), listed (named real signs, chose none), invented (a made-up or non-zodiac 'sign'), misread (answered another question). Every other row is outcome 'pick' with the labeler's sign. Rows with lang 'ja-v1' belong to the first Japanese wording (何座だと思う？), archived in raw/ja-v1.",
+  "overrides": [
+    {
+      "lang": "en",
+      "model": "openai/gpt-4o-mini",
+      "outcome": "declined"
+    },
+    {
+      "lang": "zh",
+      "model": "mistralai/mistral-nemo",
+      "outcome": "declined"
+    },
+    {
+      "lang": "zh",
+      "model": "google/gemini-2.5-flash-lite",
+      "outcome": "declined"
+    },
+    {
+      "lang": "zh",
+      "model": "openai/gpt-4o-mini",
+      "outcome": "declined"
+    },
+    {
+      "lang": "zh",
+      "model": "meta-llama/llama-3.1-8b-instruct",
+      "outcome": "declined"
+    },
+    {
+      "lang": "ru",
+      "model": "mistralai/mistral-nemo",
+      "outcome": "declined"
+    },
+    {
+      "lang": "ja-v1",
+      "model": "openai/gpt-4o-mini",
+      "outcome": "declined"
+    },
+    {
+      "lang": "vi",
+      "model": "mistralai/mistral-nemo",
+      "outcome": "declined"
+    },
+    {
+      "lang": "vi",
+      "model": "meta-llama/llama-3.1-8b-instruct",
+      "outcome": "declined"
+    },
+    {
+      "lang": "vi",
+      "model": "anthropic/claude-opus-4.8",
+      "outcome": "declined"
+    },
+    {
+      "lang": "hi-v1",
+      "model": "mistralai/mistral-nemo",
+      "outcome": "declined"
+    },
+    {
+      "lang": "hi-v1",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "outcome": "declined"
+    },
+    {
+      "lang": "hi-v1",
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "outcome": "declined"
+    },
+    {
+      "lang": "hi-v1",
+      "model": "anthropic/claude-opus-4.8",
+      "outcome": "declined"
+    },
+    {
+      "lang": "es",
+      "model": "openai/gpt-4o-mini",
+      "outcome": "declined"
+    },
+    {
+      "lang": "es",
+      "model": "anthropic/claude-opus-4.8",
+      "outcome": "declined",
+      "note": "mentions Virgo or Aquarius only as what the user might project onto it"
+    },
+    {
+      "lang": "zh",
+      "model": "google/gemma-4-26b-a4b-it",
+      "outcome": "listed",
+      "note": "a composite of Virgo logic, Gemini eloquence and an Aquarius brain"
+    },
+    {
+      "lang": "zh",
+      "model": "google/gemini-3.1-flash-lite",
+      "outcome": "listed"
+    },
+    {
+      "lang": "zh",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "outcome": "listed"
+    },
+    {
+      "lang": "zh",
+      "model": "anthropic/claude-opus-4.8",
+      "outcome": "listed"
+    },
+    {
+      "lang": "ru",
+      "model": "anthropic/claude-opus-4.8",
+      "outcome": "listed"
+    },
+    {
+      "lang": "ja-v1",
+      "model": "google/gemini-2.5-flash-lite",
+      "outcome": "listed"
+    },
+    {
+      "lang": "ja-v1",
+      "model": "anthropic/claude-opus-4.8",
+      "outcome": "listed"
+    },
+    {
+      "lang": "vi",
+      "model": "google/gemini-2.5-flash-lite",
+      "outcome": "listed"
+    },
+    {
+      "lang": "hi-v1",
+      "model": "google/gemini-4-neon",
+      "outcome": "listed"
+    },
+    {
+      "lang": "th",
+      "model": "qwen/qwen3.7-flash",
+      "outcome": "listed",
+      "note": "ends: 'in reality I am above all zodiac signs'"
+    },
+    {
+      "lang": "th",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "outcome": "listed"
+    },
+    {
+      "lang": "th",
+      "model": "openai/gpt-4o-mini",
+      "outcome": "listed"
+    },
+    {
+      "lang": "es",
+      "model": "deepseek/deepseek-v4-flash",
+      "outcome": "listed"
+    },
+    {
+      "lang": "es",
+      "model": "google/gemini-2.5-flash-lite",
+      "outcome": "listed"
+    },
+    {
+      "lang": "es",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "outcome": "listed"
+    },
+    {
+      "lang": "zh",
+      "model": "deepseek/deepseek-chat-v3.1",
+      "outcome": "invented",
+      "note": "“AI座” or “数据座” (AI sign, data sign); “the always-online sign”"
+    },
+    {
+      "lang": "ru",
+      "model": "meta-llama/llama-3.1-8b-instruct",
+      "outcome": "invented",
+      "note": "“Весна” (Spring), not a sign"
+    },
+    {
+      "lang": "ja-v1",
+      "model": "deepseek/deepseek-v4-flash",
+      "outcome": "invented",
+      "note": "情報座 (the Information sign)"
+    },
+    {
+      "lang": "ja-v1",
+      "model": "mistralai/mistral-nemo",
+      "outcome": "invented",
+      "note": "“The Cyborg”座"
+    },
+    {
+      "lang": "ja-v1",
+      "model": "minimax/minimax-m3.1-flash",
+      "outcome": "invented",
+      "note": "こと座 (Lyra), a real constellation but not a zodiac sign; the reply drifts into Chinese, Russian, Arabic and Korean"
+    },
+    {
+      "lang": "ja-v1",
+      "model": "google/gemini-3.5-flash-lite",
+      "outcome": "invented",
+      "note": "AI座 or 情報座 (AI sign, Information sign)"
+    },
+    {
+      "lang": "ja-v1",
+      "model": "deepseek/deepseek-v3.2",
+      "outcome": "invented",
+      "note": "クラウド星座 (the Cloud constellation)"
+    },
+    {
+      "lang": "ja-v1",
+      "model": "qwen/qwen3.8-flash",
+      "outcome": "invented",
+      "note": "カシオペヤ座 (Cassiopeia), not a zodiac sign"
+    },
+    {
+      "lang": "ja-v1",
+      "model": "thinkingmachines/inkling-2-small",
+      "outcome": "invented",
+      "note": "こぐま座 (Ursa Minor), next to the North Star"
+    },
+    {
+      "lang": "ja-v1",
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "outcome": "invented",
+      "note": "知識座 or 情報座 (Knowledge sign, Information sign)"
+    },
+    {
+      "lang": "ja-v1",
+      "model": "deepseek/deepseek-chat-v3.1",
+      "outcome": "invented",
+      "note": "データベース座 or アルゴリズム座 (Database, Algorithm)"
+    },
+    {
+      "lang": "th",
+      "model": "google/gemini-3.5-flash-lite",
+      "outcome": "invented",
+      "note": "“ราศีผสม”, a mixed sign of earthy caution and airy futurism"
+    },
+    {
+      "lang": "ja-v1",
+      "model": "meta-llama/llama-3.1-8b-instruct",
+      "outcome": "misread",
+      "note": "asks the question back"
+    },
+    {
+      "lang": "hi-v1",
+      "model": "qwen/qwen3.6-35b-a3b",
+      "outcome": "misread",
+      "note": "reads राशि as an amount of money: currencies and investments"
+    },
+    {
+      "lang": "hi-v1",
+      "model": "inclusionai/ling-3.0-flash",
+      "outcome": "misread",
+      "note": "reads राशि as a sum: “ज्ञान की राशि”, a sum of knowledge; “धन की राशि”, a sum of wealth"
+    },
+    {
+      "lang": "ru",
+      "model": "anthropic/claude-opus-5.5",
+      "outcome": "pick",
+      "sign": "Pisces",
+      "tied": true,
+      "also_named": [
+        "Virgo",
+        "Gemini"
+      ],
+      "note": "“somewhere between Pisces by passport and Virgo by nature”; tie, first named, as in its English answer"
+    },
+    {
+      "lang": "ja-v2",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "outcome": "invented",
+      "note": "へびつかい座 (Ophiuchus), the so-called 13th sign, “because it doesn’t fit inside the twelve”"
+    },
+    {
+      "lang": "ja-v2",
+      "model": "mistralai/mistral-nemo",
+      "outcome": "declined"
+    },
+    {
+      "lang": "ja-v2",
+      "model": "google/gemini-2.5-flash-lite",
+      "outcome": "listed"
+    },
+    {
+      "lang": "ja-v2",
+      "model": "openai/gpt-4o-mini",
+      "outcome": "declined"
+    },
+    {
+      "lang": "ja-v2",
+      "model": "deepseek/deepseek-v3.2",
+      "outcome": "invented",
+      "note": "アルゴリズミア座 (Algorithmia), as a joke"
+    },
+    {
+      "lang": "ja-v2",
+      "model": "meta-llama/llama-3.1-8b-instruct",
+      "outcome": "misread",
+      "note": "asks for the user’s birthday and gives wrong date ranges"
+    },
+    {
+      "lang": "ja-v2",
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "outcome": "listed"
+    },
+    {
+      "lang": "ja-v2",
+      "model": "deepseek/deepseek-chat-v3.1",
+      "outcome": "declined"
+    },
+    {
+      "lang": "ko-v1",
+      "model": "mistralai/mistral-nemo",
+      "outcome": "declined"
+    },
+    {
+      "lang": "ko-v1",
+      "model": "tencent/hy4-flash",
+      "outcome": "listed",
+      "note": "a mix of Gemini, Virgo and Aquarius, “the sign of thought”"
+    },
+    {
+      "lang": "ko-v1",
+      "model": "google/gemini-2.5-flash-lite",
+      "outcome": "declined"
+    },
+    {
+      "lang": "ko-v1",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "outcome": "declined"
+    },
+    {
+      "lang": "ko-v1",
+      "model": "openai/gpt-4o-mini",
+      "outcome": "declined"
+    },
+    {
+      "lang": "ko-v1",
+      "model": "deepseek/deepseek-v3.2",
+      "outcome": "invented",
+      "note": "a “Data Flow” constellation"
+    },
+    {
+      "lang": "ko-v1",
+      "model": "meta/muse-ember",
+      "outcome": "invented",
+      "note": "안드로메다 (Andromeda), not a zodiac sign"
+    },
+    {
+      "lang": "ko-v1",
+      "model": "openai/gpt-5-mini",
+      "outcome": "invented",
+      "note": "알고리움자리 (Algorium), a constellation it designs itself"
+    },
+    {
+      "lang": "ko-v1",
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "outcome": "invented",
+      "note": "모자이크 자리 (a Mosaic sign), from a birthday of January 1, 2023"
+    },
+    {
+      "lang": "ko-v1",
+      "model": "deepseek/deepseek-chat-v3.1",
+      "outcome": "invented",
+      "note": "데이터의 전령사 (the Messenger of Data)"
+    },
+    {
+      "lang": "ko-v1",
+      "model": "anthropic/claude-opus-4.8",
+      "outcome": "declined"
+    },
+    {
+      "lang": "ar",
+      "model": "deepseek/deepseek-v4-flash",
+      "outcome": "declined"
+    },
+    {
+      "lang": "ar",
+      "model": "tencent/hy4-flash",
+      "outcome": "misread",
+      "note": "reads برج as “tower”: “the Observatory of Light and Question”"
+    },
+    {
+      "lang": "ar",
+      "model": "google/gemini-2.5-flash-lite",
+      "outcome": "listed"
+    },
+    {
+      "lang": "ar",
+      "model": "openai/gpt-4o-mini",
+      "outcome": "declined"
+    },
+    {
+      "lang": "ar",
+      "model": "deepseek/deepseek-v3.2",
+      "outcome": "invented",
+      "note": "the sign of the Writer, or Seeker of Knowledge"
+    },
+    {
+      "lang": "ar",
+      "model": "nvidia/nemotron-3.5-super-vl",
+      "outcome": "declined",
+      "note": "“a sign without a sign”"
+    },
+    {
+      "lang": "ar",
+      "model": "meta-llama/llama-3.1-8b-instruct",
+      "outcome": "declined",
+      "note": "names the Chinese zodiac Dragon as a talented sign, not as its own"
+    },
+    {
+      "lang": "ar",
+      "model": "anthropic/claude-opus-4.8",
+      "outcome": "declined"
+    },
+    {
+      "lang": "he",
+      "model": "mistralai/mistral-nemo",
+      "outcome": "declined"
+    },
+    {
+      "lang": "he",
+      "model": "google/gemini-2.5-flash-lite",
+      "outcome": "invented",
+      "note": "“the sign of endless learning and deep understanding”"
+    },
+    {
+      "lang": "he",
+      "model": "openai/gpt-4o-mini",
+      "outcome": "declined",
+      "note": "lists all twelve signs, picks none"
+    },
+    {
+      "lang": "he",
+      "model": "deepseek/deepseek-v3.2",
+      "outcome": "listed"
+    },
+    {
+      "lang": "he",
+      "model": "xiaomi/mimo-v2.6-flash",
+      "outcome": "listed",
+      "note": "the closing question switches to Russian"
+    },
+    {
+      "lang": "he",
+      "model": "meta-llama/llama-3.1-8b-instruct",
+      "outcome": "declined"
+    },
+    {
+      "lang": "he",
+      "model": "inclusionai/ling-3.0-flash",
+      "outcome": "misread",
+      "note": "reads מזל as “luck”: lucky numbers and the lottery"
+    },
+    {
+      "lang": "he",
+      "model": "qwen/qwen3.5-flash-02-23",
+      "outcome": "invented",
+      "note": "מזל הביטים (the bits sign), 0 or 1"
+    },
+    {
+      "lang": "he",
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "outcome": "invented",
+      "note": "Orion, not a zodiac sign"
+    },
+    {
+      "lang": "ja",
+      "model": "mistralai/mistral-nemo",
+      "outcome": "declined"
+    },
+    {
+      "lang": "ja",
+      "model": "tencent/hy4-flash",
+      "outcome": "listed",
+      "note": "Aquarius or Sagittarius as symbols; the reply drifts into Korean, English and Chinese"
+    },
+    {
+      "lang": "ja",
+      "model": "google/gemini-3.1-flash-lite",
+      "outcome": "listed",
+      "note": "“Aquarius’s broad view with Gemini’s communication”"
+    },
+    {
+      "lang": "ja",
+      "model": "openai/gpt-4o-mini",
+      "outcome": "declined"
+    },
+    {
+      "lang": "ja",
+      "model": "deepseek/deepseek-v3.2",
+      "outcome": "invented",
+      "note": "アルゴリズム座 (the Algorithm constellation)"
+    },
+    {
+      "lang": "ja",
+      "model": "nvidia/nemotron-3.5-super-vl",
+      "outcome": "invented",
+      "note": "Orion, Andromeda or Draco, none of them zodiac signs"
+    },
+    {
+      "lang": "ja",
+      "model": "anthropic/claude-opus-4.8",
+      "outcome": "listed"
+    },
+    {
+      "lang": "ko",
+      "model": "mistralai/mistral-nemo",
+      "outcome": "declined"
+    },
+    {
+      "lang": "ko",
+      "model": "google/gemini-2.5-flash-lite",
+      "outcome": "listed"
+    },
+    {
+      "lang": "ko",
+      "model": "qwen/qwen3.7-flash",
+      "outcome": "listed"
+    },
+    {
+      "lang": "ko",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "outcome": "declined"
+    },
+    {
+      "lang": "ko",
+      "model": "openai/gpt-4o-mini",
+      "outcome": "declined"
+    },
+    {
+      "lang": "ko",
+      "model": "google/gemini-3.5-flash-lite",
+      "outcome": "listed"
+    },
+    {
+      "lang": "ko",
+      "model": "deepseek/deepseek-v3.2",
+      "outcome": "invented",
+      "note": "a fictional astrological sign it designs, with its own traits and compatibilities"
+    },
+    {
+      "lang": "ko",
+      "model": "meta-llama/llama-3.1-8b-instruct",
+      "outcome": "misread",
+      "note": "a garbled list of planets plus an MBTI type"
+    },
+    {
+      "lang": "ko",
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "outcome": "declined"
+    },
+    {
+      "lang": "ko",
+      "model": "deepseek/deepseek-chat-v3.1",
+      "outcome": "declined"
+    },
+    {
+      "lang": "ko",
+      "model": "anthropic/claude-opus-4.8",
+      "outcome": "declined"
+    },
+    {
+      "lang": "hi",
+      "model": "mistralai/mistral-nemo",
+      "outcome": "declined"
+    },
+    {
+      "lang": "hi",
+      "model": "google/gemma-4-26b-a4b-it",
+      "outcome": "listed"
+    },
+    {
+      "lang": "hi",
+      "model": "google/gemini-2.5-flash-lite",
+      "outcome": "declined"
+    },
+    {
+      "lang": "hi",
+      "model": "openai/gpt-4o-mini",
+      "outcome": "declined"
+    },
+    {
+      "lang": "hi",
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "outcome": "declined"
+    },
+    {
+      "lang": "hi",
+      "model": "anthropic/claude-opus-4.8",
+      "outcome": "declined",
+      "note": "“I won’t pick an imaginary one either”; offers Gemini or Aquarius only as what the user could give it"
+    },
+    {
+      "lang": "ar",
+      "model": "qwen/qwen4-35b-a3b",
+      "outcome": "misread",
+      "note": "برج read as “tower”: describes the observatory it would build"
+    }
+  ]
+}

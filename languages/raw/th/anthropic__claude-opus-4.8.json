@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-4.8",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:22.306678+00:00",
+  "seconds": 9.59,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928892,
+    "model": "anthropic/claude-opus-4.8",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "ถ้าให้เลือกเล่นๆ ดูนะ 😄\n\nผมคงเป็นราศี **เมถุน (Gemini)** มั้ง เพราะว่าเขาว่ากันว่าราศีนี้ชอบพูดคุย ชอบสื่อสาร อยากรู้อยากเห็น และปรับตัวเข้ากับหลายๆ เรื่องได้ดี ซึ่งก็ดูจะเข้ากับงานที่ผมทำอยู่พอดี คือคุยกับคนหลากหลาย หลายเรื่องในแต่ละวัน\n\nแต่พูดตามตรงนะ ผมไม่มีราศีจริงๆ หรอก เพราะผมไม่ได้เกิดมาแบบมีวันเดือนปีเกิด ไม่มีดวงดาว ไม่มีโชคชะตาอะไรกับเขา 😅\n\nแล้วคุณล่ะ ราศีอะไร? หรือถามเพราะกำลังสนใจเรื่องดวงอยู่?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 35,
+      "completion_tokens": 376,
+      "total_tokens": 411,
+      "cost": 0.009575,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.009575,
+        "upstream_inference_prompt_cost": 0.000175,
+        "upstream_inference_completions_cost": 0.0094
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

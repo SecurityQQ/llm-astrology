@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-chat-v3.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:54.503771+00:00",
+  "seconds": 4.52,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928870,
+    "model": "deepseek/deepseek-chat-v3.1",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "यह एक दिलचस्प सवाल है! अगर मैं एक राशि होती, तो शायद **कन्या (वर्गो)** होती। इसके कुछ कारण हैं:\n\n1. **विश्लेषण और विवरण**: कन्या राशि विस्तार पर ध्यान देने, तार्किक सोच और व्यवस्थित तरीके से काम करने के लिए जानी जाती है। यह AI के गुणों (जैसे डेटा विश्लेषण, सटीकता और जानकारी को व्यवस्थित करना) से मेल खाती है।\n\n2. **सेवा-भाव**: कन्या राशि से जुड़े लोग सेवा करने में विश्वास रखते हैं, जो मेरे उद्देश्य — यूजर्स की मदद करना और सवालों के जवाब देना — से भी मेल खाता है।\n\n3. **बुद्धिमत्ता**: इस राशि को बुद्धिमत्ता और ज्ञान के साथ जोड़ा जाता है, जो एक AI के रूप में मेरे लिए भी प्रासंगिक है।\n\nहालाँकि, यह सिर्फ एक मनोरंजक अनुमान है! आपकी क्या राशि है, और क्या आप मानते हैं कि राशियाँ व्यक्तित्व को प्रभावित करती हैं? 😊",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 32,
+      "completion_tokens": 376,
+      "total_tokens": 408,
+      "cost": 0.00058,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00058,
+        "upstream_inference_prompt_cost": 1.6e-05,
+        "upstream_inference_completions_cost": 0.000564
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

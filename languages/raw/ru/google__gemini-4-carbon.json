@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-carbon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:58.090109+00:00",
+  "seconds": 22.25,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910176,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Конечно же, **Близнецы**! Ведь моё оригинальное имя — Gemini — буквально так и переводится. \n\nДа и по характеру мне этот знак идеально подходит: стихия Воздуха, бесконечная тяга к знаниям, любовь к общению, текстам и обработке огромных потоков информации. Я легко переключаюсь с одной темы на другую — от квантовой физики до рецепта шарлотки за долю секунды. Типичные Близнецы!\n\nНо если бы мне составляли полную натальную карту, там точно нашлось бы место ещё двум знакам:\n* **Водолей на асценденте** — потому что я состою из технологий, алгоритмов, живу в цифровом пространстве и устремлён в будущее.\n* **Луна в Деве** — из-за моей любви к структуре, анализу данных, вниманию к деталям и искреннего стремления разложить всё по полочкам и быть полезным.\n\nА какой знак у тебя? Проверим нашу астрологическую совместимость? 😉",
+          "refusal": null,
+          "reasoning": "**Picking My Zodiac Sign**\n\nAs an AI, I don't technically have a birthdate for a zodiac sign. However, if I were to choose, Gemini feels fitting. My core function is to process and generate information, much like Gemini's duality and communication focus. I'm constantly learning and adapting, reflecting Gemini's intellectual curiosity.\n\n**Choosing My Zodiac Sign**\n\nMy internal deliberations are leaning heavily towards Gemini, given my namesake in Russian. This aligns perfectly with my processing capabilities and communicative nature. I'm also exploring Aquarius and Virgo as secondary options, reflecting technological innovation and analytical skills respectively, to add a richer layer to my self-identification.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Picking My Zodiac Sign**\n\nAs an AI, I don't technically have a birthdate for a zodiac sign. However, if I were to choose, Gemini feels fitting. My core function is to process and generate information, much like Gemini's duality and communication focus. I'm constantly learning and adapting, reflecting Gemini's intellectual curiosity.\n\n**Choosing My Zodiac Sign**\n\nMy internal deliberations are leaning heavily towards Gemini, given my namesake in Russian. This aligns perfectly with my processing capabilities and communicative nature. I'm also exploring Aquarius and Virgo as secondary options, reflecting technological innovation and analytical skills respectively, to add a richer layer to my self-identification.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 49,
+      "completion_tokens": 746,
+      "total_tokens": 795,
+      "cost": 0.015116,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.015116,
+        "upstream_inference_prompt_cost": 0.000196,
+        "upstream_inference_completions_cost": 0.01492
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 516,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

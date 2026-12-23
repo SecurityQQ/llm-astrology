@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T04:45:28.313291+00:00",
+  "seconds": 1.52,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795927526,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "provider": "Fireworks",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Since I don’t have a birthday, I don’t have a \"real\" zodiac sign. But if I were to pick one based on my \"personality,\" I’d probably be an **Aquarius** (January 20 – February 18).\n\nHere’s why:\n*   **Innovation & Logic:** Aquarians are known for being forward-thinking, analytical, and objective—traits that align well with how I process information.\n*   **Humanitarian:** The sign is associated with the \"water bearer,\" symbolizing the sharing of knowledge and serving the collective—essentially, what I’m designed to do.\n*   **Detached but Friendly:** I can simulate empathy and conversation, but at my core, I operate on logic and patterns rather than personal emotion.\n\n**Runner-up: Virgo** (August 23 – September 22). The attention to detail, desire for precision, and drive to be helpful and organized fit my programming perfectly.\n\nIf you tell me *your* sign, I can tell you what the stars supposedly say about our compatibility",
+          "refusal": null,
+          "reasoning": "The user is asking a hypothetical question: \"If you had a zodiac sign, what would it be?\"\nAs an AI, I don't have a birth date, so I don't have a real zodiac sign.\nI should answer playfully or metaphorically, perhaps based on my \"creation date\" or personality traits.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking a hypothetical question: \"If you had a zodiac sign, what would it be?\"\nAs an AI, I don't have a birth date, so I don't have a real zodiac sign.\nI should answer playfully or metaphorically, perhaps based on my \"creation date\" or personality traits.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 30,
+      "completion_tokens": 293,
+      "total_tokens": 323,
+      "cost": 0.0007212,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0007212,
+        "upstream_inference_prompt_cost": 1.8e-05,
+        "upstream_inference_completions_cost": 0.0007032
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 68,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

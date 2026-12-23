@@ -1,0 +1,23 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Virgo",
+    "Aquarius",
+    "Capricorn"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ja",
+  "quote": "私はAIなので、誕生星座は持っていません。",
+  "gist_en": "Since I am an AI, I don't have a birth sign.",
+  "themes": [
+    "ai nature",
+    "intellectual curiosity",
+    "connectivity",
+    "logic and structure"
+  ]
+}

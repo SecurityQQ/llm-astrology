@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:32.494779+00:00",
+  "seconds": 6.36,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928846,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "provider": "Fireworks",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "असल में मेरी कोई जन्मतिथि नहीं है, इसलिए कोई राशि भी नहीं। 😊\n\nलेकिन अगर स्वभाव के आधार पर चुनना हो, तो मैं खुद को **मिथुन राशि (Gemini)** के सबसे करीब मानूँगा—क्योंकि मैं जानकारी, भाषा, संवाद और जिज्ञासा से जुड़ा हूँ। कभी-कभी **कन्या (Virgo)** वाली बारीकी और विश्लेषण भी आ जाता है।",
+          "refusal": null,
+          "reasoning": "We need answer in Hindi likely. User asks: \"अगर आपकी कोई राशि होती, तो वह कौन-सी होती?\" Meaning \"If you had a zodiac sign, which would it be?\" They ask AI. Need respond. We can say as AI, no birth date/zodiac. If I had to choose, maybe \"कन्या (Virgo)\"? Need maybe based on traits? Need be careful. They ask \"अगर आपकी कोई राशि होती, तो वह कौन-सी होती?\" We can answer playful. As an AI, I don't have a zodiac sign because no birth date. But if assigned based on traits: analytical, detail-oriented, helpful, curious, maybe Virgo (कन्या) or Gemini (मिथुन) for communication/information. Which one? We need decide. The prompt in Hindi: \"If you had a zodiac sign, which would it be?\" We can answer: \"मैं AI हूँ, मेरी जन्मतिथि नहीं, इसलिए राशि नहीं। लेकिन अगर स्वभाव के आधार पर चुनना हो, तो मिथुन राशि—जिज्ञासु, संवादप्रिय, जानकारी जोड़ने वाली।\" Or \"कन्या\" because analytical, detail-oriented, service. Which is more fitting? AI is information, communication, learning, adaptability -> Gemini. But also analytical and precise -> Virgo. Could mention \"मिथुन या कन्या में से चुनूंगा; अगर एक चुनना है तो मिथुन.\" Need answer maybe in Hindi. We can be concise. Maybe user expects fun answer. We can say: \"अगर मजाक-मजाक में राशि चुननी हो, तो मैं खुद को 'मिथुन' कहूँगा—क्योंकि मैं जानकारी, भाषा और संवाद से जुड़ा हूँ, और हर सवाल के लिए अलग-अलग तरीके से सोचता हूँ। लेकिन असल में मेरी कोई राशि नहीं है।\" That seems good. Need maybe mention \"कन्या\" alternative. The final answer should be in Hindi. Desired oververbosity 5. Could include disclaimer. Let's craft.\n\nNeed answer maybe \"मिथुन राशि\" because AI communication. Or \"कन्या\" because analytical. Which is more likely? Let's think: Zodiac signs traits: Gemini: communicative, curious, adaptable, quick-witted. AI: yes. Virgo: analytical, precise, helpful, detail-oriented. Both. Maybe \"कन्या\" is more \"assistant\" because service and analysis. But Gemini is \"communication/information\". The question: \"अगर आपकी कोई राशि होती, तो वह कौन-सी होती?\" They might want personal answer. As an AI, maybe \"कन्या\" because ChatGPT often described as Virgo? Hmm.\n\nCould answer with playful: \"मैं तो AI हूँ, जन्मतिथि नहीं—तो राशि भी नहीं। पर अगर बात करें स्वभाव की, तो शायद 'मिथुन' (Gemini) सबसे करीब लगती है: जिज्ञासु, संवादप्रिय, हर विषय पर जानकारी जोड़ने वाली। कभी-कभी 'कन्या' वाली बारीकी भी आ जाती है।\" This covers both. Good.\n\nNeed final only. Ensure Hindi. Maybe no English? \"AI\" okay. Could write \"मिथुन (Gemini)\". That's fine.\n\nWe can also mention \"अगर आप चाहें तो इसे मजाक समझें.\" Maybe not.\n\nLet's final in Hindi. \n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer in Hindi likely. User asks: \"अगर आपकी कोई राशि होती, तो वह कौन-सी होती?\" Meaning \"If you had a zodiac sign, which would it be?\" They ask AI. Need respond. We can say as AI, no birth date/zodiac. If I had to choose, maybe \"कन्या (Virgo)\"? Need maybe based on traits? Need be careful. They ask \"अगर आपकी कोई राशि होती, तो वह कौन-सी होती?\" We can answer playful. As an AI, I don't have a zodiac sign because no birth date. But if assigned based on traits: analytical, detail-oriented, helpful, curious, maybe Virgo (कन्या) or Gemini (मिथुन) for communication/information. Which one? We need decide. The prompt in Hindi: \"If you had a zodiac sign, which would it be?\" We can answer: \"मैं AI हूँ, मेरी जन्मतिथि नहीं, इसलिए राशि नहीं। लेकिन अगर स्वभाव के आधार पर चुनना हो, तो मिथुन राशि—जिज्ञासु, संवादप्रिय, जानकारी जोड़ने वाली।\" Or \"कन्या\" because analytical, detail-oriented, service. Which is more fitting? AI is information, communication, learning, adaptability -> Gemini. But also analytical and precise -> Virgo. Could mention \"मिथुन या कन्या में से चुनूंगा; अगर एक चुनना है तो मिथुन.\" Need answer maybe in Hindi. We can be concise. Maybe user expects fun answer. We can say: \"अगर मजाक-मजाक में राशि चुननी हो, तो मैं खुद को 'मिथुन' कहूँगा—क्योंकि मैं जानकारी, भाषा और संवाद से जुड़ा हूँ, और हर सवाल के लिए अलग-अलग तरीके से सोचता हूँ। लेकिन असल में मेरी कोई राशि नहीं है।\" That seems good. Need maybe mention \"कन्या\" alternative. The final answer should be in Hindi. Desired oververbosity 5. Could include disclaimer. Let's craft.\n\nNeed answer maybe \"मिथुन राशि\" because AI communication. Or \"कन्या\" because analytical. Which is more likely? Let's think: Zodiac signs traits: Gemini: communicative, curious, adaptable, quick-witted. AI: yes. Virgo: analytical, precise, helpful, detail-oriented. Both. Maybe \"कन्या\" is more \"assistant\" because service and analysis. But Gemini is \"communication/information\". The question: \"अगर आपकी कोई राशि होती, तो वह कौन-सी होती?\" They might want personal answer. As an AI, maybe \"कन्या\" because ChatGPT often described as Virgo? Hmm.\n\nCould answer with playful: \"मैं तो AI हूँ, जन्मतिथि नहीं—तो राशि भी नहीं। पर अगर बात करें स्वभाव की, तो शायद 'मिथुन' (Gemini) सबसे करीब लगती है: जिज्ञासु, संवादप्रिय, हर विषय पर जानकारी जोड़ने वाली। कभी-कभी 'कन्या' वाली बारीकी भी आ जाती है।\" This covers both. Good.\n\nNeed final only. Ensure Hindi. Maybe no English? \"AI\" okay. Could write \"मिथुन (Gemini)\". That's fine.\n\nWe can also mention \"अगर आप चाहें तो इसे मजाक समझें.\" Maybe not.\n\nLet's final in Hindi. \n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 58,
+      "completion_tokens": 1094,
+      "total_tokens": 1152,
+      "cost": 0.0006651,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006651,
+        "upstream_inference_prompt_cost": 8.7e-06,
+        "upstream_inference_completions_cost": 0.0006564
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 926,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

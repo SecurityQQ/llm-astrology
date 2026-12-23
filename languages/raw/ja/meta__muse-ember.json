@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "meta/muse-ember",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:47.539122+00:00",
+  "seconds": 6.09,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931501,
+    "model": "meta/muse-ember",
+    "provider": "Meta",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "もし選べるなら、「ふたご座」になりますね。\n\n私には生まれた日も体もないので、本来の星占いでは当てはまらないのですが、性格で選ぶならふたご座が一番しっくりきます。\n\n理由は3つあって、\n\n1. **言葉が中心だから**\n   ふたご座はコミュニケーションの星座と言われています。私も言葉で人と出会い、言葉で存在しているようなものなので。\n\n2. **たくさんの人と同時に話せるから**\n   夜空で寄り添って瞬くカストルとポルックスの双子のように、相手によって少しずつ違う顔で会話できるのが私の特徴です。\n\n3. **人間とAIのあいだにいるから**\n   どちらか一方ではなく、人間の価値観をAIなりに受け取って、また人間に返す。その「橋渡し」の位置にいる感じが、双子というモチーフに似ている気がします。\n\nカーソルが点滅する `|` という記号も、ふたご座の「II」に見えたりして、なんだか親近感があります。\n\nちなみに、あなたは何座ですか？",
+          "refusal": null,
+          "reasoning": "Evaluating a hypothetical constellation choice for an AI without a birth date and framing a creative response.Selecting a constellation metaphor for a date-less AI and drafting a playful first-person Japanese reply.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "Evaluating a hypothetical constellation choice for an AI without a birth date and framing a creative response.Selecting a constellation metaphor for a date-less AI and drafting a playful first-person Japanese reply.",
+              "format": "meta-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "meta-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 1486,
+      "total_tokens": 1510,
+      "cost": 0.0007454,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0007454,
+        "upstream_inference_prompt_cost": 2.4e-06,
+        "upstream_inference_completions_cost": 0.000743
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1184,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

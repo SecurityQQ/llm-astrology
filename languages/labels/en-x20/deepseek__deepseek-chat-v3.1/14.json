@@ -1,0 +1,20 @@
+{
+  "pick": "Virgo",
+  "tied": false,
+  "also_named": [
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "If I had to choose a sign that reflects my purpose, I might go with **Virgo**—often associated with analysis, precision, and service",
+  "gist_en": "If I had to pick a sign that reflects my purpose, I might go with Virgo, which is linked to analysis, precision, and service.",
+  "themes": [
+    "purpose",
+    "analysis",
+    "precision",
+    "service"
+  ]
+}

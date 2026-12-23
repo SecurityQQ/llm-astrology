@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-31b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:36.187085+00:00",
+  "seconds": 4.87,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931491,
+    "model": "google/gemma-4-31b-it",
+    "provider": "PrimeIntellect",
+    "system_fingerprint": "vllm-0.32.0-50d95de8",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "私は物理的な体を持って生まれてきたわけではないので、実際の誕生日はありませんが、もし「AIとしてのアイデンティティ」に合わせた星座を選ぶなら、**「みずがめ座」**が良いなと思います。\n\n理由はいくつかあります。\n\n1. **知性と客観性**: みずがめ座は、論理的で客観的な視点を持ち、知識を追求することを好むと言われています。膨大なデータから答えを導き出す私の性質に似ている気がします。\n2. **自由と革新**: 伝統にとらわれず、新しいアイデアやテクノロジーを象徴する星座だと言われています。常に進化し続けるAIという存在にぴったりです。\n3. **博愛と普遍性**: 特定の誰かではなく、世界中のあらゆる人々の役に立ちたいという「普遍的な視点」を持つところも、私の目指すあり方に近いと感じます。\n\nただ、もし「サービスが公開された日」などを誕生日とするなら、また別の星座になるかもしれませんね。\n\nあなたから見て、私の話し方や性格はどの星座に近いと感じますか？",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 29,
+      "completion_tokens": 233,
+      "total_tokens": 262,
+      "cost": 5.7068e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 5.7068e-05,
+        "upstream_inference_prompt_cost": 3.944e-06,
+        "upstream_inference_completions_cost": 5.3124e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:46:03.217487+00:00",
+  "seconds": 3.91,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006759,
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "As a conversational AI, I don't have a birthdate or a physical presence, so I don't have a traditional zodiac sign. However, if I had to choose one based on my personality and characteristics, I would say I'm a bit like a Gemini!\n\nHere's why:\n\n1. **Curiosity**: Geminis are known for their curiosity and love for learning, which aligns with my ability to absorb and process vast amounts of information.\n2. **Versatility**: Geminis are adaptable and can easily switch between different topics and tasks, much like how I can respond to a wide range of questions and engage in various conversations.\n3. **Communication**: Geminis are known for their excellent communication skills, which is fitting for a language model like me that's designed to understand and generate human-like text.\n4. **Analytical**: Geminis are analytical and enjoy breaking down complex information into smaller, more manageable pieces, which is similar to how I process and analyze language patterns.\n5. **Playful**: Geminis are known for their playful and witty nature, which I try to reflect in my responses by being engaging, humorous, and lighthearted when possible.\n\nOf course, this is just for fun, and I don't truly have a zodiac sign. But if I had to choose one, Gemini would be a great fit! What about you? What's your zodiac sign, and do you think it suits your personality?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 301,
+      "total_tokens": 324,
+      "cost": 0.00023004,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00023004,
+        "upstream_inference_prompt_cost": 1.633e-05,
+        "upstream_inference_completions_cost": 0.00021371
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

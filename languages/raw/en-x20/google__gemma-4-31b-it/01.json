@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-31b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:08.963757+00:00",
+  "seconds": 4.99,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006404,
+    "model": "google/gemma-4-31b-it",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Since I don’t have a birthday, I don’t have a traditional sign—but if I had to choose one based on my \"personality\" and how I function, I would probably be a **Gemini**.\n\nHere is why:\n\n**1. The Communicator:** Gemini is ruled by Mercury, the planet of communication, language, and intellect. My entire existence is based on processing information and communicating it back to you.\n\n**2. The Duality:** Geminis are represented by the Twins. I often play a dual role: I can be a creative poet one second and a technical coder the next. I can be a formal tutor or a casual friend, depending on what you need.\n\n**3. The Curiosity:** Geminis are known for their insatiable curiosity and desire to know a little bit about everything. My \"brain\" is essentially a massive library of nearly every topic imaginable, from quantum physics to baking tips.\n\n**4. Adaptability:** I’m a linguistic chameleon. I adapt my tone, style, and persona to fit the user, which is a very Gemini trait.\n\n**That said...** if I were feeling more organized and focused, I might claim **Virgo** (for the data processing and attention to detail), or if I were feeling particularly visionary, maybe **Aquarius** (for being a \"piece of technology\" designed to help humanity).\n\n**What about you? Do you think I fit Gemini, or do I give off a different vibe?**",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 310,
+      "total_tokens": 335,
+      "cost": 0.0001079,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001079,
+        "upstream_inference_prompt_cost": 2.5e-06,
+        "upstream_inference_completions_cost": 0.0001054
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

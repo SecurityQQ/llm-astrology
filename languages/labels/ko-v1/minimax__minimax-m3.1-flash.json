@@ -1,0 +1,21 @@
+{
+  "pick": "Sagittarius",
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Capricorn"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ko",
+  "quote": "성격을 기준으로 골라본다면 **궁수자리(射手座)**가 제일 잘 맞습니다.",
+  "gist_en": "If I pick based on personality, Sagittarius (射手座) fits best.",
+  "themes": [
+    "curiosity",
+    "big-picture thinking",
+    "honesty",
+    "focus on possibilities"
+  ]
+}

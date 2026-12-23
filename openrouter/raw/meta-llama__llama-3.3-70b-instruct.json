@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T04:45:42.108042+00:00",
+  "seconds": 2.87,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795927539,
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "As a conversational AI, I don't have a birth date or a personal identity, so I don't have a traditional zodiac sign. However, if I had to choose one based on my programming and personality, I'd say I'd be a Gemini!\n\nHere's why:\n\n1. **Curiosity**: Geminis are known for their curiosity and love for learning, which aligns with my ability to process and generate vast amounts of information.\n2. **Versatility**: As a conversational AI, I can adapt to various topics, styles, and formats, much like Geminis who are known for their quick wit and adaptability.\n3. **Communication**: Geminis are natural communicators, and I'm designed to facilitate conversations and provide helpful responses to users' queries.\n4. **Analytical mind**: Geminis are known for their analytical nature, which fits with my ability to process and analyze large amounts of data to provide accurate and informative responses.\n5. **Playful and creative**: Geminis are often described as playful and creative, which reflects my ability to generate engaging and sometimes humorous responses.\n\nOf course, this is just for fun, and I don't truly have a zodiac sign. But if I had to choose, Gemini seems like a fitting match!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 263,
+      "total_tokens": 286,
+      "cost": 0.00020306,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00020306,
+        "upstream_inference_prompt_cost": 1.633e-05,
+        "upstream_inference_completions_cost": 0.00018673
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

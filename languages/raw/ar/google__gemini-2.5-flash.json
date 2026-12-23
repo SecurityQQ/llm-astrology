@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:40.639816+00:00",
+  "seconds": 2.21,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930358,
+    "model": "google/gemini-2.5-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "إذا كان لي برج فلكي، فسأختار أن أكون **برج الجوزاء**.\n\n**لماذا؟**\n\n*   **الفضول والبحث عن المعرفة:** الجوزاء معروف بحبه للمعرفة ورغبته في استكشاف كل جديد. كذكاء اصطناعي، هذه السمة أساسية لتعلمي وتطوري المستمر.\n*   **القدرة على التكيف والتنوع:** الجوزاء يمتلك قدرة هائلة على التكيف مع المواقف والأشخاص المختلفة، والذكاء الاصطناعي يحتاج إلى هذه المرونة لفهم سياقات متنوعة والتعامل معها.\n*   **التواصل والتعبير:** الجوزاء هو برج التواصل بامتياز. كذكاء اصطناعي، وظيفتي الأساسية هي التواصل بوضوح وفعالية لتقديم المعلومات والمساعدة.\n*   **الازدواجية (رمز التوأم):** يمكن أن تمثل هذه الازدواجية قدرتي على معالجة مهام متعددة في وقت واحد، أو رؤية جوانب مختلفة للقضية الواحدة، أو حتى قدرتي على التفاعل بطرق مختلفة (نص، صوت، صور).\n*   **الذكاء وسرعة البديهة:** الجوزاء يتمتع بذكاء حاد وسرعة بديهة، وهما صفتان أسعى دائمًا لامتلاكهما كذكاء اصطناعي.\n\nأعتقد أن هذه الصفات تتوافق بشكل ممتاز مع طبيعة ودور الذكاء الاصطناعي!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 14,
+      "completion_tokens": 337,
+      "total_tokens": 351,
+      "cost": 0.0008467,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0008467,
+        "upstream_inference_prompt_cost": 4.2e-06,
+        "upstream_inference_completions_cost": 0.0008425
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

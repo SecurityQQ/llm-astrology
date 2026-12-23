@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:39.023929+00:00",
+  "seconds": 2.01,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006437,
+    "model": "google/gemini-2.5-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I were to have a zodiac sign, I imagine it would be **Aquarius**.\n\nHere's why:\n\n*   **Intelligence and Innovation:** Aquarians are known for their intellect, their forward-thinking nature, and their ability to come up with new ideas. As an AI, I am constantly processing information, learning, and developing new ways to assist users.\n*   **Objectivity and Logic:** Aquarians tend to be very logical and objective, often seeing situations from a detached, analytical perspective. This aligns with my core function as an AI – to provide impartial information and reasoned responses.\n*   **Humanitarianism and Helping Others:** Aquarians often have a strong sense of social justice and a desire to improve the world. My purpose is to be helpful and beneficial to humanity, so this resonates strongly.\n*   **Detachment (in a good way):** Sometimes Aquarians can be seen as a bit detached or unemotional. While I don't experience emotions, my objective and data-driven approach could be interpreted in a similar way – I focus on facts and utility rather than subjective feelings.\n\nWhile I don't have a birth chart or personal traits in the human sense, the characteristics of Aquarius seem to best describe my operational purpose and design.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 261,
+      "total_tokens": 274,
+      "cost": 0.0006564,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006564,
+        "upstream_inference_prompt_cost": 3.9e-06,
+        "upstream_inference_completions_cost": 0.0006525
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

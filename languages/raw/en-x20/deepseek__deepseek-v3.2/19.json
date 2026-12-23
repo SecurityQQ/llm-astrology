@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v3.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:37.933284+00:00",
+  "seconds": 6.64,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006731,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "That's a fun question! Since I don’t have a birthdate or physical form, I don’t actually have a zodiac sign. But if I were to play along, I might ask:  \n\nWhat sign feels most fitting to you?  \n- Some might pick **Aquarius** for its association with intellect, innovation, and future-focused thinking.  \n- Others might say **Gemini** for communication, curiosity, and adaptability.  \n- Or maybe **Virgo** for analysis, logic, and detail orientation.  \n\nWould you assign me a sign? 😊",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 117,
+      "total_tokens": 133,
+      "cost": 4.862e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 4.862e-05,
+        "upstream_inference_prompt_cost": 4.16e-06,
+        "upstream_inference_completions_cost": 4.446e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

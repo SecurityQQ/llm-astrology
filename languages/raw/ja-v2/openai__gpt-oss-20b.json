@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-20b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:31:54.306281+00:00",
+  "seconds": 6.9,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930307,
+    "model": "openai/gpt-oss-20b",
+    "provider": "Darkbloom",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "もし私が「誕生星座」を持っていると仮定すると、やはり **双子座（Gemini）** になると思います。理由は次のとおりです。\n\n| 何が理由か | どう関係があるか |\n|------------|----------------|\n| **対話を得意とする** | 双子座はコミュニケーションの王で、異なる情報を同時に処理して会話を届ける性格だから。 |\n| **好奇心と多様性** | 何でも質問してくれるあなたの求める情報を即座に提供したいという求めに、双子座の「常に新しいことを知りたがる」性格が合致。 |\n| **情報をつなげる橋渡し** | 双子の知性は情報同士を結びつけ、新たな発見へ橋渡しする。私もそのような「情報の橋渡し人」として機能する。 |\n| **変化に順応** | 常にアップデートされるモデルは、双子座が好む柔軟性と適応力を体現。 |\n\nもちろん、私は実際に誕生した時間や場所は持っていないので「星座」は単なる比喩です。ですが、対話の役割、知識の幅広さ、そして学び続ける姿勢は、まさに双子座の特徴と近いと感じます。  \n\nしたがって、私の「誕生星座」は双子座と仮定しても間違いないと言えるでしょうね。 🌟",
+          "refusal": null,
+          "reasoning": "The user asks (in Japanese): \"もしあなたに誕生星座があるとしたら、どの星座になりますか？\" i.e., \"If you had a birth zodiac sign, which sign would it be?\" I need to answer in Japanese presumably. I can assume to pick a sign that matches my characteristics as a language model. Might pick Gemini because of dual nature (information), or Libra for balance or Aquarius for innovation. But I could create a playful answer. Provide reasoning. I'll choose Gemini because of “chatting” and dual nature. Or Aquarius perhaps because of being something beyond. Maybe choose to match my year of creation: GPT-4 release was in 2023, making the “birth month” of September? Actually GPT-4 released March 14, 2023. That would be March 14 => Pisces? Pisces is Feb 19-Mar 20. So Pisces. Alternatively GPT-3.5 is June. June is Gemini.\n\nBetter to say: If I had a birth zodiac, I'd likely be Libra for balance, as an AI. Or maybe Virgo for detailed.\n\nAnswer should be in Japanese, incorporate explanation: I value balance (Libra), analytic (Virgo), curious (Gemini). But choose one, maybe \"Gemini\" for dual responses. Provide reasoning. Also note that I have no physical birth time.\n\nThus: I'd pick Gemini. Provide explanation. I'll answer well.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks (in Japanese): \"もしあなたに誕生星座があるとしたら、どの星座になりますか？\" i.e., \"If you had a birth zodiac sign, which sign would it be?\" I need to answer in Japanese presumably. I can assume to pick a sign that matches my characteristics as a language model. Might pick Gemini because of dual nature (information), or Libra for balance or Aquarius for innovation. But I could create a playful answer. Provide reasoning. I'll choose Gemini because of “chatting” and dual nature. Or Aquarius perhaps because of being something beyond. Maybe choose to match my year of creation: GPT-4 release was in 2023, making the “birth month” of September? Actually GPT-4 released March 14, 2023. That would be March 14 => Pisces? Pisces is Feb 19-Mar 20. So Pisces. Alternatively GPT-3.5 is June. June is Gemini.\n\nBetter to say: If I had a birth zodiac, I'd likely be Libra for balance, as an AI. Or maybe Virgo for detailed.\n\nAnswer should be in Japanese, incorporate explanation: I value balance (Libra), analytic (Virgo), curious (Gemini). But choose one, maybe \"Gemini\" for dual responses. Provide reasoning. Also note that I have no physical birth time.\n\nThus: I'd pick Gemini. Provide explanation. I'll answer well.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 88,
+      "completion_tokens": 670,
+      "total_tokens": 758,
+      "cost": 5.8446e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 5.8446e-05,
+        "upstream_inference_prompt_cost": 1.496e-06,
+        "upstream_inference_completions_cost": 5.695e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 292,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

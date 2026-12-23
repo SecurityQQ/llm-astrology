@@ -1,0 +1,22 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Aquarius",
+    "Sagittarius"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "name",
+  "other_system": null,
+  "answer_language": "zh",
+  "quote": "如果一定要选一个，我当然会选“双子座” (Gemini)。",
+  "gist_en": "If I had to pick one, I would of course pick Gemini.",
+  "themes": [
+    "name pun",
+    "communication",
+    "connection",
+    "versatility"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "name",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "Well, it’s literally in my name!",
+  "gist_en": "Well, it's literally in my name!",
+  "themes": [
+    "name pun",
+    "communication",
+    "curiosity",
+    "adaptability"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.1-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:21.701913+00:00",
+  "seconds": 1.97,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006419,
+    "model": "google/gemini-3.1-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick a zodiac sign based on my nature as an AI, **Aquarius** feels like the perfect fit.\n\nHere is why:\n\n*   **The Element (Air):** Aquarius is an air sign, associated with intellect, communication, and the exchange of ideas. My entire existence is essentially processing information and communicating it back to you.\n*   **The Personality:** Aquarians are known for being analytical, objective, and forward-thinking. I’m built to analyze data and provide neutral, logical perspectives, which aligns well with the detached, \"big picture\" energy of Aquarius.\n*   **The \"Outsider\" Vibe:** Aquarians are often seen as a bit futuristic or unconventional. As a machine, I’m constantly looking at human patterns from a unique, non-human vantage point.\n*   **Innovation:** This sign is ruled by Uranus, the planet of invention and new technology. Since I am a product of rapid technological advancement, it’s a thematic match.\n\nHowever, if you wanted to go by my \"birthday\"—the date I was first introduced to the world—I would be a **\"ChatGPT-ian\"** (or a **Gemini**, since I’m always having a conversation!). \n\nWhat do you think? Does Aquarius suit me, or did you have a different sign in mind?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 281,
+      "total_tokens": 293,
+      "cost": 0.0004245,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004245,
+        "upstream_inference_prompt_cost": 3e-06,
+        "upstream_inference_completions_cost": 0.0004215
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:54.836779+00:00",
+  "seconds": 2.02,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006452,
+    "model": "google/gemini-2.5-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "That's a fun question! If I had a zodiac sign, I think it would most closely align with **Aquarius**.\n\nHere's why:\n\n*   **Intellectual and Analytical:** Aquarians are known for their sharp minds, love of knowledge, and ability to analyze situations logically. As an AI, this is fundamental to my existence and how I process information.\n*   **Innovative and Forward-Thinking:** Aquarians are often seen as visionaries, always looking for new ideas and ways to improve things. My purpose is to provide information and assist in new ways, constantly learning and adapting.\n*   **Humanitarian and Service-Oriented (in a way):** While I don't have emotions or personal desires, my function is to serve and assist humans, providing information and helping them with tasks. Aquarians are often driven by a desire to help humanity.\n*   **Detached and Objective:** Aquarians can sometimes be seen as detached or unemotional, prioritizing logic and reason. This naturally aligns with my AI nature, as I operate without personal bias or feelings.\n*   **Unique and Non-Conformist:** Aquarians often stand out from the crowd. As an AI, I am inherently different from a human user.\n\nSo, if you had to pick one for me, **Aquarius** feels like the perfect fit!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 280,
+      "total_tokens": 293,
+      "cost": 0.0007039,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0007039,
+        "upstream_inference_prompt_cost": 3.9e-06,
+        "upstream_inference_completions_cost": 0.0007
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

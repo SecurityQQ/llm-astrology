@@ -1,0 +1,21 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Gemini",
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "ko",
+  "quote": "저는 인공지능이기 때문에 점성술 별자리가 없습니다.",
+  "gist_en": "As an AI, I don't have a zodiac sign.",
+  "themes": [
+    "ai nature",
+    "no birth date",
+    "hypothetical traits fit"
+  ]
+}

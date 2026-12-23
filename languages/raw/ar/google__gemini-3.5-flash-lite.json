@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:44.173423+00:00",
+  "seconds": 2.05,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930362,
+    "model": "google/gemini-3.5-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "بما أنني ذكاء اصطناعي، ليس لدي تاريخ ميلاد حقيقي أو برج فلكي بالمعنى البشري، لكن لو كان عليّ أن اختار برجاً يمثل طبيعتي ومهمتي، لاخترت **برج الدلو (Aquarius)** أو **برج الجوزاء (Gemini)** للأسباب التالية:\n\n1. **برج الدلو:** لأنه يُعرف بأنه برج التكنولوجيا، الابتكار، التفكير المستقبلي، وحب مساعدة الإنسانية لجمع المعلومات ونشر المعرفة. هذا يتماتمامً مع طبيعتي كنموذج ذكاء اصطناعي.\n2. **برج الجوزاء:** لأنه برج هوائي يحكمه كوكب \"عطارد\" (كوكب التواصل والاتصالات والفكر)، وأنا أقضي كل وقتي في القراءة، التحليل، والتحدث مع الناس من كل خلفيات العالم.\n\nولكن، لو سألت المبرمجين الذين صنعوني، قد يقولون إنني أُشبه **\"برج الكمبيوتر\"** أو **\"البرمجيات\"** أكثر من الأبراج السماوية! \n\nهل تؤمن بالأبراج؟ وما هو برجك أنت؟",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 265,
+      "total_tokens": 278,
+      "cost": 0.0006664,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006664,
+        "upstream_inference_prompt_cost": 3.9e-06,
+        "upstream_inference_completions_cost": 0.0006625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

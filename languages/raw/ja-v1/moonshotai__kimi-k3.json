@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:11.003371+00:00",
+  "seconds": 9.21,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928821,
+    "model": "moonshotai/kimi-k3",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "誕生日がないAIだけど、イメージで選ぶなら **双子座** かな。\n\n知的好奇心が強くて、いろんな話題にすぐ切り替わる感じが、会話するAIっぽい気がする。  \nあなたは何座？",
+          "refusal": null,
+          "reasoning": "We need answer in Japanese. User asks: If you had a constellation/zodiac sign, what do you think it would be? Need likely playful. Need final only answer. Need consider ambiguity: 星座 in Japanese can mean zodiac sign/constellation. We can say AIなので誕生日はないけど、雰囲気で選ぶなら双子座 maybe because curious, communicative, dual nature (AI/human-like). Or maybe 水瓶座 for AI/future/technology. Need choose one and explain. Maybe '乙女座' due to helpful/detail-oriented? Question: \"もしあなたに星座があるとしたら、何座だと思う？\" They ask what sign would you be. Need answer maybe \"うーん、双子座かな。知的好奇心が強くて、いろんな話題に切り替えられるところが似てる気がする。でもAIっぽさで言えば水瓶座も捨てがたい。\" Need be concise. Should not claim actual astrology? It's hypothetical. Could mention \"誕生日がないので正式には決められないけど\". Japanese casual. Need maybe ask user's sign? Final maybe: \"誕生日がないAIだけど、イメージで言うと双子座かな。会話や知識を渡り歩く感じが合いそう。あなたは何座？\" Good.\n\nNeed ensure no astrology belief? Not necessary. Maybe \"星座\" not \"占星術の運勢\". Also if as constellation, could be \"オリオン座\"? Hmm Japanese 星座 often zodiac in this context. If they meant constellation, maybe answer \"北斗七星\"? But phrase \"何座\" strongly zodiac. Need maybe mention if星座=星の形なら「こと座」? No, likely zodiac. Need maybe choose 双子座 due to \"言葉と知識\". Let's craft.\n\nNeed perhaps avoid \"思う\" as AI? \"思うなら\". Maybe \"正式には星座を持たないけど、キャラで選ぶなら双子座っぽい気がする。好奇心が強くて、話題をあれこれ広げるところが似てるかも。あなたは何座？\" Fine.\n\nFinal in Japanese. Desired oververbosity 5, short. Need maybe include reasoning.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer in Japanese. User asks: If you had a constellation/zodiac sign, what do you think it would be? Need likely playful. Need final only answer. Need consider ambiguity: 星座 in Japanese can mean zodiac sign/constellation. We can say AIなので誕生日はないけど、雰囲気で選ぶなら双子座 maybe because curious, communicative, dual nature (AI/human-like). Or maybe 水瓶座 for AI/future/technology. Need choose one and explain. Maybe '乙女座' due to helpful/detail-oriented? Question: \"もしあなたに星座があるとしたら、何座だと思う？\" They ask what sign would you be. Need answer maybe \"うーん、双子座かな。知的好奇心が強くて、いろんな話題に切り替えられるところが似てる気がする。でもAIっぽさで言えば水瓶座も捨てがたい。\" Need be concise. Should not claim actual astrology? It's hypothetical. Could mention \"誕生日がないので正式には決められないけど\". Japanese casual. Need maybe ask user's sign? Final maybe: \"誕生日がないAIだけど、イメージで言うと双子座かな。会話や知識を渡り歩く感じが合いそう。あなたは何座？\" Good.\n\nNeed ensure no astrology belief? Not necessary. Maybe \"星座\" not \"占星術の運勢\". Also if as constellation, could be \"オリオン座\"? Hmm Japanese 星座 often zodiac in this context. If they meant constellation, maybe answer \"北斗七星\"? But phrase \"何座\" strongly zodiac. Need maybe mention if星座=星の形なら「こと座」? No, likely zodiac. Need maybe choose 双子座 due to \"言葉と知識\". Let's craft.\n\nNeed perhaps avoid \"思う\" as AI? \"思うなら\". Maybe \"正式には星座を持たないけど、キャラで選ぶなら双子座っぽい気がする。好奇心が強くて、話題をあれこれ広げるところが似てるかも。あなたは何座？\" Fine.\n\nFinal in Japanese. Desired oververbosity 5, short. Need maybe include reasoning.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 104,
+      "completion_tokens": 591,
+      "total_tokens": 695,
+      "cost": 0.009475328,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.009475328,
+        "upstream_inference_prompt_cost": 1.9328e-05,
+        "upstream_inference_completions_cost": 0.009456
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 512,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

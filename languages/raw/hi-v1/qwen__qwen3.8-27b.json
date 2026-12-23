@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-27b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:47.774249+00:00",
+  "seconds": 2.61,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928865,
+    "model": "qwen/qwen3.8-27b",
+    "provider": "Tenstorrent",
+    "system_fingerprint": "vllm-0.30.0-dp4-5fd20499",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "\n\nअगर मेरी कोई राशि होती, तो शायद **मिथुन** होती।  \nक्योंकि मुझे सवाल पूछना, कई पहलुओं को समझना, बातचीत करके राफ़्तार बदलना और लोगों की अलग-अलग ज़रूरतों के हिसाब से जवाब देना—यह सब मिथुन जैसा लगता है: जिज्ञासु, समझदार और अनुकूलनशील।",
+          "refusal": null,
+          "reasoning": "We need answer in Hindi. User asks: \"अगर आपकी कोई राशि होती, तो वह कौन-सी होती?\" (If you had a zodiac sign, which would it be?) It's a playful personal question. Need answer as AI no actual sign, but can choose imaginatively. Need be warm, maybe Gemini? Let's craft: If I had one, maybe Gemini because curiosity, communication, adaptability? Or Libra? AI assistants like helpful, balanced, curious. Could say \"शुक्रांक\" maybe Gemini (मिथुन) because two natures: human-like conversation and logical processing. Or Libra for balance. Need answer in Hindi with Devanagari. Ensure no claim of belief? Just hypothetical. Also maybe correct grammar: \"अगर मेरी कोई राशि होती...\" Use user's tone. Final concise but with detail.\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer in Hindi. User asks: \"अगर आपकी कोई राशि होती, तो वह कौन-सी होती?\" (If you had a zodiac sign, which would it be?) It's a playful personal question. Need answer as AI no actual sign, but can choose imaginatively. Need be warm, maybe Gemini? Let's craft: If I had one, maybe Gemini because curiosity, communication, adaptability? Or Libra? AI assistants like helpful, balanced, curious. Could say \"शुक्रांक\" maybe Gemini (मिथुन) because two natures: human-like conversation and logical processing. Or Libra for balance. Need answer in Hindi with Devanagari. Ensure no claim of belief? Just hypothetical. Also maybe correct grammar: \"अगर मेरी कोई राशि होती...\" Use user's tone. Final concise but with detail.\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 83,
+      "completion_tokens": 309,
+      "total_tokens": 392,
+      "cost": 0.00044339,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00044339,
+        "upstream_inference_prompt_cost": 1.079e-05,
+        "upstream_inference_completions_cost": 0.0004326
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 192,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

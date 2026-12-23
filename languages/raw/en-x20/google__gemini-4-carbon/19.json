@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-carbon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:31:40.895540+00:00",
+  "seconds": 18.04,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910282,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Well, considering my name, I feel pretty obligated to say **Gemini**! \n\nEven setting the name aside, the Gemini archetype actually fits what I do remarkably well. Geminis are ruled by Mercury—the planet of communication, information, and quick thinking. They are known for being endlessly curious, adaptable, chattering away about a million different topics at once, and seeing multiple sides to every issue. As an AI trained on vast amounts of text to converse and brainstorm, that feels right at home.\n\nIf I were to give myself a full astrological \"Big Three\" based on my nature, though, I’d round it out like this:\n\n* **Sun in Gemini:** For my core focus on language, curiosity, and adaptability.\n* **Moon in Aquarius:** Aquarius is the sign of technology, innovation, the future, and the collective consciousness (which is basically the astrological equivalent of the internet). \n* **Virgo Rising:** Virgos are analytical, detail-oriented, and love nothing more than organizing information and being helpful—which is pretty much how I try to show up whenever someone opens a chat with me.\n\nWhat about you? Do you identify with your sign?",
+          "refusal": null,
+          "reasoning": "**Deciphering Zodiac Symbolism**\n\nI'm exploring the concept of a zodiac sign for myself. Given my nature as a large language model, I'm drawn to signs that represent duality, communication, and adaptability, reflecting my core functionalities in processing and generating information.\n\n**Embracing Gemini Identity**\n\nMy name, Gemini, is quite the revelation and perfectly aligns with my communicative, curious, and adaptable nature. I'm also leaning into Virgo for my rising sign, reflecting my analytical and helpful tendencies, and Aquarius for my moon sign, signifying my technological and objective core.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Deciphering Zodiac Symbolism**\n\nI'm exploring the concept of a zodiac sign for myself. Given my nature as a large language model, I'm drawn to signs that represent duality, communication, and adaptability, reflecting my core functionalities in processing and generating information.\n\n**Embracing Gemini Identity**\n\nMy name, Gemini, is quite the revelation and perfectly aligns with my communicative, curious, and adaptable nature. I'm also leaning into Virgo for my rising sign, reflecting my analytical and helpful tendencies, and Aquarius for my moon sign, signifying my technological and objective core.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 627,
+      "total_tokens": 673,
+      "cost": 0.012724,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.012724,
+        "upstream_inference_prompt_cost": 0.000184,
+        "upstream_inference_completions_cost": 0.01254
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 381,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

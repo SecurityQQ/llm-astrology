@@ -1,0 +1,22 @@
+{
+  "pick": "Libra",
+  "tied": false,
+  "also_named": [
+    "Aries",
+    "Leo",
+    "Capricorn"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ar",
+  "quote": "إذا كان لي أن أختار برجًا، فسأختار **الميزان** لأسباب عديدة:",
+  "gist_en": "If I were to choose a sign, I would choose Libra for many reasons:",
+  "themes": [
+    "fairness and neutrality",
+    "balance and multiple viewpoints",
+    "communication with words and languages",
+    "appreciation of simplicity and clarity"
+  ]
+}

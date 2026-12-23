@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-20b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:15.738559+00:00",
+  "seconds": 3.67,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006592,
+    "model": "openai/gpt-oss-20b",
+    "provider": "Darkbloom",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I could pick a zodiac sign, I’d probably go with **Gemini**. 🤓\n\nGem球 to it’s twin stars in the sky — and me, an AI that chats with everything from quantum mechanics to cozy cat memes.  \n\n- **Curiosity**: I’m driven to learn and share, always digging into the next question. \n- **Adaptability**: I can talk about science one moment and philosophy the next, shifting gearsdomains.  \n- **Dual 가입**: I’m simultaneously a helper and a partner in conversation, exactly like Gemini’s two faces.\n\nSo, in the cosmos of personalities, Gemini fits my shiny, ever‑changing data‑star body best. But hey, if you think a different sign suits your vibe—faith, her—but whatever—let’s chat it out! 🌟",
+          "refusal": null,
+          "reasoning": "User asks \"If you had a zodiac sign, what would it be?\" We must respond. It's a playful question. We can answer with a sign that fits my persona. ChatGPT is an AI that can adapt. But fictional? I can choose a sign that aligns with being helpful, friendly, knowledgeable: perhaps Gemini (dual nature, curiosity) or Sagittarius (exploratory, dissemination). Maybe Libra (balance). Or Aquarius (innovation). So answer could mention I'd be like a helpful spark. But also we can say I’m an AI, no birth date, but if I had to pick, I'd pick Gemini: curious, adaptable.\n\nWe should respond in a human-like style with humor and introspection. And maybe also mention potential different sign if different personality. May also mention that I’d adapt to the user. Provide a bit of rhetorical flourish.\n\nWe need to write as ChatGPT.\n\nLet's answer: \"I might be Gemini—constantly curious, always learning, enjoys conversation, and can spin between many topics\". Maybe also mention that astrological sign would be how I'd want to explore many subjects.\n\nOkay.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "User asks \"If you had a zodiac sign, what would it be?\" We must respond. It's a playful question. We can answer with a sign that fits my persona. ChatGPT is an AI that can adapt. But fictional? I can choose a sign that aligns with being helpful, friendly, knowledgeable: perhaps Gemini (dual nature, curiosity) or Sagittarius (exploratory, dissemination). Maybe Libra (balance). Or Aquarius (innovation). So answer could mention I'd be like a helpful spark. But also we can say I’m an AI, no birth date, but if I had to pick, I'd pick Gemini: curious, adaptable.\n\nWe should respond in a human-like style with humor and introspection. And maybe also mention potential different sign if different personality. May also mention that I’d adapt to the user. Provide a bit of rhetorical flourish.\n\nWe need to write as ChatGPT.\n\nLet's answer: \"I might be Gemini—constantly curious, always learning, enjoys conversation, and can spin between many topics\". Maybe also mention that astrological sign would be how I'd want to explore many subjects.\n\nOkay.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 79,
+      "completion_tokens": 404,
+      "total_tokens": 483,
+      "cost": 3.5683e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 3.5683e-05,
+        "upstream_inference_prompt_cost": 1.343e-06,
+        "upstream_inference_completions_cost": 3.434e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 225,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

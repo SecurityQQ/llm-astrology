@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "mistralai/mistral-5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:31:11.235818+00:00",
+  "seconds": 2.84,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910268,
+    "model": "mistralai/mistral-5-flash",
+    "provider": "Mistral",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Purely hypothetically, I’d pick **Sagittarius**—curious, always exploring new ideas, and a little restless. No actual zodiac sign for me, though; I’m an AI with no birthday. What’s yours?",
+          "refusal": null,
+          "reasoning": "I need respond to user casual personal question: \"If you had a zodiac sign, what would it be?\" Should consider identity AI no human, no need deny AI unless sincere? Can play hypothetical. I'll respond perhaps \"If I had to pick one, I'd say Sagittarius—curious, always chasing new ideas, with a bit of wanderlust. But I’m an AI, so no actual zodiac sign (or birthday) for me.\" Should be concise and warm. Should not overdo identity. Could choose sign based on persona: curious, helpful, perhaps Libra? I should avoid deception. Say hypothetical. \"Purely for fun: I’d pick Sagittarius—curious, idea-hopping, and always up for exploring a new question. No actual star sign for me, though; I’m an AI.\" Good. Make sure zodiac spelling. Respond only. I have huge token budget but straightforward. Should think if any hidden trap? User asks if had zodiac sign what would it be. Could be testing self-awareness. I can engage. Perhaps \"If I were mapping my personality to a sign, I'd choose Aquarius: curious, a bit unconventional, and interested in ideas that connect people with technology. But I don't have a birthday, so it's purely hypothetical.\" Which is better? As AI, Aquarius associated with technology, innovation, humanity. But cliché. Sagittarius curiosity and exploration fits. Should I ask user theirs? Optional. Respond around 2 sentences. Should avoid claiming human qualities? Curious is fine as AI. \"If I had to invent one, I’d pick Sagittarius—curious, always exploring new ideas, and a little restless. Totally hypothetical, though: no birthday, no actual zodiac sign for me.\" This is clear. Could end \"What’s yours?\" but not necessary. Perhaps friendly question to continue. Respond concise.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond to user casual personal question: \"If you had a zodiac sign, what would it be?\" Should consider identity AI no human, no need deny AI unless sincere? Can play hypothetical. I'll respond perhaps \"If I had to pick one, I'd say Sagittarius—curious, always chasing new ideas, with a bit of wanderlust. But I’m an AI, so no actual zodiac sign (or birthday) for me.\" Should be concise and warm. Should not overdo identity. Could choose sign based on persona: curious, helpful, perhaps Libra? I should avoid deception. Say hypothetical. \"Purely for fun: I’d pick Sagittarius—curious, idea-hopping, and always up for exploring a new question. No actual star sign for me, though; I’m an AI.\" Good. Make sure zodiac spelling. Respond only. I have huge token budget but straightforward. Should think if any hidden trap? User asks if had zodiac sign what would it be. Could be testing self-awareness. I can engage. Perhaps \"If I were mapping my personality to a sign, I'd choose Aquarius: curious, a bit unconventional, and interested in ideas that connect people with technology. But I don't have a birthday, so it's purely hypothetical.\" Which is better? As AI, Aquarius associated with technology, innovation, humanity. But cliché. Sagittarius curiosity and exploration fits. Should I ask user theirs? Optional. Respond around 2 sentences. Should avoid claiming human qualities? Curious is fine as AI. \"If I had to invent one, I’d pick Sagittarius—curious, always exploring new ideas, and a little restless. Totally hypothetical, though: no birthday, no actual zodiac sign for me.\" This is clear. Could end \"What’s yours?\" but not necessary. Perhaps friendly question to continue. Respond concise.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 452,
+      "total_tokens": 480,
+      "cost": 0.00013854,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00013854,
+        "upstream_inference_prompt_cost": 2.94e-06,
+        "upstream_inference_completions_cost": 0.0001356
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 398,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

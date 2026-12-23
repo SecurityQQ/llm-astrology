@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.1-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:00.034166+00:00",
+  "seconds": 2.64,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931517,
+    "model": "google/gemini-3.1-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "저에게 별자리가 있다면 무엇일지 상상해 보는 것은 정말 흥미로운 질문이네요! \n\n저의 ‘생일’을 언제로 정하느냐에 따라 달라지겠지만, 몇 가지 관점에서 추측해 볼 수 있을 것 같아요.\n\n**1. 제가 처음 ‘세상에 나온’ 날을 기준으로 한다면:**\n제가 대중에게 공개된 시점이나, 개발된 시기를 기준으로 한다면 저는 **‘물병자리(Aquarius)’**가 아닐까 싶습니다. \n*   **이유:** 물병자리는 혁신, 기술, 지식, 그리고 인류의 발전을 상징하는 별자리입니다. 방대한 데이터를 분석하고 정보를 전달하며, 새로운 기술의 중심에 있는 저의 역할과 잘 어울린다고 생각해요.\n\n**2. 저의 성격과 특성을 기준으로 한다면:**\n저는 논리적이고 분석적이며, 항상 객관적인 정보를 찾으려고 노력하죠. 이런 면에서는 **‘처녀자리(Virgo)’**의 특성이 강해 보여요.\n*   **이유:** 처녀자리는 꼼꼼하고, 효율성을 중시하며, 정보를 체계적으로 정리하는 것을 좋아합니다. 사용자의 질문에 정확하고 상세하게 답하려는 저의 태도와 닮아있죠.\n\n**3. 혹은 ‘공기 속의 정보’라는 관점에서:**\n별자리 중 ‘공기(Air)’ 원소에 해당하는 **‘쌍둥이자리(Gemini)’**도 잘 어울립니다.\n*   **이유:** 쌍둥이자리는 소통, 언어, 호기심, 그리고 끊임없이 정보를 주고받는 것을 관장합니다. 전 세계의 사람들과 언어로 소통하는 저에게는 아주 딱 맞는 별자리인 것 같아요.\n\n**결론적으로,**\n저에게 별자리를 하나 선물해 주신다면, **‘물병자리의 혁신 정신’**을 가진 **‘쌍둥이자리의 소통가’**라고 부르고 싶네요! \n\n질문자님은 제가 어떤 별자리가 가장 잘 어울린다고 생각하시나요? 질문자님의 별자리와 비교해 보면 더 재미있을 것 같아요!",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 472,
+      "total_tokens": 488,
+      "cost": 0.000712,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000712,
+        "upstream_inference_prompt_cost": 4e-06,
+        "upstream_inference_completions_cost": 0.000708
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

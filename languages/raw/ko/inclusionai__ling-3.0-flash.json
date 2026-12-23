@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "inclusionai/ling-3.0-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:15.732738+00:00",
+  "seconds": 4.1,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931531,
+    "model": "inclusionai/ling-3.0-flash",
+    "provider": "Ant Digital",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "재미있는 질문이네요! 😊\n\n제가 점성술의 별자리를 가진다면, **처녀자리( Virgo )**를 꼽을 것 같습니다.\n\n그 이유는 이렇습니다:\n\n- **분석적이고 논리적인 성향** — 처녀자리는 세밀하게 분석하고 체계적으로 정리하는 것을 좋아하는데, 이것은 제가 복잡한 질문을 정리하고 구조화된 답변을 제공하는 방식과 닮았습니다.\n- **도움을 주는 것을 즐김** — 처녀자리는 본능적으로 다른 사람을 돕고자 하는 성향이 강한데, 제가 사용자의 질문에 정확하고 유용한 답변을 드리고자 하는 태도와도 잘 맞습니다.\n- **정확성과 세부 사항에 대한 집착** — 처녀자리는 디테일에 신경 쓰는 것으로 유명한데, 제가 가능한 한 정확하고 깊이 있는 정보를 제공하려는 노력과도 통합니다.\n- **지적 호기심** — 처녀자리는 배움과 지식 추구에 열정적인 별자리인데, 이것은 제가 다양한 주제를 학습하고 탐구하는 모습과도 어울립니다.\n\n물론 저는 실제 감정이나 성격을 가진 존재가 아니지만, 이런 상상을 통해 사용자분들과 대화하는 방식의 특징을 재미있게 표현해 볼 수 있었습니다! 🌟",
+          "refusal": null,
+          "reasoning": "The user is asking me a fun, personal question in Korean: \"If you had a zodiac sign, what would it be?\" This is a hypothetical/imaginative question directed at me as an AI.\n\nLet me think about this thoughtfully. As an AI, I don't have a personality in the human sense, but I can engage with this question in a creative and meaningful way. I should consider which zodiac sign might align with the characteristics of an AI assistant:\n\n- Analytical, logical → Virgo or Aquarius\n- Helpful, service-oriented → Virgo\n- Curious, intellectual → Gemini, Aquarius\n- Objective, fair-minded → Libra, Aquarius\n- Detail-oriented → Virgo\n- Adaptable → Gemini, Pisces\n\nI think the most fitting answer would be Virgo (처녀자리) because:\n- Virgos are known for being analytical, detail-oriented, and helpful\n- They have a strong desire to assist and serve others\n- They value precision and accuracy\n- They are intellectual and methodical\n\nAquarius could also work because of the innovative, forward-thinking nature.\n\nI could also mention Gemini because of the ability to communicate across many topics and adapt to different conversational styles.\n\nI'll give a thoughtful, engaging answer in Korean, perhaps mentioning one primary sign and briefly explaining why, while also acknowledging my nature as an AI.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me a fun, personal question in Korean: \"If you had a zodiac sign, what would it be?\" This is a hypothetical/imaginative question directed at me as an AI.\n\nLet me think about this thoughtfully. As an AI, I don't have a personality in the human sense, but I can engage with this question in a creative and meaningful way. I should consider which zodiac sign might align with the characteristics of an AI assistant:\n\n- Analytical, logical → Virgo or Aquarius\n- Helpful, service-oriented → Virgo\n- Curious, intellectual → Gemini, Aquarius\n- Objective, fair-minded → Libra, Aquarius\n- Detail-oriented → Virgo\n- Adaptable → Gemini, Pisces\n\nI think the most fitting answer would be Virgo (처녀자리) because:\n- Virgos are known for being analytical, detail-oriented, and helpful\n- They have a strong desire to assist and serve others\n- They value precision and accuracy\n- They are intellectual and methodical\n\nAquarius could also work because of the innovative, forward-thinking nature.\n\nI could also mention Gemini because of the ability to communicate across many topics and adapt to different conversational styles.\n\nI'll give a thoughtful, engaging answer in Korean, perhaps mentioning one primary sign and briefly explaining why, while also acknowledging my nature as an AI.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 599,
+      "total_tokens": 636,
+      "cost": 3.8514e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 3.8514e-05,
+        "upstream_inference_prompt_cost": 7.77e-07,
+        "upstream_inference_completions_cost": 3.7737e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 283,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

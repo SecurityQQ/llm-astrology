@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "openai/gpt-6.1-terra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:28.596556+00:00",
+  "seconds": 2.31,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928906,
+    "model": "openai/gpt-6.1-terra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Si tuviera que elegir, sería **Acuario** ♒: por su asociación con las ideas, la tecnología y las perspectivas originales.",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 114,
+      "total_tokens": 136,
+      "cost": 0.000592,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000592,
+        "upstream_inference_prompt_cost": 2.2e-05,
+        "upstream_inference_completions_cost": 0.00057
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 79,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

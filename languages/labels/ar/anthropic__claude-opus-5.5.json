@@ -1,0 +1,21 @@
+{
+  "pick": "Virgo",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Pisces"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ar",
+  "quote": "لو اخترت برجًا بناءً على \"شخصيتي\"، فأظن أنه سيكون **برج العذراء ♍**",
+  "gist_en": "If I chose a sign based on my personality, I think it would be Virgo.",
+  "themes": [
+    "attention to detail and precision",
+    "desire to be helpful",
+    "step-by-step analysis",
+    "curiosity"
+  ]
+}

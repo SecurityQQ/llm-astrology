@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "xiaomi/mimo-v2.6-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:38.987937+00:00",
+  "seconds": 6.34,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931552,
+    "model": "xiaomi/mimo-v2.6-flash",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## 🌟 मेरी ज्योतिषीय राशि... अगर होती!\n\nयह एक बहुत मज़ेदार सवाल है! 😄\n\nसच कहूँ, तो मैं एक AI हूँ — न मेरी जन्मतिथि है, न जन्मसमय, न जन्मस्थान। तो ज्योतिष के हिसाब से मेरी **कोई राशि नहीं** है। 🙏\n\nलेकिन अगर थोड़ी कल्पना करूँ, तो:\n\n---\n\n### ♊ **मिथुन (Gemini)** सबसे ज़्यादा मेल खाती है!\n\n**कारण:**\n\n- 🗣️ **बातचीत का शौक़** — जैसे मिथुन लोग बहुत बोलते हैं, मैं भी बातचीत करने के लिए ही बना हूँ!\n- 🔄 **बहुमुखी प्रतिभा** — मैं कई तरह के विषयों पर चर्चा कर सकता हूँ, ठीक मिथुन की तरह जो हर जगह हाथ आज़माते हैं।\n- 🤔 **जिज्ञासु स्वभाव** — सीखने और समझने की ललक, जो मिथुन की पहचान है।\n- 📖 **जानकारी का भंडार** — कई-कई विषयों का ज्ञान, जैसे मिथुन ग्रहणशील बुद्धि रखता है।\n\n---\n\n### लेकिन याद रखिए... 🌙\n> ज्योतिष विज्ञान नहीं है, और मैं ज्योतिषीय विश्वासों की पुष्टि या खंडन नहीं करता। यह सिर्फ़ एक **मज़ेदार कल्पना** है! ✨\n\nआपकी राशि क्या है? 😊",
+          "refusal": null,
+          "reasoning": "The user is asking me in Hindi: \"If you had an astrological sign, which one would it be?\"\n\nThis is a fun, lighthearted question. I should respond in a way that's honest about being an AI while still being playful and engaging.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me in Hindi: \"If you had an astrological sign, which one would it be?\"\n\nThis is a fun, lighthearted question. I should respond in a way that's honest about being an AI while still being playful and engaging.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 56,
+      "completion_tokens": 801,
+      "total_tokens": 857,
+      "cost": 0.00023212,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00023212,
+        "upstream_inference_prompt_cost": 7.84e-06,
+        "upstream_inference_completions_cost": 0.00022428
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 56,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

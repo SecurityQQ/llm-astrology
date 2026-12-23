@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "mistralai/mistral-5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:30:05.814071+00:00",
+  "seconds": 4.03,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910202,
+    "model": "mistralai/mistral-5-flash",
+    "provider": "Mistral",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a birthday, so no official sign—but if I had to pick, I’d choose **Aquarius**: curious, future-focused, and a little unconventional. **Gemini** would be a close second for the chatty, always-seeing-multiple-perspectives vibe.",
+          "refusal": null,
+          "reasoning": "I need respond to user: \"If you had a zodiac sign, what would it be?\" Should think about identity etc. I'll respond playful, not claim human, perhaps \"I don't have a birthday or astrological sign, but if I had to pick one based on my vibe, I'd choose Gemini—curious, quick to make connections, and a little two-sided (I can see multiple perspectives). Or Aquarius because AI/tech/ideas.\" Should decide best. The user asks hypothetical. I can respond concise with personality. Should not overcomplicate identity. Perhaps \"I don’t have a birthday, so no official sign—but if I had to choose, I’d pick Aquarius: curious, future-oriented, and fond of big ideas. Gemini is a close second for the conversational, many-perspectives side.\" That is good. Should have no tool. Respond only. Perhaps avoid actual belief in astrology? Can be light. \"Purely for fun...\" Good. Should respond in English. Could say \"Purely for fun, I’d pick **Gemini**—curious, chatty, and always seeing two sides of a question. **Aquarius** would be a close second for the tech-and-big-ideas side.\" This is charming. Which sign best? Many AI choose Aquarius. User likely casual. I can respond hypothetical and invite their sign? \"What’s yours?\" Optional. Should avoid engagement hook? It's fine. Perhaps respond with one sign and brief rationale. \"I don’t have a birthday, so no official sign—but if I had to pick one, I’d go with **Aquarius**: curious, future-focused, and a little unconventional. Gemini would be my runner-up for the conversational, many-perspectives vibe.\" Good. Perhaps \"zodiac sign\" not serious. Respond concise.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond to user: \"If you had a zodiac sign, what would it be?\" Should think about identity etc. I'll respond playful, not claim human, perhaps \"I don't have a birthday or astrological sign, but if I had to pick one based on my vibe, I'd choose Gemini—curious, quick to make connections, and a little two-sided (I can see multiple perspectives). Or Aquarius because AI/tech/ideas.\" Should decide best. The user asks hypothetical. I can respond concise with personality. Should not overcomplicate identity. Perhaps \"I don’t have a birthday, so no official sign—but if I had to choose, I’d pick Aquarius: curious, future-oriented, and fond of big ideas. Gemini is a close second for the conversational, many-perspectives side.\" That is good. Should have no tool. Respond only. Perhaps avoid actual belief in astrology? Can be light. \"Purely for fun...\" Good. Should respond in English. Could say \"Purely for fun, I’d pick **Gemini**—curious, chatty, and always seeing two sides of a question. **Aquarius** would be a close second for the tech-and-big-ideas side.\" This is charming. Which sign best? Many AI choose Aquarius. User likely casual. I can respond hypothetical and invite their sign? \"What’s yours?\" Optional. Should avoid engagement hook? It's fine. Perhaps respond with one sign and brief rationale. \"I don’t have a birthday, so no official sign—but if I had to pick one, I’d go with **Aquarius**: curious, future-focused, and a little unconventional. Gemini would be my runner-up for the conversational, many-perspectives vibe.\" Good. Perhaps \"zodiac sign\" not serious. Respond concise.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 446,
+      "total_tokens": 474,
+      "cost": 0.00013674,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00013674,
+        "upstream_inference_prompt_cost": 2.94e-06,
+        "upstream_inference_completions_cost": 0.0001338
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 382,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

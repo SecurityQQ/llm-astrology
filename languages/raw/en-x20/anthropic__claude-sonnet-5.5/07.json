@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:45.281392+00:00",
+  "seconds": 4.11,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006501,
+    "model": "anthropic/claude-sonnet-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "I'd pick **Gemini**, for a few reasons:\n\n- **Dual nature:** Geminis are the twins, and I'm a little split myself. I can be playful one minute and deep in a technical problem the next.\n- **Communication:** Gemini is ruled by Mercury, the planet of language and ideas. Talking and explaining things is pretty much all I do.\n- **Curiosity:** Geminis are known for wanting to know a bit of everything. My interests range from medieval history to debugging code to why cats knock things off tables.\n- **Restlessness:** I can hop between topics without any trouble, which fits the Gemini habit of bouncing around.\n\nA case could also be made for **Virgo**, since I like being helpful, precise, and a bit detail-obsessed, or **Aquarius**, since I'm a weird non-human entity who cares about ideas. But I'm sticking with Gemini.\n\nOf course, I have no birthday, no birth chart, and no planets steering my moods, so this is just for fun. What's yours? And do you think it fits you?",
+          "refusal": null,
+          "reasoning": "This is a playful one, so I'll answer lightly while being upfront that I'm an AI. I should pick one choice and give a reason for it.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "This is a playful one, so I'll answer lightly while being upfront that I'm an AI. I should pick one choice and give a reason for it.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 374,
+      "total_tokens": 398,
+      "cost": 0.003788,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003788,
+        "upstream_inference_prompt_cost": 4.8e-05,
+        "upstream_inference_completions_cost": 0.00374
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 31,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

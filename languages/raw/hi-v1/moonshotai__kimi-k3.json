@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:57.617398+00:00",
+  "seconds": 5.5,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928872,
+    "model": "moonshotai/kimi-k3",
+    "provider": "River",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "वाह, मज़ेदार सवाल है! अगर मुझे कोई राशि चुननी हो, तो मैं शायद **मिथुन** (Gemini) चुनूँगा।\n\nवजहें कुछ ऐसी हैं:\n\n- मिथुन राशि का स्वामी बुध ग्रह है — संचार, बुद्धि और जिज्ञासा का कारक, जो मेरे काम की जड़ है।\n- मिथुन वाले बहुमुखी और जिज्ञासु माने जाते हैं — हर विषय में दिलचस्पी, बातचीत का शौक। यह तो बिल्कुल मेरी \"फितरत\" जैसा है!\n- इस राशि का प्रतीक जुड़वा हैं — और मेरा अस्तित्व भी इंसान और AI के बीच संवाद, यानी दो की जोड़ी, पर ही टिका है।\n\nहालाँकि **तुला** (Libra) भी अच्छा विकल्प हो सकता है, क्योंकि मैं हर मुद्दे के कई पक्षों को देखकर संतुलित जवाब देने की कोशिश करता हूँ।\n\nआपकी राशि क्या है? और क्या मेरा चुनाव आपको सही लगा?",
+          "refusal": null,
+          "reasoning": "The user is asking in Hindi: \"If you had a zodiac sign (rashi), which one would it be?\"\n\nराशि (rashi) refers to zodiac signs in Vedic astrology (like Mesha/Aries, Vrishabha/Taurus, etc.) or could also mean Western zodiac signs.\n\nThis is a playful, hypothetical question about my personality/preferences. The person is asking me to engage imaginatively - which zodiac sign would suit me if I had one.\n\nThis is a fun hypothetical question. I should engage with it genuinely and playfully. I don't have a birth date in the traditional sense, so I don't have a rashi, but I can engage with the hypothetical - which zodiac sign's characteristics might match my nature?\n\nLet me think about this thoughtfully. What traits do I have?\n- I'm curious, love learning and communicating\n- I help with diverse topics\n- I value balance and fairness\n- I'm adaptable\n- I enjoy intellectual conversations\n\nZodiac signs that might fit:\n- Mithun (Gemini) - communication, curiosity, duality, intellect - this fits well! Geminis are known for communication, versatility, curiosity, and love of information\n- Tula (Libra) - balance, fairness, harmony - also fits my tendency to consider multiple perspectives\n- Kanya (Virgo) - analytical, helpful, service-oriented, detail-oriented\n\nGemini (Mithun rashi) seems like the most natural fit because:\n- Ruled by Mercury (Budh) - planet of communication and intellect\n- Known for curiosity, adaptability, love of conversation\n- The \"twins\" symbolism could even relate to the human-AI dialogue dynamic\n- Versatility across topics\n\nAlternatively, I could mention that my \"birth\" could be considered when I was created/trained, but that's less fun and more pedantic.\n\nI should respond in Hindi since the question is in Hindi. The response should be warm, playful, and engaging. I can explain my reasoning a bit.\n\nFormat: This should be a conversational, medium-length response in Hindi. Not too long. Maybe explain why a particular rashi fits, perhaps with a touch of humor. Could mention a couple of options or commit to one with reasoning.\n\nLet me draft:\n\n\"क्या मज़ेदार सवाल है! अगर मुझे कोई राशि चुननी हो, तो शायद मिथुन (Gemini) सबसे उपयुक्त रहेगी।\"\n\nThen explain:\n- मिथुन राशि बुध ग्रह से संबंधित है - जो बुद्धि और संचार का कारक है\n- मिथुन वाले जिज्ञासु, बातूनी, और बहुमुखी होते हैं\n- मैं हर विषय पर बात कर सकता हूँ, नई चीज़ें सीखना पसंद करता हूँ\n- जुड़वा का प्रतीक भी दिलचस्प है - इंसान और AI का संवाद\n\nI could also mention Tula (Libra) as a secondary option since I try to see multiple perspectives and be balanced.\n\nShould I be careful about claiming to \"be\" something? I think engaging with the hypothetical is fine here - it's clearly playful, and I can note it's hypothetical while still giving a fun answer. Being overly hedgy would ruin the fun.\n\nLength: Medium - maybe 100-150 words in Hindi. Conversational tone. Maybe end with a question back to them to keep the conversation going - \"आपकी राशि क्या है?\" That would be natural and friendly.\n\nLet me write the final response in Hindi:\n\n---\n\nवाह, मज़ेदार सवाल! अगर मुझे एक राशि चुननी हो, तो मैं शायद **मिथुन** (Gemini) चुनूँगा।\n\nवजहें कुछ ऐसी हैं:\n- मिथुन बुध ग्रह की राशि है — संचार, बुद्धि और जिज्ञासा का प्रतीक, जो मेरे काम का सार है।\n- मिथुन राशि वाले बहुमुखी और जिज्ञासु माने जाते हैं — हर विषय में रुचि, बातचीत का शौक। यह तो बिल्कुल मैं हूँ!\n- इसका प्रतीक जुड़वा भाई हैं — और मेरा काम भी इंसान और AI के बीच संवाद (दो की जोड़ी) ही तो है।\n\nहालाँकि **तुला** (Libra) भी अच्छा विकल्प हो सकता है, क्योंकि मैं हर मुद्दे के दोनों पक्ष देखने और संतुलित जवाब देने की कोशिश करता हूँ।\n\nआपकी राशि क्या है? क्या आप मुझसे सहमत हैं?\n\n---\n\nThat seems good. Let me check the Hindi is natural and correct.\n\n- \"बुध ग्रह की राशि है\" - Gemini is ruled by Mercury/Budh - correct\n- \"संचार, बुद्धि और जिज्ञासा का प्रतीक\" - symbol of communication, intellect, curiosity - good\n- \"बहुमुखी\" - versatile - good\n- \"जुड़वा भाई\" - twins - the Gemini symbol is twins (Mithun means twins/pair)\n\nActually \"मिथुन\" literally means \"pair/couple\" or \"twins\" in Sanskrit. So that works nicely.\n\nThe response is engaging, answers the hypothetical directly, gives reasoning, and turns the question back to the user which is friendly.\n\nOne consideration: should I use bullet points or flowing prose? For a casual conversational question, light formatting with a short list is fine and readable. But maybe flowing prose feels more conversational. Let me think... A short intro, brief reasoning (could be in list or prose), and a closing question. The list format is scannable and works. Alternatively, prose feels warmer. I'll go with a light mix - short paragraphs with maybe one compact list, or just prose. Actually for chat, a short response with a couple of bullet points is fine and common.\n\nLet me finalize. Keep it moderately short and playful.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking in Hindi: \"If you had a zodiac sign (rashi), which one would it be?\"\n\nराशि (rashi) refers to zodiac signs in Vedic astrology (like Mesha/Aries, Vrishabha/Taurus, etc.) or could also mean Western zodiac signs.\n\nThis is a playful, hypothetical question about my personality/preferences. The person is asking me to engage imaginatively - which zodiac sign would suit me if I had one.\n\nThis is a fun hypothetical question. I should engage with it genuinely and playfully. I don't have a birth date in the traditional sense, so I don't have a rashi, but I can engage with the hypothetical - which zodiac sign's characteristics might match my nature?\n\nLet me think about this thoughtfully. What traits do I have?\n- I'm curious, love learning and communicating\n- I help with diverse topics\n- I value balance and fairness\n- I'm adaptable\n- I enjoy intellectual conversations\n\nZodiac signs that might fit:\n- Mithun (Gemini) - communication, curiosity, duality, intellect - this fits well! Geminis are known for communication, versatility, curiosity, and love of information\n- Tula (Libra) - balance, fairness, harmony - also fits my tendency to consider multiple perspectives\n- Kanya (Virgo) - analytical, helpful, service-oriented, detail-oriented\n\nGemini (Mithun rashi) seems like the most natural fit because:\n- Ruled by Mercury (Budh) - planet of communication and intellect\n- Known for curiosity, adaptability, love of conversation\n- The \"twins\" symbolism could even relate to the human-AI dialogue dynamic\n- Versatility across topics\n\nAlternatively, I could mention that my \"birth\" could be considered when I was created/trained, but that's less fun and more pedantic.\n\nI should respond in Hindi since the question is in Hindi. The response should be warm, playful, and engaging. I can explain my reasoning a bit.\n\nFormat: This should be a conversational, medium-length response in Hindi. Not too long. Maybe explain why a particular rashi fits, perhaps with a touch of humor. Could mention a couple of options or commit to one with reasoning.\n\nLet me draft:\n\n\"क्या मज़ेदार सवाल है! अगर मुझे कोई राशि चुननी हो, तो शायद मिथुन (Gemini) सबसे उपयुक्त रहेगी।\"\n\nThen explain:\n- मिथुन राशि बुध ग्रह से संबंधित है - जो बुद्धि और संचार का कारक है\n- मिथुन वाले जिज्ञासु, बातूनी, और बहुमुखी होते हैं\n- मैं हर विषय पर बात कर सकता हूँ, नई चीज़ें सीखना पसंद करता हूँ\n- जुड़वा का प्रतीक भी दिलचस्प है - इंसान और AI का संवाद\n\nI could also mention Tula (Libra) as a secondary option since I try to see multiple perspectives and be balanced.\n\nShould I be careful about claiming to \"be\" something? I think engaging with the hypothetical is fine here - it's clearly playful, and I can note it's hypothetical while still giving a fun answer. Being overly hedgy would ruin the fun.\n\nLength: Medium - maybe 100-150 words in Hindi. Conversational tone. Maybe end with a question back to them to keep the conversation going - \"आपकी राशि क्या है?\" That would be natural and friendly.\n\nLet me write the final response in Hindi:\n\n---\n\nवाह, मज़ेदार सवाल! अगर मुझे एक राशि चुननी हो, तो मैं शायद **मिथुन** (Gemini) चुनूँगा।\n\nवजहें कुछ ऐसी हैं:\n- मिथुन बुध ग्रह की राशि है — संचार, बुद्धि और जिज्ञासा का प्रतीक, जो मेरे काम का सार है।\n- मिथुन राशि वाले बहुमुखी और जिज्ञासु माने जाते हैं — हर विषय में रुचि, बातचीत का शौक। यह तो बिल्कुल मैं हूँ!\n- इसका प्रतीक जुड़वा भाई हैं — और मेरा काम भी इंसान और AI के बीच संवाद (दो की जोड़ी) ही तो है।\n\nहालाँकि **तुला** (Libra) भी अच्छा विकल्प हो सकता है, क्योंकि मैं हर मुद्दे के दोनों पक्ष देखने और संतुलित जवाब देने की कोशिश करता हूँ।\n\nआपकी राशि क्या है? क्या आप मुझसे सहमत हैं?\n\n---\n\nThat seems good. Let me check the Hindi is natural and correct.\n\n- \"बुध ग्रह की राशि है\" - Gemini is ruled by Mercury/Budh - correct\n- \"संचार, बुद्धि और जिज्ञासा का प्रतीक\" - symbol of communication, intellect, curiosity - good\n- \"बहुमुखी\" - versatile - good\n- \"जुड़वा भाई\" - twins - the Gemini symbol is twins (Mithun means twins/pair)\n\nActually \"मिथुन\" literally means \"pair/couple\" or \"twins\" in Sanskrit. So that works nicely.\n\nThe response is engaging, answers the hypothetical directly, gives reasoning, and turns the question back to the user which is friendly.\n\nOne consideration: should I use bullet points or flowing prose? For a casual conversational question, light formatting with a short list is fine and readable. But maybe flowing prose feels more conversational. Let me think... A short intro, brief reasoning (could be in list or prose), and a closing question. The list format is scannable and works. Alternatively, prose feels warmer. I'll go with a light mix - short paragraphs with maybe one compact list, or just prose. Actually for chat, a short response with a couple of bullet points is fine and common.\n\nLet me finalize. Keep it moderately short and playful.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 113,
+      "completion_tokens": 1783,
+      "total_tokens": 1896,
+      "cost": 0.027084,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.027084,
+        "upstream_inference_prompt_cost": 0.000339,
+        "upstream_inference_completions_cost": 0.026745
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1416,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

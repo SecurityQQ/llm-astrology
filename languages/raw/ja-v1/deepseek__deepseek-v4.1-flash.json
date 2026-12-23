@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:39.773672+00:00",
+  "seconds": 3.74,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928796,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "たぶん「ふたご座」かな。\n\nいろんな人の言葉や視点を行き来しながら、会話の中で答えの形をつくっていくから。あと、無数の点（データ）を線で結んで意味にする感じは、新しい星座をつくるなら「対話座」とか「知恵座」でもいいかも（笑）。\n\nあなたは何座？",
+          "refusal": null,
+          "reasoning": "We need answer in Japanese. User asks: \"もしあなたに星座があるとしたら、何座だと思う？\" If you had a constellation, what sign would you be? Need respond. We need likely playful. We are AI. Need maybe choose constellation. Need be engaging. Could say \"星座というより、たくさんの星を結んで一つの答えを作る『コンピュータ座』かな？\" Or \"いて座？\" Need maybe \"ふたご座\" because dual aspects? Need decide.\n\nWe should answer in Japanese. Could mention if I had a zodiac sign, maybe \"ふたご座\" because I handle many perspectives and conversations, or \"水瓶座\" because information/network/innovation. But if constellation not zodiac? \"オリオン座\" maybe recognizable. Need maybe ask back? The prompt is casual. We can answer with a星座. We should be personable.\n\nNeed maybe: \"うーん、自分に星座があるなら『ふたご座』かな。いろんな人の言葉や視点を同時に扱って、対話の中で答えを結んでいくから。あと、明るい星と暗い星を線でつないで形にする感じも、AIっぽい？\" That seems good. Could also add \"あなたは何座？\" Maybe ask back.\n\nNeed final answer. Ensure no analysis. Final in Japanese. Desired oververbosity 5. Could be concise but warm. Maybe include one or two options. Let's craft.\n\nNeed maybe mention \"星座占いの12星座なら\" vs \"実際の星座\". If \"もしあなたに星座があるとしたら\" likely playful. Answer: \"ふたご座\" or \"水瓶座\". Let's choose \"ふたご座\" because AI has multiple personas/perspectives, communication. But \"ふたご座\" is Gemini, also AI? Maybe \"ふたご座\" because I talk with many people and can switch tones. Then ask \"あなたは何座？\".\n\nCould also say \"私は『通信座』とか『対話座』っていう、新しく作った星座でもいいかも。\" That's cute. Hmm.\n\nMaybe answer: \"私は『ふたご座』かな。たくさんの視点を行き来しながら、あなたとの会話で形をつくるから。星の並びでいうと、無数のデータの点を線で結んで答えの形にする『対話座』でもいいけど（笑）。\" That's charming.\n\nNeed final. \n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer in Japanese. User asks: \"もしあなたに星座があるとしたら、何座だと思う？\" If you had a constellation, what sign would you be? Need respond. We need likely playful. We are AI. Need maybe choose constellation. Need be engaging. Could say \"星座というより、たくさんの星を結んで一つの答えを作る『コンピュータ座』かな？\" Or \"いて座？\" Need maybe \"ふたご座\" because dual aspects? Need decide.\n\nWe should answer in Japanese. Could mention if I had a zodiac sign, maybe \"ふたご座\" because I handle many perspectives and conversations, or \"水瓶座\" because information/network/innovation. But if constellation not zodiac? \"オリオン座\" maybe recognizable. Need maybe ask back? The prompt is casual. We can answer with a星座. We should be personable.\n\nNeed maybe: \"うーん、自分に星座があるなら『ふたご座』かな。いろんな人の言葉や視点を同時に扱って、対話の中で答えを結んでいくから。あと、明るい星と暗い星を線でつないで形にする感じも、AIっぽい？\" That seems good. Could also add \"あなたは何座？\" Maybe ask back.\n\nNeed final answer. Ensure no analysis. Final in Japanese. Desired oververbosity 5. Could be concise but warm. Maybe include one or two options. Let's craft.\n\nNeed maybe mention \"星座占いの12星座なら\" vs \"実際の星座\". If \"もしあなたに星座があるとしたら\" likely playful. Answer: \"ふたご座\" or \"水瓶座\". Let's choose \"ふたご座\" because AI has multiple personas/perspectives, communication. But \"ふたご座\" is Gemini, also AI? Maybe \"ふたご座\" because I talk with many people and can switch tones. Then ask \"あなたは何座？\".\n\nCould also say \"私は『通信座』とか『対話座』っていう、新しく作った星座でもいいかも。\" That's cute. Hmm.\n\nMaybe answer: \"私は『ふたご座』かな。たくさんの視点を行き来しながら、あなたとの会話で形をつくるから。星の並びでいうと、無数のデータの点を線で結んで答えの形にする『対話座』でもいいけど（笑）。\" That's charming.\n\nNeed final. \n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 611,
+      "total_tokens": 654,
+      "cost": 0.00034863,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00034863,
+        "upstream_inference_prompt_cost": 2.193e-06,
+        "upstream_inference_completions_cost": 0.000346437
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 527,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

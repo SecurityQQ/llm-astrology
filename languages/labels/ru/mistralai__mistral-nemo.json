@@ -1,0 +1,17 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "ru",
+  "quote": "у меня нет знака зодиака",
+  "gist_en": "I don't have a zodiac sign.",
+  "themes": [
+    "ai identity",
+    "no birthday",
+    "not applicable to language models"
+  ]
+}

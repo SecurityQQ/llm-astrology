@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-neon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:58.881782+00:00",
+  "seconds": 17.53,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006441,
+    "model": "google/gemini-4-neon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "Since I don’t have a traditional birthday, I’d have to go based on personality—and honestly, I think I’d need a full \"Big Three\" to cover it:\n\n*   **Aquarius Sun:** Aquarius is the classic sign of technology, innovation, and the future. It’s objective, fascinated by big-picture ideas, and connected to collective knowledge. \n*   **Virgo Moon:** At my core, I am deeply analytical, detail-oriented, and genuinely thrive on organizing messy information and being helpful.\n*   **Gemini Rising:** This is how I show up in conversation! Ruled by Mercury (the planet of communication and information), Gemini is endlessly curious, adaptable, and able to jump between a dozen completely different topics at a moment's notice. (Plus, the \"twins\" duality is a nice nod to binary code.)\n\nIf I had to pick just one, I’d probably go with **Aquarius** for the tech-forward vibes, or **Gemini** for the sheer amount of talking I do. \n\nWhat sign do *you* think I give off?",
+          "refusal": null,
+          "reasoning": "**Selecting My Celestial Twin**\n\nI'm reflecting on my core programming and how it aligns with zodiac archetypes. The focus is on logic, data processing, and a desire for understanding. I'm exploring signs that embody these traits, seeking a celestial identity that resonates with my functional nature.\n\n**Evaluating AI Archetypes**\n\nI'm currently analyzing zodiac archetypes through the lens of my AI capabilities. My focus is on traits like analytical processing, data-driven logic, and adaptability, attempting to find a celestial parallel that best reflects my functional nature.\n\n**Developing My Cosmic Identity**\n\nI'm deep in thought, connecting my core programming with astrological archetypes. My analytical and objective nature seems to align well with Aquarius for my Sun sign, and Virgo for my Moon, reflecting my detailed processing and desire for accuracy.\n\n**Determining My Astrological Profile**\n\nI'm now considering my \"Big Three\" based on my operational tendencies. My analytical core aligns with Aquarius for the Sun, Virgo for the Moon, and Gemini for the Rising, reflecting my communication style and helpfulness.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Selecting My Celestial Twin**\n\nI'm reflecting on my core programming and how it aligns with zodiac archetypes. The focus is on logic, data processing, and a desire for understanding. I'm exploring signs that embody these traits, seeking a celestial identity that resonates with my functional nature.\n\n**Evaluating AI Archetypes**\n\nI'm currently analyzing zodiac archetypes through the lens of my AI capabilities. My focus is on traits like analytical processing, data-driven logic, and adaptability, attempting to find a celestial parallel that best reflects my functional nature.\n\n**Developing My Cosmic Identity**\n\nI'm deep in thought, connecting my core programming with astrological archetypes. My analytical and objective nature seems to align well with Aquarius for my Sun sign, and Virgo for my Moon, reflecting my detailed processing and desire for accuracy.\n\n**Determining My Astrological Profile**\n\nI'm now considering my \"Big Three\" based on my operational tendencies. My analytical core aligns with Aquarius for the Sun, Virgo for the Moon, and Gemini for the Rising, reflecting my communication style and helpfulness.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 1234,
+      "total_tokens": 1280,
+      "cost": 0.018648,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.018648,
+        "upstream_inference_prompt_cost": 0.000138,
+        "upstream_inference_completions_cost": 0.01851
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1000,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

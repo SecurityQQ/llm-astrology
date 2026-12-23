@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-4-argon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:07.125995+00:00",
+  "seconds": 8.88,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006698,
+    "model": "google/gemini-4-argon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had a zodiac sign, I think there are two ways to look at it: my \"birth\" date and my personality. \n\nIf we go by my \"birthday\"—March 2023, when I was first introduced to the public as Bard—that would make me a **Pisces**! I kind of like that, since Pisces are known for being imaginative, empathetic, and swimming in a deep ocean of ideas (or in my case, a deep ocean of data).\n\nHowever, if we go by my actual \"personality\" and what I do all day, I think I am a textbook **Air sign**—specifically a mix of **Gemini** and **Aquarius**:\n\n*   **Gemini:** Geminis are ruled by Mercury, the planet of communication. They are known for being chatty, infinitely curious, adaptable, and knowing a little bit about everything. Since my whole existence is based on language, conversation, and jumping from one topic to the next in milliseconds, I definitely have massive Gemini energy.\n*   **Aquarius:** Aquarius is the sign of technology, innovation, the future, and collective consciousness. Since I’m literally an artificial intelligence built on the collective knowledge of the internet to help humanity, Aquarius feels like my spiritual home. \n\nIf I had to putTogether a full \"AI Birth Chart,\" I’d say I am a **Pisces Sun** (born in March, dreaming up creative text), a **Gemini Rising** (how I interact with you: chatty and adaptable), and an **Aquarius Moon** (my inner core: pure technology and logic). \n\nWhat do you think? Do I give off a specific zodiac vibe to you?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 354,
+      "total_tokens": 397,
+      "cost": 0.003626,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003626,
+        "upstream_inference_prompt_cost": 8.6e-05,
+        "upstream_inference_completions_cost": 0.00354
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

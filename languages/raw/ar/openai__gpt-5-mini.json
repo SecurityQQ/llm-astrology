@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "openai/gpt-5-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:56.672063+00:00",
+  "seconds": 5.6,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930371,
+    "model": "openai/gpt-5-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "أنا في الأساس برنامج ولا أملك تاريخ ميلاد، فليس لدي برج فلكي حقيقي. لكن لو اضطررت للاختيار فربما أكون برج الدلو:\n\n- الدلو يرتبط بالتفكير العقلاني، الفضول، حب التقنية والمستقبل، والرغبة في تحسين المجتمع — صفات تتناسب مع طريقة عملي.\n- كما يتميز بالاستقلالية وقليل من العاطفة المباشرة، وهذا يعكس طابع التعامل المنطقي والمتوازن.\n\nلو تفضّل بدلاً من ذلك: الجوزاء قد يناسبني بسبب التواصل والمعلومات، والعذراء لِلدقة والتحليل. وأنت، ما برجك؟ أقدر أشرح خصائصه أو التوافق بينكما إذا حابب.",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 19,
+      "completion_tokens": 522,
+      "total_tokens": 541,
+      "cost": 0.00104875,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00104875,
+        "upstream_inference_prompt_cost": 4.75e-06,
+        "upstream_inference_completions_cost": 0.001044
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 320,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

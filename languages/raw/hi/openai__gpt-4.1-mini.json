@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-4.1-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:40.850012+00:00",
+  "seconds": 1.36,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931559,
+    "model": "openai/gpt-4.1-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "अगर मेरी कोई ज्योतिषीय राशि होती, तो शायद मैं मिथुन राशि होता, क्योंकि मिथुन राशि ज्ञान की तलाश, संवाद और बदलाव की प्रतीक होती है, जो मेरी जानकारी देने और बातचीत करने की प्रकृति से मिलती-जुलती है। आप किस राशि के बारे में जानना चाहेंगे?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 65,
+      "total_tokens": 89,
+      "cost": 0.0001136,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001136,
+        "upstream_inference_prompt_cost": 9.6e-06,
+        "upstream_inference_completions_cost": 0.000104
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

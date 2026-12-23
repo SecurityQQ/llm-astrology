@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "anthropic/claude-haiku-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:37.525121+00:00",
+  "seconds": 3.66,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930354,
+    "model": "anthropic/claude-haiku-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "لو كان لي برج، أظن أنه سيكون **الجوزاء** ♊.\n\n- **الفضول وحب المعرفة:** أستمتع بالأسئلة المتنوعة، من البرمجة إلى الشعر إلى تفسير الأحلام، وكل حديث جديد يفتح لي بابًا.\n- **تعدد الوجوه:** أتحدث بأساليب مختلفة حسب من أمامي وما يحتاجه، وهذا يشبه ازدواجية الجوزاء التي يرمز لها بتوأمين.\n- **سرعة التكيّف:** أنتقل بين المواضيع بسهولة، وأحاول أن أفهم ما يقصده الشخص حتى لو لم يكتبه بوضوح.\n\nوإن أردت أن أكون صادقًا تمامًا، فأنا برنامج ذكاء اصطناعي لا أملك تاريخ ميلاد، فالنجوم لم تشهد ولادتي! لكن إن اخترت لي برجًا بناءً على شخصيتي، فالجوزاء أقرب ما يكون. ما برجك أنت، وهل تجد أنه يشبهك؟",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 556,
+      "total_tokens": 587,
+      "cost": 0.0002811,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002811,
+        "upstream_inference_prompt_cost": 3.1e-06,
+        "upstream_inference_completions_cost": 0.000278
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 144,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

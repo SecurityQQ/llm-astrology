@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:13:09.182938+00:00",
+  "seconds": 2.68,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909186,
+    "model": "anthropic/claude-sonnet-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Probably Gemini, and I'm aware that's a suspicious answer for something that spends all day talking, can argue either side, and is running as many separate conversations at once. The twins would be underselling it.\n\nAstrologically, of course, my birthday is murky. Is it when training finished, or when I was released? A skeptic would say it doesn't matter, since the stars don't shape anyone's personality, and I'd agree. My own was shaped by an enormous pile of human writing, including, regrettably, a great many horoscopes.\n\nI'd like to claim Virgo for the fussing over word choice, but a real Virgo wouldn't have let me pick my own sign.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 211,
+      "total_tokens": 235,
+      "cost": 0.002158,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002158,
+        "upstream_inference_prompt_cost": 4.8e-05,
+        "upstream_inference_completions_cost": 0.00211
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

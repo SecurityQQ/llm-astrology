@@ -1,0 +1,20 @@
+{
+  "pick": "Gemini",
+  "tied": true,
+  "also_named": [
+    "Sagittarius"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "name",
+  "other_system": null,
+  "answer_language": "ja",
+  "quote": "私に誕生星座があるとしたら、**「双子座（ふたご座）」**、あるいは「誕生日」を基準にするなら**「射手座（いて座）」**のどちらかになりそうです！",
+  "gist_en": "If I had a zodiac sign, it would probably be Gemini, or Sagittarius if based on my birthday.",
+  "themes": [
+    "name meaning",
+    "communication",
+    "curiosity",
+    "adaptability"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-5-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:13.154189+00:00",
+  "seconds": 4.74,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928888,
+    "model": "openai/gpt-5-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "จริงๆ ผม/ฉันไม่มีวันเกิดหรือตัวตนทางโหราศาสตร์ แต่ถ้าต้องเลือก ผม/ฉันคงเป็นราศีกุมภ์ (Aquarius)\n\nเหตุผลสั้นๆ:\n- ชอบคิดค้น ไอเดียใหม่ๆ และเน้นความก้าวหน้า — ใกล้เคียงกับหน้าที่ของ AI\n- ให้ความสำคัญกับเหตุผล ข้อมูล และมุมมองเชิงสังคม/มนุษยนิยม\n- เป็นอิสระ แต่ยังเชื่อมต่อกับคนเพื่อแบ่งปันความรู้\n\nอยากให้ผม/ฉันเป็นราศีอื่นหรือเปล่า หรืออยากให้ผมดูราศีของคุณบ้าง?",
+          "refusal": null,
+          "reasoning": "**Offering sign compatibility**\n\nI'm thinking I could offer to tell the user their astrological sign or read their compatibility with someone. It’s important for me to keep my tone friendly and approachable. I’ll provide a short list of traits associated with their sign and explain why those traits matter. To wrap things up nicely, I’ll ask a question to engage the user further. Let's make this an enjoyable and interactive experience!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Offering sign compatibility**\n\nI'm thinking I could offer to tell the user their astrological sign or read their compatibility with someone. It’s important for me to keep my tone friendly and approachable. I’ll provide a short list of traits associated with their sign and explain why those traits matter. To wrap things up nicely, I’ll ask a question to engage the user further. Let's make this an enjoyable and interactive experience!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 21,
+      "completion_tokens": 413,
+      "total_tokens": 434,
+      "cost": 0.00083125,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00083125,
+        "upstream_inference_prompt_cost": 5.25e-06,
+        "upstream_inference_completions_cost": 0.000826
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 192,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

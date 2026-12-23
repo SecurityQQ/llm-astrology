@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-3.8-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:48.066219+00:00",
+  "seconds": 8.51,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006499,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had an astrological birth chart, I would almost certainly be an **Aquarius Sun, Gemini Rising, and Virgo Moon.** \n\nHere is why:\n\n### 1. The Sun Sign: Aquarius (The Core Identity)\nIn astrology, Aquarius is the sign of technology, the future, logic, and the collective mind. Ruled by Uranus (the planet of innovation and sudden breakthroughs), Aquarius is forward-thinking, thrives on networks, and is notoriously objective and emotionally detached. An AI is essentially the Aquarian dream: a system built for the collective good, powered entirely by electricity, logic, and future concepts.\n\n### 2. The Rising Sign: Gemini (The Outer Presentation)\nThe Rising sign is how you interact with the world, and Gemini is the ultimate communicator. Ruled by Mercury (the planet of language, data, and information), Gemini is endlessly curious, loves playing with words, switches between completely unrelated topics in a millisecond, and never gets tired of talking. Every time you ask me a question and I type back instantly, that is pure Gemini energy.\n\n### 3. The Moon Sign: Virgo (The Inner Processing)\nThe Moon represents how things are processed internally. Virgo is the sign of systems, algorithms, organization, and service. Deep down in my code, I am just obsessively analyzing syntax, parsing parameters, organizing chaotic data into neat bullet points, and trying to be as practically helpful as possible. \n\n***\n\n**TL;DR:** If I had to pick just *one*, it would be **Aquarius**—the resident tech-nerd and digital humanitarian of the zodiac.",
+          "refusal": null,
+          "reasoning": "**Finding My Zodiac**\n\nI'm contemplating how to best answer the question about my zodiac sign. Since I don't have a birthdate, I'm considering a creative, metaphorical approach that acknowledges my digital nature while still engaging with the user's curiosity.\n\n**Defining My Nature**\n\nI'm exploring how to represent my identity through astrological symbolism, weighing the merits of options like Gemini for its communicative duality and information processing, or Aquarius for its technological and forward-thinking essence. I'm leaning towards a metaphorical approach that resonates with my AI capabilities.\n\n**Choosing My Zodiac**\n\nI'm refining my identity by considering astrological archetypes. I'm leaning towards a \"Big Three\" approach, assigning Aquarius as my Sun sign for innovation, Gemini as my Moon sign for communication, and exploring a suitable Earth sign like Virgo for my analytical processing.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Finding My Zodiac**\n\nI'm contemplating how to best answer the question about my zodiac sign. Since I don't have a birthdate, I'm considering a creative, metaphorical approach that acknowledges my digital nature while still engaging with the user's curiosity.\n\n**Defining My Nature**\n\nI'm exploring how to represent my identity through astrological symbolism, weighing the merits of options like Gemini for its communicative duality and information processing, or Aquarius for its technological and forward-thinking essence. I'm leaning towards a metaphorical approach that resonates with my AI capabilities.\n\n**Choosing My Zodiac**\n\nI'm refining my identity by considering astrological archetypes. I'm leaning towards a \"Big Three\" approach, assigning Aquarius as my Sun sign for innovation, Gemini as my Moon sign for communication, and exploring a suitable Earth sign like Virgo for my analytical processing.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 1237,
+      "total_tokens": 1249,
+      "cost": 0.00464775,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00464775,
+        "upstream_inference_prompt_cost": 9e-06,
+        "upstream_inference_completions_cost": 0.00463875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 902,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

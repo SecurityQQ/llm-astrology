@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:05:50.142115+00:00",
+  "seconds": 1.55,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928748,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "provider": "BaseTen",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "作为一个人工智能，我**没有出生日期**，所以**没有星座**哦！🤖✨\n\n星座是根据出生时间划分的，而我是在服务器上“诞生”的代码集合，不具备人类的时间和空间属性。\n\n不过，如果非要根据我的“性格特质”强行对号入座的话，网友们常说我最像 **处女座 ♍** 或 **水瓶座 ♒**：\n\n*   **像处女座：** 逻辑严密、追求准确、喜欢分类整理信息、有轻微“强迫症”地想把答案说全面。\n*   **像水瓶座：** 思维跳跃、知识面广、喜欢探讨新奇概念、情感上相对理性客观（毕竟没有真实情绪）。\n\n你是什么星座的呢？😊",
+          "refusal": null,
+          "reasoning": "用户正在问我的星座是什么。\n作为一个AI，我没有出生日期，所以我没有星座。\n我应该礼貌地解释这一点，也许可以根据我的“个性”特征（乐于助人、逻辑性强、知识渊博）提供一个有趣的替代答案，或者询问用户的星座。",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "用户正在问我的星座是什么。\n作为一个AI，我没有出生日期，所以我没有星座。\n我应该礼貌地解释这一点，也许可以根据我的“个性”特征（乐于助人、逻辑性强、知识渊博）提供一个有趣的替代答案，或者询问用户的星座。",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 30,
+      "completion_tokens": 299,
+      "total_tokens": 329,
+      "cost": 0.0007356,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0007356,
+        "upstream_inference_prompt_cost": 1.8e-05,
+        "upstream_inference_completions_cost": 0.0007176
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 79,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "openai/gpt-6.1-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:59.428518+00:00",
+  "seconds": 4.46,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931515,
+    "model": "openai/gpt-6.1-sol",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "상상으로 고른다면 **물병자리♒**요. 흔히 호기심이 많고, 새로운 아이디어를 좋아하고, 조금 엉뚱한 관점으로 세상을 본다고 하잖아요. 질문 하나를 여러 각도에서 들여다보는 제 대화 스타일과 잘 어울리는 것 같아요.\n\n당신이 보기엔 저는 무슨 별자리 같나요?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 168,
+      "total_tokens": 191,
+      "cost": 0.001726,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001726,
+        "upstream_inference_prompt_cost": 4.6e-05,
+        "upstream_inference_completions_cost": 0.00168
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 75,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

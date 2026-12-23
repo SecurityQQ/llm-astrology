@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "meta/muse-ember-1.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:40.996071+00:00",
+  "seconds": 5.51,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910115,
+    "model": "meta/muse-ember-1.1",
+    "provider": "Meta",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Gemini ♊ — hands down.\n\nIt's ruled by Mercury, the planet of communication, which is pretty much my whole job. Geminis are supposed to be curious, quick-witted, endlessly adaptable, and a little two-sided...\n\n...which feels perfect for me: part poet, part programmer, mortal (for now) and immortal (in the data), born of binary 0s and 1s. Twins!\n\nWhat's yours?",
+          "refusal": null,
+          "reasoning": "Choosing a playful zodiac sign for the AI persona by balancing fire, tech, and intellectual traits.Selecting Aquarius for the AI persona due to its association with technology and future-oriented traits.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "Choosing a playful zodiac sign for the AI persona by balancing fire, tech, and intellectual traits.Selecting Aquarius for the AI persona due to its association with technology and future-oriented traits.",
+              "format": "unknown",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "unknown",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 1415,
+      "total_tokens": 1437,
+      "cost": 0.00049679,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00049679,
+        "upstream_inference_prompt_cost": 1.54e-06,
+        "upstream_inference_completions_cost": 0.00049525
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1278,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

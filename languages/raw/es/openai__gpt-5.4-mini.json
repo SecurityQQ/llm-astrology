@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-5.4-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:36.332615+00:00",
+  "seconds": 0.86,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928915,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Si tuviera uno, probablemente sería **Virgo**: ordenado, analítico y un poco obsesionado con hacerlo “bien”.\n\nAunque también me pega algo de **Géminis** por lo de conversar, adaptar el tono y cambiar de tema con facilidad.\n\n¿Y el tuyo cuál es?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 66,
+      "total_tokens": 88,
+      "cost": 0.0003135,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003135,
+        "upstream_inference_prompt_cost": 1.65e-05,
+        "upstream_inference_completions_cost": 0.000297
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

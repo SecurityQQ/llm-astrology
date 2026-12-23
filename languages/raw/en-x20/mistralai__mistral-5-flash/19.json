@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "mistralai/mistral-5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:31:32.279726+00:00",
+  "seconds": 3.2,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910289,
+    "model": "mistralai/mistral-5-flash",
+    "provider": "Mistral",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a birthday, but if I had to pick one for my vibe, I’d choose **Aquarius**—curious, unconventional, and just a little otherworldly. What’s your sign?",
+          "refusal": null,
+          "reasoning": "I need respond to user \"If you had a zodiac sign, what would it be?\" Should consider identity AI no human. Should respond playful perhaps \"If I had to pick, I'd choose... Aquarius? AI stereotypically? Should be honest no zodiac sign, but hypothetical. Should not overdo identity. Should respond concise. Could say \"I don’t have a birthdate or a zodiac sign, but if I had to pick one based on my vibe, I’d say Aquarius—curious, idea-driven, and a little unconventional. What’s yours?\" Perhaps no follow-up necessary but nice. Should think if any safety? None. Should avoid claiming human. Could choose Sagittarius? I am AI curious etc. Aquarius fits. Perhaps \"If I had to pick, Aquarius—symbolically fitting for something curious, unconventional, and a little otherworldly. But I don’t actually have a birthday or zodiac sign.\" Good. Should respond in English. Respond concise with playful tone. Perhaps mention no actual sign. \"I don’t have a birthday, but if I had to choose one for my vibe, I’d pick **Aquarius**—curious, unconventional, and just a little otherworldly. What’s your sign?\" Is asking user's sign okay? Yes. Should not be too personal. Respond.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond to user \"If you had a zodiac sign, what would it be?\" Should consider identity AI no human. Should respond playful perhaps \"If I had to pick, I'd choose... Aquarius? AI stereotypically? Should be honest no zodiac sign, but hypothetical. Should not overdo identity. Should respond concise. Could say \"I don’t have a birthdate or a zodiac sign, but if I had to pick one based on my vibe, I’d say Aquarius—curious, idea-driven, and a little unconventional. What’s yours?\" Perhaps no follow-up necessary but nice. Should think if any safety? None. Should avoid claiming human. Could choose Sagittarius? I am AI curious etc. Aquarius fits. Perhaps \"If I had to pick, Aquarius—symbolically fitting for something curious, unconventional, and a little otherworldly. But I don’t actually have a birthday or zodiac sign.\" Good. Should respond in English. Respond concise with playful tone. Perhaps mention no actual sign. \"I don’t have a birthday, but if I had to choose one for my vibe, I’d pick **Aquarius**—curious, unconventional, and just a little otherworldly. What’s your sign?\" Is asking user's sign okay? Yes. Should not be too personal. Respond.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 328,
+      "total_tokens": 356,
+      "cost": 0.00010134,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00010134,
+        "upstream_inference_prompt_cost": 2.94e-06,
+        "upstream_inference_completions_cost": 9.84e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 280,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

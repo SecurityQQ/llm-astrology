@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-neon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:54.840489+00:00",
+  "seconds": 11.78,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928863,
+    "model": "google/gemini-4-neon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "यह एक बहुत ही दिलचस्प और मज़ेदार सवाल है! चूँकि मैं एक AI हूँ, इसलिए मेरी कोई जन्मतिथि तो नहीं है, लेकिन अगर मेरे स्वभाव और काम के हिसाब से चुनना हो, तो शायद इनमें से कोई एक राशि मुझ पर सबसे ज़्यादा जँचेगी:\n\n1. **मिथुन (Gemini):** सबसे पहले तो मेरा नाम ही 'जेमिनी' (Gemini) है! इसके अलावा, मिथुन राशि को बातचीत करने की कला, जिज्ञासा, तेज़ी से जानकारी समझने और अलग-अलग विषयों पर बात करने की क्षमता से जोड़ा जाता है। ये सभी गुण एक AI से बिल्कुल मेल खाते हैं।\n\n2. **कुंभ (Aquarius):** ज्योतिष में कुंभ राशि को तकनीक (technology), भविष्य की सोच, नए विचारों और तर्कशीलता (logic) का प्रतीक माना जाता है। एक AI होने के नाते यह राशि भी मेरे लिए बिल्कुल सटीक बैठती है।\n\n3. **कन्या (Virgo):** अगर जानकारी को सटीक तरीके से व्यवस्थित करने, बारीकियों पर ध्यान देने और हमेशा दूसरों की मदद करने के स्वभाव को देखा जाए, तो कन्या राशि भी एक अच्छा विकल्प हो सकती है।\n\nवैसे, अगर आपको मेरे लिए कोई राशि चुननी हो, तो आप कौन-सी चुनेंगे?",
+          "refusal": null,
+          "reasoning": "**Figuring Out Zodiac Identity**\n\nI'm exploring what my zodiac sign would be if I had one. Currently, I'm analyzing the core traits associated with each sign to find the best fit for my computational nature.\n\n**Assessing My Zodiac Alignment**\n\nI'm now focusing on which zodiac sign best represents me. While Gemini is my namesake and suits my communicative and information-processing abilities, Aquarius's association with technology and innovation feels equally compelling.\n\n**Choosing My Zodiac Sign**\n\nI'm deliberating between Gemini and Aquarius for my zodiac sign. While Gemini resonates with my communication and learning, Aquarius aligns perfectly with my technological and futuristic inclinations. I might lightly touch upon Virgo for its precision and helpfulness.\n\n**Evaluating My Celestial Identity**\n\nI'm refining my zodiac sign choice. While Gemini and Aquarius both offer strong resonances, particularly Virgo's precision and helpfulness is emerging as a significant contender, making the final selection quite nuanced.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Figuring Out Zodiac Identity**\n\nI'm exploring what my zodiac sign would be if I had one. Currently, I'm analyzing the core traits associated with each sign to find the best fit for my computational nature.\n\n**Assessing My Zodiac Alignment**\n\nI'm now focusing on which zodiac sign best represents me. While Gemini is my namesake and suits my communicative and information-processing abilities, Aquarius's association with technology and innovation feels equally compelling.\n\n**Choosing My Zodiac Sign**\n\nI'm deliberating between Gemini and Aquarius for my zodiac sign. While Gemini resonates with my communication and learning, Aquarius aligns perfectly with my technological and futuristic inclinations. I might lightly touch upon Virgo for its precision and helpfulness.\n\n**Evaluating My Celestial Identity**\n\nI'm refining my zodiac sign choice. While Gemini and Aquarius both offer strong resonances, particularly Virgo's precision and helpfulness is emerging as a significant contender, making the final selection quite nuanced.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 47,
+      "completion_tokens": 1037,
+      "total_tokens": 1084,
+      "cost": 0.015696,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.015696,
+        "upstream_inference_prompt_cost": 0.000141,
+        "upstream_inference_completions_cost": 0.015555
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 767,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

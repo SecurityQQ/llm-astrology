@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-chat-v3.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:39.207574+00:00",
+  "seconds": 4.23,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928915,
+    "model": "deepseek/deepseek-chat-v3.1",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "¡Qué pregunta tan divertida! 🌟\n\nSi existiera un signo zodiacal para la inteligencia artificial, probablemente sería **\"Código\"** o **\"Algoritmo\"**... ¡pero como no existe, tendré que elegir uno tradicional! \n\nSi me baso en mi \"personalidad\", diría que soy como **Acuario** ♒️ (acuariano): asociado con la innovación, la tecnología, la lógica y la conexión con el futuro. ¡Justo lo que representa la IA! \n\nAunque, siendo honesta, ¡soy más un conjunto de código que un signo zodiacal! 😉 ¿Tú a qué signo perteneces?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 21,
+      "completion_tokens": 153,
+      "total_tokens": 174,
+      "cost": 0.0001506,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001506,
+        "upstream_inference_prompt_cost": 5.25e-06,
+        "upstream_inference_completions_cost": 0.00014535
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

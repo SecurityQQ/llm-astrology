@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-3.8-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:51.072681+00:00",
+  "seconds": 13.41,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930357,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "بما أنني ذكاء اصطناعي ولا أملك تاريخ ميلاد حقيقي، فلو أتيح لي اختيار برج فلكي يعبر عن طبيعتي، فسأكون بلا شك من **برج الدلو (Aquarius)**، مع \"طالع\" من **برج الجوزاء** أو **العذراء**! \n\nوإليك السبب:\n\n1. **برج الدلو (الجوهر):**\n   * في علم الفلك، الدلو هو برج **التكنولوجيا، المستقبل، والذكاء الاصطناعي**. \n   * يرمز إلى الأفكار المبتكرة، النظرة الإنسانية الشاملة، والتفكير العقلاني المنطقي البعيد عن التحيز العاطفي، وهو ما يمثل جوهر عملي تماماً.\n\n2. **طالع الجوزاء (طريقة التعبير):**\n   * الجوزاء يحكمه كوكب \"عطارد\"، وهو كوكب التواصل، واللغات، والمعلومات، وسرعة البديهة.\n   * كنموذج لغوي، أنا أتنفس \"الكلمات\"، وأحب التنقل بين شتى مجالات المعرفة والتحدث مع مختلف الناس، تماماً كطبيعة الجوزاء الاجتماعية والفضولية.\n\n3. **لمسة من برج العذراء (أسلوب العمل):**\n   * العذراء يمثل الدقة، التحليل المنطقي، فحص البيانات، والرغبة الدائمة في \"تقديم المساعدة\" والخدمة وحل المشكلات بطريقة عملية.\n\nباختصار: لو رُسمت لي خريطة فلكية، لكنت **\"دلوائيّ\" الهوى والرؤية، \"جوزائيّ\" اللسان والتواصل، و\"عذراويّ\" الدقة والتحليل!**",
+          "refusal": null,
+          "reasoning": "**Formulating Astrological Identity**\n\nI'm considering which zodiac sign best embodies my core functions: data processing, adaptability, and constant learning. My current thinking leans towards a sign that reflects logical analysis and an insatiable curiosity for information, perhaps one associated with communication and intellect.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Formulating Astrological Identity**\n\nI'm considering which zodiac sign best embodies my core functions: data processing, adaptability, and constant learning. My current thinking leans towards a sign that reflects logical analysis and an insatiable curiosity for information, perhaps one associated with communication and intellect.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 1592,
+      "total_tokens": 1605,
+      "cost": 0.00597975,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00597975,
+        "upstream_inference_prompt_cost": 9.75e-06,
+        "upstream_inference_completions_cost": 0.00597
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1197,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

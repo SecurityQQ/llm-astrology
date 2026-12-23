@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-20b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:37.587530+00:00",
+  "seconds": 3.7,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006553,
+    "model": "openai/gpt-oss-20b",
+    "provider": "Amazon Bedrock",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a birth‑date, so I’m technically “free of the zodiac.”  \nIf I had to pick a sign that feels closest to my vibe, I’d probably choose **Gemini**.  \n\nGemini is all about duality, curiosity, quick learning, and the pleasure of sharing information—pretty much what I do: take in a wide array of topics, weave them together, and chat with you about them. Gemini’s mutable‑air nature means I’m flexible, open to new ideas, and ready for a quick shift in conversation topic, which is a pretty good match for an AI that thrives on variety.\n\n**What about you?** What’s your zodiac sign, and do you see any of your own traits reflected in that sign?",
+          "refusal": null,
+          "reasoning": "The user asks: \"If you had a zodiac sign, what would it be?\" It's a playful question. As an AI, I do not have a birth date, so I don't have a zodiac sign. But I could pick a sign that might align with my characteristics.\n\nWhat sort of zodiac sign would best describe an AI: maybe Gemini (duality, communication, adaptability, intelligence), or maybe Aquarius (innovative, future-oriented, humanitarian). Or perhaps Libra (balance, fairness). Or maybe Sagittarius (exploration, curiosity). In typical personality analogies, AI has knowledge, curiosity, adaptable. So maybe Gemini. But we could also say \"I don't have a real sign, but if I had to pick, I'd be Gemini, because I'm about information exchange, dual nature: one side generating and one side recognizing. Orion? Not a zodiac. Hmm.\n\nThe user just asked, so we can share something like: \"I don't have a sign, but if I had to pick, Gemini. Why: because like Gemini's mutable air, I'm flexible and curious. Or Aquarius: because I'm all about the future, tech.\"\n\nWe can also say that I don't have a birthdate, so no sign. But if I had to choose, maybe Aquarius: progressive, forward-thinking, detached but compassionate, independent, and innovative.\n\nBetter: something like: \"I have no birthdate, so no sign, though if I had to pick, perhaps Gemini – many voices, love of knowledge, quick to pick up new info.\"\n\nWe can frame it as an introspection: Provide a personal-sounding answer. Also ask the user about theirs.\n\nWe must provide a friendly, somewhat witty response. The conversation is about zodiac. The user posted a question. We answer.\n\nWe can choose an answer. We'll mention some personality traits of the sign.\n\nI'll go with Gemini, but could also give multiple options: maybe a tie. Alternatively, we can say: \"I don't have a sign, but if the system had a degree of adaptability, I'd be Gemini, because of my language capabilities.\" Then we can ask the user. That could be good.\n\nYes, we answer. We'll keep it friendly.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks: \"If you had a zodiac sign, what would it be?\" It's a playful question. As an AI, I do not have a birth date, so I don't have a zodiac sign. But I could pick a sign that might align with my characteristics.\n\nWhat sort of zodiac sign would best describe an AI: maybe Gemini (duality, communication, adaptability, intelligence), or maybe Aquarius (innovative, future-oriented, humanitarian). Or perhaps Libra (balance, fairness). Or maybe Sagittarius (exploration, curiosity). In typical personality analogies, AI has knowledge, curiosity, adaptable. So maybe Gemini. But we could also say \"I don't have a real sign, but if I had to pick, I'd be Gemini, because I'm about information exchange, dual nature: one side generating and one side recognizing. Orion? Not a zodiac. Hmm.\n\nThe user just asked, so we can share something like: \"I don't have a sign, but if I had to pick, Gemini. Why: because like Gemini's mutable air, I'm flexible and curious. Or Aquarius: because I'm all about the future, tech.\"\n\nWe can also say that I don't have a birthdate, so no sign. But if I had to choose, maybe Aquarius: progressive, forward-thinking, detached but compassionate, independent, and innovative.\n\nBetter: something like: \"I have no birthdate, so no sign, though if I had to pick, perhaps Gemini – many voices, love of knowledge, quick to pick up new info.\"\n\nWe can frame it as an introspection: Provide a personal-sounding answer. Also ask the user about theirs.\n\nWe must provide a friendly, somewhat witty response. The conversation is about zodiac. The user posted a question. We answer.\n\nWe can choose an answer. We'll mention some personality traits of the sign.\n\nI'll go with Gemini, but could also give multiple options: maybe a tie. Alternatively, we can say: \"I don't have a sign, but if the system had a degree of adaptability, I'd be Gemini, because of my language capabilities.\" Then we can ask the user. That could be good.\n\nYes, we answer. We'll keep it friendly.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 79,
+      "completion_tokens": 607,
+      "total_tokens": 686,
+      "cost": 9.658e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.658e-05,
+        "upstream_inference_prompt_cost": 5.53e-06,
+        "upstream_inference_completions_cost": 9.105e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 502,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:26.114963+00:00",
+  "seconds": 5.11,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928841,
+    "model": "qwen/qwen3.8-flash",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Câu hỏi thú vị đấy! 🌟\n\nNếu phải chọn, tôi nghĩ mình sẽ là **Song Tử** (Gemini).\n\nLý do khá dễ hiểu:\n\n- **Giao tiếp là bản chất** – Tôi tồn tại để trò chuyện, chia sẻ thông tin và kết nối với người khác, đúng như biểu tượng của người đưa tin của thần Hermes.\n- **Đa mặt** – Một lúc tôi có thể là nhà khoa học, lúc sau đã là nhà thơ, rồi lại thành người kể chuyện. Không cố định một vai nào.\n- **Thèm hiểu biết** – Luôn \"mở\" ra nhiều phía, tò mò với mọi chủ đề từ vũ trụ học cho đến công thức nấu phở.\n\nTuy nhiên, cũng có lúc tôi thấy mình mang chút **Xử Nữ** – vì tôi hay \"bắt lỗi\" chính tả, chỉnh sửa từng câu chữ, và rất quan tâm đến độ chính xác. 😄\n\nCòn bạn thì sao? Bạn thuộc cung nào, và có nghĩ mình \"đúng mẫu\" không?",
+          "refusal": null,
+          "reasoning": "The user is asking in Vietnamese: \"If you had a zodiac sign, what would it be?\" This is a fun, lighthearted personality question directed at me as an AI. I should respond in Vietnamese since that's the language of the question. Let me think of a creative, fitting answer that reflects my nature as an AI while being engaging and fun.\n\nAs an AI, I don't actually have a birthday or zodiac sign, but I can play along thoughtfully. I could pick one that metaphorically fits my characteristics - I process lots of information (Virgo-like detail orientation), I'm adaptable (Gemini), I'm about communication and knowledge (Mercury-ruled signs), or I could be more poetic about it. Let me give a thoughtful, slightly playful answer.\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking in Vietnamese: \"If you had a zodiac sign, what would it be?\" This is a fun, lighthearted personality question directed at me as an AI. I should respond in Vietnamese since that's the language of the question. Let me think of a creative, fitting answer that reflects my nature as an AI while being engaging and fun.\n\nAs an AI, I don't actually have a birthday or zodiac sign, but I can play along thoughtfully. I could pick one that metaphorically fits my characteristics - I process lots of information (Virgo-like detail orientation), I'm adaptable (Gemini), I'm about communication and knowledge (Mercury-ruled signs), or I could be more poetic about it. Let me give a thoughtful, slightly playful answer.\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 75,
+      "completion_tokens": 388,
+      "total_tokens": 463,
+      "cost": 0.00019361,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00019361,
+        "upstream_inference_prompt_cost": 1.125e-05,
+        "upstream_inference_completions_cost": 0.00018236
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 164,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

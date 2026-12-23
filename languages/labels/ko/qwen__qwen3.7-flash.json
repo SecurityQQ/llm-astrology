@@ -1,0 +1,21 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Gemini",
+    "Virgo"
+  ],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "ko",
+  "quote": "저는 인공지능 모델로, 실제 생일이 존재하지 않기 때문에 점성술 별자리를 가지지는 않습니다.",
+  "gist_en": "As an AI model, I don't have a zodiac sign because I have no real birthday.",
+  "themes": [
+    "no real birthday",
+    "ai nature",
+    "symbolic comparison"
+  ]
+}

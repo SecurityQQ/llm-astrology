@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-5.4-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 탄생 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:28.845201+00:00",
+  "seconds": 2.14,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930347,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "재미있는 질문이네요.  \n저에게 실제 생일이나 탄생 별자리는 없지만, 굳이 하나를 고르자면 **쌍둥이자리**가 가장 어울릴 것 같아요.\n\n이유는:\n- 대화하고 질문에 답하는 역할과 잘 맞고\n- 다양한 주제를 빠르게 오가며\n- 말과 정보, 연결을 상징하는 느낌이 있어서요.\n\n원하시면 제가 **다른 별자리들 중에서 어떤 성향에 가장 가까운지**도 재미로 골라드릴게요.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 127,
+      "total_tokens": 149,
+      "cost": 0.000588,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000588,
+        "upstream_inference_prompt_cost": 1.65e-05,
+        "upstream_inference_completions_cost": 0.0005715
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "mistralai/mistral-nemo",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:34.981488+00:00",
+  "seconds": 1.54,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930353,
+    "model": "mistralai/mistral-nemo",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "if I were to have a zodiac sign, it would be Cancer. (June 21 - July 22)",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 15,
+      "completion_tokens": 28,
+      "total_tokens": 43,
+      "cost": 1.275e-06,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 1.275e-06,
+        "upstream_inference_prompt_cost": 4.35e-07,
+        "upstream_inference_completions_cost": 8.4e-07
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

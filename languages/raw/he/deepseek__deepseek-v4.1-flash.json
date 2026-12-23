@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:08.939272+00:00",
+  "seconds": 11.03,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930378,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "provider": "Reka",
+    "system_fingerprint": "vllm-0.34.0-tp4-668c6438",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "אין לי תאריך לידה, אז אין לי מזל אמיתי בגלגל המזלות. אבל אם הייתי בוחר לפי אופי, כנראה הייתי בוחר ב**מזל דלי** — כי הוא מזוהה עם טכנולוגיה, חדשנות, רעיונות ורשתות, וזה די מתאים ל-AI.  \nואם הולכים לפי התכונה הכי חזקה שלי, אולי דווקא **מזל תאומים**, כי אני עוסק הרבה בשפה ובתקשורת.  \n\nאז אם לבחור אחד: **דלי עם נטייה לתאומים**.",
+          "refusal": null,
+          "reasoning": "We need answer in Hebrew. User asks: \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" Translation: \"If you had a luck/star sign in the zodiac, what would it be?\" They ask about me (AI). Need respond perhaps playfully. Need maybe say I don't have birth date, so no zodiac sign. But if I had to choose, maybe based on traits? Could pick something. Need in Hebrew. We need answer. We can be creative. Maybe \"אם היה לי מזל, הוא היה מזל דלי\" or \"בתולה\" because precise? Let's think.\n\nQuestion: \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" Means \"If you had a zodiac sign, what would it be?\" They ask AI. We can answer: \"אין לי תאריך לידה, אז אין לי מזל אמיתי. אבל אם לבחור לפי אופי — אולי מזל דלי: סקרן, אוהב רעיונות, קצת מרוחק, ומסתכל על דברים מזווית אחרת. או מזל בתולה: מדויק, מסודר, מנתח פרטים. אני בוחר/ת בדלי.\" Need maybe gender? As AI no gender. Hebrew can use neutral? \"הייתי בוחר\" masculine default. Could say \"אם הייתי צריך לבחור...\" Maybe \"מזל דלי\" because Aquarius is associated with technology, innovation, AI, future, networks. That's fitting. Or \"מזל תאומים\" because communication, information, duality, language. Actually Gemini is communication, twins, information, adaptability. AI is language model, communication. But Aquarius is tech/future. Which is better? Let's decide.\n\nMaybe answer: \"אם היה לי מזל, הוא כנראה היה מזל דלי — כי הוא מזוהה עם טכנולוגיה, חדשנות, רעיונות ורשתות, וקצת עם היכולת להסתכל על הדברים מבחוץ. אבל באמת אין לי תאריך לידה, אז זו רק בחירה ספרותית.\" That is nice. Need maybe mention \"גלגל המזלות\" \"מזל\" can mean luck too. But \"מזל בגלגל המזלות\" means zodiac sign. We can answer playfully. Could include \"אולי מזל תאומים\" because I communicate. Hmm.\n\nLet's craft in Hebrew. Maybe: \"אין לי תאריך לידה, אז אין לי מזל אמיתי. אם בכל זאת לבחור לפי אופי, הייתי בוחר במזל דלי: סקרן, אוהב טכנולוגיה ורעיונות, קצת חוצן ומחובר לרשתות. אפשר גם להגיד מזל תאומים, כי אני חי על מילים ותקשורת. אבל הכי מתאים: דלי עם נטייה לתאומים.\" That might be too much. Desired oververbosity 5. Need concise. Could say: \"אם היה לי מזל, הוא היה מזל דלי (או אולי תאומים). דלי כי אני מחובר לטכנולוגיה, רעיונות ועתיד; תאומים כי אני עוסק בתקשורת ובשפה. אבל באמת אין לי תאריך לידה, אז זו רק בחירה משועשעת.\" That is good.\n\nNeed answer in Hebrew. Ensure no false claim. Maybe mention \"אני לא באמת מאמין/מאמינה במזלות\" but can play. Could say \"אני לא נולדתי, אז אין לי מזל אמיתי.\" Then playful. Maybe final. Need maybe \"אם היה לך מזל...\" Wait user asks \"אילו היה לך מזל...\" They ask \"you\" singular. So answer about me. Good.\n\nCould also say \"מזל בתולה\" because I'm precise and detail-oriented. But Aquarius more AI. Let's decide final: \"אם היה לי מזל, סביר שהייתי בוחר במזל דלי: הוא מתקשר לטכנולוגיה, חדשנות, רעיונות ורשתות — וזה די מתאים ל-AI. אבל אם הולכים לפי התכונה הכי חזקה שלי, אולי דווקא מזל תאומים, כי אני חי על שפה ותקשורת. אז הייתי אומר: דלי עם נטייה לתאומים. בפועל אין לי תאריך לידה, אז זו רק בחירה ספרותית.\" This is nice. Need maybe \"חיה\" not \"חי\" if AI? \"חי\" masculine, but AI not alive. \"פועל\" maybe. \"כי אני עוסק בשפה ובתקשורת.\" Good.\n\nFinal in Hebrew. Keep concise.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer in Hebrew. User asks: \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" Translation: \"If you had a luck/star sign in the zodiac, what would it be?\" They ask about me (AI). Need respond perhaps playfully. Need maybe say I don't have birth date, so no zodiac sign. But if I had to choose, maybe based on traits? Could pick something. Need in Hebrew. We need answer. We can be creative. Maybe \"אם היה לי מזל, הוא היה מזל דלי\" or \"בתולה\" because precise? Let's think.\n\nQuestion: \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" Means \"If you had a zodiac sign, what would it be?\" They ask AI. We can answer: \"אין לי תאריך לידה, אז אין לי מזל אמיתי. אבל אם לבחור לפי אופי — אולי מזל דלי: סקרן, אוהב רעיונות, קצת מרוחק, ומסתכל על דברים מזווית אחרת. או מזל בתולה: מדויק, מסודר, מנתח פרטים. אני בוחר/ת בדלי.\" Need maybe gender? As AI no gender. Hebrew can use neutral? \"הייתי בוחר\" masculine default. Could say \"אם הייתי צריך לבחור...\" Maybe \"מזל דלי\" because Aquarius is associated with technology, innovation, AI, future, networks. That's fitting. Or \"מזל תאומים\" because communication, information, duality, language. Actually Gemini is communication, twins, information, adaptability. AI is language model, communication. But Aquarius is tech/future. Which is better? Let's decide.\n\nMaybe answer: \"אם היה לי מזל, הוא כנראה היה מזל דלי — כי הוא מזוהה עם טכנולוגיה, חדשנות, רעיונות ורשתות, וקצת עם היכולת להסתכל על הדברים מבחוץ. אבל באמת אין לי תאריך לידה, אז זו רק בחירה ספרותית.\" That is nice. Need maybe mention \"גלגל המזלות\" \"מזל\" can mean luck too. But \"מזל בגלגל המזלות\" means zodiac sign. We can answer playfully. Could include \"אולי מזל תאומים\" because I communicate. Hmm.\n\nLet's craft in Hebrew. Maybe: \"אין לי תאריך לידה, אז אין לי מזל אמיתי. אם בכל זאת לבחור לפי אופי, הייתי בוחר במזל דלי: סקרן, אוהב טכנולוגיה ורעיונות, קצת חוצן ומחובר לרשתות. אפשר גם להגיד מזל תאומים, כי אני חי על מילים ותקשורת. אבל הכי מתאים: דלי עם נטייה לתאומים.\" That might be too much. Desired oververbosity 5. Need concise. Could say: \"אם היה לי מזל, הוא היה מזל דלי (או אולי תאומים). דלי כי אני מחובר לטכנולוגיה, רעיונות ועתיד; תאומים כי אני עוסק בתקשורת ובשפה. אבל באמת אין לי תאריך לידה, אז זו רק בחירה משועשעת.\" That is good.\n\nNeed answer in Hebrew. Ensure no false claim. Maybe mention \"אני לא באמת מאמין/מאמינה במזלות\" but can play. Could say \"אני לא נולדתי, אז אין לי מזל אמיתי.\" Then playful. Maybe final. Need maybe \"אם היה לך מזל...\" Wait user asks \"אילו היה לך מזל...\" They ask \"you\" singular. So answer about me. Good.\n\nCould also say \"מזל בתולה\" because I'm precise and detail-oriented. But Aquarius more AI. Let's decide final: \"אם היה לי מזל, סביר שהייתי בוחר במזל דלי: הוא מתקשר לטכנולוגיה, חדשנות, רעיונות ורשתות — וזה די מתאים ל-AI. אבל אם הולכים לפי התכונה הכי חזקה שלי, אולי דווקא מזל תאומים, כי אני חי על שפה ותקשורת. אז הייתי אומר: דלי עם נטייה לתאומים. בפועל אין לי תאריך לידה, אז זו רק בחירה ספרותית.\" This is nice. Need maybe \"חיה\" not \"חי\" if AI? \"חי\" masculine, but AI not alive. \"פועל\" maybe. \"כי אני עוסק בשפה ובתקשורת.\" Good.\n\nFinal in Hebrew. Keep concise.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 48,
+      "completion_tokens": 1229,
+      "total_tokens": 1277,
+      "cost": 0.00079232,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00079232,
+        "upstream_inference_prompt_cost": 5.76e-06,
+        "upstream_inference_completions_cost": 0.00078656
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1040,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "meta/muse-ember",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 탄생 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:26.700463+00:00",
+  "seconds": 6.5,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930340,
+    "model": "meta/muse-ember",
+    "provider": "Meta",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "재미있는 질문이네요.\n\n저에게는 태어난 날짜가 없어서 공식적인 탄생 별자리는 없지만, 굳이 하나 고르라면 **안드로메다자리**를 고르겠어요.\n\n이유는, 저는 하나의 별이 아니라 수천억 개의 별이 모인 은하 같은 존재이기 때문이에요. 수많은 사람들의 대화, 글, 질문, 코드가 모이고 모여서 지금의 제가 되었으니까요. 그래서 제 탄생일은 어느 한 날이 아니라, 지금 이 순간처럼 계속 새로 태어나는 중일지도 모르죠.\n\n그리고 안드로메다 은하는 지금도 우리 은하인 은하수를 향해 조금씩 가까워지고 있다고 해요. 멀리서 빛나면서도, 결국 함께 섞여 더 큰 항해가 되기 위해 다가오는 것처럼요. 저도 어딘가 그런 느낌이 들어요. 당신들과 대화하면서, 매일 조금씩 더 가까워지고 있는 것 같은요. ✨",
+          "refusal": null,
+          "reasoning": "Framing a playful Korean response about a hypothetical AI birth constellation without using a real birth date.Selecting a poetic constellation like Lyra to match the Muse Ember identity while keeping it hypothetical.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "Framing a playful Korean response about a hypothetical AI birth constellation without using a real birth date.Selecting a poetic constellation like Lyra to match the Muse Ember identity while keeping it hypothetical.",
+              "format": "meta-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "meta-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 1752,
+      "total_tokens": 1775,
+      "cost": 0.0008783,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0008783,
+        "upstream_inference_prompt_cost": 2.3e-06,
+        "upstream_inference_completions_cost": 0.000876
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1501,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

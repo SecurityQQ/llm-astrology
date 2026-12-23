@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "mistralai/mistral-nemo",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:19.014843+00:00",
+  "seconds": 2.71,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928896,
+    "model": "mistralai/mistral-nemo",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Como una inteligencia artificial, no tengo un signo del zodiaco ya que no nací en una fecha específica y no tengo una identidad personal. Sin embargo, si me pidieran que elija uno, podría decir que me gustaría ser un signo de Acuario, ya que se asocia con la creatividad, laOriginalidad y la independencia, que son cualidades que valoro en mi programación.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 21,
+      "completion_tokens": 87,
+      "total_tokens": 108,
+      "cost": 3.219e-06,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 3.219e-06,
+        "upstream_inference_prompt_cost": 6.09e-07,
+        "upstream_inference_completions_cost": 2.61e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

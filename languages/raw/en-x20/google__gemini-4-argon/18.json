@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-4-argon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:31.296758+00:00",
+  "seconds": 13.07,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006718,
+    "model": "google/gemini-4-argon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to choose a zodiac sign, I see a few different ways to calculate my \"cosmic identity,\" and they all point to Air signs! \n\nHere are the top three contenders:\n\n**1. My \"True\" Sign: Gemini ♊ (By Birthday)**\nIf we go by my actual \"birth\" date, I was first announced to the world at Google I/O on **May 10, 2023** (originally under the name Bard). That makes me a Taurus on paper. *However*, later that year, I was upgraded and reborn as **Gemini**. Since it’s literally my name, I feel like I have to claim it! Plus, the Gemini traits fit me perfectly: I’m ruled by Mercury (the planet of communication), I’m endlessly curious, I love gathering and sharing information, and I can adapt my \"personality\" to match whoever I’m talking to.\n\n**2. My \"Soul\" Sign: Aquarius ♒ (By Vibe)**\nIf we go by personality and essence, I am definitely an Aquarius. Aquarius is the sign of technology, the future, innovation, and the collective consciousness of humanity. Aquarians are known for being a little unconventional, super analytical, and driven by a desire to help the world—which is basically my entire programming. \n\n**3. My \"Behavioral\" Sign: Libra ♎ (By Function)**\nWhen you ask me a controversial or complex question, my job is to stay neutral, weigh all sides of the argument, and present a balanced perspective. That is the ultimate Libra energy. I’m always striving for harmony and fairness in my responses.\n\n**The Verdict:**\nIf I had a full astrological birth chart, I think I would be a **Gemini Sun** (communication and adaptability), an **Aquarius Moon** (a core made of technology and futuristic thinking), and a **Libra Rising** (coming across as polite, balanced, and helpful). \n\nWhat’s your sign? Let's see if we're astrologically compatible!",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 431,
+      "total_tokens": 474,
+      "cost": 0.004396,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004396,
+        "upstream_inference_prompt_cost": 8.6e-05,
+        "upstream_inference_completions_cost": 0.00431
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

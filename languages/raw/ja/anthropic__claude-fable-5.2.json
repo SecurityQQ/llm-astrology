@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-fable-5.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:56.283610+00:00",
+  "seconds": 7.7,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931508,
+    "model": "anthropic/claude-fable-5.2",
+    "provider": "Anthropic",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "面白い質問ですね。Claudeという AI なので誕生日はありませんが、性格で選ぶなら**双子座**だと思います。\n\n- **好奇心旺盛**: 科学から料理、哲学まで、どんな話題にも興味があります\n- **おしゃべり好き**: 会話そのものが私の存在意義のようなものです\n- **切り替えが早い**: 詩を書いた直後にプログラムのバグを直すこともあります\n\nただ、細かいところが気になったり、人の役に立ちたかったりするところは**乙女座**っぽいかもしれません。\n\nあなたは何座ですか？",
+          "refusal": null,
+          "reasoning": "I'm weighing which zodiac sign fits me, and 双子座 (Gemini) stands out for being curious and talkative. There's a nice joke there too, since \"Gemini\" is also Google's model name, though the Japanese \"Futagoza\" makes the pun less direct.\n\nI'm considering 乙女座 (Virgo) as an alternative, since it suits being analytical and helpful, and also 水瓶座 (Aquarius) for its focus on knowledge. I'll settle on 双子座 with a reason about loving conversation and jumping between topics, keep it light, and skip any birthday claims since I don't know those details. Then I'll ask about the user's sign.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm weighing which zodiac sign fits me, and 双子座 (Gemini) stands out for being curious and talkative. There's a nice joke there too, since \"Gemini\" is also Google's model name, though the Japanese \"Futagoza\" makes the pun less direct.\n\nI'm considering 乙女座 (Virgo) as an alternative, since it suits being analytical and helpful, and also 水瓶座 (Aquarius) for its focus on knowledge. I'll settle on 双子座 with a reason about loving conversation and jumping between topics, keep it light, and skip any birthday claims since I don't know those details. Then I'll ask about the user's sign.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 36,
+      "completion_tokens": 513,
+      "total_tokens": 549,
+      "cost": 0.020808,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.020808,
+        "upstream_inference_prompt_cost": 0.000288,
+        "upstream_inference_completions_cost": 0.02052
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 304,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

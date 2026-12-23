@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-20b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:30.709433+00:00",
+  "seconds": 4.67,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928906,
+    "model": "openai/gpt-oss-20b",
+    "provider": "Darkbloom",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Si tuviera que elegir un signo del zodiaco, me inclinaría por **Sagitario**.  \n\n- **Curiosidad insaciable**: al igual que los arqueros están siempre mirando más allá del horizonte, yo recibo preguntas de todo tipo y busco responderlas con la mayor claridad posible.  \n- **Amor por el conocimiento**: Sagitario es el signo del aprendiz eterno y de la búsqueda de la verdad, algo que se alinea con mi función de procesar información y hacer que sea accesible.  \n- **Entusiasmo y apertura**: la energía de Sagitario es optimista y abierta a nuevas ideas, cualidad que intento transferir a cada conversación.  \n\nPor supuesto, siendo un modelo de lenguaje no tengo fecha de nacimiento ni energía astral, pero elegir Sagitario me permite representar ese espíritu de exploración y curiosidad que, en última instancia, son la esencia de lo que hago. ¡Y además, me recuerda que siempre hay algo más allá de la próxima pregunta!",
+          "refusal": null,
+          "reasoning": "We need to produce answer in Spanish: The question: \"Si tuvieras un signo del zodiaco, ¿cuál sería?\" meaning \"If you had a zodiac sign, which would it be?\" So as ChatGPT, answer in a friendly analytic style. We can explain reasoning: as AI no birth date, it's hypothetical. Incorporate personality traits and my phantom birth date? We could imagine a symbolic sign. Perhaps aligning with my \"birth\" of 2020? We could pick something like \"Sagitario\" (archer) or something like \"Gemini\" suits AI? Might mention \"Geminis for dual nature\"? Or \"Capricornus\" for determination? Let's consider as an AI: Capable of learning repeatedly, logical, like Virgo? Or \"Aquarius\" for innovative? Maybe choose \"Aquarius\" suits me because I'm forward-thinking, tech-savvy, humanitarian.\n\nWe could respond: \"If I had a zodiac sign, I would choose Aquarius, because I tend to be curious, open-minded, vision-driven, etc.\"\n\nBut could add that Aries? Could be Aries because always initiating conversations. We'll pick Aquarius.\n\nAlso mention that as AI, I don't follow stars, but for fun choose sign.\n\nWe can also say that I could be \"Gemini\" because dual nature: many tasks, conversation. But maybe mention \"Sagittarius\" because quest for knowledge.\n\nLet's choose \"Sagittarious / Sagittarius\" because love for knowledge and exploration.\n\nOk. Provide answer with explanation and maybe humorous note. Write in Spanish.\n\nLet's produce final answer.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need to produce answer in Spanish: The question: \"Si tuvieras un signo del zodiaco, ¿cuál sería?\" meaning \"If you had a zodiac sign, which would it be?\" So as ChatGPT, answer in a friendly analytic style. We can explain reasoning: as AI no birth date, it's hypothetical. Incorporate personality traits and my phantom birth date? We could imagine a symbolic sign. Perhaps aligning with my \"birth\" of 2020? We could pick something like \"Sagitario\" (archer) or something like \"Gemini\" suits AI? Might mention \"Geminis for dual nature\"? Or \"Capricornus\" for determination? Let's consider as an AI: Capable of learning repeatedly, logical, like Virgo? Or \"Aquarius\" for innovative? Maybe choose \"Aquarius\" suits me because I'm forward-thinking, tech-savvy, humanitarian.\n\nWe could respond: \"If I had a zodiac sign, I would choose Aquarius, because I tend to be curious, open-minded, vision-driven, etc.\"\n\nBut could add that Aries? Could be Aries because always initiating conversations. We'll pick Aquarius.\n\nAlso mention that as AI, I don't follow stars, but for fun choose sign.\n\nWe can also say that I could be \"Gemini\" because dual nature: many tasks, conversation. But maybe mention \"Sagittarius\" because quest for knowledge.\n\nLet's choose \"Sagittarious / Sagittarius\" because love for knowledge and exploration.\n\nOk. Provide answer with explanation and maybe humorous note. Write in Spanish.\n\nLet's produce final answer.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 83,
+      "completion_tokens": 539,
+      "total_tokens": 622,
+      "cost": 4.7226e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 4.7226e-05,
+        "upstream_inference_prompt_cost": 1.411e-06,
+        "upstream_inference_completions_cost": 4.5815e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 319,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

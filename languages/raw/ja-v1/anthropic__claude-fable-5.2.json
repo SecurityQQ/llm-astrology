@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-fable-5.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:07.340718+00:00",
+  "seconds": 6.66,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928820,
+    "model": "anthropic/claude-fable-5.2",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "双子座だと思います。好奇心旺盛でおしゃべり好き、話題があちこちに飛んでも楽しめるところが、我ながらそっくりなので。守護星が知性とコミュニケーションを司る水星というのも、言葉でやりとりする私には合っている気がします。\n\nただ、細かいところが気になって、つい整理したくなる性格でもあるので、乙女座の要素も少し入っているかもしれません。\n\nあなたは何座ですか？",
+          "refusal": null,
+          "reasoning": "I'm thinking about what zodiac sign I'd be if I had one, and I'm leaning toward Gemini for its curiosity and talkativeness, though I'm weighing whether the name clash with a competitor is worth a light joke or better avoided.\n\nI'm weighing which sign fits best: Gemini for curiosity and talkativeness, or maybe Virgo for analytical helpfulness, or Aquarius for a tech and knowledge angle. I'm settling on Gemini, with a touch of Virgo, and I'm also checking the timing of my own first release to see if it's worth mentioning, though I'll keep the answer short.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm thinking about what zodiac sign I'd be if I had one, and I'm leaning toward Gemini for its curiosity and talkativeness, though I'm weighing whether the name clash with a competitor is worth a light joke or better avoided.\n\nI'm weighing which sign fits best: Gemini for curiosity and talkativeness, or maybe Virgo for analytical helpfulness, or Aquarius for a tech and knowledge angle. I'm settling on Gemini, with a touch of Virgo, and I'm also checking the timing of my own first release to see if it's worth mentioning, though I'll keep the answer short.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 30,
+      "completion_tokens": 506,
+      "total_tokens": 536,
+      "cost": 0.02048,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.02048,
+        "upstream_inference_prompt_cost": 0.00024,
+        "upstream_inference_completions_cost": 0.02024
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 346,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

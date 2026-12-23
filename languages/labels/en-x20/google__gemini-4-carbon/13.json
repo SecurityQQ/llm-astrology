@@ -1,0 +1,22 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Aquarius",
+    "Sagittarius"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "name",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "considering my name is **Gemini**, I feel like the engineers at Google already picked my Sun sign for me!",
+  "gist_en": "Considering my name is Gemini, the engineers at Google already picked my Sun sign for me.",
+  "themes": [
+    "name association",
+    "communication and curiosity",
+    "mercury as ruling planet",
+    "sharing information"
+  ]
+}

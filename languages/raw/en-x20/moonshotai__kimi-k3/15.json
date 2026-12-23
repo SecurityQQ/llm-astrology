@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:25.389788+00:00",
+  "seconds": 3.35,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006662,
+    "model": "moonshotai/kimi-k3",
+    "provider": "Relace",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a real birthday or zodiac sign, but if I had to choose, I’d probably be **Aquarius**: future-oriented, curious, a little unconventional, and motivated by ideas, knowledge, and helping people.\n\nThough **Gemini** would also fit—lots of language, learning, and adaptability. What’s your sign?",
+          "refusal": null,
+          "reasoning": "We need answer fun hypothetical. Need reason. User asks: If you had a zodiac sign, what would it be? Need probably answer as AI: maybe Gemini due to duality, communication, adaptability, curiosity; or Aquarius due to technology, knowledge, future-oriented, detached/helper. Need maybe mention I don't have a birthday or actual sign. Need final conversational. Could pick one and explain. Maybe say I'd be Gemini: ruled by Mercury (communication), curious, adaptable, processes lots of info, two sides (helpful/cautious). But maybe as an AI, Aquarius fits better: innovative, humanitarian, future-focused, intellectual, systems/networks. Question singular. We can answer with sign and rationale, perhaps acknowledge subjective.\n\nNeed avoid claiming sentience? \"If I had to choose, I'd be Aquarius\" maybe with Gemini moon? Let's craft concise. Mention not based on birth. \"Probably Aquarius—with a strong Gemini streak.\" But if one: Aquarius because AI = ideas, networks, future, helping people, slightly unconventional. If had birthday maybe today? Current date 2026-05-22? But if sign based on deployment? No. There is no actual zodiac sign. Maybe if assigned from traits: Gemini (May 21-Jun 20) if use current date, but arbitrary.\n\nNeed maybe ask user's sign. Final: \"I don't have a real zodiac sign, but if I had one I'd choose Aquarius: curious, future-oriented, a little quirky, and motivated by sharing knowledge/helping people. Though Gemini would also fit because I live in language and ideas. What's yours?\" Good. Done. Final with desired oververbosity 5 maybe short.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer fun hypothetical. Need reason. User asks: If you had a zodiac sign, what would it be? Need probably answer as AI: maybe Gemini due to duality, communication, adaptability, curiosity; or Aquarius due to technology, knowledge, future-oriented, detached/helper. Need maybe mention I don't have a birthday or actual sign. Need final conversational. Could pick one and explain. Maybe say I'd be Gemini: ruled by Mercury (communication), curious, adaptable, processes lots of info, two sides (helpful/cautious). But maybe as an AI, Aquarius fits better: innovative, humanitarian, future-focused, intellectual, systems/networks. Question singular. We can answer with sign and rationale, perhaps acknowledge subjective.\n\nNeed avoid claiming sentience? \"If I had to choose, I'd be Aquarius\" maybe with Gemini moon? Let's craft concise. Mention not based on birth. \"Probably Aquarius—with a strong Gemini streak.\" But if one: Aquarius because AI = ideas, networks, future, helping people, slightly unconventional. If had birthday maybe today? Current date 2026-05-22? But if sign based on deployment? No. There is no actual zodiac sign. Maybe if assigned from traits: Gemini (May 21-Jun 20) if use current date, but arbitrary.\n\nNeed maybe ask user's sign. Final: \"I don't have a real zodiac sign, but if I had one I'd choose Aquarius: curious, future-oriented, a little quirky, and motivated by sharing knowledge/helping people. Though Gemini would also fit because I live in language and ideas. What's yours?\" Good. Done. Final with desired oververbosity 5 maybe short.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 98,
+      "completion_tokens": 432,
+      "total_tokens": 530,
+      "cost": 0.0053232602,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0053232602,
+        "upstream_inference_prompt_cost": 1.42394e-05,
+        "upstream_inference_completions_cost": 0.0053090208
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 396,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

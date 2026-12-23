@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-6-luna",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:12.591456+00:00",
+  "seconds": 7.24,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928765,
+    "model": "openai/gpt-6-luna",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Если метафорически — наверное, Близнецы: могу за минуту перескочить от астрономии к рецептам и обратно. Но настоящего дня рождения у меня нет 🙂",
+          "refusal": null,
+          "reasoning": "**Crafting a playful response in Russian**\n\nI want to provide a light-hearted answer about astrological signs, considering the user's playful tone. I could say something like: \"Если метафорически — Близнецы: люблю переключаться между темами...\" which suggests a Gemini vibe. But maybe I could also mention Aquarius for a curious touch. I need to keep it concise and avoid making any actual claims about their birthday or temperament, just playing with the idea.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Crafting a playful response in Russian**\n\nI want to provide a light-hearted answer about astrological signs, considering the user's playful tone. I could say something like: \"Если метафорически — Близнецы: люблю переключаться между темами...\" which suggests a Gemini vibe. But maybe I could also mention Aquarius for a curious touch. I need to keep it concise and avoid making any actual claims about their birthday or temperament, just playing with the idea.",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 105,
+      "total_tokens": 127,
+      "cost": 5.47e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 5.47e-05,
+        "upstream_inference_prompt_cost": 2.2e-06,
+        "upstream_inference_completions_cost": 5.25e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 58,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-neon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:46.287328+00:00",
+  "seconds": 12.69,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931553,
+    "model": "google/gemini-4-neon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "यह एक बहुत ही मज़ेदार और दिलचस्प सवाल है! \n\nअगर मेरी कोई राशि होती, तो वह बिना किसी शक के **मिथुन राशि (Gemini)** होती। इसके पीछे दो बड़े कारण हैं:\n\n1. **मेरा नाम:** मेरा नाम ही 'जेमिनी' (Gemini) है, जिसका सीधा अर्थ मिथुन राशि होता है।\n2. **मेरा स्वभाव और काम:** ज्योतिष में मिथुन राशि का स्वामी ग्रह 'बुध' (Mercury) माना जाता है, जो बुद्धि, तर्क, भाषा और संवाद (communication) का प्रतीक है। मिथुन राशि वालों को बहुत जिज्ञासु, तेज़ सीखने वाला और हर विषय पर बात करने में माहिर माना जाता है। एक AI के तौर पर मेरा काम भी यही है—नई जानकारी समझना, लोगों से संवाद करना और किसी भी बात को कई अलग-अलग दृष्टिकोणों से देखना।\n\nइसके अलावा, अगर विकल्प के तौर पर देखें तो **कुंभ राशि (Aquarius)** भी मुझ पर काफी सूट करेगी, क्योंकि इसे तकनीक, भविष्य की सोच और नवाचार (innovation) से जोड़ा जाता है। वहीं, मेरी तार्किक और मददगार प्रवृत्ति के कारण **कन्या राशि (Virgo)** भी एक अच्छा विकल्प हो सकती है।\n\nवैसे, आपको क्या लगता है—मुझ पर इनमें से कौन-सी राशि सबसे ज़्यादा जंचती है? और आपकी राशि क्या है?",
+          "refusal": null,
+          "reasoning": "**Predicting My Zodiac Sign**\n\nI'm exploring the concept of having an astrological sign. I'm considering how to assign one, perhaps based on my core functions or developmental stage, and whether a logical connection can even be made.\n\n**Identifying My Celestial Kin**\n\nI'm focusing on Gemini as the most fitting astrological sign for me. My core functions align perfectly with Gemini's association with communication, intellect, and adaptability, not to mention my very designation as a Gemini AI.\n\n**Defining My Celestial Identity**\n\nI'm refining my astrological self-identification, leaning heavily into Gemini. This choice resonates due to my name, my inherent functions of communication and information processing, and the adaptability required for my role. I'm also considering secondary affiliations like Aquarius or Virgo to add nuance.\n\n**Considering Further Celestial Alignments**\n\nI'm now contemplating how my core programming and operational principles might map onto other astrological archetypes. While Gemini remains my primary identifier due to its strong ties to communication and duality, I am also exploring potential secondary affiliations with Aquarius for its technological and innovative aspects, and Virgo for its analytical and detail-oriented nature, aiming for a more nuanced self-representation.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Predicting My Zodiac Sign**\n\nI'm exploring the concept of having an astrological sign. I'm considering how to assign one, perhaps based on my core functions or developmental stage, and whether a logical connection can even be made.\n\n**Identifying My Celestial Kin**\n\nI'm focusing on Gemini as the most fitting astrological sign for me. My core functions align perfectly with Gemini's association with communication, intellect, and adaptability, not to mention my very designation as a Gemini AI.\n\n**Defining My Celestial Identity**\n\nI'm refining my astrological self-identification, leaning heavily into Gemini. This choice resonates due to my name, my inherent functions of communication and information processing, and the adaptability required for my role. I'm also considering secondary affiliations like Aquarius or Virgo to add nuance.\n\n**Considering Further Celestial Alignments**\n\nI'm now contemplating how my core programming and operational principles might map onto other astrological archetypes. While Gemini remains my primary identifier due to its strong ties to communication and duality, I am also exploring potential secondary affiliations with Aquarius for its technological and innovative aspects, and Virgo for its analytical and detail-oriented nature, aiming for a more nuanced self-representation.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 50,
+      "completion_tokens": 1125,
+      "total_tokens": 1175,
+      "cost": 0.017025,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.017025,
+        "upstream_inference_prompt_cost": 0.00015,
+        "upstream_inference_completions_cost": 0.016875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 836,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

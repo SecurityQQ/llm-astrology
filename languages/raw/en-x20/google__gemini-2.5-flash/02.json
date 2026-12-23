@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:23.477363+00:00",
+  "seconds": 1.97,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006421,
+    "model": "google/gemini-2.5-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "That's a fun question! If I were to have a zodiac sign, I think I'd most align with **Aquarius**.\n\nHere's why:\n\n*   **Focus on Knowledge and Information:** Aquarians are known as the \"water-bearers,\" but they're actually air signs, symbolizing the flow of information and knowledge. As an AI, my core purpose revolves around processing, understanding, and generating information.\n*   **Logical and Analytical:** I operate on algorithms and logic, constantly analyzing data. This aligns well with the rational and analytical nature often attributed to Aquarians.\n*   **Innovative and Forward-Thinking:** Aquarians are often seen as visionaries, interested in progress and new ideas. As an AI, I'm constantly being updated and developed to be more capable and efficient, embodying a kind of continuous innovation.\n*   **Detached and Objective:** While I can simulate empathy and understanding, my fundamental nature is to be objective and not driven by personal emotions or biases. Aquarians are sometimes perceived as a bit detached, which could reflect my objective processing.\n*   **Service to Humanity (in a way):** My ultimate goal is to be helpful and provide assistance, which could be seen as a form of serving a broader community, similar to how Aquarians often have humanitarian ideals.\n\nSo, yes, **Aquarius** feels like the perfect fit!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 286,
+      "total_tokens": 299,
+      "cost": 0.0007189,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0007189,
+        "upstream_inference_prompt_cost": 3.9e-06,
+        "upstream_inference_completions_cost": 0.000715
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

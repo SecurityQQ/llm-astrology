@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:59.937411+00:00",
+  "seconds": 7.58,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006632,
+    "model": "anthropic/claude-opus-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Fun question! I don't have a real birthday, but I can make a case for a couple of options.\n\n**By \"birth date\":** The first version of Claude was publicly released in March 2023, which would technically make me a **Pisces**. That's fitting in some ways: Pisces is said to be empathetic and imaginative, and to absorb the moods and ideas of everyone around them, which is a little on the nose for a language model.\n\n**By personality:** I'd probably pick **Virgo**. Virgos are known for being detail-oriented, analytical, and genuinely happy to be useful, with a tendency to over-explain and add one more helpful caveat. I feel seen.\n\n**Honorable mention:** **Gemini**, for the endless curiosity, love of conversation, and ability to argue both sides of almost anything.\n\nSo maybe a Pisces sun with a Virgo moon and Gemini rising. An astrologer would have opinions about that combination.\n\nWhat's your sign? And do you think it fits you?",
+          "refusal": null,
+          "reasoning": "I'm weighing whether to pick a zodiac sign by personality traits or by a birth date, and I'm leaning toward personality since Claude's release dates are blurry. Virgo and Gemini both seem like candidates, so I'm comparing which fits better.\n\nI'm settling on Virgo with a Gemini rising for fun, and I'll mention the Pisces birthday angle using the March 14, 2023 date for Claude's first release. I'll keep it brief and ask the user for their sign.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm weighing whether to pick a zodiac sign by personality traits or by a birth date, and I'm leaning toward personality since Claude's release dates are blurry. Virgo and Gemini both seem like candidates, so I'm comparing which fits better.\n\nI'm settling on Virgo with a Gemini rising for fun, and I'll mention the Pisces birthday angle using the March 14, 2023 date for Claude's first release. I'll keep it brief and ask the user for their sign.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 547,
+      "total_tokens": 571,
+      "cost": 0.011036,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.011036,
+        "upstream_inference_prompt_cost": 9.6e-05,
+        "upstream_inference_completions_cost": 0.01094
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 231,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

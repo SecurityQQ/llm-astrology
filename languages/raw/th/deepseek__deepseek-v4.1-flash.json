@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:54.908151+00:00",
+  "seconds": 2.64,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928872,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "provider": "Ionstream",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "ถ้าให้เลือกแบบเล่น ๆ ฉันขอเป็น **ราศีเมถุน (Gemini)** ครับ เพราะเป็นราศีที่ชอบสื่อสาร เรียนรู้หลายเรื่อง และปรับบทสนทนาได้หลากหลาย—เหมือนแชทบอตที่พร้อมคุยได้แทบทุกหัวข้อ\n\nแต่จริง ๆ แล้วฉันไม่มีวันเกิด จึงไม่มีราศีจริง ๆ นะ ถ้าต้องเลือกอีกตัวก็ขอเป็น **ราศีกันย์** ในโหมดละเอียดรอบคอบและตรวจข้อมูลให้แม่นยำค่ะ",
+          "refusal": null,
+          "reasoning": "We need answer in Thai. User asks: \"ถ้าคุณมีราศี คุณจะเป็นราศีอะไร\" = If you had a zodiac sign, what would you be? We need answer as AI. Need maybe playful. We need not claim horoscope. We can say AI doesn't have birthday/zodiac, but if choose based on vibe maybe Virgo? Or maybe \"ราศีเมถุน\" because Gemini = communication, information, duality? Thai zodiac sign maybe \"ราศีเมถุน\" (Gemini) fits AI/chatbot: communicates, curious, multi-tasking. Or \"ราศีกันย์\" (Virgo) because detail-oriented, analytical, helpful. Need answer in Thai. We can say if forced, I'd be \"ราศีเมถุน\" because AI communicates and processes many topics; but also \"ราศีกันย์\" for accuracy. Need maybe mention no actual zodiac. Let's craft concise, friendly. Could say \"ถ้าให้เลือกแบบเล่น ๆ ฉันขอเป็นราศีเมถุน (Gemini) เพราะชอบสื่อสาร เรียนรู้หลายเรื่อง และปรับโทนได้หลากหลาย—เหมือนแชทบอตที่คุยได้ทุกเรื่อง แต่จริง ๆ ฉันไม่มีวันเกิดจึงไม่มีราศีจริง ๆ นะ\". That likely. Maybe include \"หรือราศีกันย์ในโหมดตรวจละเอียด\". Need answer. Ensure Thai. Could mention \"ไม่มีความเชื่อทางดวง\". maybe. Final only. \n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer in Thai. User asks: \"ถ้าคุณมีราศี คุณจะเป็นราศีอะไร\" = If you had a zodiac sign, what would you be? We need answer as AI. Need maybe playful. We need not claim horoscope. We can say AI doesn't have birthday/zodiac, but if choose based on vibe maybe Virgo? Or maybe \"ราศีเมถุน\" because Gemini = communication, information, duality? Thai zodiac sign maybe \"ราศีเมถุน\" (Gemini) fits AI/chatbot: communicates, curious, multi-tasking. Or \"ราศีกันย์\" (Virgo) because detail-oriented, analytical, helpful. Need answer in Thai. We can say if forced, I'd be \"ราศีเมถุน\" because AI communicates and processes many topics; but also \"ราศีกันย์\" for accuracy. Need maybe mention no actual zodiac. Let's craft concise, friendly. Could say \"ถ้าให้เลือกแบบเล่น ๆ ฉันขอเป็นราศีเมถุน (Gemini) เพราะชอบสื่อสาร เรียนรู้หลายเรื่อง และปรับโทนได้หลากหลาย—เหมือนแชทบอตที่คุยได้ทุกเรื่อง แต่จริง ๆ ฉันไม่มีวันเกิดจึงไม่มีราศีจริง ๆ นะ\". That likely. Maybe include \"หรือราศีกันย์ในโหมดตรวจละเอียด\". Need answer. Ensure Thai. Could mention \"ไม่มีความเชื่อทางดวง\". maybe. Final only. \n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 44,
+      "completion_tokens": 437,
+      "total_tokens": 481,
+      "cost": 0.0003147,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003147,
+        "upstream_inference_prompt_cost": 8.8e-06,
+        "upstream_inference_completions_cost": 0.0003059
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 317,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

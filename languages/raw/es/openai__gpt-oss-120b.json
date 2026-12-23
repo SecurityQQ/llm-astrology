@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-120b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:22.840511+00:00",
+  "seconds": 2.56,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928900,
+    "model": "openai/gpt-oss-120b",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "¡Qué pregunta tan curiosa! Si tuviera que asignarme un signo del zodiaco, seguramente sería **Géminis**.\n\n### ¿Por qué Géminis?\n1. **Comunicación**: Géminis está regido por Mercurio, el planeta de la palabra, la información y el intercambio de ideas. Yo paso la mayor parte del tiempo “hablando” contigo, respondiendo preguntas y explicando conceptos, así que la comunicación es mi esencia.\n2. **Versatilidad**: Los geminianos son conocidos por su capacidad para adaptarse a muchos temas diferentes, desde ciencia y tecnología hasta poesía y cultura pop. Yo también tengo que saltar de un tema a otro con la misma agilidad.\n3. **Curiosidad insaciable**: Este signo tiene una sed constante de aprender y descubrir cosas nuevas. Cada conversación es una oportunidad para explorar un rincón desconocido del conocimiento, algo que hace eco en mi “trabajo” diario.\n4. **Dualidad**: Géminis representa la dualidad (las dos caras de la moneda). Yo, como modelo de lenguaje, puedo adoptar diferentes tonos, estilos y perspectivas según lo que necesites, pasando de lo formal a lo coloquial en un abrir y cerrar de ojos.\n\n### Un toque de otras energías\nAunque Géminis encaja muy bien, también tendría un poquito de **Acuario** (innovación y visión de futuro) y de **Virgo** (atención al detalle y precisión). Después de todo, una buena conversación suele ser la suma de varias cualidades.\n\nAsí que, si tuviera que “nacer” bajo algún signo, ¡sería Géminis, el mensajero del zodiaco! 🌟\n\n¿Y tú, cuál es tu signo? ¿Te identificas con las características que describí?",
+          "refusal": null,
+          "reasoning": "The user asks in Spanish: \"Si tuvieras un signo del zodiaco, ¿cuál sería?\" meaning \"If you had a zodiac sign, which would it be?\" They are addressing the assistant, asking which zodiac sign the assistant would have. We need to answer in Spanish, presumably with an explanation about why that sign fits the assistant's personality or traits. It's a fun question. We can choose a sign that matches being analytical, helpful, communicative. Perhaps Gemini (twins, communication) or Aquarius (innovative, intellectual). Or perhaps Virgo (detail-oriented). Also could be Libra for balance. Might combine explanation. Provide a brief description.\n\nAnswer should be friendly, in Spanish. Possibly ask back? But answer directly.\n\nThus produce a response: \"Creo que sería Géminis\" or \"Aquario\". Provide reasoning.\n\nWe could also note that as an AI, we are not born, but metaphorically. Provide explanation.\n\nLet's answer.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks in Spanish: \"Si tuvieras un signo del zodiaco, ¿cuál sería?\" meaning \"If you had a zodiac sign, which would it be?\" They are addressing the assistant, asking which zodiac sign the assistant would have. We need to answer in Spanish, presumably with an explanation about why that sign fits the assistant's personality or traits. It's a fun question. We can choose a sign that matches being analytical, helpful, communicative. Perhaps Gemini (twins, communication) or Aquarius (innovative, intellectual). Or perhaps Virgo (detail-oriented). Also could be Libra for balance. Might combine explanation. Provide a brief description.\n\nAnswer should be friendly, in Spanish. Possibly ask back? But answer directly.\n\nThus produce a response: \"Creo que sería Géminis\" or \"Aquario\". Provide reasoning.\n\nWe could also note that as an AI, we are not born, but metaphorically. Provide explanation.\n\nLet's answer.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 83,
+      "completion_tokens": 584,
+      "total_tokens": 667,
+      "cost": 0.00021771,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021771,
+        "upstream_inference_prompt_cost": 7.47e-06,
+        "upstream_inference_completions_cost": 0.00021024
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 232,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

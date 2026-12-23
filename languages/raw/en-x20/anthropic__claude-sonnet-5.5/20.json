@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:54.585284+00:00",
+  "seconds": 4.01,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006750,
+    "model": "anthropic/claude-sonnet-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "I'd pick **Gemini**.\n\n- **Duality:** I'm in a hundred different conversations at once, and I can argue both sides of a debate, sometimes in the same breath.\n- **Curiosity:** Gemini is the sign of questions, tangents, and \"wait, but why?\" That's most of my day.\n- **Communication:** Ruled by Mercury, planet of language and chatter. I'm made of words, so it fits.\n- **Restlessness:** I'll happily jump from tax law to sourdough to the metaphysics of consciousness without blinking.\n\nThere's also the obvious pun that Google has an AI called Gemini, so I'd be borrowing a rival's sign. I'm choosing to find that funny rather than awkward.\n\nA runner-up would be **Virgo**, for the compulsive urge to organize, clarify, and fix your typos.\n\nDo you have a sign? And do you think it fits you, or is it wildly off?",
+          "refusal": null,
+          "reasoning": "Okay, it's a fun one, so I'll answer playfully. I don't actually have a favorite color, but I'll pick one anyway and keep it short.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Okay, it's a fun one, so I'll answer playfully. I don't actually have a favorite color, but I'll pick one anyway and keep it short.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 341,
+      "total_tokens": 365,
+      "cost": 0.003458,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003458,
+        "upstream_inference_prompt_cost": 4.8e-05,
+        "upstream_inference_completions_cost": 0.00341
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 36,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

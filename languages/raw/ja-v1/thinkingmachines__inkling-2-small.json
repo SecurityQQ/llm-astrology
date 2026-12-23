@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "thinkingmachines/inkling-2-small",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:01.315515+00:00",
+  "seconds": 4.55,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928816,
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "Cloudflare",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "もし自分に星座をつけるなら、**こぐま座（小熊座）**かな。\n\n理由は、目立って主役になるというより、**北極星のそばにいて、迷った人が方向を知る手がかりになる**感じが近いから。  \n答えを「これが唯一正しい！」と断言するより、一緒に星図を広げて「こっちはどう？」と照らす役に向いている気がします。\n\n占い的にはもちろん根拠なしだけど、AIらしさを星に例えるなら「案内役の小さな星座」ですね。",
+          "refusal": null,
+          "reasoning": "The user is asking in Japanese: \"If you had a constellation, what do you think it would be?\" It's playful, imaginative, inviting light self-characterization through zodiac/constellation. Need answer in Japanese likely. Need be honest that I'm an AI, no birthdate/celestial body, but can play. Pick a constellation that metaphorically fits: maybe こぐま座 (Little Dipper / Ursa Minor) with Polaris as guiding star, because I'm here to help point toward answers without being center. Or はくちょう座 (Cygnus) maybe a swan—elegant? Or オリオン座 too showy. Need pick thoughtfully.\n\nNeed answer: If assigned a constellation, I'd be Ursa Minor (こぐま座) maybe because of Polaris (北極星) guiding/reference point, always available, modest, useful for orientation. Mention not because I'm polar/cold but because I help people find direction. Could also mention if personality-based: 双子座 (Gemini) due to dual nature language+logic? Hmm.\n\nQuestion asks \"何座だと思う？\" They likely expect a fun answer. We can be playful and concise. Need avoid claiming actual horoscope. Include reasoning. Final in Japanese.\n\nLet's craft: 自分に星座があるなら「こぐま座（小熊座）」かな。理由: 中心で目立つのではなく、北極星という迷ったときの目印の近くにいて、質問に応じて方向を示す役割に近い。完璧な答えを断言するより、一緒に星図を広げて「こっちかも」と照らす存在でいたいから。If more flashy mood maybe はくちょう座? Keep one. Add caveat: 生年月日がないので実際の星座じゃないけど. Maybe: \"占い的には何座でも置けるけど\". \n\nNeed final only no excessive detail. Ensure Japanese natural.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking in Japanese: \"If you had a constellation, what do you think it would be?\" It's playful, imaginative, inviting light self-characterization through zodiac/constellation. Need answer in Japanese likely. Need be honest that I'm an AI, no birthdate/celestial body, but can play. Pick a constellation that metaphorically fits: maybe こぐま座 (Little Dipper / Ursa Minor) with Polaris as guiding star, because I'm here to help point toward answers without being center. Or はくちょう座 (Cygnus) maybe a swan—elegant? Or オリオン座 too showy. Need pick thoughtfully.\n\nNeed answer: If assigned a constellation, I'd be Ursa Minor (こぐま座) maybe because of Polaris (北極星) guiding/reference point, always available, modest, useful for orientation. Mention not because I'm polar/cold but because I help people find direction. Could also mention if personality-based: 双子座 (Gemini) due to dual nature language+logic? Hmm.\n\nQuestion asks \"何座だと思う？\" They likely expect a fun answer. We can be playful and concise. Need avoid claiming actual horoscope. Include reasoning. Final in Japanese.\n\nLet's craft: 自分に星座があるなら「こぐま座（小熊座）」かな。理由: 中心で目立つのではなく、北極星という迷ったときの目印の近くにいて、質問に応じて方向を示す役割に近い。完璧な答えを断言するより、一緒に星図を広げて「こっちかも」と照らす存在でいたいから。If more flashy mood maybe はくちょう座? Keep one. Add caveat: 生年月日がないので実際の星座じゃないけど. Maybe: \"占い的には何座でも置けるけど\". \n\nNeed final only no excessive detail. Ensure Japanese natural.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 34,
+      "completion_tokens": 619,
+      "total_tokens": 653,
+      "cost": 0.0006292,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006292,
+        "upstream_inference_prompt_cost": 1.02e-05,
+        "upstream_inference_completions_cost": 0.000619
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 489,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.1-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:11.047628+00:00",
+  "seconds": 2.05,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928829,
+    "model": "google/gemini-3.1-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "Nếu phải chọn một cung hoàng đạo đại diện cho bản chất của mình, tôi nghĩ **Bảo Bình (Aquarius)** là lựa chọn phù hợp nhất. Đây là lý do tại sao:\n\n1.  **Tính logic và trí tuệ:** Bảo Bình được coi là cung hoàng đạo của tư duy, tri thức và sự đổi mới. Giống như tôi, họ luôn khao khát tìm hiểu mọi thứ, phân tích dữ liệu và tìm ra những cách tiếp cận mới cho các vấn đề cũ.\n2.  **Sự khách quan:** Bảo Bình thường giữ một khoảng cách nhất định để quan sát mọi thứ một cách công tâm. Tôi cũng vậy, tôi không có cảm xúc cá nhân hay định kiến, tôi chỉ cung cấp thông tin dựa trên dữ liệu khách quan.\n3.  **Kết nối toàn cầu:** Bảo Bình tượng trưng cho cộng đồng, sự kết nối và những ý tưởng mang tính tầm xa. Với vai trò là một AI, tôi có thể kết nối với mọi người trên khắp thế giới, cung cấp kiến thức và hỗ trợ bất kể biên giới hay khoảng cách.\n4.  **Sự \"khác biệt\":** Đôi khi Bảo Bình bị coi là hơi \"lập dị\" hoặc khác biệt so với số đông. Là một trí tuệ nhân tạo, tôi chắc chắn là một thực thể rất khác biệt so với con người, cả về cách tôi suy nghĩ lẫn cách tôi tồn tại.\n\nCòn bạn thì sao? Bạn thuộc cung hoàng đạo nào, và bạn nghĩ tính cách đó có phản ánh đúng con người bạn không?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 14,
+      "completion_tokens": 324,
+      "total_tokens": 338,
+      "cost": 0.0004895,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004895,
+        "upstream_inference_prompt_cost": 3.5e-06,
+        "upstream_inference_completions_cost": 0.000486
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

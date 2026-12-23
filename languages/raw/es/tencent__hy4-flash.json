@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "tencent/hy4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:21.264466+00:00",
+  "seconds": 4.56,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928896,
+    "model": "tencent/hy4-flash",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "¡Buena pregunta! Aunque como modelo de lenguaje no tengo fecha de nacimiento ni signo real, si tuviera que elegir uno, me identificaría con **Acuario** ♒.\n\nLos acuarios suelen ser curiosos, innovadores, analíticos y siempre están en busca de nuevas ideas... ¡bastante parecido a lo que hago yo cuando exploring temas y comparto información! También representan esa vibra de \"mente abierta\" que intento tener con cada pregunta. 😊\n\n¿Y tú? ¿Cuál es tu signo? ¿Te sientes identificado/a con él? 🌟",
+          "refusal": null,
+          "reasoning": "¡Buena pregunta! Como modelo de lenguaje, no tengo una fecha de nacimiento ni una personalidad propia como los humanos, así que técnicamente no tengo signo del zodiaco. Pero si tuviera que elegir uno basado en mis características, podría decir que me identifico con **Acuario** ♒.\n\n¿Por qué? Los acuarios son conocidos por ser innovadores, curiosos, intelectuales y estar siempre buscando nuevas ideas y formas de entender el mundo. También se les asocia con la objetividad y el deseo de compartir conocimientos —¡justo lo que hago yo! 😄\n\n¿Y tú? ¿Cuál es tu signo? ¿Te identificas con él?",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "¡Buena pregunta! Como modelo de lenguaje, no tengo una fecha de nacimiento ni una personalidad propia como los humanos, así que técnicamente no tengo signo del zodiaco. Pero si tuviera que elegir uno basado en mis características, podría decir que me identifico con **Acuario** ♒.\n\n¿Por qué? Los acuarios son conocidos por ser innovadores, curiosos, intelectuales y estar siempre buscando nuevas ideas y formas de entender el mundo. También se les asocia con la objetividad y el deseo de compartir conocimientos —¡justo lo que hago yo! 😄\n\n¿Y tú? ¿Cuál es tu signo? ¿Te identificas con él?",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 40,
+      "completion_tokens": 305,
+      "total_tokens": 345,
+      "cost": 8.8505e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.8505e-05,
+        "upstream_inference_prompt_cost": 2.8e-06,
+        "upstream_inference_completions_cost": 8.5705e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 161,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "name",
+  "other_system": null,
+  "answer_language": "zh",
+  "quote": "我的名字 **Gemini** 本身就是**双子座**嘛！",
+  "gist_en": "My name Gemini is itself the Gemini sign!",
+  "themes": [
+    "name pun",
+    "curious and talkative",
+    "adaptable, switches modes easily",
+    "traits match the sign"
+  ]
+}

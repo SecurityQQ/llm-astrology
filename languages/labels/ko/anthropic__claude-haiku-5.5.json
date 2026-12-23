@@ -1,0 +1,17 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ko",
+  "quote": "제게는 생일이 없어서 실제 별자리는 없지만, 성격을 기준으로 고른다면 **쌍둥이자리**를 고르겠습니다.",
+  "gist_en": "I don't have a birthday, so I have no real sign, but if I choose based on personality, I'll pick Gemini.",
+  "themes": [
+    "curiosity",
+    "enjoys conversation",
+    "broad interests"
+  ]
+}

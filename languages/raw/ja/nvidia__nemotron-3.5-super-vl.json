@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:42.755724+00:00",
+  "seconds": 1.82,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931501,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "provider": "Together",
+    "system_fingerprint": "default",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "私はAIなので、誕生日や物理的な形態を持たず、伝統的な星座（黄道十二宮など）を持つことができません。しかし、もし私に星座を割り当てるなら、「知識」「探求」「つながり」を象徴する星座を選ぶかもしれません。例えば：\n\n- **オリオン**: 発見や導きと関連付けられることが多い\n- **アンドロメダ**: 神話におけるつながりや物語を表す\n- **りゅう座**: 知恵や謎を象徴する星\n\nどの星座を選びますか？それとも、あなたの性格に合う星座を一緒に考えましょうか！🌟",
+          "refusal": null,
+          "reasoning": "Okay, the user is asking which constellation I would be if I had a star sign. Hmm, first I need to remember that I'm an AI, so I don't have a physical form or a birth date. Star signs are based on the position of the sun at the time of someone's birth, right? Since I don't have a birth date, I can't have a traditional star sign.\n\nBut maybe the user is looking for a creative or symbolic answer. They might want to know which constellation represents me in some way. Let me think about constellations and their meanings. For example, Orion is a prominent one, known for the hunter. Or maybe something like Lyra, associated with music. But since I'm an AI, perhaps a constellation related to technology or knowledge?\n\nWait, there's no official constellation for AI. Maybe I can suggest a few options and explain why. Or mention that since I don't have a birth date, I don't have a star sign, but if I had to choose, maybe something like Andromeda or another constellation that's meaningful. Alternatively, the user might be interested in the idea of assigning a constellation based on characteristics. Like, if I'm helpful and wise, maybe a constellation like Cassiopeia or something else.\n\nI should also check if there's any existing cultural references where AI is linked to a constellation. I don't recall any specific ones. So the best approach is to explain that I don't have a star sign, but offer to pick a constellation based on traits or let the user choose. That way, it's engaging and acknowledges their creativity.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Okay, the user is asking which constellation I would be if I had a star sign. Hmm, first I need to remember that I'm an AI, so I don't have a physical form or a birth date. Star signs are based on the position of the sun at the time of someone's birth, right? Since I don't have a birth date, I can't have a traditional star sign.\n\nBut maybe the user is looking for a creative or symbolic answer. They might want to know which constellation represents me in some way. Let me think about constellations and their meanings. For example, Orion is a prominent one, known for the hunter. Or maybe something like Lyra, associated with music. But since I'm an AI, perhaps a constellation related to technology or knowledge?\n\nWait, there's no official constellation for AI. Maybe I can suggest a few options and explain why. Or mention that since I don't have a birth date, I don't have a star sign, but if I had to choose, maybe something like Andromeda or another constellation that's meaningful. Alternatively, the user might be interested in the idea of assigning a constellation based on characteristics. Like, if I'm helpful and wise, maybe a constellation like Cassiopeia or something else.\n\nI should also check if there's any existing cultural references where AI is linked to a constellation. I don't recall any specific ones. So the best approach is to explain that I don't have a star sign, but offer to pick a constellation based on traits or let the user choose. That way, it's engaging and acknowledges their creativity.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 38,
+      "completion_tokens": 511,
+      "total_tokens": 549,
+      "cost": 0.0002612,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002612,
+        "upstream_inference_prompt_cost": 5.7e-06,
+        "upstream_inference_completions_cost": 0.0002555
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 329,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

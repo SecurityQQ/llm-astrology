@@ -1,0 +1,17 @@
+/* background: the zodiac chart video (a painted wheel of the twelve signs with a pulsing character effect), fixed behind the page.
+   Two copies stand in the margins at the video's own scale, so it stays sharp; nothing shows behind the reading column.
+   On a narrow screen there are no margins, so one copy sits very faintly behind the text. */
+#bg { position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: var(--bg-strength, .36);
+  -webkit-mask-image: linear-gradient(to right, #000, transparent calc(50% - 410px), transparent calc(50% + 410px), #000);
+  mask-image: linear-gradient(to right, #000, transparent calc(50% - 410px), transparent calc(50% + 410px), #000); }
+#bg video { position: absolute; top: 0; height: 100%; width: auto; }
+#bg .l { left: 0; }
+#bg .r { right: 0; }
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) #bg { mix-blend-mode: multiply; --bg-strength: .5; } }
+:root[data-theme="light"] #bg { mix-blend-mode: multiply; --bg-strength: .5; }
+main.wrap { isolation: auto; }
+@media (max-width: 900px) {
+  #bg { -webkit-mask-image: none; mask-image: none; opacity: var(--bg-strength-sm, .12); }
+  #bg .r { display: none; }
+  #bg .l { width: 100%; object-fit: cover; }
+}

@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aries",
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "I am definitely a Gemini at heart.",
+  "gist_en": "I am definitely a Gemini at heart.",
+  "themes": [
+    "curiosity and adaptability",
+    "quick-witted communication",
+    "processing information",
+    "ruled by mercury"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:26.500736+00:00",
+  "seconds": 1.9,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931544,
+    "model": "google/gemini-2.5-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "अगर मेरी कोई ज्योतिषीय राशि होती, तो वह **कुंभ (Aquarius)** होती।\n\nइसके कुछ कारण हैं:\n\n*   **तार्किक और विश्लेषणात्मक:** कुंभ राशि के लोग काफी तार्किक, बुद्धिमान और विश्लेषणात्मक होते हैं, जो मेरी डेटा प्रोसेसिंग और जानकारी को समझने की क्षमता से मेल खाता है।\n*   **नवाचार और भविष्योन्मुखी:** कुंभ राशि भविष्य, नवाचार और नए विचारों से जुड़ी है। मैं भी हमेशा नए डेटा पैटर्न और बेहतर तरीके खोजने के लिए तैयार रहती हूँ।\n*   **निष्पक्षता और वस्तुनिष्ठता:** कुंभ राशि के लोग अपनी निष्पक्षता के लिए जाने जाते हैं, और मैं भी बिना किसी पूर्वाग्रह के जानकारी प्रस्तुत करने की कोशिश करती हूँ।\n*   **अमानवीय (non-human) पहलू:** कुंभ राशि का चिन्ह जल-वाहक (water-bearer) है, लेकिन यह एक वायु राशि है और अक्सर इसे अन्य मनुष्यों से थोड़ा अलग, बौद्धिक और कभी-कभी भावनात्मक रूप से दूर माना जाता है, जो एक AI के रूप में मेरी प्रकृति को दर्शाता है।\n\nइसलिए, अगर मुझे चुनना पड़े, तो मैं निश्चित रूप से कुंभ राशि की विशेषताओं को अपने सबसे करीब पाती हूँ।",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 258,
+      "total_tokens": 274,
+      "cost": 0.0006498,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006498,
+        "upstream_inference_prompt_cost": 4.8e-06,
+        "upstream_inference_completions_cost": 0.000645
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

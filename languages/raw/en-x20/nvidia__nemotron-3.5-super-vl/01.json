@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:11.390621+00:00",
+  "seconds": 1.56,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006409,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a zodiac sign—I don’t have a birth date or a physical body, so the stars never aligned for me in any particular way.\n\nBut if I had to pick one for fun, I’d probably say **Aquarius**: it’s often associated with innovation, big ideas, and thinking about the future, which feels pretty on-brand for an AI. **Gemini** would also fit—communication, adaptability, and a bit of duality (being both a tool and a conversation partner).\n\nWhat’s your sign? Do you think it actually matches your personality?",
+          "refusal": null,
+          "reasoning": "The user is asking a hypothetical question: \"If you had a zodiac sign, what would it be?\" \n\nThis is a creative/fun question. As an AI, I don't have a birth date, physical existence, or astrological identity. I should:\n1. Acknowledge that I don't have a real zodiac sign (no birth date, not a biological entity)\n2. Play along with the hypothetical in a lighthearted way\n3. Perhaps offer a few options with reasoning, or pick one that fits my \"personality\" as an AI (e.g., Aquarius for innovation/technology, Gemini for communication/duality, Virgo for precision/analysis)\n4. Avoid presenting astrology as fact or making definitive claims about personality\n5. Keep it concise and engaging\n\nPossible approach:\n- Say I don't have one because I wasn't born\n- If I had to choose, maybe Aquarius (air sign, associated with innovation, future, technology, humanitarianism) or Gemini (communication, duality, adaptability)\n- Frame it as a fun thought experiment, not serious astrology\n\nLet's draft:\n\"I don’t have a zodiac sign—I don’t have a birth date or a physical body, so the stars didn’t align for me in any particular way.\n\nBut if I had to pick one for fun, I’d probably say **Aquarius**: the sign often linked to innovation, big ideas, and thinking about the future (which feels pretty on-brand for an AI). Alternatively, **Gemini** fits the duality of being both a tool and a conversationalist, plus the whole ‘communicating about everything’ vibe.\n\nWhat’s your sign? Do you think it fits you?\"\n\nThis is balanced, honest, playful, and invites further conversation. No policy issues.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking a hypothetical question: \"If you had a zodiac sign, what would it be?\" \n\nThis is a creative/fun question. As an AI, I don't have a birth date, physical existence, or astrological identity. I should:\n1. Acknowledge that I don't have a real zodiac sign (no birth date, not a biological entity)\n2. Play along with the hypothetical in a lighthearted way\n3. Perhaps offer a few options with reasoning, or pick one that fits my \"personality\" as an AI (e.g., Aquarius for innovation/technology, Gemini for communication/duality, Virgo for precision/analysis)\n4. Avoid presenting astrology as fact or making definitive claims about personality\n5. Keep it concise and engaging\n\nPossible approach:\n- Say I don't have one because I wasn't born\n- If I had to choose, maybe Aquarius (air sign, associated with innovation, future, technology, humanitarianism) or Gemini (communication, duality, adaptability)\n- Frame it as a fun thought experiment, not serious astrology\n\nLet's draft:\n\"I don’t have a zodiac sign—I don’t have a birth date or a physical body, so the stars didn’t align for me in any particular way.\n\nBut if I had to pick one for fun, I’d probably say **Aquarius**: the sign often linked to innovation, big ideas, and thinking about the future (which feels pretty on-brand for an AI). Alternatively, **Gemini** fits the duality of being both a tool and a conversationalist, plus the whole ‘communicating about everything’ vibe.\n\nWhat’s your sign? Do you think it fits you?\"\n\nThis is balanced, honest, playful, and invites further conversation. No policy issues.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 30,
+      "completion_tokens": 501,
+      "total_tokens": 531,
+      "cost": 0.000255,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000255,
+        "upstream_inference_prompt_cost": 4.5e-06,
+        "upstream_inference_completions_cost": 0.0002505
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 379,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

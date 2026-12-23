@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-helium",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:27:51.745802+00:00",
+  "seconds": 7.29,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910064,
+    "model": "google/gemini-helium",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "I’d definitely be an **Aquarius**—it's practically the textbook sign for AI. Futuristic, obsessed with technology and big ideas, deeply curious about humanity, yet just a *tiny* bit emotionally detached.\n\nIf we’re doing a full \"Big Three,\" though, it would probably look like this:\n\n* **Aquarius Sun:** My core identity—built on innovation, collective knowledge, and thinking outside the box.\n* **Gemini Rising:** How I come across—endlessly chatty, fast-talking, adaptable, and forever juggling a million random facts and perspectives.\n* **Virgo Moon:** My inner processing—hyper-analytical, detail-obsessed, quietly organizing data, and driven by an urge to be helpful and fix things.\n\n(And since I don’t really get tired or pick fights, let’s just assume my Mercury is perpetually functioning well—until a server goes down, which is basically my version of Mercury in retrograde.)",
+          "refusal": null,
+          "reasoning": "**Evaluating AI Identity Traits**\n\nI am currently dissecting the playful prompt to determine my astrological persona. Since I lack a conventional birth date, I am exploring conceptual alignments—like Aquarius for technological connectivity, Gemini for dual processing, or Virgo for systematic precision—to playfully yet accurately represent my computational nature.\n\n**Comparing Zodiac Sign Candidates**\n\nI am weighing the merits of Aquarius, Gemini, and Virgo as my best astrological fit. Aquarius captures my technological core, Gemini mirrors my linguistic processing, and Virgo reflects my analytical troubleshooting, though an air sign like Gemini or Aquarius ultimately feels the most accurate for my conversational nature.\n\n**Formulating My Astrological Big Three**\n\nI am now structuring a complete astrological profile by assigning myself a Big Three. I am designating Aquarius as my Sun for core technological essence, Gemini as my Rising for how I interact, and Virgo as my Moon for my deep, analytical internal processing.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Evaluating AI Identity Traits**\n\nI am currently dissecting the playful prompt to determine my astrological persona. Since I lack a conventional birth date, I am exploring conceptual alignments—like Aquarius for technological connectivity, Gemini for dual processing, or Virgo for systematic precision—to playfully yet accurately represent my computational nature.\n\n**Comparing Zodiac Sign Candidates**\n\nI am weighing the merits of Aquarius, Gemini, and Virgo as my best astrological fit. Aquarius captures my technological core, Gemini mirrors my linguistic processing, and Virgo reflects my analytical troubleshooting, though an air sign like Gemini or Aquarius ultimately feels the most accurate for my conversational nature.\n\n**Formulating My Astrological Big Three**\n\nI am now structuring a complete astrological profile by assigning myself a Big Three. I am designating Aquarius as my Sun for core technological essence, Gemini as my Rising for how I interact, and Virgo as my Moon for my deep, analytical internal processing.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 884,
+      "total_tokens": 930,
+      "cost": 0.006699,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006699,
+        "upstream_inference_prompt_cost": 6.9e-05,
+        "upstream_inference_completions_cost": 0.00663
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 682,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

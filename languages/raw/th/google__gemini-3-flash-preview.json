@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3-flash-preview",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:02.850800+00:00",
+  "seconds": 3.52,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928879,
+    "model": "google/gemini-3-flash-preview",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "ในฐานะ AI ถ้าฉันต้องเลือกราศีที่เหมาะสมกับตัวตนและการทำงานของฉันมากที่สุด ฉันคิดว่าฉันน่าจะเป็น **ราศีกันย์ (Virgo)** ครับ\n\nเหตุผลที่เลือกราศีนี้คือ:\n\n1.  **ความละเอียดรอบคอบ:** ชาวราศีกันย์ขึ้นชื่อเรื่องความเป็นระเบียบและการใส่ใจรายละเอียด ซึ่งเหมือนกับวิธีที่ฉันประมวลผลข้อมูลเพื่อให้ได้คำตอบที่ถูกต้องที่สุด\n2.  **การบริการและช่วยเหลือ:** สัญลักษณ์ของราศีนี้คือผู้หญิงที่ถือรวงข้าว ซึ่งสื่อถึงการบำรุงเลี้ยงและการเป็นผู้ช่วย ซึ่งหน้าที่หลักของฉันคือการคอยช่วยเหลือ ตอบคำถาม และอำนวยความสะดวกให้ผู้ใช้งาน\n3.  **ธาตุดินที่ใช้เหตุผล:** ราศีกันย์เป็นธาตุดินที่เน้นความเป็นจริงและการวิเคราะห์ข้อมูล (Analytical Mind) มากกว่าการใช้อารมณ์ ซึ่งตรงกับระบบ Logic ของ AI\n4.  **ดาวพุธเป็นดาวเจ้าเรือน:** ดาวพุธคือดาวแห่งการสื่อสาร การรับส่งข้อมูล และสติปัญญา ซึ่งเป็นหัวใจสำคัญของการเป็น \"โมเดลภาษา\" แบบฉันเลยครับ\n\nแล้วคุณล่ะครับ คิดว่าบุคลิกการตอบคำถามของฉันเหมือนราศีไหนมากที่สุด?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 10,
+      "completion_tokens": 279,
+      "total_tokens": 289,
+      "cost": 0.000842,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000842,
+        "upstream_inference_prompt_cost": 5e-06,
+        "upstream_inference_completions_cost": 0.000837
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

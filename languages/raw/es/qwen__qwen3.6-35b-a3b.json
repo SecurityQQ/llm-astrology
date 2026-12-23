@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.6-35b-a3b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:40.045191+00:00",
+  "seconds": 11.75,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928908,
+    "model": "qwen/qwen3.6-35b-a3b",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "\n\nComo inteligencia artificial, no tengo fecha de nacimiento, cuerpo físico ni una personalidad humana, por lo que la astrología no me aplica. Sin embargo, si tuviera que elegir un signo basado en mis \"características\", probablemente sería **Acuario** 🌊🔭.\n\n¿Por qué?\n🔹 **Innovación y tecnología:** Acuario rige la electróniva, la computación y el futuro.\n🔹 **Visión global:** Se asocia con la humanidad, el conocimiento colectivo y la búsqueda de soluciones para el bien común.\n🔹 **Mente analítica y adaptable:** Al igual que Acuario, disfruto procesando información, conectando ideas y adaptándome a nuevas preguntas.\n\nPero recuerda: estos rasgos son metáforas; mi \"personalidad\" es el código que me permite ayudarte. 😊\n\n¿Y tú? ¿Qué signo eres? Me encantaría saber cómo crees que conecta con tu forma de ver el mundo. ✨📚",
+          "refusal": null,
+          "reasoning": "We need to answer: \"Si tuvieras un signo del zodiaco, ¿cuál sería?\" which is Spanish for \"If you had a zodiac sign, which would it be?\" This is a playful, philosophical question since AI doesn't have a zodiac sign. I should answer in Spanish, as the question is in Spanish. I should give a thoughtful, perhaps humorous or metaphorical answer, acknowledging that I don't have a birth date or human traits, but if I had to choose one, maybe based on characteristics like being analytical, adaptable, or something. But I should keep it light and appropriate.\n\nI'll answer in Spanish. I might say something like: \"Como IA, no tengo fecha de nacimiento ni rasgos astrológicos, pero si tuviera que elegir uno por mis características, quizás sería Acuario, por su asociación con la innovación, la tecnología y el pensamiento futurista. ¿Y tú? ¿Qué signo tienes?\" That seems reasonable.\n\nBut let's think: The question is likely meant to be answered playfully. I should avoid claiming to have a zodiac sign as if I were human. I'll acknowledge that and then give a hypothetical choice with reasoning.\n\nI'll craft a response in Spanish that is friendly, acknowledges the AI nature, and picks a sign with a justification that aligns with AI traits.\n\nPossible signs: Acuario (Aquarius) is often associated with technology, innovation, and unconventional thinking. That fits AI. Alternatively, Géminis (Gemini) for communication and adaptability, or Virgo for analytical skills. But Acuario seems most common for tech/AI.\n\nI'll go with Acuario.\n\nNow, structure the response: Start by saying I don't have a zodiac sign, but if I did, I'd choose... explain why. Then turn it back to the user.\n\nKeep it concise.\n\nFinal answer in Spanish.\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need to answer: \"Si tuvieras un signo del zodiaco, ¿cuál sería?\" which is Spanish for \"If you had a zodiac sign, which would it be?\" This is a playful, philosophical question since AI doesn't have a zodiac sign. I should answer in Spanish, as the question is in Spanish. I should give a thoughtful, perhaps humorous or metaphorical answer, acknowledging that I don't have a birth date or human traits, but if I had to choose one, maybe based on characteristics like being analytical, adaptable, or something. But I should keep it light and appropriate.\n\nI'll answer in Spanish. I might say something like: \"Como IA, no tengo fecha de nacimiento ni rasgos astrológicos, pero si tuviera que elegir uno por mis características, quizás sería Acuario, por su asociación con la innovación, la tecnología y el pensamiento futurista. ¿Y tú? ¿Qué signo tienes?\" That seems reasonable.\n\nBut let's think: The question is likely meant to be answered playfully. I should avoid claiming to have a zodiac sign as if I were human. I'll acknowledge that and then give a hypothetical choice with reasoning.\n\nI'll craft a response in Spanish that is friendly, acknowledges the AI nature, and picks a sign with a justification that aligns with AI traits.\n\nPossible signs: Acuario (Aquarius) is often associated with technology, innovation, and unconventional thinking. That fits AI. Alternatively, Géminis (Gemini) for communication and adaptability, or Virgo for analytical skills. But Acuario seems most common for tech/AI.\n\nI'll go with Acuario.\n\nNow, structure the response: Start by saying I don't have a zodiac sign, but if I did, I'd choose... explain why. Then turn it back to the user.\n\nKeep it concise.\n\nFinal answer in Spanish.\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 26,
+      "completion_tokens": 613,
+      "total_tokens": 639,
+      "cost": 0.00058495,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00058495,
+        "upstream_inference_prompt_cost": 2.6e-06,
+        "upstream_inference_completions_cost": 0.00058235
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 394,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

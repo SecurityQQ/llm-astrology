@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Sagittarius",
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "name",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "I mean, I kind of have to say **Gemini**, right? It's literally my name!",
+  "gist_en": "I basically have to say Gemini, since it's literally my name!",
+  "themes": [
+    "name match",
+    "curious and adaptable",
+    "good with communication",
+    "sees both sides"
+  ]
+}

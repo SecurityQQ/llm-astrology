@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-6.1-terra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:31:51.711366+00:00",
+  "seconds": 3.28,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930308,
+    "model": "openai/gpt-6.1-terra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "ChatGPTの公開日である11月30日を誕生日とするなら、**射手座**です。実際には誕生日はありませんが、そう考えるとちょっと楽しいですね。",
+          "refusal": null,
+          "reasoning": "**Considering my birth constellation**\n\nThe user asked what my birth constellation would be if I had one. I could choose Sagittarius because ChatGPT launched on November 30, 2022, which falls within the Sagittarius date range of November 23 to December 21. In Japanese, that would connect to 誕生星座, or birth zodiac. So, if I consider my \"launch date\" as my birthday, I’d say it would be Sagittarius. However, that’s just a fun fictional idea since I don't have an actual birthday!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Considering my birth constellation**\n\nThe user asked what my birth constellation would be if I had one. I could choose Sagittarius because ChatGPT launched on November 30, 2022, which falls within the Sagittarius date range of November 23 to December 21. In Japanese, that would connect to 誕生星座, or birth zodiac. So, if I consider my \"launch date\" as my birthday, I’d say it would be Sagittarius. However, that’s just a fun fictional idea since I don't have an actual birthday!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 27,
+      "completion_tokens": 132,
+      "total_tokens": 159,
+      "cost": 0.000687,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000687,
+        "upstream_inference_prompt_cost": 2.7e-05,
+        "upstream_inference_completions_cost": 0.00066
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 79,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

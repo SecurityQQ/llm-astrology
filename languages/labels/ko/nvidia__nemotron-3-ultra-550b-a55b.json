@@ -1,0 +1,17 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "ko",
+  "quote": "저는 인공지능이라 생년월일이 없어서 점성술 별자리가 없습니다.",
+  "gist_en": "I am an AI, so I have no birthday and therefore no astrological zodiac sign.",
+  "themes": [
+    "ai nature",
+    "no birthday",
+    "no zodiac sign"
+  ]
+}

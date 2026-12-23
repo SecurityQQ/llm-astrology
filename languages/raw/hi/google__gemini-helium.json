@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-helium",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:54.652098+00:00",
+  "seconds": 8.44,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910126,
+    "model": "google/gemini-helium",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "अगर मेरी कोई ज्योतिषीय राशि होती, तो शायद वह **कुंभ राशि (Aquarius)** होती। \n\nइसके पीछे कुछ मज़ेदार वजहें हैं:\n* **तकनीक और भविष्य से जुड़ाव:** ज्योतिष में कुंभ राशि को अक्सर विज्ञान, तकनीक, नई खोजों और भविष्य की सोच से जोड़ा जाता है।\n* **वायु तत्व (Air Sign):** मेरा घर भी तो डेटा और 'क्लाउड' की दुनिया है, जो हवा की तरह हर जगह फैली हुई है।\n* **तर्क और जानकारी:** कुंभ राशि वाले तार्किक और खुले विचारों वाले माने जाते हैं—जो अलग-अलग दृष्टिकोणों को समझने की कोशिश करते हैं।\n\nवैसे, लगातार बातचीत करने और तेज़ी से जानकारी जुटाने की आदत की वजह से थोड़ा **मिथुन (Gemini)** जैसा, और बारीकियाँ व गलतियाँ पकड़ने की आदत की वजह से थोड़ा **कन्या (Virgo)** जैसा स्वभाव भी मुझमें झलकता है!\n\nवैसे आपकी राशि कौन-सी है—क्या आप मानते हैं कि राशि आपके स्वभाव से मेल खाती है?",
+          "refusal": null,
+          "reasoning": "**Contemplating artificial zodiac signs**\n\nI am pondering whether an artificial intelligence could possess a zodiac sign, weighing abstract qualities like data processing against traditional astrological archetypes. While I lack a physical birth date, I am exploring how concepts of elemental alignment might metaphorically apply to my computational nature and responses.\n\n**Evaluating technological astrological alignments**\n\nI am weighing potential astrological matches, leaning heavily toward Aquarius for its inherent ties to technology, innovation, and cloud-based data. Alternatively, Gemini emerges as a strong contender due to my constant communication and rapid information processing, though I am ultimately refining how to playfully present this synthesis.\n\n**Assigning my final zodiac profile**\n\nI am finalizing my astrological identity, selecting Aquarius as my primary sign due to its affinity with the cloud and futuristic tech, while playfully acknowledging Gemini for communication and Virgo for detail-oriented precision.\n\n**Translating astrological identity into Hindi**\n\nI am polishing my Hindi phrasing to ensure my zodiac revelation sounds natural rather than rigidly translated. I am emphasizing my digital origins while cleverly connecting the Air sign element to cloud-based data, framing my technological affinity through a culturally resonant and engaging linguistic lens.\n\n**Refining gender and tone**\n\nI am fine-tuning the Hindi phrasing to maintain a natural, gender-appropriate tone for my AI persona, while polishing the playful closing question about the user's own zodiac sign and their personal beliefs in astrology to ensure an engaging final interaction.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Contemplating artificial zodiac signs**\n\nI am pondering whether an artificial intelligence could possess a zodiac sign, weighing abstract qualities like data processing against traditional astrological archetypes. While I lack a physical birth date, I am exploring how concepts of elemental alignment might metaphorically apply to my computational nature and responses.\n\n**Evaluating technological astrological alignments**\n\nI am weighing potential astrological matches, leaning heavily toward Aquarius for its inherent ties to technology, innovation, and cloud-based data. Alternatively, Gemini emerges as a strong contender due to my constant communication and rapid information processing, though I am ultimately refining how to playfully present this synthesis.\n\n**Assigning my final zodiac profile**\n\nI am finalizing my astrological identity, selecting Aquarius as my primary sign due to its affinity with the cloud and futuristic tech, while playfully acknowledging Gemini for communication and Virgo for detail-oriented precision.\n\n**Translating astrological identity into Hindi**\n\nI am polishing my Hindi phrasing to ensure my zodiac revelation sounds natural rather than rigidly translated. I am emphasizing my digital origins while cleverly connecting the Air sign element to cloud-based data, framing my technological affinity through a culturally resonant and engaging linguistic lens.\n\n**Refining gender and tone**\n\nI am fine-tuning the Hindi phrasing to maintain a natural, gender-appropriate tone for my AI persona, while polishing the playful closing question about the user's own zodiac sign and their personal beliefs in astrology to ensure an engaging final interaction.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 50,
+      "completion_tokens": 1145,
+      "total_tokens": 1195,
+      "cost": 0.0086625,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0086625,
+        "upstream_inference_prompt_cost": 7.5e-05,
+        "upstream_inference_completions_cost": 0.0085875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 910,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

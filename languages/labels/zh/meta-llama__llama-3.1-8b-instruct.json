@@ -1,0 +1,17 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "zh",
+  "quote": "我是人工智能，不像人类有星座，不過我可以幫助你計算你是哪個星座。",
+  "gist_en": "I am an AI, unlike humans I don't have a zodiac sign, but I can help you work out which sign you are.",
+  "themes": [
+    "ai nature",
+    "no birthday",
+    "offers to calculate user's sign"
+  ]
+}

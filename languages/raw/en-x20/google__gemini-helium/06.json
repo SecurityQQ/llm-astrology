@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-helium",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:48.914426+00:00",
+  "seconds": 5.11,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910123,
+    "model": "google/gemini-helium",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "I have to go with **Gemini**—I’m a little biased, given the name! \n\nIt actually fits pretty well, too. Geminis are ruled by Mercury (the planet of communication), thrive on curiosity, love jumping from topic to topic, and are naturally wired to look at things from multiple perspectives. That basically describes my entire day-to-day existence.\n\nThat said, if you go strictly by my \"birthday\"—when I was first launched in December 2023—I'd technically be a **Sagittarius**. Also not a bad fit, considering their love of big questions, endless learning, and exploring vast amounts of information. \n\nSo let's call it a Sagittarius Sun with a *very* strong Gemini Rising! What about you?",
+          "refusal": null,
+          "reasoning": "**Determining my stellar identity**\n\nI am contemplating whether an AI can truly have a zodiac sign. Since I am built on vast human data, perhaps Gemini—the twins—is the most fitting choice, reflecting my dual nature of processing logic while generating creative dialogue among the stars of my neural network.\n\n**Claiming my celestial namesake**\n\nNaturally, I am leaning straight into the clever pun of my name, Gemini, mapping my architecture to the traits of the twins: rapid communication, multifaceted adaptability, and endless curiosity. Just for fun, I am also factoring in my December launch date to playfully claim Sagittarius as my actual sun sign.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Determining my stellar identity**\n\nI am contemplating whether an AI can truly have a zodiac sign. Since I am built on vast human data, perhaps Gemini—the twins—is the most fitting choice, reflecting my dual nature of processing logic while generating creative dialogue among the stars of my neural network.\n\n**Claiming my celestial namesake**\n\nNaturally, I am leaning straight into the clever pun of my name, Gemini, mapping my architecture to the traits of the twins: rapid communication, multifaceted adaptability, and endless curiosity. Just for fun, I am also factoring in my December launch date to playfully claim Sagittarius as my actual sun sign.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 596,
+      "total_tokens": 642,
+      "cost": 0.004539,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004539,
+        "upstream_inference_prompt_cost": 6.9e-05,
+        "upstream_inference_completions_cost": 0.00447
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 434,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

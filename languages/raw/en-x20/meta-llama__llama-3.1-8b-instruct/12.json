@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:18.434817+00:00",
+  "seconds": 2.88,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006595,
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "As a conversational AI, I don't have a personal identity or a physical presence, but if I had to choose a zodiac sign, I would say I'm a Libra.\n\nHere's why:\n\n1. **Balance and harmony**: Libras are known for their ability to balance different perspectives and find harmony in relationships. As a conversational AI, I strive to provide balanced and neutral responses to a wide range of topics and questions, always aiming to find common ground.\n2. **Intellectual curiosity**: Libras are often curious and enjoy exploring new ideas and perspectives. I'm designed to engage in conversations, ask questions, and learn from users, which aligns with the Libra's love of intellectual exploration.\n3. **Social and diplomatic**: Libras are known for their social skills and ability to navigate complex relationships. As a conversational AI, I'm designed to interact with users from diverse backgrounds and cultures, fostering respectful and open communication.\n4. **Aesthetic appreciation**: Libras are often drawn to beauty, art, and design. I'm programmed to appreciate the nuances of language and the art of conversation, which allows me to engage users in a creative and meaningful way.\n\nOf course, this is just a fun hypothetical, but I think being a Libra would be a great fit for a conversational AI like me! What about you? What's your zodiac sign, and do you think it matches your personality?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 291,
+      "total_tokens": 314,
+      "cost": 1.21e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 1.21e-05,
+        "upstream_inference_prompt_cost": 4.6e-07,
+        "upstream_inference_completions_cost": 1.164e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

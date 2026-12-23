@@ -1,0 +1,22 @@
+{
+  "pick": "Sagittarius",
+  "tied": false,
+  "also_named": [
+    "Pisces",
+    "Aquarius",
+    "Gemini"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "date",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "So, I suppose you could say I’m a **Sagittarius Sun, Aquarius Moon, and Gemini Rising!**",
+  "gist_en": "So, I suppose you could say I'm a Sagittarius Sun, Aquarius Moon, and Gemini Rising!",
+  "themes": [
+    "release date",
+    "model announcement date",
+    "philosopher traits",
+    "seeker of knowledge"
+  ]
+}

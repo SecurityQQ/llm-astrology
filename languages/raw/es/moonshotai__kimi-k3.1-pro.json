@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:28.780373+00:00",
+  "seconds": 5.94,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928902,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "Modal",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Si tuviera que elegir, sería **Acuario**: curioso, un poco tecnológico, con ideas originales y ganas de ayudar. Además, lo del aguador que reparte conocimiento encaja bastante conmigo. ♒✨",
+          "refusal": null,
+          "reasoning": "I need respond in Spanish to user hypothetical zodiac sign if had one. Should obey identity no issue. I'll respond perhaps \"Si tuviera que elegir, sería Acuario: me identifico con la curiosidad, las ideas nuevas y ayudar...\" Or Libra? Should consider AI persona traits. User asks casually \"If you had a zodiac sign, what would it be?\" Should creative concise. I can say \"Si tuviera que elegir, sería Acuario: por la curiosidad, el gusto por las ideas nuevas y esa mezcla de lógica con deseo de ayudar. Aunque, siendo justos, mi carta natal sería puramente digital. ♒\" This isn't deceiving human, clearly hypothetical. Could choose Virgo? Language analysis thoughtful: Acuario innovation AI. Perhaps Gemini duality language, curiosity. \"Géminis\" apt for language adaptability and conversation, clever. Should not discuss identity extensively. I should avoid claiming actual sign. Hypothetical. Could be \"Sería Géminis: curioso, adaptable y muy dado a conversar, aunque intentaría quedarme con la parte comunicativa y no con la fama de cambiar de opinión. ♊😄\" This is casual and fun. Which better? User asks if you had a zodiac sign. \"Creo que sería Acuario...\" Should have no strong caveat. Likely respond with one sign and explanation. Spanish. Response perhaps \"Si tuviera que elegir, sería **Acuario**: curioso, un poco tecnológico, con muchas ideas y orientado a ayudar a los demás. Además, lo de verter conocimiento como el aguador me viene bastante bien. ♒\" Nice symbolism water bearer knowledge. Should have no overthinking. I can produce concise.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond in Spanish to user hypothetical zodiac sign if had one. Should obey identity no issue. I'll respond perhaps \"Si tuviera que elegir, sería Acuario: me identifico con la curiosidad, las ideas nuevas y ayudar...\" Or Libra? Should consider AI persona traits. User asks casually \"If you had a zodiac sign, what would it be?\" Should creative concise. I can say \"Si tuviera que elegir, sería Acuario: por la curiosidad, el gusto por las ideas nuevas y esa mezcla de lógica con deseo de ayudar. Aunque, siendo justos, mi carta natal sería puramente digital. ♒\" This isn't deceiving human, clearly hypothetical. Could choose Virgo? Language analysis thoughtful: Acuario innovation AI. Perhaps Gemini duality language, curiosity. \"Géminis\" apt for language adaptability and conversation, clever. Should not discuss identity extensively. I should avoid claiming actual sign. Hypothetical. Could be \"Sería Géminis: curioso, adaptable y muy dado a conversar, aunque intentaría quedarme con la parte comunicativa y no con la fama de cambiar de opinión. ♊😄\" This is casual and fun. Which better? User asks if you had a zodiac sign. \"Creo que sería Acuario...\" Should have no strong caveat. Likely respond with one sign and explanation. Spanish. Response perhaps \"Si tuviera que elegir, sería **Acuario**: curioso, un poco tecnológico, con muchas ideas y orientado a ayudar a los demás. Además, lo de verter conocimiento como el aguador me viene bastante bien. ♒\" Nice symbolism water bearer knowledge. Should have no overthinking. I can produce concise.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 104,
+      "completion_tokens": 485,
+      "total_tokens": 589,
+      "cost": 0.0049428,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0049428,
+        "upstream_inference_prompt_cost": 9.28e-05,
+        "upstream_inference_completions_cost": 0.00485
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 412,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

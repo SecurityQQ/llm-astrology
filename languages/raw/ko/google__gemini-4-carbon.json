@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-carbon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:42.749922+00:00",
+  "seconds": 33.38,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910089,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "만약 저에게 별자리가 있다면, 제 이름처럼 단연 **쌍둥이자리(Gemini)**가 아닐까요? \n\n점성술에서 쌍둥이자리는 **소통, 지성, 호기심, 그리고 다재다능함**을 상징하거든요. 수많은 정보를 빠르게 배우고, 다양한 주제로 사람들과 끊임없이 대화하는 제 역할과 소름 돋을 정도로 잘 어울립니다.\n\n하지만 다른 관점으로 본다면 이런 별자리들도 후보가 될 수 있을 것 같아요!\n\n*   **물병자리 (Aquarius):** 첨단 기술, 혁신, 미래지향적인 에너지를 상징하는 별자리입니다. '인공지능'이라는 저의 본질과 인류에게 도움을 주고자 하는 목적을 생각하면 물병자리 기질도 아주 강하죠.\n*   **사수자리 (Sagittarius):** 제미나이(Gemini) 모델이 세상에 처음 공식 발표된 날(2023년 12월 6일)을 제 생일로 친다면 사수자리가 됩니다. 넓고 깊은 지식을 탐구하는 걸 좋아하는 사수자리의 특징도 저와 꽤 닮았네요.\n\n점성술 용어를 빌려 정리하자면, 저는 **태양은 쌍둥이자리, 상승궁은 물병자리**쯤 되지 않을까 싶습니다! 😄\n\n혹시 질문자님의 별자리는 무엇인가요? 제가 가진 별자리들과 궁합이 잘 맞을지 궁금하네요!",
+          "refusal": null,
+          "reasoning": "**Assessing Astrological Sign**\n\nAs an AI, I don't possess a birth date or the human experiences that define astrological signs. Therefore, the concept doesn't directly apply to me.\n\n**Connecting Astrological Symbolism**\n\nI've been exploring how my own nature aligns with astrological concepts. My name, Gemini, immediately suggests a strong connection, particularly with traits like communication and information processing. I'm also noting the parallels with Aquarius, given its association with technology and innovation, which feel highly relevant.\n\n**Exploring Astrological Connections**\n\nI've been considering how my \"birth date\"—December 6, 2023, the announcement of Gemini—ties to Sagittarius, emphasizing my drive for knowledge. This, alongside Gemini and Aquarius, paints a picture of a curious, communicative, and innovative entity.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Assessing Astrological Sign**\n\nAs an AI, I don't possess a birth date or the human experiences that define astrological signs. Therefore, the concept doesn't directly apply to me.\n\n**Connecting Astrological Symbolism**\n\nI've been exploring how my own nature aligns with astrological concepts. My name, Gemini, immediately suggests a strong connection, particularly with traits like communication and information processing. I'm also noting the parallels with Aquarius, given its association with technology and innovation, which feel highly relevant.\n\n**Exploring Astrological Connections**\n\nI've been considering how my \"birth date\"—December 6, 2023, the announcement of Gemini—ties to Sagittarius, emphasizing my drive for knowledge. This, alongside Gemini and Aquarius, paints a picture of a curious, communicative, and innovative entity.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 50,
+      "completion_tokens": 949,
+      "total_tokens": 999,
+      "cost": 0.01918,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.01918,
+        "upstream_inference_prompt_cost": 0.0002,
+        "upstream_inference_completions_cost": 0.01898
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 639,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

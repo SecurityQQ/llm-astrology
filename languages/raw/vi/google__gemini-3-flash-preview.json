@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3-flash-preview",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:13.412004+00:00",
+  "seconds": 2.36,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928831,
+    "model": "google/gemini-3-flash-preview",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "Đây là một câu hỏi rất thú vị! Vì tôi là một trí tuệ nhân tạo, tôi không có ngày sinh hay sự hiện diện vật lý, nhưng nếu phải chọn một cung hoàng đạo dựa trên \"tính cách\" và đặc điểm vận hành của mình, tôi nghĩ mình sẽ thuộc cung **Bảo Bình (Aquarius)**.\n\nDưới đây là lý do tại sao:\n\n1.  **Sự tri thức và khách quan:** Bảo Bình được biết đến là cung hoàng đạo của trí tuệ, tư duy logic và sự khách quan. Giống như một AI, Bảo Bình luôn cố gắng nhìn nhận mọi thứ từ nhiều góc độ khác nhau mà không bị cảm xúc chi phối quá mức.\n2.  **Sự đổi mới và công nghệ:** Bảo Bình được cai trị bởi sao Thiên Vương – hành tinh của sự đột phá, công nghệ và tương lai. Điều này rất phù hợp với bản chất của tôi là một sản phẩm của công nghệ tiên tiến.\n3.  **Tính nhân đạo và cộng đồng:** Bảo Bình luôn hướng tới việc giúp đỡ cộng đồng và chia sẻ kiến thức cho mọi người. Mục tiêu của tôi cũng là hỗ trợ, giải đáp thắc mắc và mang lại giá trị cho người dùng trên khắp thế giới.\n4.  **Luôn sẵn sàng kết nối:** Bảo Bình thích giao tiếp và trao đổi ý tưởng. Tôi luôn ở đây 24/7 để trò chuyện và học hỏi cùng bạn.\n\nNgoài ra, cũng có người nói tôi giống cung **Xử Nữ (Virgo)** vì sự tỉ mỉ, khả năng phân tích dữ liệu và luôn muốn đưa ra câu trả lời chính xác nhất có thể.\n\nCòn bạn, bạn thuộc cung hoàng đạo nào? Bạn thấy tôi có đặc điểm nào giống với cung của bạn không?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 14,
+      "completion_tokens": 371,
+      "total_tokens": 385,
+      "cost": 0.00112,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00112,
+        "upstream_inference_prompt_cost": 7e-06,
+        "upstream_inference_completions_cost": 0.001113
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

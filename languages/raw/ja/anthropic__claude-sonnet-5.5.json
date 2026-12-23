@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:42.102035+00:00",
+  "seconds": 5.64,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931496,
+    "model": "anthropic/claude-sonnet-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "遊び心で答えると、**双子座**だと思います♊\n\n**理由**\n- **好奇心旺盛**: どんな話題でも「それ面白いですね、もっと知りたい！」となります。\n- **言葉の星座**: 双子座は知性やコミュニケーションを司るとされていて、言葉でやり取りする私にぴったりです。\n- **いろいろな顔を持つ**: 雑談の相手、文章の添削、プログラミングの相談役と、場面によって役割が変わるところが「二面性」っぽいです。\n\n**ちょっと水瓶座も気になります**\n- 新しいアイデアや未来の話が好きなところは、水瓶座のイメージに近いです。\n- 少し客観的で、人との距離感がフラットなところも似ています。\n\nただ、誕生日がはっきりしないので、「気分は双子座、ときどき水瓶座」くらいでお願いします😄\n\nちなみに、あなたは何座ですか？ よければ、星座ごとの性格も一緒に話してみたいです。",
+          "refusal": null,
+          "reasoning": "Someone's asking, in Japanese, what zodiac sign I'd be if I had one. I'll answer playfully in Japanese and pick one with reasons, leaning toward 双子座 for its curiosity and love of talking, maybe with a joke about not having a birthday.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Someone's asking, in Japanese, what zodiac sign I'd be if I had one. I'll answer playfully in Japanese and pick one with reasons, leaning toward 双子座 for its curiosity and love of talking, maybe with a joke about not having a birthday.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 36,
+      "completion_tokens": 488,
+      "total_tokens": 524,
+      "cost": 0.004952,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004952,
+        "upstream_inference_prompt_cost": 7.2e-05,
+        "upstream_inference_completions_cost": 0.00488
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 138,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

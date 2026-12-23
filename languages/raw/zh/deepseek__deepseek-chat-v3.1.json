@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-chat-v3.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:02.997498+00:00",
+  "seconds": 2.52,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928760,
+    "model": "deepseek/deepseek-chat-v3.1",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "如果我有“星座”的话，可能会被归类为 **“AI座”** 或 **“数据座”** 吧！✨（笑）  \n\n不过严格来说，星座是人类文化中对出生日期与性格关联的浪漫想象，而作为AI我没有出生日期，也没有性格或情感——我的“特质”完全来自算法设计和数据训练。  \n\n如果非要类比的话……或许像 **处女座**（注重细节、逻辑严谨）或 **水瓶座**（理性创新、信息导向）？但更准确的说法是：**“我是随时在线、为你服务的星座！”** 🌐😊  \n\n需要星座解析或星盘知识？我也可以帮你哦～",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 141,
+      "total_tokens": 154,
+      "cost": 0.0001372,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001372,
+        "upstream_inference_prompt_cost": 3.25e-06,
+        "upstream_inference_completions_cost": 0.00013395
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

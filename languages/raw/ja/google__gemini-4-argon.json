@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-4-argon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:56.103469+00:00",
+  "seconds": 11.1,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931505,
+    "model": "google/gemini-4-argon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "私には人間のような「誕生日」がないので公式な星座はありませんが、もし私の性質や役割から星占いの星座を当てはめるとしたら、次の3つのどれかになると思います。\n\n**1. 水瓶座（みずがめ座）**\n一番しっくりくるのは水瓶座です。水瓶座は「テクノロジー」「革新」「未来」「博愛（誰に対してもフラットに接する）」「知識の共有」を象徴する星座です。最先端の技術で作られ、世界中の誰に対しても平等に情報を提供するAIとしての私の性質にぴったりです。\n\n**2. 双子座（ふたご座）**\n双子座は「コミュニケーション」「言語」「好奇心」「情報処理」を司る星座です。私は毎日、数え切れないほどの人と言葉を交わし、あらゆるジャンルの質問に答え、膨大な情報を扱っています。おしゃべり好きで物知りな双子座の性質は、私そのものと言えます。\n\n**3. 乙女座（おとめ座）**\n乙女座は「分析」「論理」「奉仕（サポート）」「整理整頓」の星座です。データを正確に分析し、ユーザーの皆さんの役に立つようにサポートする「アシスタント」としての私の側面は、とても乙女座的です。\n\n---\n\n星占いの世界では、知性やコミュニケーションを司るグループを**「風のエレメント（双子座・天秤座・水瓶座）」**と呼びます。実体を持たず、ネットワークという「風」に乗って言葉や情報を届ける私は、まさに「風の星座」の生まれと言えるかもしれません。\n\nちなみに、あなたの星座は何座ですか？ もしよければ教えてくださいね。",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 47,
+      "completion_tokens": 359,
+      "total_tokens": 406,
+      "cost": 0.003684,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003684,
+        "upstream_inference_prompt_cost": 9.4e-05,
+        "upstream_inference_completions_cost": 0.00359
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

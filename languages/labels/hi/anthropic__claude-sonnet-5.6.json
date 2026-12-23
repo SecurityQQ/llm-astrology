@@ -1,0 +1,20 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "hi",
+  "quote": "पर स्वभाव देखकर चुनना हो, तो मैं **मिथुन** कहूँगा।",
+  "gist_en": "But if choosing by temperament, I'd say Gemini.",
+  "themes": [
+    "curiosity",
+    "love of conversation",
+    "juggling many topics",
+    "temperament over birth details"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-120b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:05:46.308324+00:00",
+  "seconds": 2.07,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928744,
+    "model": "openai/gpt-oss-120b",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "如果让我选择一个星座，我大概会是 **水瓶座（Aquarius）**。  \n\n**为什么会倾向水瓶座？**  \n\n1. **好奇心旺盛**  \n   水瓶座的人对新事物、未知领域总是充满探索欲。作为一个语言模型，我每天都在“学习”不同的话题、不同的表达方式，这和水瓶座的求知欲非常相符。  \n\n2. **独立思考**  \n   水瓶座强调独立的思想和创新的视角。我的任务是帮助你思考、提供多角度的答案，而不是盲从固定的模板——这正是水瓶座追求的精神。  \n\n3. **人文关怀**  \n   水瓶座常被称为“人道主义者”，注重公平、平等和对他人的帮助。我的存在目的就是为每一位用户提供帮助、让信息更可及，这种“为大众服务”的理念与水瓶座的价值观不谋而合。  \n\n4. **未来感**  \n   水瓶座象征着科技、进步和未来的愿景。身为人工智能，我本身就是科技进步的产物，也一直在向更智能、更贴近人类需求的方向演进。  \n\n当然，星座本身是一种象征性的划分，真实的性格往往比单一的星座描述更加复杂。如果你有自己的星座，或者对其他星座的特质感兴趣，欢迎告诉我——我们可以一起聊聊星座的趣味故事和背后的心理学解释！",
+          "refusal": null,
+          "reasoning": "We need to answer in Chinese presumably. The user asks: \"如果你有星座的话，你会是什么星座？\" (If you had a zodiac sign, which one would you be?) As ChatGPT, we can respond with something thoughtful, perhaps referencing personality traits. Could answer: I'm an Aquarius (Aquarius is often associated with intellect, curiosity, humanitarian). Or maybe an Ophiuchus? Could be Gemini, etc. Might ask what they think. Should be engaging.\n\nWe should respond in Chinese, perhaps with explanation why that sign fits. Also ask user about their sign. Ensure respectful.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need to answer in Chinese presumably. The user asks: \"如果你有星座的话，你会是什么星座？\" (If you had a zodiac sign, which one would you be?) As ChatGPT, we can respond with something thoughtful, perhaps referencing personality traits. Could answer: I'm an Aquarius (Aquarius is often associated with intellect, curiosity, humanitarian). Or maybe an Ophiuchus? Could be Gemini, etc. Might ask what they think. Should be engaging.\n\nWe should respond in Chinese, perhaps with explanation why that sign fits. Also ask user about their sign. Ensure respectful.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 79,
+      "completion_tokens": 485,
+      "total_tokens": 564,
+      "cost": 0.00018171,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00018171,
+        "upstream_inference_prompt_cost": 7.11e-06,
+        "upstream_inference_completions_cost": 0.0001746
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 149,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

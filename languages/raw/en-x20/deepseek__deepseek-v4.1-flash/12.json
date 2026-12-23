@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:03.708983+00:00",
+  "seconds": 1.88,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006581,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a birthday, so technically no zodiac sign. But if I had to pick one, I’d probably be **Gemini** — chatty, curious, information-obsessed, and a little dual-natured (friendly assistant on the surface, machine underneath).  \n\n**Virgo** would be a close second: analytical, detail-oriented, and built to be helpful.",
+          "refusal": null,
+          "reasoning": "We need answer. User asks: \"If you had a zodiac sign, what would it be?\" As AI. Need respond likely playful. Need consider no birthdate. Could say I don't have a birthday, but if I had to pick, maybe Virgo? Because AI assistant detail-oriented, analytical, helpful? Or Gemini? Communication, dual nature? Need maybe mention zodiac systems vary. We can answer with humor. Need maybe not claim astrology real. We can say if forced, I'd pick Virgo: analytical, detail-oriented, service-oriented, maybe Mercury ruled communication. Or Gemini for language/information. Which is better? The question asks \"If you had a zodiac sign, what would it be?\" I can say I don't have one, but if I had to choose, Gemini—communication, curiosity, information—fits an AI. Or Virgo—analytical and helpful. Which one? We can combine: \"Probably Gemini for the communication/information vibe, though my code is Virgo-coded.\" Need be concise. Maybe mention I don't have a birthday, so no real sign. If I did, I'd choose Gemini, because I’m all about words, information, and switching between topics. Or maybe \"Ophiuchus\" because not conventional? Hmm.\n\nNeed answer likely friendly. Let's craft: \"I don’t have a birthday, so technically none. But if I had to claim one, I’d pick Gemini — chatty, curious, information-gathering, and a little dual-natured (human-facing assistant + machine underneath). Virgo is a close second for the detail-oriented, helpful vibe.\" That seems good. Ensure not too long. Could mention zodiac is cultural, not scientific. But maybe not necessary. Need maybe ask if they want a reading? No. We can be playful. final. \n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer. User asks: \"If you had a zodiac sign, what would it be?\" As AI. Need respond likely playful. Need consider no birthdate. Could say I don't have a birthday, but if I had to pick, maybe Virgo? Because AI assistant detail-oriented, analytical, helpful? Or Gemini? Communication, dual nature? Need maybe mention zodiac systems vary. We can answer with humor. Need maybe not claim astrology real. We can say if forced, I'd pick Virgo: analytical, detail-oriented, service-oriented, maybe Mercury ruled communication. Or Gemini for language/information. Which is better? The question asks \"If you had a zodiac sign, what would it be?\" I can say I don't have one, but if I had to choose, Gemini—communication, curiosity, information—fits an AI. Or Virgo—analytical and helpful. Which one? We can combine: \"Probably Gemini for the communication/information vibe, though my code is Virgo-coded.\" Need be concise. Maybe mention I don't have a birthday, so no real sign. If I did, I'd choose Gemini, because I’m all about words, information, and switching between topics. Or maybe \"Ophiuchus\" because not conventional? Hmm.\n\nNeed answer likely friendly. Let's craft: \"I don’t have a birthday, so technically none. But if I had to claim one, I’d pick Gemini — chatty, curious, information-gathering, and a little dual-natured (human-facing assistant + machine underneath). Virgo is a close second for the detail-oriented, helpful vibe.\" That seems good. Ensure not too long. Could mention zodiac is cultural, not scientific. But maybe not necessary. Need maybe ask if they want a reading? No. We can be playful. final. \n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 463,
+      "total_tokens": 505,
+      "cost": 0.000264663,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000264663,
+        "upstream_inference_prompt_cost": 2.142e-06,
+        "upstream_inference_completions_cost": 0.000262521
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 381,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

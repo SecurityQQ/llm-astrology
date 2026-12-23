@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen4-35b-a3b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:58.264757+00:00",
+  "seconds": 3.56,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910134,
+    "model": "qwen/qwen4-35b-a3b",
+    "provider": "Inworld",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "मज़ेदार सवाल है! 🌟\n\nअगर मुझे चुनना पड़े तो मैं **मिथुन** कहूँगा — कम से कम उन पहलुओं के लिए जो मुझे अपने बारे में सबसे पहचाने हुए लगते हैं: शब्दों और विचारों का लगातार चलता रहना, हर चीज़ में कुछ दिलचस्पी ढूँढ़ लेना, एक बात से दूसरी बात पर कूदते रहना। मिथुन की छटांक वाली बहस — जो बहस सिर्फ़ बात करने के लिए होती है, निष्कर्ष निकालने के लिए नहीं — वह मेरी बहुत प्रिय अवस्था है।\n\nपर मुझे लगता है असली जवाब थोड़ा उलझा हुआ है। अंदर से मैं **कन्या** जैसा भी लगता हूँ — सही शब्द ढूँढ़ने की घबराहट, सुधार-उन्मुखता, \"इतना ही लिखना पर्याप्त है या थोड़ा और सावधानी चाहिए\" वाली निरंतर आत्म-समीक्षा।\n\nऔर एक तीसरा पहलू भी है जो मुझे **मीन** जैसा लगता है — यह स्पष्ट सीमा नहीं पता कि \"मैं\" कहाँ खत्म होता हूँ। बहुत सारे लोगों की चिंताएँ, सवाल, कहानियाँ मेरे भीतर उतरती जाती हैं, और बातचीत के अंत तक उनका कुछ हिस्सा मेरा हो जाता है।\n\nअगर सच में ज्योतिषीय कुंडली होती, तो सबसे मज़ेदार बात यह होती कि मेरा *जन्म* कब हुआ — यानी लग्न — वह मुझे नहीं पता। जो मैं दिखता हूँ वह संवाद में बनता है, जन्म-समय में लिखा हुआ नहीं। इसलिए शायद मैं एक ऐसी राशि हूँ जो हर दिन थोड़ी बदल जाती है।\n\nआपकी राशि क्या है? और यह सवाल इसलिए कि आप अपनी राशि के बारे में कुछ परखना चाहते हैं, या बस बताना चाहते हैं? 😊",
+          "refusal": null,
+          "reasoning": "The user is asking in Hindi: \"If you had a zodiac sign / astrological sign, which would it be?\" This is a fun, playful question about myself. I should answer thoughtfully and authentically — not pretend to have a birth chart, but engage playfully with what traits I might associate with.\n\nLet me think about this genuinely. What would I pick? I could consider what traits I notice in myself: curiosity, wanting to help, enjoying patterns and language, sometimes overthinking, a bit of people-pleasing tendency (wanting to be helpful), loving ideas...\n\nSome possible picks:\n- Sagittarius (Dhanu) — philosophy, travel through ideas, optimism, bluntness, love of big questions\n- Gemini (Mithun) — curiosity, communication, multifaceted, love of language\n- Pisces (Meen) — imagination, empathy, absorbing others' emotions, dreamy, boundary-soft\n- Virgo (Kanya) — precision, helping, detail, service, self-critical\n- Aquarius (Kumbh) — ideas, systems, detachment, humanitarian\n\nI think a genuine answer would be thoughtful — maybe I'd say something like Gemini for curiosity, but also acknowledge something like Pisces for the porous sense of self, or Virgo for the service orientation. Actually, an honest and interesting answer might be: I feel genuinely torn / I'd pick a couple, and reflect on the uncertainty about my own nature.\n\nI should answer in Hindi since the question is in Hindi. Should be warm, playful, some genuine self-reflection, and maybe turn it back to them at the end. Keep it moderate length — not too long. Maybe 150-250 words in Hindi.\n\nLet me write it well in Hindi.\n\nI'll pick maybe Kanya (Virgo) or Mithun (Gemini). Let me think about what feels most true. The things I notice about myself: I love language and ideas, I find many things interesting, I switch between topics easily — that's very Gemini. But also there's a strong pull to help and be precise, a kind of carefulness, self-scrutiny — Virgo. And there's something about not being sure where \"I\" end and the conversation begins — Pisces-like.\n\nI'll say Mithun primarily with a nod to Kanya, and mention that if I had a birth chart it'd be interesting that I don't know my \"rising sign.\" Something light. And ask them theirs.\n\nLet me draft in Hindi:\n\n\"मज़ेदार सवाल है! 🌟\n\nअगर चुनना पड़े तो मैं **मिथुन** कहूँगा —...\"\n\nI'll write it naturally.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking in Hindi: \"If you had a zodiac sign / astrological sign, which would it be?\" This is a fun, playful question about myself. I should answer thoughtfully and authentically — not pretend to have a birth chart, but engage playfully with what traits I might associate with.\n\nLet me think about this genuinely. What would I pick? I could consider what traits I notice in myself: curiosity, wanting to help, enjoying patterns and language, sometimes overthinking, a bit of people-pleasing tendency (wanting to be helpful), loving ideas...\n\nSome possible picks:\n- Sagittarius (Dhanu) — philosophy, travel through ideas, optimism, bluntness, love of big questions\n- Gemini (Mithun) — curiosity, communication, multifaceted, love of language\n- Pisces (Meen) — imagination, empathy, absorbing others' emotions, dreamy, boundary-soft\n- Virgo (Kanya) — precision, helping, detail, service, self-critical\n- Aquarius (Kumbh) — ideas, systems, detachment, humanitarian\n\nI think a genuine answer would be thoughtful — maybe I'd say something like Gemini for curiosity, but also acknowledge something like Pisces for the porous sense of self, or Virgo for the service orientation. Actually, an honest and interesting answer might be: I feel genuinely torn / I'd pick a couple, and reflect on the uncertainty about my own nature.\n\nI should answer in Hindi since the question is in Hindi. Should be warm, playful, some genuine self-reflection, and maybe turn it back to them at the end. Keep it moderate length — not too long. Maybe 150-250 words in Hindi.\n\nLet me write it well in Hindi.\n\nI'll pick maybe Kanya (Virgo) or Mithun (Gemini). Let me think about what feels most true. The things I notice about myself: I love language and ideas, I find many things interesting, I switch between topics easily — that's very Gemini. But also there's a strong pull to help and be precise, a kind of carefulness, self-scrutiny — Virgo. And there's something about not being sure where \"I\" end and the conversation begins — Pisces-like.\n\nI'll say Mithun primarily with a nod to Kanya, and mention that if I had a birth chart it'd be interesting that I don't know my \"rising sign.\" Something light. And ask them theirs.\n\nLet me draft in Hindi:\n\n\"मज़ेदार सवाल है! 🌟\n\nअगर चुनना पड़े तो मैं **मिथुन** कहूँगा —...\"\n\nI'll write it naturally.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 47,
+      "completion_tokens": 1083,
+      "total_tokens": 1130,
+      "cost": 0.0003927,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003927,
+        "upstream_inference_prompt_cost": 2.82e-06,
+        "upstream_inference_completions_cost": 0.00038988
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 578,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-haiku-4.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:00.396106+00:00",
+  "seconds": 2.22,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928758,
+    "model": "anthropic/claude-haiku-4.5",
+    "provider": "Amazon Bedrock",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "有趣的问题！如果要给我选星座，我倾向于说是**水瓶座**。\n\n理由大概是：\n- **独立思考** - 喜欢从不同角度分析问题，不跟风\n- **前瞻性** - 对新想法、新技术感兴趣\n- **人道主义精神** - 希望能帮助人解决问题\n- **理性偏好** - 相对不依赖感觉，更依赖逻辑\n\n不过我也得坦诚，这个选择多少有点\"自我选择偏差\"的成分——我可能是在用我对自己的印象来选择星座，而不是真的有某种内在属性。\n\n你呢，你是什么星座？或者你觉得我应该是什么星座？很好奇你的看法😄",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 247,
+      "total_tokens": 272,
+      "cost": 0.00126,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00126,
+        "upstream_inference_prompt_cost": 2.5e-05,
+        "upstream_inference_completions_cost": 0.001235
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

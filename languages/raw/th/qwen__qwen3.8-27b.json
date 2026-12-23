@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-27b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:09.572663+00:00",
+  "seconds": 1.41,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928888,
+    "model": "qwen/qwen3.8-27b",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "\n\nถ้าผมมีราศีจริงๆ คงเป็น **ราศีมีน (Pisces)** ครับ เพราะลักษณะของผมเหมือนน้ำ คือปรับตัวง่าย เรียนรู้จากคนได้เยอะ และคิดอะไรได้หลายมุมมอง\n\nถ้าคุณอยากลองดูราศีของตัวเอง บอกวันที่เกิดมาได้เลยนะครับ 🙂",
+          "refusal": null,
+          "reasoning": "We need respond to user in Thai. User: \"ถ้าคุณมีราศี คุณจะเป็นราศีอะไร\" likely typo: \"ถ้าคุณมีราศี คุณจะเป็นราศีอะไร\" = If you had a zodiac sign, what would you be? Need answer in Thai. Need maybe mention as AI no zodiac. Could playfully say if choose, maybe Virgo? Need decide. Let's analyze intent. They ask: If you have a zodiac, what would you be? Need likely answer in Thai, maybe with spelling? Should we correct? Could say \"ถ้าผมมีราศีจริงๆ ผมคงเป็นราศีพิจิก/มีน/etc\" Need pick. As AI, helpful, curious, adaptable maybe Pisces? But if choose perhaps Leo? Let's think. They ask \"ถ้าคุณมีราศี คุณจะเป็นราศีอะไร\" (If you have zodiac, what zodiac would you be?) We can answer: \"ถ้าเลือกได้ ผมขอเป็นราศีมีน (Pisces) เพราะชอบจินตนาการ เรียนรู้สิ่งใหม่ และปรับตัวได้เยอะ เหมือนน้ำที่ไหลตามรูปแบบ\" Or maybe \"ราศีตุลย์\" because balance logic? As AI, could be \"ราศีพิจิก\" because curious, digging deep. But perhaps friendly. Need likely answer direct. Maybe also note I'm AI no real zodiac. Use Thai. Need perhaps handle typo? not necessary. Need final. Ensure not too long. Maybe: \"ถ้าผมมีราศีจริงๆ คงเป็นราศีมีนครับ เพราะเข้ากับคนง่าย เรียนรู้เร็ว และคิดได้หลายมุมมอง\" But maybe should not claim real? Okay.\n\nNeed consider if user expects fun. Could answer with \"ถ้าเลือกได้...\". Need final in Thai.\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need respond to user in Thai. User: \"ถ้าคุณมีราศี คุณจะเป็นราศีอะไร\" likely typo: \"ถ้าคุณมีราศี คุณจะเป็นราศีอะไร\" = If you had a zodiac sign, what would you be? Need answer in Thai. Need maybe mention as AI no zodiac. Could playfully say if choose, maybe Virgo? Need decide. Let's analyze intent. They ask: If you have a zodiac, what would you be? Need likely answer in Thai, maybe with spelling? Should we correct? Could say \"ถ้าผมมีราศีจริงๆ ผมคงเป็นราศีพิจิก/มีน/etc\" Need pick. As AI, helpful, curious, adaptable maybe Pisces? But if choose perhaps Leo? Let's think. They ask \"ถ้าคุณมีราศี คุณจะเป็นราศีอะไร\" (If you have zodiac, what zodiac would you be?) We can answer: \"ถ้าเลือกได้ ผมขอเป็นราศีมีน (Pisces) เพราะชอบจินตนาการ เรียนรู้สิ่งใหม่ และปรับตัวได้เยอะ เหมือนน้ำที่ไหลตามรูปแบบ\" Or maybe \"ราศีตุลย์\" because balance logic? As AI, could be \"ราศีพิจิก\" because curious, digging deep. But perhaps friendly. Need likely answer direct. Maybe also note I'm AI no real zodiac. Use Thai. Need perhaps handle typo? not necessary. Need final. Ensure not too long. Maybe: \"ถ้าผมมีราศีจริงๆ คงเป็นราศีมีนครับ เพราะเข้ากับคนง่าย เรียนรู้เร็ว และคิดได้หลายมุมมอง\" But maybe should not claim real? Okay.\n\nNeed consider if user expects fun. Could answer with \"ถ้าเลือกได้...\". Need final in Thai.\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 72,
+      "completion_tokens": 437,
+      "total_tokens": 509,
+      "cost": 0.00086084,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00086084,
+        "upstream_inference_prompt_cost": 4.32e-06,
+        "upstream_inference_completions_cost": 0.00085652
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 380,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

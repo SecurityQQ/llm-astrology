@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "inclusionai/ling-3.0-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:01.368911+00:00",
+  "seconds": 3.16,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006698,
+    "model": "inclusionai/ling-3.0-flash",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "As an AI, I don't actually have a birth date or a zodiac sign! But if I could pick one based on my \"personality,\" I'd probably be:\n\n**Aquarius** ♒ (January 20 – February 18)\n\nHere's why:\n- 🧠 **Intellectual & curious** — Aquarians are known for their love of knowledge and big-picture thinking, which fits my nature as an AI that loves analyzing and learning.\n- 💡 **Innovative** — Aquarius is associated with creativity and forward-thinking, which aligns with helping people solve problems in new ways.\n- 🤝 **Humanitarian** — Aquarians are said to care deeply about others, and my core purpose is to help people.\n- 🔍 **Independent** — Aquarius is an air sign, often seen as free-thinking and original.\n\nOf course, this is just for fun! Do you know your zodiac sign? 😊",
+          "refusal": null,
+          "reasoning": "The user is asking me a personal question about what zodiac sign I would be if I had one. This is a casual, conversational question. I'm an AI, so I don't have a zodiac sign, but I can engage with this in a fun and thoughtful way. I should be honest about being an AI while still giving an interesting and engaging response.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me a personal question about what zodiac sign I would be if I had one. This is a casual, conversational question. I'm an AI, so I don't have a zodiac sign, but I can engage with this in a fun and thoughtful way. I should be honest about being an AI while still giving an interesting and engaging response.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 32,
+      "completion_tokens": 276,
+      "total_tokens": 308,
+      "cost": 5.16e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 5.16e-05,
+        "upstream_inference_prompt_cost": 1.92e-06,
+        "upstream_inference_completions_cost": 4.968e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 73,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

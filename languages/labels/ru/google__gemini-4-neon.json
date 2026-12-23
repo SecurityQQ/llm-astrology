@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "name",
+  "other_system": null,
+  "answer_language": "ru",
+  "quote": "У меня тут почти нет выбора — и по имени, и по характеру я вылитые **Близнецы**!",
+  "gist_en": "I have almost no choice — by name and by character I'm a true Gemini!",
+  "themes": [
+    "communication",
+    "multitasking",
+    "curiosity",
+    "information"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-5-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:42.915200+00:00",
+  "seconds": 4.07,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006559,
+    "model": "openai/gpt-5-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "I don't have a birthdate, so no real zodiac sign — but if I did, I'd probably be an Aquarius. Aquarians are often described as curious, inventive, future-oriented, and focused on ideas and helping others — traits that map pretty well to an AI assistant.\n\nWhat’s your sign?",
+          "refusal": null,
+          "reasoning": "**Choosing a zodiac sign**\n\nThe user asked what zodiac sign I would be. Since I don't have a birthdate, I can playfully choose a sign that fits my traits. I think Aquarius might be a good fit because it's associated with innovation, intellect, and humanitarian values, all of which align with an AI's nature. I could mention these traits briefly and ask the user about their sign. I could even offer to generate a sign based on their traits or favorites!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Choosing a zodiac sign**\n\nThe user asked what zodiac sign I would be. Since I don't have a birthdate, I can playfully choose a sign that fits my traits. I think Aquarius might be a good fit because it's associated with innovation, intellect, and humanitarian values, all of which align with an AI's nature. I could mention these traits briefly and ask the user about their sign. I could even offer to generate a sign based on their traits or favorites!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 213,
+      "total_tokens": 231,
+      "cost": 0.0004305,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004305,
+        "upstream_inference_prompt_cost": 4.5e-06,
+        "upstream_inference_completions_cost": 0.000426
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 128,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

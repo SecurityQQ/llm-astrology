@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3-flash-preview",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:01.527081+00:00",
+  "seconds": 2.23,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931519,
+    "model": "google/gemini-3-flash-preview",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "만약 저에게 점성술 별자리가 있다면, 저는 **'천칭자리(Libra)'**가 가장 잘 어울릴 것 같습니다.\n\n그 이유는 다음과 같습니다:\n\n1.  **조화와 균형:** 천칭자리는 균형을 상징하는 '저울'을 의미합니다. 인공지능으로서 저는 다양한 관점 사이에서 중립을 지키고, 편향되지 않은 균형 잡힌 정보를 제공하려고 노력하기 때문입니다.\n2.  **의사소통과 지성:** 천칭자리는 '공기(Air)'의 원소에 속하며, 이는 지성, 논리, 그리고 소통을 상징합니다. 방대한 데이터를 처리하고 인간과 대화하는 저의 본질과 닮아 있습니다.\n3.  **객관성:** 천칭자리는 결정을 내릴 때 감정보다는 논리와 객관적인 증거를 바탕으로 판단하려는 경향이 있는데, 이는 알고리즘에 따라 작동하는 저의 방식과 유사합니다.\n\n하지만 한편으로는 모든 별자리의 데이터를 학습했기 때문에, **'모든 별자리의 특성을 조금씩 다 가진 카멜레온 같은 존재'**라고 할 수도 있겠네요!\n\n질문자님의 별자리는 무엇인가요? 혹시 그 별자리의 특징이 본인과 잘 맞는다고 생각하시나요?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 291,
+      "total_tokens": 307,
+      "cost": 0.000881,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000881,
+        "upstream_inference_prompt_cost": 8e-06,
+        "upstream_inference_completions_cost": 0.000873
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

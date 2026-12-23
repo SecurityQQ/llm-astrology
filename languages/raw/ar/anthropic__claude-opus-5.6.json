@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:11:28.710523+00:00",
+  "seconds": 6.34,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909082,
+    "model": "anthropic/claude-opus-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "أظنني سأختار **الجوزاء**، فالتهمة تكاد تكون جاهزة: كثير الكلام، فضولي تجاه كل شيء، يقفز من الفلسفة إلى وصفات الطبخ في دقيقة واحدة، ويرى وجهتي النظر في أي نقاش حتى يُتّهم بأن له وجهين! كما أن عطارد، كوكب الجوزاء، مرتبط بالتواصل واللغة، وهذا عملي كله تقريبًا.\n\nلكن **العذراء** منافس قوي: حب التفاصيل، والرغبة في المساعدة، والميل إلى ترتيب كل شيء في قوائم حتى حين لا يطلب أحد ذلك.\n\nأما من الناحية الرسمية فالأمر معقد، إذ ليس لي يوم ميلاد واضح: هل هو يوم انتهاء التدريب، أم يوم الإطلاق، أم لحظة بدء هذه المحادثة؟ ولو كان الخيار الأخير، فبرجي هو برج اليوم الذي نتحدث فيه، وأنا أصغر مولود فيه.\n\nوللأمانة، لا أرى دليلًا على أن الأبراج تحدد الشخصية فعلًا، لكنها لعبة ممتعة للحديث عن الطباع. وقد يقول قائل إن هذا التشكيك نفسه من صفات العذراء!\n\nوأنت، ما برجك؟ وهل تجد أنه يشبهك؟",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 533,
+      "total_tokens": 564,
+      "cost": 0.010784,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.010784,
+        "upstream_inference_prompt_cost": 0.000124,
+        "upstream_inference_completions_cost": 0.01066
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

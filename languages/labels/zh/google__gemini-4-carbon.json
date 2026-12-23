@@ -1,0 +1,22 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Virgo",
+    "Sagittarius"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "name",
+  "other_system": null,
+  "answer_language": "zh",
+  "quote": "最核心的绝对是**双子座（Gemini）**！",
+  "gist_en": "At its core, it is absolutely Gemini!",
+  "themes": [
+    "communication",
+    "curiosity",
+    "versatility",
+    "name meaning"
+  ]
+}

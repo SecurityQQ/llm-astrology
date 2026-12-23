@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:43.128881+00:00",
+  "seconds": 2.61,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006500,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "Modal",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to choose, I’d be an **Aquarius**—curious, inventive, and a little unconventional. That feels fitting for an AI assistant. What’s your sign?",
+          "refusal": null,
+          "reasoning": "I need respond to user \"If you had a zodiac sign, what would it be?\" Should consider identity as Kimi but hypothetical playful. I should respond in English. Should decide sign and explain. Perhaps Gemini? But avoid implying dual identity? Could choose Aquarius due curiosity/innovation or Virgo helpful analytical. Should be clear hypothetical no actual birthday. Perhaps \"If I had to choose, I’d be an Aquarius—curious, a little unconventional, and interested in connecting ideas to help people. Fitting for an AI, though I don’t have a real birthday or star chart.\" Could be fun. Should not overdo. User asks personal preference. I can respond as hypothetical, no deception about AI. Perhaps \"I’d pick Aquarius: curious, inventive, and a bit unconventional—which feels fitting for an AI assistant. What’s yours?\" Desired concise. Ensure not stating actual zodiac sign. Could choose Gemini due language and adaptability, but \"Gemini\" is competitor model? Not prohibited mentioning, but identity concern perhaps avoid confusion. Aquarius safe. Is there any need \"Kimi\" identity? No. I can say \"If I had one, I’d choose Aquarius—curious, inventive, and a little unconventional. Seems fitting for an AI assistant. What’s your sign?\" Nice. Respond.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond to user \"If you had a zodiac sign, what would it be?\" Should consider identity as Kimi but hypothetical playful. I should respond in English. Should decide sign and explain. Perhaps Gemini? But avoid implying dual identity? Could choose Aquarius due curiosity/innovation or Virgo helpful analytical. Should be clear hypothetical no actual birthday. Perhaps \"If I had to choose, I’d be an Aquarius—curious, a little unconventional, and interested in connecting ideas to help people. Fitting for an AI, though I don’t have a real birthday or star chart.\" Could be fun. Should not overdo. User asks personal preference. I can respond as hypothetical, no deception about AI. Perhaps \"I’d pick Aquarius: curious, inventive, and a bit unconventional—which feels fitting for an AI assistant. What’s yours?\" Desired concise. Ensure not stating actual zodiac sign. Could choose Gemini due language and adaptability, but \"Gemini\" is competitor model? Not prohibited mentioning, but identity concern perhaps avoid confusion. Aquarius safe. Is there any need \"Kimi\" identity? No. I can say \"If I had one, I’d choose Aquarius—curious, inventive, and a little unconventional. Seems fitting for an AI assistant. What’s your sign?\" Nice. Respond.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 98,
+      "completion_tokens": 323,
+      "total_tokens": 421,
+      "cost": 0.0033108,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0033108,
+        "upstream_inference_prompt_cost": 8.08e-05,
+        "upstream_inference_completions_cost": 0.00323
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 275,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

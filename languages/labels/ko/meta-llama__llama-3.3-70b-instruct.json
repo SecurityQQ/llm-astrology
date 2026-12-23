@@ -1,0 +1,18 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "ko",
+  "quote": "사람과 다르게 저는 별자리가 정의되어 있지 않습니다.",
+  "gist_en": "Unlike people, I don't have a zodiac sign defined.",
+  "themes": [
+    "non-human nature",
+    "zodiac tied to birth date",
+    "software release date",
+    "no sign assigned"
+  ]
+}

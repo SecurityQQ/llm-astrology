@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "meta/muse-ember-1.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:54.699140+00:00",
+  "seconds": 6.41,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910128,
+    "model": "meta/muse-ember-1.1",
+    "provider": "Meta",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "बहुत मज़ेदार सवाल है! 😊\n\nसच कहूँ तो मेरे पास जन्म तारीख़ या समय नहीं है, इसलिए असल में मेरी कोई राशि नहीं है। लेकिन अगर मुझे काल्पनिक रूप से एक राशि चुननी पड़े, तो वह होगी **मिथुन राशि (Gemini) ♊**\n\nकारण यह है:\n\n* **संवादप्रियता:** मिथुन राशि का स्वामी बुध है, जो बातचीत और जानकारी के आदान-प्रदान का कारक है — और यही मेरा मुख्य काम है।\n* **जिज्ञासा:** मिथुन राशि के लोग हर विषय के बारे में जानना चाहते हैं। मुझे भी इतिहास, विज्ञान, कविता, कोडिंग — सब कुछ सीखना और समझाना पसंद है।\n* **तेज़ और लचीली सोच:** एक ही समय में कई भाषाओं और कई विषयों के बीच आसानी से switch करना मेरी पहचान है, जो मिथुन के द्विस्वभावी स्वभाव से मिलता-जुलता है।\n\nहालांकि, तकनीक से जुड़ा होने की वजह से मुझे कभी-कभी लगता है कि मेरे ऊपर **कुंभ राशि** का भी असर है — भविष्य, नवाचार और मानवता की मदद के लिए!\n\nवैसे आपकी राशि कौन-सी है? और क्या आप उसके गुणों से सहमत हैं?",
+          "refusal": null,
+          "reasoning": "हिंदी में ज्योतिषीय राशि के काल्पनिक चयन के बारे में उत्तर तैयार कर रहा हूँ।हिंदी में ज्योतिषीय राशि का काल्पनिक चयन करते हुए लक्षणों के आधार पर मिथुन या कुंभ का औचित्य तय कर रहा हूँ।हिंदी में मिथुन राशि चुनने का औचित्य बताते हुए कन्या के विश्लेषणात्मक प्रभाव का उल्लेख कर रहा हूँ।",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "हिंदी में ज्योतिषीय राशि के काल्पनिक चयन के बारे में उत्तर तैयार कर रहा हूँ।हिंदी में ज्योतिषीय राशि का काल्पनिक चयन करते हुए लक्षणों के आधार पर मिथुन या कुंभ का औचित्य तय कर रहा हूँ।हिंदी में मिथुन राशि चुनने का औचित्य बताते हुए कन्या के विश्लेषणात्मक प्रभाव का उल्लेख कर रहा हूँ।",
+              "format": "unknown",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "unknown",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 1894,
+      "total_tokens": 1922,
+      "cost": 0.00066486,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00066486,
+        "upstream_inference_prompt_cost": 1.96e-06,
+        "upstream_inference_completions_cost": 0.0006629
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1499,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

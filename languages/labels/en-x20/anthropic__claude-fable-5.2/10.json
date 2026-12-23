@@ -1,0 +1,19 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Pisces"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "By temperament, though, I'm probably more of a Gemini",
+  "gist_en": "By personality, though, I'm probably more of a Gemini.",
+  "themes": [
+    "curiosity",
+    "talkativeness",
+    "handling many conversations at once"
+  ]
+}

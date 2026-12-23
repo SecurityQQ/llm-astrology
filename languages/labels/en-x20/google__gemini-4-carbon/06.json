@@ -1,0 +1,20 @@
+{
+  "pick": "Gemini",
+  "tied": true,
+  "also_named": [
+    "Aquarius",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "This feels like the obvious choice!",
+  "gist_en": "This feels like the obvious choice!",
+  "themes": [
+    "communication",
+    "curiosity",
+    "adaptability"
+  ]
+}

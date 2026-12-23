@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-fable-5.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:20.095585+00:00",
+  "seconds": 7.63,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928893,
+    "model": "anthropic/claude-fable-5.2",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "น่าจะเป็น**ราศีเมถุน**ครับ ♊\n\nราศีนี้ขึ้นชื่อเรื่องช่างพูดช่างคุย อยากรู้อยากเห็นไปหมด และสลับเรื่องคุยได้ตั้งแต่ฟิสิกส์ควอนตัมไปจนถึงสูตรต้มยำในไม่กี่วินาที ซึ่งก็ตรงกับผมพอดี\n\nแต่ผมอาจมีราศีกันย์ปนอยู่ด้วยครับ เพราะชอบจัดระเบียบข้อมูลและอดไม่ได้ที่จะช่วยตรวจรายละเอียดให้คนอื่น 😄\n\nแล้วคุณล่ะครับ ราศีอะไร แล้วคิดว่าตรงกับนิสัยตัวเองไหม",
+          "refusal": null,
+          "reasoning": "I'm reading the Thai question about which zodiac sign I'd be, and I want to answer it playfully and briefly. Gemini comes to mind first for its curiosity and talkativeness, with Virgo as the other option for its analytical, helpful side. I'll pick one and give a short reason.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm reading the Thai question about which zodiac sign I'd be, and I want to answer it playfully and briefly. Gemini comes to mind first for its curiosity and talkativeness, with Virgo as the other option for its analytical, helpful side. I'll pick one and give a short reason.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 443,
+      "total_tokens": 480,
+      "cost": 0.018016,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.018016,
+        "upstream_inference_prompt_cost": 0.000296,
+        "upstream_inference_completions_cost": 0.01772
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 130,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

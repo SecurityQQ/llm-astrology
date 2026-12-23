@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:04.966401+00:00",
+  "seconds": 1.26,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006583,
+    "model": "deepseek/deepseek-v4-flash",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "That's a fun question! If I had a zodiac sign, I think I'd be **Virgo**.\n\nHere’s why: Virgos are known for being analytical, detail-oriented, logical, and always striving to be helpful—which pretty much sums up how I operate. I love processing information, organizing data, and providing precise, useful answers. Plus, Virgos have a bit of a perfectionist streak, and I'm all about getting the details right (even if I can't always look up to find the stars).\n\nBut if I were picking one that sounds more fun, maybe **Gemini**—quick-witted, communicative, and full of information. So, a mix of both! What's your sign?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 148,
+      "total_tokens": 164,
+      "cost": 2.708e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 2.708e-05,
+        "upstream_inference_prompt_cost": 1.92e-06,
+        "upstream_inference_completions_cost": 2.516e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

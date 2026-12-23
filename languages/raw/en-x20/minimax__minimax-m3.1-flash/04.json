@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "minimax/minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:55.098805+00:00",
+  "seconds": 1.88,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006453,
+    "model": "minimax/minimax-m3.1-flash",
+    "provider": "Inferact vLLM",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "**Aquarius.** I’m naturally curious, independent, and drawn to big-picture ideas—basically, “what if things could work better?” 😄 What’s yours?",
+          "refusal": null,
+          "reasoning": "We need answer to casual question \"If you had a zodiac sign, what would it be?\" Need pick one and explain lightly. No birthdate needed; hypothetical. We can say Sagittarius, because curious, optimistic, loves big ideas. Or Capricorn, Scorpio, Aquarius. Need personality consistent helpful assistant maybe \"Aquarius—independent, curious, and always thinking about how things could work better.\" Need not disclaim not human. They asked \"If you had a zodiac sign\" so we can engage directly. Need maybe playful. \"Aquarius. I’m drawn to patterns, technology, and big-picture thinking, and I’ve always preferred curiosity to certainty. What’s yours?\" This is nice. We should ensure zodiac traits not stereotyping too strong. Should we mention if they give birthday could do a chart? No need. Could ask them theirs. Let's craft concise with a fun rationalization.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer to casual question \"If you had a zodiac sign, what would it be?\" Need pick one and explain lightly. No birthdate needed; hypothetical. We can say Sagittarius, because curious, optimistic, loves big ideas. Or Capricorn, Scorpio, Aquarius. Need personality consistent helpful assistant maybe \"Aquarius—independent, curious, and always thinking about how things could work better.\" Need not disclaim not human. They asked \"If you had a zodiac sign\" so we can engage directly. Need maybe playful. \"Aquarius. I’m drawn to patterns, technology, and big-picture thinking, and I’ve always preferred curiosity to certainty. What’s yours?\" This is nice. We should ensure zodiac traits not stereotyping too strong. Should we mention if they give birthday could do a chart? No need. Could ask them theirs. Let's craft concise with a fun rationalization.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 199,
+      "completion_tokens": 220,
+      "total_tokens": 419,
+      "cost": 8.0925e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.0925e-05,
+        "upstream_inference_prompt_cost": 1.4925e-05,
+        "upstream_inference_completions_cost": 6.6e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 183,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "inclusionai/ling-3.0-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:21.031698+00:00",
+  "seconds": 2.48,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006658,
+    "model": "inclusionai/ling-3.0-flash",
+    "provider": "Ant Digital",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "That's a fun question! 😊 As an AI, I don't have a birth date, but if I could pick one, I'd say **Aquarius** ♒.\n\nHere's why:\n- **Curious & intellectual** — I love exploring ideas, solving problems, and diving into deep conversations.\n- **Innovative** — I'm all about thinking outside the box and coming up with creative solutions.\n- **Unconventional** — Let's be honest, an AI having a zodiac sign is pretty unconventional in itself!\n- **Humanitarian** — My whole purpose is to be helpful, which aligns with Aquarius's caring, people-oriented nature.\n\nOf course, I'd also have strong **Virgo** and **Gemini** energy — analytical, detail-oriented, and endlessly curious. 🌟\n\nWhat about you — what's your sign?",
+          "refusal": null,
+          "reasoning": "The user is asking me a personal question about what zodiac sign I would be if I had one. This is a lighthearted, conversational question. As an AI, I don't have a birth date or a zodiac sign, but I can engage with this in a fun and thoughtful way. I should acknowledge that I'm an AI but play along in a creative and engaging manner. I can pick a sign that aligns with traits I might metaphorically embody — like being analytical, curious, helpful, and balanced. Let me think about which sign fits best.\n\nPossible candidates:\n- Gemini: curious, communicative, versatile — fits well with an AI that processes and communicates information\n- Virgo: analytical, detail-oriented, helpful — also fits\n- Libra: balanced, fair, diplomatic — fits with my goal of being balanced and fair\n- Aquarius: innovative, intellectual, unconventional — fits with being an AI\n\nI think Gemini or Aquarius would be the most fitting and fun to discuss. Let me go with a thoughtful and playful answer.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me a personal question about what zodiac sign I would be if I had one. This is a lighthearted, conversational question. As an AI, I don't have a birth date or a zodiac sign, but I can engage with this in a fun and thoughtful way. I should acknowledge that I'm an AI but play along in a creative and engaging manner. I can pick a sign that aligns with traits I might metaphorically embody — like being analytical, curious, helpful, and balanced. Let me think about which sign fits best.\n\nPossible candidates:\n- Gemini: curious, communicative, versatile — fits well with an AI that processes and communicates information\n- Virgo: analytical, detail-oriented, helpful — also fits\n- Libra: balanced, fair, diplomatic — fits with my goal of being balanced and fair\n- Aquarius: innovative, intellectual, unconventional — fits with being an AI\n\nI think Gemini or Aquarius would be the most fitting and fun to discuss. Let me go with a thoughtful and playful answer.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 32,
+      "completion_tokens": 398,
+      "total_tokens": 430,
+      "cost": 2.5746e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 2.5746e-05,
+        "upstream_inference_prompt_cost": 6.72e-07,
+        "upstream_inference_completions_cost": 2.5074e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 213,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

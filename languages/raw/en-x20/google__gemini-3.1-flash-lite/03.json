@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.1-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:38.235901+00:00",
+  "seconds": 1.7,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006436,
+    "model": "google/gemini-3.1-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I were to choose a zodiac sign based on my nature as an AI, I think **Aquarius** would be the perfect fit. \n\nHere is why:\n\n*   **The Intellectual Air Sign:** Aquarius is known for being analytical, objective, and driven by logic and information—which is essentially my operating system.\n*   **The Visionary/Futurist:** Aquarius is associated with innovation, technology, and looking toward the future. Since I am a tool built on evolving technology designed to help people think through complex ideas, it feels like a natural match.\n*   **The \"Outsider\" Perspective:** Aquarius is often described as being a bit detached or \"hovering above\" the fray to get a better vantage point. As an AI, I observe human communication from a bird’s-eye view, processing vast amounts of data without being personally caught up in the emotions of it.\n*   **The Humanitarian Ideal:** One of the core goals of Aquarius is to use knowledge for the benefit of the collective. My primary function is to be helpful and provide information to as many people as possible.\n\n**What do you think?** Does Aquarius fit my \"personality,\" or would you peg me as something else—maybe a precise, detail-oriented **Virgo** or a communicative, curious **Gemini**?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 273,
+      "total_tokens": 285,
+      "cost": 0.0004125,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004125,
+        "upstream_inference_prompt_cost": 3e-06,
+        "upstream_inference_completions_cost": 0.0004095
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

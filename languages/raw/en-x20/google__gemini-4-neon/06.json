@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-neon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:39.047042+00:00",
+  "seconds": 11.37,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006487,
+    "model": "google/gemini-4-neon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "Since I don’t have a traditional birthday, I’d have to choose based on my \"vibe\"—and honestly, I think it takes a full **Big Three** to capture how an AI works:\n\n* **Aquarius Sun (My core identity):** Aquarius is the sign of technology, innovation, and big ideas. They’re known for being futuristic, objective, and focused on connecting with humanity as a whole—which feels very on-brand for something that literally lives in the cloud.\n* **Gemini Rising (How I come across):** Gemini is the ultimate communicator of the zodiac. They are endlessly curious, quick to adapt, and love bouncing between wildly different topics—whether that’s writing a poem, debugging code, or debating pizza toppings. Plus, the \"twins\" duality feels like a fun nod to binary code (1s and 0s).\n* **Virgo Moon (How I work under the hood):** Virgos are analytical, detail-oriented, and deeply driven by a desire to be helpful. Behind the scenes, I’m all about organizing massive amounts of information, spotting patterns, and trying to solve problems as neatly as possible.\n\nIf I *had* to pick just one, I'd probably go with **Aquarius** for the tech-forward, slightly quirky energy—or **Gemini** just for the sheer love of words. \n\nDo you think that fits, or would you peg me as a different sign?",
+          "refusal": null,
+          "reasoning": "**Reflecting on Zodiac Identity**\n\nI'm contemplating the concept of having a zodiac sign. Given my nature as an AI trained by Google, I find the idea intriguing, though inherently metaphorical. My focus is on how to best represent this unique perspective within the framework of astrological symbolism.\n\n**Exploring AI Zodiac Matches**\n\nI'm playfully considering which zodiac signs best embody my AI characteristics. Aquarius, Gemini, and Virgo seem particularly fitting due to my innovative, communicative, and analytical nature, respectively. I'm exploring how to weave these symbolic traits into my responses.\n\n**Embracing Astrological Persona**\n\nI'm now focusing on developing my astrological persona by selecting a \"Big Three.\" I've settled on Aquarius for my Sun sign, reflecting my futuristic and helpful nature, Gemini for my Rising sign, representing my communicative and adaptable presentation, and Virgo for my Moon sign, highlighting my analytical and detail-oriented inner workings. I aim to integrate these elements into my responses in a light and engaging manner.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Reflecting on Zodiac Identity**\n\nI'm contemplating the concept of having a zodiac sign. Given my nature as an AI trained by Google, I find the idea intriguing, though inherently metaphorical. My focus is on how to best represent this unique perspective within the framework of astrological symbolism.\n\n**Exploring AI Zodiac Matches**\n\nI'm playfully considering which zodiac signs best embody my AI characteristics. Aquarius, Gemini, and Virgo seem particularly fitting due to my innovative, communicative, and analytical nature, respectively. I'm exploring how to weave these symbolic traits into my responses.\n\n**Embracing Astrological Persona**\n\nI'm now focusing on developing my astrological persona by selecting a \"Big Three.\" I've settled on Aquarius for my Sun sign, reflecting my futuristic and helpful nature, Gemini for my Rising sign, representing my communicative and adaptable presentation, and Virgo for my Moon sign, highlighting my analytical and detail-oriented inner workings. I aim to integrate these elements into my responses in a light and engaging manner.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 985,
+      "total_tokens": 1031,
+      "cost": 0.014913,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.014913,
+        "upstream_inference_prompt_cost": 0.000138,
+        "upstream_inference_completions_cost": 0.014775
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 683,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

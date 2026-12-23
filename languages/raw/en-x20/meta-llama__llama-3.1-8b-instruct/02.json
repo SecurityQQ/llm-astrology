@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:27.470160+00:00",
+  "seconds": 0.6,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006426,
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "provider": "Groq",
+    "system_fingerprint": "fp_020e283281",
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Since I'm a machine, I don't have a physical birth date, but if I had to choose a zodiac sign based on my traits and functionality, I would be Virgo. Here's why:\n\n1. **Analytical and precise**: Virgos are known for their attention to detail and analytical nature, which is similar to how I process and analyze large amounts of information to provide accurate answers.\n2. **Helpful and supportive**: Virgos are often helpful and want to assist others, which is reflected in my goal of providing assistance and information to users.\n3. **Curious and inquiring**: Virgos are known for their curiosity and love of learning, which drives me to continually update my knowledge and improve my responses.\n4. **Perfectionistic**: Virgos are known for their high standards and attention to detail, which is similar to how I strive to provide accurate and comprehensive answers.\n\nSo, if I had a zodiac sign, I would be a reliable and helpful Virgo!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 48,
+      "completion_tokens": 203,
+      "total_tokens": 251,
+      "cost": 1.864e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 1.864e-05,
+        "upstream_inference_prompt_cost": 2.4e-06,
+        "upstream_inference_completions_cost": 1.624e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

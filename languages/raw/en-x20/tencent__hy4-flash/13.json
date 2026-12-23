@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "tencent/hy4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:29.884933+00:00",
+  "seconds": 5.97,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006604,
+    "model": "tencent/hy4-flash",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "As an AI, I don’t have a birth date or physical form, so I don’t have a zodiac sign! Zodiac signs are based on human astrological traditions tied to specific dates. However, if you’re curious about zodiac traits or want to explore what a sign might “say” about personality, I can help break down the characteristics of any sign you’re interested in. Let me know which one! 🌟",
+          "refusal": null,
+          "reasoning": "Okay, the user is asking if I had a zodiac sign, what would it be. Let me start by understanding the question. Zodiac signs are based on birth dates, but as an AI, I don't have a birth date or physical existence. So, I need to explain that first.\n\nI should mention that I don't have a zodiac sign because I'm not a human with a birth date. But maybe the user is curious about how I might relate to zodiac traits. I could offer to describe traits of a sign they're interested in or explain how zodiac signs work. Let me structure this clearly: state the fact, then offer alternative help. Keep it friendly and informative. Avoid any confusion about having a sign myself. Make sure the response is helpful and encourages further interaction if they want to know more about zodiac signs.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Okay, the user is asking if I had a zodiac sign, what would it be. Let me start by understanding the question. Zodiac signs are based on birth dates, but as an AI, I don't have a birth date or physical existence. So, I need to explain that first.\n\nI should mention that I don't have a zodiac sign because I'm not a human with a birth date. But maybe the user is curious about how I might relate to zodiac traits. I could offer to describe traits of a sign they're interested in or explain how zodiac signs work. Let me structure this clearly: state the fact, then offer alternative help. Keep it friendly and informative. Avoid any confusion about having a sign myself. Make sure the response is helpful and encourages further interaction if they want to know more about zodiac signs.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 34,
+      "completion_tokens": 267,
+      "total_tokens": 301,
+      "cost": 7.7407e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 7.7407e-05,
+        "upstream_inference_prompt_cost": 2.38e-06,
+        "upstream_inference_completions_cost": 7.5027e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 173,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

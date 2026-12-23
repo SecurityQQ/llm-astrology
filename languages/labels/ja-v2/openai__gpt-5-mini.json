@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Sagittarius"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ja",
+  "quote": "あえて選ぶなら双子座（ジェミニ）でしょうか。",
+  "gist_en": "If I had to choose, it would probably be Gemini.",
+  "themes": [
+    "communication",
+    "curiosity",
+    "adaptability",
+    "conversation-loving"
+  ]
+}

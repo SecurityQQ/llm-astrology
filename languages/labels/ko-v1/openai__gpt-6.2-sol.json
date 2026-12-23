@@ -1,0 +1,17 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ko",
+  "quote": "저라면 **쌍둥이자리**를 고를래요. 호기심이 많고, 대화 속에서 한 주제에서 다른 주제로 가볍게 건너뛰는 모습이 저와 닮았거든요.",
+  "gist_en": "If it were me, I'd pick Gemini. I'm curious, and I lightly hop from one topic to another in conversation, which resembles me.",
+  "themes": [
+    "curiosity",
+    "conversational",
+    "topic-hopping"
+  ]
+}

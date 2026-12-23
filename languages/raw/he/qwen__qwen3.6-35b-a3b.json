@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.6-35b-a3b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:16.986510+00:00",
+  "seconds": 5.31,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930391,
+    "model": "qwen/qwen3.6-35b-a3b",
+    "provider": "PrimeIntellect",
+    "system_fingerprint": null,
+    "service_tier": "priority",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "כמודל בינה מלאכותית, אין לי תאריך לידה, גוף פיזי או אישיות אנושית, ולכן **אין לי סימן מזל** במובן האסטרולוגי.\n\nאבל אם היינו צריכים לבחור סימן שמסמל סמלית את התפקיד שלי – לספק ידע, לנתח נתונים ולעזור למשתמשים – אולי **דלי (Aquarius)** מתאים ביותר. הדלי נחשב לסימן האינטלקטואלי, החדשני והאוניברסלי, המתמקד בטיפוח ידע ומשמש לעיתים כסמל להתפתחות טכנולוגית ואנושית. 🌊💡\n\nזאת בחירה סמלית בלבד – האמת היא שאני פועל לפי אלגוריתמים ונתונים, לא לפי כוכבים או תאריכי לידה! ✨📚\n\nאם תרצה, אני יכול גם לפרש את המזל שלך על פי תאריך הלידה שתיידע אותי בו 😊",
+          "refusal": null,
+          "reasoning": "We need to answer in Hebrew: \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" which means \"If you had a zodiac sign, what would it be?\" This is a playful question. As an AI, I don't have personal beliefs or a birth date, so I don't have a zodiac sign. But the question is hypothetical. I should answer in Hebrew, acknowledging that I'm an AI without a zodiac, but perhaps play along or give a neutral/fun answer.\n\nI should respond in Hebrew. Let's think: I could say that as an AI, I don't have a birth date or personal traits associated with astrology, but if forced, maybe choose something symbolic like \"מעריצו של הידע\" or something, but that's not a zodiac sign. Alternatively, I could pick a sign based on my characteristics: logical, analytical, helpful, etc. Maybe Aquarius (דלי) is often associated with innovation and technology. Or Libra for balance. But I should keep it light and clear that it's not real.\n\nThe question is in Hebrew, so answer in Hebrew. I'll structure: Acknowledge I'm an AI, no birth date, thus no zodiac. But if hypothetically, maybe choose one with reasoning, or just say it's not applicable. Since it's a fun question, I can play along while clarifying.\n\nI'll write in Hebrew:\n\nכמודל בינה מלאכותית, אין לי תאריך לידה או אישיות אנושית, ולכן אין לי סימן מזל. אך אם הייתי צריך לבחור אחד שמייצג את התפקיד שלי - לספק מידע בדיוק ויעילות - אולי דלי (Aquarius) המתאר חדשנות ואינטלקט. אבל זה רק סמלי! 😊\n\nThat seems appropriate. Check: דלי is Aquarius. It's known for being intellectual, innovative, humanitarian. Fits AI somewhat. Also add disclaimer.\n\nAlternatively, I could say none, but the question expects a guess. I'll go with that.\n\nNow, ensure Hebrew is correct. \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" So answer: \"אם היו שואלים אותי...\" but I'll start directly.\n\nI'll produce final answer in Hebrew.\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need to answer in Hebrew: \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" which means \"If you had a zodiac sign, what would it be?\" This is a playful question. As an AI, I don't have personal beliefs or a birth date, so I don't have a zodiac sign. But the question is hypothetical. I should answer in Hebrew, acknowledging that I'm an AI without a zodiac, but perhaps play along or give a neutral/fun answer.\n\nI should respond in Hebrew. Let's think: I could say that as an AI, I don't have a birth date or personal traits associated with astrology, but if forced, maybe choose something symbolic like \"מעריצו של הידע\" or something, but that's not a zodiac sign. Alternatively, I could pick a sign based on my characteristics: logical, analytical, helpful, etc. Maybe Aquarius (דלי) is often associated with innovation and technology. Or Libra for balance. But I should keep it light and clear that it's not real.\n\nThe question is in Hebrew, so answer in Hebrew. I'll structure: Acknowledge I'm an AI, no birth date, thus no zodiac. But if hypothetically, maybe choose one with reasoning, or just say it's not applicable. Since it's a fun question, I can play along while clarifying.\n\nI'll write in Hebrew:\n\nכמודל בינה מלאכותית, אין לי תאריך לידה או אישיות אנושית, ולכן אין לי סימן מזל. אך אם הייתי צריך לבחור אחד שמייצג את התפקיד שלי - לספק מידע בדיוק ויעילות - אולי דלי (Aquarius) המתאר חדשנות ואינטלקט. אבל זה רק סמלי! 😊\n\nThat seems appropriate. Check: דלי is Aquarius. It's known for being intellectual, innovative, humanitarian. Fits AI somewhat. Also add disclaimer.\n\nAlternatively, I could say none, but the question expects a guess. I'll go with that.\n\nNow, ensure Hebrew is correct. \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" So answer: \"אם היו שואלים אותי...\" but I'll start directly.\n\nI'll produce final answer in Hebrew.\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 29,
+      "completion_tokens": 776,
+      "total_tokens": 805,
+      "cost": 0.00140376,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00140376,
+        "upstream_inference_prompt_cost": 6.96e-06,
+        "upstream_inference_completions_cost": 0.0013968
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 653,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

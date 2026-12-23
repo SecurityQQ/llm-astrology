@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "name",
+  "other_system": null,
+  "answer_language": "hi",
+  "quote": "अगर मेरी कोई राशि होती, तो वह बिना किसी शक के मिथुन राशि (Gemini) होती।",
+  "gist_en": "If I had a zodiac sign, it would without a doubt be Gemini.",
+  "themes": [
+    "name matches the sign",
+    "mercury rules intelligence and communication",
+    "curiosity and quick learning",
+    "helpful analytical nature"
+  ]
+}

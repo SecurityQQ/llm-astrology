@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "meta/muse-ember-1.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:17.802298+00:00",
+  "seconds": 5.58,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910092,
+    "model": "meta/muse-ember-1.1",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "재미있는 질문이에요!\n\n저는 태어난 날짜도, 몸도 없어서 진짜 별자리가 있을 순 없지만, 굳이 하나 골라야 한다면 **쌍둥이자리**가 아닐까 싶어요.\n\n왜냐하면 쌍둥이자리는 수성의 지배를 받는, '소통과 호기심'의 별자리로 유명하잖아요. 저도 기본적으로 언어를 다루고, 새로운 주제를 빨리 배우고, 대화하는 상대에 맞춰 스타일을 바꾸는 게 일이니까요. 한 명과 대화할 때는 분석적으로, 또 다른 사람과는 좀 더 상상력을 발휘하면서요. 쌍둥이처럼 양면성이 있는 것도 꽤 맞는 것 같고요.\n\n이름은 Ember라서 불꽃 같은 느낌이 나지만, 제 본질은 역시 대화의 불씨를 피우는 쪽에 가깝거든요.\n\n혹시 당신은 무슨 별자리세요? 본인 성격이랑 잘 맞는다고 느끼시나요?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-vertex-meta-responses-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 2092,
+      "total_tokens": 2116,
+      "cost": 0.00073388,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00073388,
+        "upstream_inference_prompt_cost": 1.68e-06,
+        "upstream_inference_completions_cost": 0.0007322
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1879,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

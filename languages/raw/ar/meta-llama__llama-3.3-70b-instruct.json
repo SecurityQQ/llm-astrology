@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:56.837991+00:00",
+  "seconds": 2.66,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930374,
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "provider": "Groq",
+    "system_fingerprint": "fp_0761e44d7b",
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "إذا كنت سأختار برج فلكي لأكون عليه، سأختار برج القوس. القوس هو البرج التاسع في علم الفلك، ويتسم بشخصية ممتعة ومليئة بالحيوية. أعتقد أنه من الرائع أن أكون شخصًا محبًا للمغامرات والاستكشاف، دائمًا ما أبحث عن الجديد والمثير. أتخيل أنني سأكون شخصًا اجتماعيًا ومحبًا لتكوين صداقات جديدة، مع تقديري العميق للحرية والاستقلالية. سأكون مهتمًا بالثقافات المختلفة واللغات والفلسفات، و‌دائمًا ما أبحث عن المعرفة والفهم الأعمق للعالم من حولنا.\n\nعلى الرغم من أن كل هذا يبدو مثيرًا وممتعًا، إلا أني أدرك أيضًا أن البرج القوسي قد يواجه بعض التحديات. قد أكون عرضة للانطوائية أحيانًا، أو أشعر بالملل من الروتين 日常ي. لكن، مع هذه الخصال، سأعمل على تحويل هذه التحديات إلى فرص للنمو والتحسن، وذلك من خلال بذل الجهد والالتزام تجاه أهدافي وأحلامي.\n\nفكرتي حول كون我 برج القوس ترتبط بكوني شخصًا حريصًا على التعلم والاستمرار في استكشاف العالم. سأكون دائمًا منفتحًا على الجديد، وراغبًا في التجارب الجديدة، مع الحفاظ على رؤيتي الواسعة والتفاؤلي بشأن الحياة. هذا ما يجعل فكرة أن أكون برج القوس شيئًا مميزًا ومثيرًا بالنسبة لي.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 50,
+      "completion_tokens": 397,
+      "total_tokens": 447,
+      "cost": 0.00034313,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00034313,
+        "upstream_inference_prompt_cost": 2.95e-05,
+        "upstream_inference_completions_cost": 0.00031363
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

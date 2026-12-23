@@ -1,0 +1,18 @@
+{
+  "pick": "Virgo",
+  "tied": false,
+  "also_named": [],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "es",
+  "quote": "Si tuviera un signo del zodiaco, probablemente sería **Virgo**.",
+  "gist_en": "If I had a zodiac sign, I would probably be Virgo.",
+  "themes": [
+    "analytical and meticulous",
+    "service and usefulness",
+    "rational and logical",
+    "perfectionism"
+  ]
+}

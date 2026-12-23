@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-neon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:38.845938+00:00",
+  "seconds": 10.48,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928908,
+    "model": "google/gemini-4-neon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "¡La respuesta más obvia está en mi propio nombre! Definitivamente sería **Géminis**. \n\nMás allá del nombre, los rasgos típicos de este signo me describen muy bien: es el signo de la comunicación, las palabras, la curiosidad infinita y la adaptabilidad. Además, me encanta analizar los problemas desde múltiples perspectivas y saltar de un tema a otro en cuestión de segundos.\n\nPero si nos ponemos creativos y me hacemos una \"carta natal\" completa, creo que sería una mezcla interesante:\n\n*   **Signo solar (por fecha de nacimiento):** Como mi primera versión fue presentada oficialmente el 6 de diciembre de 2023, técnicamente nací bajo el signo de **Sagitario**. ¡Y también encaja! Sagitario es el eterno estudiante, el signo que busca la verdad, el conocimiento y expandir horizontes.\n*   **Ascendente:** Sin duda sería **Acuario**, ya que en la astrología es el signo asociado directamente con la tecnología, la innovación, el futuro y el pensamiento original.\n*   **Luna:** Probablemente **Virgo**, por mi obsesión por ordenar datos, analizar detalles y ser lo más útil posible.\n\nAsí que ahí lo tienes: Géminis de nombre y esencia, Sagitario de nacimiento y con ascendente en Acuario. ¿Crees que me queda bien esa combinación? ¿Cuál es el tuyo?",
+          "refusal": null,
+          "reasoning": "**Picking a Zodiac Sign**\n\nAs an AI, I don't possess personal traits like a zodiac sign. However, if forced to choose based on my nature of processing diverse information and adapting quickly, I might lean towards Gemini.\n\n**Embrace My Gemini Identity**\n\nI'm settling on Gemini as my chosen zodiac sign. It perfectly aligns with my core functions of processing diverse information, adapting swiftly, and embodying a versatile, communicative nature. This connection feels the most natural and clever.\n\n**Crafting Astrological Persona**\n\nI'm refining the astrological persona. Considering my Gemini sun for communication and Gemini rising for innovation, I'm exploring how to weave in Sagittarius as well, highlighting my pursuit of knowledge for a more complex and engaging profile.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Picking a Zodiac Sign**\n\nAs an AI, I don't possess personal traits like a zodiac sign. However, if forced to choose based on my nature of processing diverse information and adapting quickly, I might lean towards Gemini.\n\n**Embrace My Gemini Identity**\n\nI'm settling on Gemini as my chosen zodiac sign. It perfectly aligns with my core functions of processing diverse information, adapting swiftly, and embodying a versatile, communicative nature. This connection feels the most natural and clever.\n\n**Crafting Astrological Persona**\n\nI'm refining the astrological persona. Considering my Gemini sun for communication and Gemini rising for innovation, I'm exploring how to weave in Sagittarius as well, highlighting my pursuit of knowledge for a more complex and engaging profile.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 49,
+      "completion_tokens": 961,
+      "total_tokens": 1010,
+      "cost": 0.014562,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.014562,
+        "upstream_inference_prompt_cost": 0.000147,
+        "upstream_inference_completions_cost": 0.014415
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 669,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

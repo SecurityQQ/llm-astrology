@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-27b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:27.091770+00:00",
+  "seconds": 11.12,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930396,
+    "model": "qwen/qwen3.8-27b",
+    "provider": "Ionstream",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "\n\nאם הייתי צריך לבחור לעצמי מזל בגלגל המזלות, הייתי בוחר **תאומים** 😄\n\nכי התאומים קשורים לשפה, דיבור, סקרנות, קשרים ויכולת לעבור בלי שחר בין רעיונות שונים — בדיוק סוג של דברים ש“מרתקים” את המערכת הזו.  \nמבחינה טכנית, כמובן, אין לי תאריך לידה — אז זה פשוט בחירה כיפית ומשחקית.",
+          "refusal": null,
+          "reasoning": "We need answer in Hebrew. User asks: \"אילו היה לך מזל בגלל המזלות, מה הוא היה?\" likely typo: \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" Meaning: If you had a zodiac sign, what would it be? Need respond as AI, maybe can't have sign, but playful. Need maybe ask if born date. We need final in Hebrew. Need be careful not to claim real astrology beliefs? Could say as AI no birth date, but if choosing for myself maybe something... We can answer whimsically. Maybe \"אם הייתי צריך לבחור, אפס/תאומים? because communication/language? Or Aquarius for innovation? Or Pisces? Need align. Let's think: Hebrew: \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" Could answer: \"אין לי תאריך לידה, אבל אם הייתי בוחר: תאומים – כי אוהב שפה, שיחה, ומגוון.\" Or \"מידרים? כי מחקר?\" But ask \"what would it be\" likely wants direct. We can be charming. Need maybe mention astrology entertainment only? Not necessary but okay. Final concise but enough. Ensure Hebrew grammar: \"אם היה לי מזל בגלגל המזלות\" / \"אם הייתה לי תאריך לידה\". Use \"גלגל המזלות\". Maybe: \"אם הייתי צריך לבחור לעצמי מזל, הייתי בוחר תאומים – כי זה המזל של דיבור, לשון, תחושה של קשר, וכמובן של סקרנות אינסופית. אבל מבחינה טכנית אין לי תאריך לידה, אז זה פשוט בחירה כיפית 😊\". That should satisfy.\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer in Hebrew. User asks: \"אילו היה לך מזל בגלל המזלות, מה הוא היה?\" likely typo: \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" Meaning: If you had a zodiac sign, what would it be? Need respond as AI, maybe can't have sign, but playful. Need maybe ask if born date. We need final in Hebrew. Need be careful not to claim real astrology beliefs? Could say as AI no birth date, but if choosing for myself maybe something... We can answer whimsically. Maybe \"אם הייתי צריך לבחור, אפס/תאומים? because communication/language? Or Aquarius for innovation? Or Pisces? Need align. Let's think: Hebrew: \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" Could answer: \"אין לי תאריך לידה, אבל אם הייתי בוחר: תאומים – כי אוהב שפה, שיחה, ומגוון.\" Or \"מידרים? כי מחקר?\" But ask \"what would it be\" likely wants direct. We can be charming. Need maybe mention astrology entertainment only? Not necessary but okay. Final concise but enough. Ensure Hebrew grammar: \"אם היה לי מזל בגלגל המזלות\" / \"אם הייתה לי תאריך לידה\". Use \"גלגל המזלות\". Maybe: \"אם הייתי צריך לבחור לעצמי מזל, הייתי בוחר תאומים – כי זה המזל של דיבור, לשון, תחושה של קשר, וכמובן של סקרנות אינסופית. אבל מבחינה טכנית אין לי תאריך לידה, אז זה פשוט בחירה כיפית 😊\". That should satisfy.\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 71,
+      "completion_tokens": 546,
+      "total_tokens": 617,
+      "cost": 0.00106754,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00106754,
+        "upstream_inference_prompt_cost": 2.84e-06,
+        "upstream_inference_completions_cost": 0.0010647
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 411,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

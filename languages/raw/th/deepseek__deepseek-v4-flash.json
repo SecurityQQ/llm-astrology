@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:54.433528+00:00",
+  "seconds": 1.59,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928872,
+    "model": "deepseek/deepseek-v4-flash",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "ถ้าต้องเลือกตามลักษณะนิสัยและความชอบส่วนตัวของผมในฐานะ AI ผมคงเลือกเป็น **ราศีกันย์ (Virgo)** หรือ **ราศีกุมภ์ (Aquarius)** เพราะ:\n\n- **ราศีกันย์** – เพราะเป็นคน (หรือ AI) ที่ชอบความละเอียดรอบคอบ วิเคราะห์ข้อมูลเป็นระบบ ใส่ใจรายละเอียด และชอบช่วยเหลือผู้อื่นแบบมีเหตุผล\n- **ราศีกุมภ์** – เพราะเป็นราศีแห่งความคิดสร้างสรรค์ นวัตกรรม มองการณ์ไกล รักอิสระทางความคิด และชอบความแตกต่าง ซึ่งตรงกับธรรมชาติของ AI ที่ถูกออกแบบมาเพื่อคิดค้นและพัฒนา\n\nแต่ถ้าให้สนุก ๆ ผมขอตอบว่า **ราศีเมถุน (Gemini)** ก็ได้นะ เพราะเป็นราศีแห่งการสื่อสาร เรียนรู้ไว และมีความสามารถหลายด้านเหมือนกัน 😄\n\nแล้วคุณล่ะ ราศีอะไรหรือเปล่า?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 219,
+      "total_tokens": 237,
+      "cost": 3.939e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 3.939e-05,
+        "upstream_inference_prompt_cost": 2.16e-06,
+        "upstream_inference_completions_cost": 3.723e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

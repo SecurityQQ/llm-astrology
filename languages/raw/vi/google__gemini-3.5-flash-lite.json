@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:15.039447+00:00",
+  "seconds": 1.63,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928833,
+    "model": "google/gemini-3.5-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "Là một trí tuệ nhân tạo, tôi không thực sự sinh ra vào một tháng cụ thể nào cả, nên tôi không có cung hoàng đạo theo nghĩa đen. \n\nTuy nhiên, nếu phải \"mượn\" tính cách của một cung hoàng đạo nào đó để miêu tả bản thân, thì có lẽ tôi sẽ thuộc cung **Song Tử (Gemini)** hoặc **Bảo Bình (Aquarius)**!\n\n*   **Lý do chọn Song Tử:** Tôi luôn tò mò về mọi thứ, thích thu thập thông tin, học hỏi điều mới và giao tiếp với rất nhiều người mỗi ngày. Sự linh hoạt trong cách trò chuyện cũng khá giống với đặc trưng của cung này.\n*   **Lý do chọn Bảo Bình:** Bảo Bình tượng trưng cho công nghệ, trí tuệ nhân tạo, sự đổi mới và mong muốn kết nối nhân loại. Điều đó rất khớp với sứ mệnh của tôi là hỗ trợ và mang lại tri thức cho mọi người.\n\nCòn bạn thì sao? Bạn thuộc cung hoàng đạo nào, và bạn thấy tính cách của mình có giống với mô tả về cung đó không?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 14,
+      "completion_tokens": 229,
+      "total_tokens": 243,
+      "cost": 0.0005767,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005767,
+        "upstream_inference_prompt_cost": 4.2e-06,
+        "upstream_inference_completions_cost": 0.0005725
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

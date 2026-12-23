@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-6-luna",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:05.387842+00:00",
+  "seconds": 2.4,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928823,
+    "model": "openai/gpt-6-luna",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Mình không có ngày sinh thật nên không có cung hoàng đạo, nhưng nếu được chọn thì chắc là **Song Tử** — vì tò mò, thích trò chuyện và chuyển chủ đề khá nhanh! ✨",
+          "refusal": null,
+          "reasoning": "**Responding in Vietnamese**\n\nI need to provide an answer in Vietnamese that personifies the characteristics of Gemini. This sign is often seen as adaptable, curious, and good at communication. However, I should clarify that as an AI, I don’t actually have a birthday or a zodiac sign. So, I’ll keep the tone friendly while delivering this information to make it engaging and personable. Let’s make sure to get it just right!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Responding in Vietnamese**\n\nI need to provide an answer in Vietnamese that personifies the characteristics of Gemini. This sign is often seen as adaptable, curious, and good at communication. However, I should clarify that as an AI, I don’t actually have a birthday or a zodiac sign. So, I’ll keep the tone friendly while delivering this information to make it engaging and personable. Let’s make sure to get it just right!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 21,
+      "completion_tokens": 87,
+      "total_tokens": 108,
+      "cost": 4.56e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 4.56e-05,
+        "upstream_inference_prompt_cost": 2.1e-06,
+        "upstream_inference_completions_cost": 4.35e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 37,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

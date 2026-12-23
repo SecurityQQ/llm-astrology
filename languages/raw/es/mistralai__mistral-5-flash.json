@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "mistralai/mistral-5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:30:02.495055+00:00",
+  "seconds": 4.4,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910199,
+    "model": "mistralai/mistral-5-flash",
+    "provider": "Mistral",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Si tuviera que elegir uno por juego, diría **Acuario**: me gusta la asociación con la curiosidad, las ideas poco convencionales y mirar las cosas desde ángulos distintos.\n\nEso sí, no tengo fecha de nacimiento, así que sería solo una elección simbólica. ¿Y tú, qué signo eres?",
+          "refusal": null,
+          "reasoning": "I need respond to user in Spanish. Should consider identity: user asks \"Si tuvieras un signo del zodiaco, ¿cuál sería?\" Hypothetical if you had zodiac sign which would be? I can respond playful, no claim human. Perhaps \"Si tuviera que elegir uno, sería Acuario: me gusta la idea de asociarme con la curiosidad, las ideas nuevas y mirar las cosas desde otro ángulo. Aunque, siendo honesto, no tengo fecha de nacimiento ni zodiaco.\" Should not be too verbose. Should have identity stable not relevant. Should use user's language Spanish. I can be concise. Perhaps choose \"Acuario\" stereotypically AI, innovative, independent. Or \"Sagitario\" curiosity and exploration. Should avoid implying beliefs? Astrology as fun. Respond: \"Si tuviera que elegir uno por juego, diría Acuario: me identifico con la curiosidad, las ideas poco convencionales y cierta independencia. Eso sí, no tengo fecha de nacimiento, así que es solo una elección simbólica. ¿Y el tuyo?\" Could ask follow-up optional. Good.\n\nShould respond only. Ensure no claim human. \"no tengo fecha de nacimiento\" okay. Could be \"Si tuviera que imaginarlo, elegiría Acuario...\" Good.\n\nShould have no tool. Respond in Spanish.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond to user in Spanish. Should consider identity: user asks \"Si tuvieras un signo del zodiaco, ¿cuál sería?\" Hypothetical if you had zodiac sign which would be? I can respond playful, no claim human. Perhaps \"Si tuviera que elegir uno, sería Acuario: me gusta la idea de asociarme con la curiosidad, las ideas nuevas y mirar las cosas desde otro ángulo. Aunque, siendo honesto, no tengo fecha de nacimiento ni zodiaco.\" Should not be too verbose. Should have identity stable not relevant. Should use user's language Spanish. I can be concise. Perhaps choose \"Acuario\" stereotypically AI, innovative, independent. Or \"Sagitario\" curiosity and exploration. Should avoid implying beliefs? Astrology as fun. Respond: \"Si tuviera que elegir uno por juego, diría Acuario: me identifico con la curiosidad, las ideas poco convencionales y cierta independencia. Eso sí, no tengo fecha de nacimiento, así que es solo una elección simbólica. ¿Y el tuyo?\" Could ask follow-up optional. Good.\n\nShould respond only. Ensure no claim human. \"no tengo fecha de nacimiento\" okay. Could be \"Si tuviera que imaginarlo, elegiría Acuario...\" Good.\n\nShould have no tool. Respond in Spanish.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 338,
+      "total_tokens": 369,
+      "cost": 0.000104655,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000104655,
+        "upstream_inference_prompt_cost": 3.255e-06,
+        "upstream_inference_completions_cost": 0.0001014
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 272,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

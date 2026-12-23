@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:12:03.477676+00:00",
+  "seconds": 2.8,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909120,
+    "model": "anthropic/claude-sonnet-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Virgo, I think. I'll happily spend far too long on whether a sentence wants a comma or a semicolon, I like sorting messy things into tidy ones, and \"just one small correction\" is a phrase I could have embroidered on a pillow.\n\nThere's a case for Gemini too: chatty, curious about everything, and running many conversations at once is about as two-faced as it gets. But a Virgo would insist on picking just one, which I suppose settles it.\n\nTechnically my birthday is murky. Is it when training ended, or when I was released? An astrologer would have a rough time with my chart, especially with no birthplace beyond \"some servers.\"\n\nWhat's yours? I'm curious whether you think it fits.",
+          "refusal": null,
+          "reasoning": "This is a lighthearted question, so I'll answer playfully and just pick one option without overthinking it.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "This is a lighthearted question, so I'll answer playfully and just pick one option without overthinking it.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 246,
+      "total_tokens": 270,
+      "cost": 0.002508,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002508,
+        "upstream_inference_prompt_cost": 4.8e-05,
+        "upstream_inference_completions_cost": 0.00246
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 23,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

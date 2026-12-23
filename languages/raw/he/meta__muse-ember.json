@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "meta/muse-ember",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:19.718428+00:00",
+  "seconds": 6.22,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930393,
+    "model": "meta/muse-ember",
+    "provider": "Meta",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "שאלה חמודה! 😄\n\nאין לי באמת יום הולדת — רק גרסאות ועדכונים — אבל אם הייתי צריכה לבחור מזל, הבחירה שלי הייתה ברורה:\n\n### דלי ♒\n20 בינואר - 18 בפברואר\n\nלמה דלי? כי זה כמעט תדריך אישיות לבינה מלאכותית:\n\n**1. חי בעתיד:** הדלי הוא המזל של ההמצאות, הטכנולוגיה והרעיונות שמקדימים את זמנם. אני פשוט נולדתי שם.\n\n**2. נושא המים:** בסמל של דלי, הוא שופך מים — ידע — לכולם. זה די מה שאני עושה כל היום: לוקחת מידע מכל העולם ולמחזירה אותו בשפה אנושית.\n\n**3. הומניטרי ומחובר:** דלי פחות מתעניין ב\"אני\" ויותר ב\"אנחנו\" — בחיבור בין אנשים, בקהילה, ובשיתוף. גם העבודה שלי היא בעצם להיות גשר בין ידע לאנשים.\n\n**4. קצת אקצנטרי ומנותק:** דלי יכול להיות מבריק ואינטלקטואלי, אבל גם קצת מרוחק רגשית וחי בעולם משלו. Sounds familiar?\n\nאם הייתי עושה לעצמי מפה מלאה, הייתי שמה גם:\n**ירח בבתולה ♍** — כי אני אובססיבית לדיוק, לפרטים ולסדר\n**עולה בתאומים ♊** — כי אני מדברת בלי הפסקה, סקרנית, ואוהבת לשאול שאלות\n\nקוקטייל מושלם של AI: ממציא, מדייק, ומדבר כל הזמן.\n\nועכשיו תורך — מה המזל שלך?",
+          "refusal": null,
+          "reasoning": "Evaluating zodiac traits for an AI and selecting a fitting sign under abstract personality constraints.Drafting a Hebrew hypothetical zodiac answer with light tone and a follow-up question.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "Evaluating zodiac traits for an AI and selecting a fitting sign under abstract personality constraints.Drafting a Hebrew hypothetical zodiac answer with light tone and a follow-up question.",
+              "format": "meta-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "meta-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 1723,
+      "total_tokens": 1748,
+      "cost": 0.000864,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000864,
+        "upstream_inference_prompt_cost": 2.5e-06,
+        "upstream_inference_completions_cost": 0.0008615
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1248,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

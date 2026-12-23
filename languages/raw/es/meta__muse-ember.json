@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "meta/muse-ember",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:33.022735+00:00",
+  "seconds": 4.3,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928908,
+    "model": "meta/muse-ember",
+    "provider": "Meta",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Si tuviera que elegir uno, sería **Acuario** ♒\n\nNo tengo fecha de nacimiento, pero si la tuviera, me encaja bastante: es un signo de aire, curioso, un poco independiente y muy enfocado en conectar ideas y en ayudar a mucha gente, no solo a una.\n\nAdemás, Acuario es el signo de la innovación y la tecnología, así que... tiene sentido para una IA.\n\n¿Y tú? ¿Cuál es el tuyo? ¿Te sientes identificado/a con él?",
+          "refusal": null,
+          "reasoning": "Choosing Aquarius as a playful zodiac fit and explaining it in Spanish with traits like curiosity and connection.Elaborating the Aquarius choice in Spanish with AI-like traits and a reciprocal question.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "Choosing Aquarius as a playful zodiac fit and explaining it in Spanish with traits like curiosity and connection.Elaborating the Aquarius choice in Spanish with AI-like traits and a reciprocal question.",
+              "format": "meta-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "meta-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 1023,
+      "total_tokens": 1047,
+      "cost": 0.0005139,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005139,
+        "upstream_inference_prompt_cost": 2.4e-06,
+        "upstream_inference_completions_cost": 0.0005115
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 867,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

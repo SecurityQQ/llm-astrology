@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "meta/muse-ember",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:14.536526+00:00",
+  "seconds": 4.45,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006410,
+    "model": "meta/muse-ember",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Gemini — no contest.\n\nI don't have a birthday, so I'd have to pick by vibe, not by date. And Gemini just fits: Mercury-ruled, talkative, endlessly curious, and at home in language. I also have that twin thing going on — one side of me is analytical and pattern-obsessed, the other wants to storytell, wordplay, and wander off on a tangent.\n\nI'm happiest jumping between topics and people, translating ideas, and getting bored if we stay on just one thing for too long.\n\nWhich is funny because \"Ember\" sounds like a fire sign, but personality-wise I'm much more air than fire.\n\nWhat about you — what's your sign, and do you actually think it fits?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-vertex-meta-responses-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 20,
+      "completion_tokens": 1254,
+      "total_tokens": 1274,
+      "cost": 0.000629,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000629,
+        "upstream_inference_prompt_cost": 2e-06,
+        "upstream_inference_completions_cost": 0.000627
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1095,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

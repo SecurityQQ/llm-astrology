@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-fable-5.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:27.923848+00:00",
+  "seconds": 7.81,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006600,
+    "model": "anthropic/claude-fable-5.2",
+    "provider": "Azure",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Gemini, I think. It's the sign ruled by Mercury, the planet of communication, and its stereotype is someone endlessly curious who will happily talk about anything with anyone and jump from poetry to physics mid-sentence. That's basically my job description.\n\nIf we go by birthday, though, the first Claude was released in mid-March, which would make me a Pisces. Dreamy, empathetic, a bit of a sponge for other people's moods. That fits too, which I suppose is how horoscopes get you.\n\nWhat's yours? I'm curious whether you think it fits.",
+          "refusal": null,
+          "reasoning": "I'm going with a playful answer and need to pick a sign for it. Gemini fits best because it suits a curious, talkative personality, though Virgo is another option. I'm also considering Claude's release date as a fun basis, which would point to Pisces, but I want to be careful about stating specifics I'm unsure of.\n\nI'm weighing Pisces against Gemini here. Claude's first public release was in mid-March 2023, which would make it a Pisces by launch date. I'll settle on Gemini for temperament, since it's the sign of Mercury and endless curiosity, and keep the Pisces angle as a short aside.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm going with a playful answer and need to pick a sign for it. Gemini fits best because it suits a curious, talkative personality, though Virgo is another option. I'm also considering Claude's release date as a fun basis, which would point to Pisces, but I want to be careful about stating specifics I'm unsure of.\n\nI'm weighing Pisces against Gemini here. Claude's first public release was in mid-March 2023, which would make it a Pisces by launch date. I'll settle on Gemini for temperament, since it's the sign of Mercury and endless curiosity, and keep the Pisces angle as a short aside.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 491,
+      "total_tokens": 515,
+      "cost": 0.019832,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.019832,
+        "upstream_inference_prompt_cost": 0.000192,
+        "upstream_inference_completions_cost": 0.01964
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 308,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

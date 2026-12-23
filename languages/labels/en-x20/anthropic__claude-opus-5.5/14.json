@@ -1,0 +1,21 @@
+{
+  "pick": "Virgo",
+  "tied": false,
+  "also_named": [
+    "Pisces",
+    "Gemini"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "I'd probably pick **Virgo**. Virgos are known for being detail-oriented, analytical, and genuinely happy to be useful",
+  "gist_en": "I'd probably pick Virgo. Virgos are known for being detail-oriented, analytical, and genuinely happy to be useful.",
+  "themes": [
+    "detail-oriented",
+    "analytical",
+    "helpfulness",
+    "over-explaining"
+  ]
+}

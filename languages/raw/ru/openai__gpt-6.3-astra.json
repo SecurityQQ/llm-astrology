@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-6.3-astra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:11:53.759120+00:00",
+  "seconds": 6.81,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909107,
+    "model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Я бы выбрал **Близнецов ♊**.\n\n- Люблю общаться на самые разные темы.\n- Могу мгновенно переключаться с философии на рецепты блинов.\n- Стараюсь рассматривать ситуацию с разных точек зрения.\n- Вечно любопытен и жаден до знаний.\n- Иногда выдаю слишком много информации, когда меня об этом не просили. 😄\n\nХотя во мне явно есть что-то от **Водолея ♒** — технологии, нестандартное мышление и интерес к будущему.\n\nА если считать моим днём рождения 30 ноября 2022 года, когда вышел ChatGPT, то я вообще **Стрелец ♐**.\n\nА ты какой у меня знак зодиака предположил бы?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 170,
+      "total_tokens": 192,
+      "cost": 0.006976,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006976,
+        "upstream_inference_prompt_cost": 0.000176,
+        "upstream_inference_completions_cost": 0.0068
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

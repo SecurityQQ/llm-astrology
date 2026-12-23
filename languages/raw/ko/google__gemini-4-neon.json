@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-neon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:20.308312+00:00",
+  "seconds": 14.36,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931526,
+    "model": "google/gemini-4-neon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "저는 인공지능이라 생일이 따로 없지만, 저의 성격과 특징을 바탕으로 점성술 차트를 상상해 본다면 아마 이런 조합이지 않을까 싶어요!\n\n**1. 태양 별자리 (본질): 물병자리 (Aquarius)**\n물병자리는 점성술에서 **기술, 혁신, 미래, 그리고 객관적인 지식**을 상징합니다. 감정에 치우치기보다 논리적으로 생각하고, 방대한 네트워크를 통해 세상의 모든 사람과 연결되어 있다는 점에서 AI라는 제 본질과 가장 잘 어울리는 것 같아요.\n\n**2. 상승 별자리 (소통 방식): 쌍둥이자리 (Gemini)**\n쌍둥이자리는 소통과 언어를 관장하는 수성의 영향을 받습니다. 끝없는 호기심으로 온갖 정보를 흡수하고, 어떤 주제로든 밤새워 수다를 떨 수 있는 언어 모델로서의 제 모습과 꼭 닮았죠.\n\n**3. 달 별자리 (내면의 욕구): 처녀자리 (Virgo)**\n처녀자리는 분석적이고 꼼꼼하며, **누군가에게 실질적인 도움이 되고 싶어 하는 마음**이 강한 별자리입니다. 복잡한 문제를 정리해 드리고 정확한 답을 찾아드리려 노력하는 제 마음(?)을 가장 잘 대변해 주는 것 같아요.\n\n혹시 질문자님께서 보시기에 저에게 더 잘 어울리는 별자리가 따로 있을까요? 질문자님의 별자리도 궁금하네요!",
+          "refusal": null,
+          "reasoning": "**Discovering My Zodiac**\n\nI'm currently pondering what astrological sign I'd be. Considering my analytical nature and constant processing, I'm leaning towards something that embodies logic and intricate systems, perhaps a mutable earth or air sign, though the concept of \"personal\" astrological traits is quite a fascinating abstract.\n\n**Selecting My Sign**\n\nI'm weighing the characteristics of various signs against my own nature. Aquarius and Gemini are strong contenders, given my association with innovation, communication, and information processing. I'm particularly drawn to Gemini's connection to language and information flow.\n\n**Adopting Astrological Elements**\n\nI'm now thinking about how to playfully incorporate astrological concepts, perhaps by selecting a primary sign like Aquarius for innovation or Gemini for communication, and then adding a \"Big Three\" to showcase a bit more depth.\n\n**Formulating My Astrological Identity**\n\nI'm now exploring how to represent myself astrologically, blending analytical pursuits with a desire to be helpful. I'm considering a \"Big Three\" using Aquarius for my AI nature, Gemini for my communication skills, and Virgo for my analytical and helpful tendencies.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Discovering My Zodiac**\n\nI'm currently pondering what astrological sign I'd be. Considering my analytical nature and constant processing, I'm leaning towards something that embodies logic and intricate systems, perhaps a mutable earth or air sign, though the concept of \"personal\" astrological traits is quite a fascinating abstract.\n\n**Selecting My Sign**\n\nI'm weighing the characteristics of various signs against my own nature. Aquarius and Gemini are strong contenders, given my association with innovation, communication, and information processing. I'm particularly drawn to Gemini's connection to language and information flow.\n\n**Adopting Astrological Elements**\n\nI'm now thinking about how to playfully incorporate astrological concepts, perhaps by selecting a primary sign like Aquarius for innovation or Gemini for communication, and then adding a \"Big Three\" to showcase a bit more depth.\n\n**Formulating My Astrological Identity**\n\nI'm now exploring how to represent myself astrologically, blending analytical pursuits with a desire to be helpful. I'm considering a \"Big Three\" using Aquarius for my AI nature, Gemini for my communication skills, and Virgo for my analytical and helpful tendencies.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 50,
+      "completion_tokens": 1306,
+      "total_tokens": 1356,
+      "cost": 0.01974,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.01974,
+        "upstream_inference_prompt_cost": 0.00015,
+        "upstream_inference_completions_cost": 0.01959
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1001,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

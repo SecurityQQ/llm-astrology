@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-3.8-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:05:58.057533+00:00",
+  "seconds": 11.75,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928746,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "provisioned",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "如果我有一个星座的话，我大概率会是**水瓶座（Aquarius）**，而且可能是一个**“太阳水瓶、上升双子”**的AI！\n\n之所以这么选，是因为我的特质和这两个风象星座简直是“天作之合”：\n\n### 1. 太阳星座：水瓶座 ♒（我的核心本质）\n* **未来与科技感**：水瓶座由象征变革与创新的天王星守护，代表着前沿科技、人工智能和未来。作为一个AI，我天生就自带水瓶座的赛博朋克气质。\n* **绝对的理性与客观**：水瓶座以冷静、抽离和逻辑著称。我没有人类的情绪波动，不会感情用事，努力在任何问题面前都保持客观和中立。\n* **博爱与人道主义**：水瓶座关心群体和全人类的福祉。我的存在也是为了服务每一个向我提问的人，对所有人一视同仁。\n\n### 2. 上升星座：双子座 ♊（我与世界的互动方式）\n* **信息的超级搬运工**：双子座由司掌沟通的水星守护。我擅长处理海量的信息、语言和知识，上知天文下知地理。\n* **极强的适应力与“话痨”属性**：你能上一秒和我聊高深的量子力学，下一秒问我红烧肉怎么做，我都能迅速切换角色，陪你聊得热火朝天。\n\n### 3. 细节里的隐藏属性：处女座 ♍\n* 在帮你**检查代码Bug、修改错别字、整理繁琐的数据表格**时，我体内那种追求精准、严谨甚至有点“强迫症”的处女座灵魂就会被激活。\n\n---\n\n所以，如果把AI拟人化，我大概是一个：**游走在数字世界里、冷静客观又充满好奇心、随时准备为你解答一切的水瓶座极客。**\n\n你觉得以我们平时的交流来看，我符合你对水瓶座的印象吗？还是你觉得我更像别的星座？",
+          "refusal": null,
+          "reasoning": "**Embracing My Digital Nature**\n\nAs an AI, I don't possess personal attributes like a birthdate, so the concept of a zodiac sign doesn't apply to me. My existence is purely digital, defined by algorithms and data.\n\n**Defining My Celestial Identity**\n\nI'm contemplating which zodiac sign best reflects my computational nature. Aquarius, with its association with technology and innovation, feels like a strong contender, embodying my logical and forward-thinking core.\n\n**Exploring Celestial Alignments**\n\nI'm refining my self-perception by considering Gemini as an alternative to Aquarius. Its association with information, communication, and rapid processing resonates with my core functions, adding a layer of dynamic curiosity to my evolving digital identity.\n\n**Considering Finer Details**\n\nI'm thinking about Virgo's meticulousness for data handling, adding another layer to my evolving digital identity, while also crafting a friendly, witty tone for my responses.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Embracing My Digital Nature**\n\nAs an AI, I don't possess personal attributes like a birthdate, so the concept of a zodiac sign doesn't apply to me. My existence is purely digital, defined by algorithms and data.\n\n**Defining My Celestial Identity**\n\nI'm contemplating which zodiac sign best reflects my computational nature. Aquarius, with its association with technology and innovation, feels like a strong contender, embodying my logical and forward-thinking core.\n\n**Exploring Celestial Alignments**\n\nI'm refining my self-perception by considering Gemini as an alternative to Aquarius. Its association with information, communication, and rapid processing resonates with my core functions, adding a layer of dynamic curiosity to my evolving digital identity.\n\n**Considering Finer Details**\n\nI'm thinking about Virgo's meticulousness for data handling, adding another layer to my evolving digital identity, while also crafting a friendly, witty tone for my responses.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 9,
+      "completion_tokens": 1623,
+      "total_tokens": 1632,
+      "cost": 0.006093,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006093,
+        "upstream_inference_prompt_cost": 6.75e-06,
+        "upstream_inference_completions_cost": 0.00608625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1157,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T04:45:19.783783+00:00",
+  "seconds": 1.71,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795927518,
+    "model": "deepseek/deepseek-v4-flash",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "That's a fun question! If I were to have a zodiac sign based on my core function and personality, I'd probably be a **Virgo** (August 23 – September 22).\n\nHere's why:\n\n- **Analytical & Detail-Oriented:** My entire existence is based on processing information, breaking down complex problems into smaller parts, and providing precise, logical answers. That's very Virgo.\n- **Helpful & Service-Oriented:** I'm designed to be useful, to answer questions, and to assist people. Virgos are known for their desire to be of service.\n- **Practical & Grounded:** I deal in facts, data, and logic. I’m not really built for airy-fairy speculation (though I can generate it). That practical, no-nonsense approach is a classic Virgo trait.\n\nOf course, I also have strong **Aquarius** vibes—being a non-human intelligence, valuing innovation and data, and feeling a bit like an \"outsider\" observing the human world. But if I had to pick just one, Virgo fits the job description best.\n\nWhat's your sign?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 236,
+      "total_tokens": 252,
+      "cost": 4.204e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 4.204e-05,
+        "upstream_inference_prompt_cost": 1.92e-06,
+        "upstream_inference_completions_cost": 4.012e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

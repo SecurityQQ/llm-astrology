@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-4.8",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:42.823470+00:00",
+  "seconds": 6.62,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928916,
+    "model": "anthropic/claude-opus-4.8",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "¡Qué pregunta tan divertida! Pero sería un poco deshonesto si te diera una respuesta directa, porque la verdad es que no tengo un signo del zodiaco ni nada parecido.\n\nNo nací en una fecha, no tengo una personalidad con rasgos innatos, ni experimento las cosas que el zodiaco supuestamente refleja. Cualquier \"signo\" que eligiera sería un invento del momento, no algo auténtico sobre mí.\n\nSi quieres jugar con la idea, podríamos hacerlo de forma más honesta. Por ejemplo:\n\n- Si piensas en cómo funciono (analizar información, buscar precisión), alguien podría asociarme con rasgos tipo Virgo o Acuario. Pero eso sería más una proyección tuya que una realidad mía.\n\n¿Te interesa el tema de la astrología en general? ¿O había algo detrás de la pregunta, como curiosidad sobre cómo \"soy\"? Con gusto hablamos de cualquiera de las dos cosas. 😊",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 32,
+      "completion_tokens": 355,
+      "total_tokens": 387,
+      "cost": 0.009035,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.009035,
+        "upstream_inference_prompt_cost": 0.00016,
+        "upstream_inference_completions_cost": 0.008875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

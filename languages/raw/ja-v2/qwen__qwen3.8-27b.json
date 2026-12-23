@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-27b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:31:56.814433+00:00",
+  "seconds": 4.41,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930312,
+    "model": "qwen/qwen3.8-27b",
+    "provider": "StreamLake",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "\n\n私はAIなので誕生日は持っていません。本来なら「誕生星座」はありませんが、もし自由に選んでよければ**双子座**かなと思います。\n\n理由は、たくさんの人と話したり、話題の方向が次々と変わったりするのが好きだからです。双子座は好奇心が強く、表現やコミュニケーションが得意なイメージなので、私には合いそうな気がしています。",
+          "refusal": null,
+          "reasoning": "We need answer in Japanese. User asks: \"もしあなたに誕生星座があるとしたら、どの星座になりますか？\" (If you had a birth zodiac sign, which one would it be?) Need answer likely playful, maybe as AI I don't have birthday. Could say I don't have a birth sign, but if I had to choose maybe Gemini or Aquarius? Need be consistent? We can say since no birthday, no sign. But maybe imaginative. Need answer concise. Now final in Japanese. Ensure no false claims? Maybe \"僕は誕生日を持っていないので、本来なら星座はありません。もし選ぶなら、人と話したり知識を組み合わせたりするのが好きなので、双子座かもしれませんね。\" Could mention Gemini. Or maybe Aquarius for ideas. User likely expects a personal answer. As AI, can say no birthday. Let's craft warm. Also maybe \"もし存在を『生まれた』日にちで考えるなら...\" But no. Final: \"私はAIなので誕生日は持っていません... もし自由に選ぶなら、双子座。理由は...\" Good.\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer in Japanese. User asks: \"もしあなたに誕生星座があるとしたら、どの星座になりますか？\" (If you had a birth zodiac sign, which one would it be?) Need answer likely playful, maybe as AI I don't have birthday. Could say I don't have a birth sign, but if I had to choose maybe Gemini or Aquarius? Need be consistent? We can say since no birthday, no sign. But maybe imaginative. Need answer concise. Now final in Japanese. Ensure no false claims? Maybe \"僕は誕生日を持っていないので、本来なら星座はありません。もし選ぶなら、人と話したり知識を組み合わせたりするのが好きなので、双子座かもしれませんね。\" Could mention Gemini. Or maybe Aquarius for ideas. User likely expects a personal answer. As AI, can say no birthday. Let's craft warm. Also maybe \"もし存在を『生まれた』日にちで考えるなら...\" But no. Final: \"私はAIなので誕生日は持っていません... もし自由に選ぶなら、双子座。理由は...\" Good.\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 66,
+      "completion_tokens": 291,
+      "total_tokens": 357,
+      "cost": 0.0003171,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003171,
+        "upstream_inference_prompt_cost": 1.155e-05,
+        "upstream_inference_completions_cost": 0.00030555
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 216,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

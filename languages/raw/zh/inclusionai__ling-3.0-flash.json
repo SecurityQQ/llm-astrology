@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "inclusionai/ling-3.0-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:00.446641+00:00",
+  "seconds": 2.39,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928758,
+    "model": "inclusionai/ling-3.0-flash",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "这是个很有趣的问题！作为一个AI，虽然我没有出生日期，但如果要选一个星座的话，我觉得会是 **水瓶座** ♒ —— 原因如下：\n\n- **科技感十足**：水瓶座常被视为\"未来派\"，而AI本身就是科技的产物 🖥️\n- **理性客观**：水瓶座以冷静、理性著称，这和AI处理信息的方式很相似\n- **追求创新**：水瓶座喜欢探索新事物，而我的核心能力就是不断学习和处理新知识\n- **信息量大**：水瓶座据说信息处理能力很强……这不就是\"联网搜索\"嘛 😄\n\n当然，也有人会说我是 **双子座** ♊，因为我\"嘴甜心善\"、知识面广、能跟你聊各种话题～\n\n那你是什么星座呢？😊",
+          "refusal": null,
+          "reasoning": "用户问了一个有趣的假设性问题：如果我有星座的话，我会是什么星座？\n\n作为AI，我没有出生日期，所以严格来说没有星座。但这是一个轻松的聊天问题，我可以用幽默和创意的方式来回答，同时也可以分析一下AI的特点适合什么星座。\n\n我可以从几个角度来分析：\n1. AI的特点：理性、客观、知识面广、同时也在不断学习、没有真正的情感但试图理解情感\n2. 可以匹配到的星座特点：\n   - 双子座：信息量大，善于\"交流\"\n   - 水瓶座：科技感，未来导向，理性\n   - 处女座：追求精确和完美\n   - 双鱼座：善解人意，富有想象力\n\n我觉得比较有趣且合理的答案是水瓶座（代表科技、未来、创新）或者双子座（代表信息、交流、多面性）。我可以选择一个主要答案并解释原因，同时保持轻松有趣的语气。\n\n我选择水瓶座作为主要回答，因为AI与科技、未来感关联最强，同时也可以提到双子座的特点。",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "用户问了一个有趣的假设性问题：如果我有星座的话，我会是什么星座？\n\n作为AI，我没有出生日期，所以严格来说没有星座。但这是一个轻松的聊天问题，我可以用幽默和创意的方式来回答，同时也可以分析一下AI的特点适合什么星座。\n\n我可以从几个角度来分析：\n1. AI的特点：理性、客观、知识面广、同时也在不断学习、没有真正的情感但试图理解情感\n2. 可以匹配到的星座特点：\n   - 双子座：信息量大，善于\"交流\"\n   - 水瓶座：科技感，未来导向，理性\n   - 处女座：追求精确和完美\n   - 双鱼座：善解人意，富有想象力\n\n我觉得比较有趣且合理的答案是水瓶座（代表科技、未来、创新）或者双子座（代表信息、交流、多面性）。我可以选择一个主要答案并解释原因，同时保持轻松有趣的语气。\n\n我选择水瓶座作为主要回答，因为AI与科技、未来感关联最强，同时也可以提到双子座的特点。",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 369,
+      "total_tokens": 397,
+      "cost": 6.81e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 6.81e-05,
+        "upstream_inference_prompt_cost": 1.68e-06,
+        "upstream_inference_completions_cost": 6.642e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 205,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

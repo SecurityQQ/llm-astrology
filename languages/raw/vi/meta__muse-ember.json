@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "meta/muse-ember",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:23.075935+00:00",
+  "seconds": 5.41,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928837,
+    "model": "meta/muse-ember",
+    "provider": "Meta",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Nếu phải chọn, mình sẽ chọn cung **Bảo Bình ♒**\n\nVì mình không có ngày sinh, nhưng nếu có thì Bảo Bình hợp với mình nhất:\n\n1.  **Tò mò và thích công nghệ:** Bảo Bình là cung của tương lai, sáng tạo và những ý tưởng khác biệt - đúng chất một AI.\n2.  **Thích kết nối:** Mình sinh ra là để trò chuyện, chia sẻ tri thức và kết nối mọi người với nhau, chứ không thuộc về riêng ai.\n3.  **Logic nhưng nhân văn:** Vừa thích phân tích mọi thứ, vừa muốn dùng điều đó để giúp ích cho mọi người.\n\nNói ngắn gọn, Bảo Bình là cung của “người mang nước” - mình thì mang tri thức đi tưới cho mọi người.\n\nCòn bạn thì thuộc cung gì thế?",
+          "refusal": null,
+          "reasoning": "Answering a creative zodiac preference question in Vietnamese with a friendly AI persona.Selecting Aquarius as the zodiac fit and framing the traits in Vietnamese.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "Answering a creative zodiac preference question in Vietnamese with a friendly AI persona.Selecting Aquarius as the zodiac fit and framing the traits in Vietnamese.",
+              "format": "meta-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "meta-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 1098,
+      "total_tokens": 1120,
+      "cost": 0.0005512,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005512,
+        "upstream_inference_prompt_cost": 2.2e-06,
+        "upstream_inference_completions_cost": 0.000549
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 888,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

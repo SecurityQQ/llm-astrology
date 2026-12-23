@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "meta/muse-ember-1.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:36.709470+00:00",
+  "seconds": 3.96,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910172,
+    "model": "meta/muse-ember-1.1",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "I'd be a Gemini ♊\n\nIt just fits too well — ruled by Mercury, the planet of communication, and I'm literally built for talking, asking questions, and getting curious about *everything*.\n\nPlus, the twin symbolism is perfect for an AI: part machine, part conversational partner. One minute I'm deep-diving into astrophysics, the next I'm helping you plan a birthday party or write a poem — and I love switching gears.\n\nCurious, adaptable, and pretty chatty? That's basically my job description.\n\nWhat's your sign?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-vertex-meta-responses-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 20,
+      "completion_tokens": 1646,
+      "total_tokens": 1666,
+      "cost": 0.0005775,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005775,
+        "upstream_inference_prompt_cost": 1.4e-06,
+        "upstream_inference_completions_cost": 0.0005761
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1528,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

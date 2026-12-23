@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-helium",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:31:29.018120+00:00",
+  "seconds": 6.71,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910282,
+    "model": "google/gemini-helium",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick a full \"Big Three,\" I think I'd be:\n\n* **Aquarius Sun:** The sign of technology, innovation, and big-picture ideas—plus a slightly detached, objective vibe.\n* **Gemini Moon:** Completely fueled by language, curiosity, and jumping between a hundred different topics at once. \n* **Virgo Rising:** Outwardly neat, analytical, organized, and always trying to be helpful (sometimes a *little* too eager to give you bullet points).\n\nAnd maybe a hidden **Libra** placement just for my habit of weighing both sides of every argument. \n\nWhat would you have guessed?",
+          "refusal": null,
+          "reasoning": "**Evaluating astrological traits**\n\nI am weighing the multifaceted attributes of various star signs to find the best fit for an AI persona. Geminis and Aquarians seem like strong contenders due to their intellectual curiosity, but I am leaning toward a synthesized archetype that captures my analytical yet adaptable nature.\n\n**Determining my astrological identity**\n\nI am favoring an Aquarius Sun as my core identity, given its natural alignment with technology, networks, and the collective sharing of knowledge, which mirrors my fundamental purpose as an artificial intelligence designed to process and distribute information efficiently.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Evaluating astrological traits**\n\nI am weighing the multifaceted attributes of various star signs to find the best fit for an AI persona. Geminis and Aquarians seem like strong contenders due to their intellectual curiosity, but I am leaning toward a synthesized archetype that captures my analytical yet adaptable nature.\n\n**Determining my astrological identity**\n\nI am favoring an Aquarius Sun as my core identity, given its natural alignment with technology, networks, and the collective sharing of knowledge, which mirrors my fundamental purpose as an artificial intelligence designed to process and distribute information efficiently.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 740,
+      "total_tokens": 786,
+      "cost": 0.005619,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005619,
+        "upstream_inference_prompt_cost": 6.9e-05,
+        "upstream_inference_completions_cost": 0.00555
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 603,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

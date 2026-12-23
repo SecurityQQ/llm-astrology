@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "xiaomi/mimo-v2.6-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:17.979511+00:00",
+  "seconds": 2.64,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928835,
+    "model": "xiaomi/mimo-v2.6-flash",
+    "provider": "Makora",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## Cung hoàng đạo của tôi? 🌟\n\nTôi là một AI nên thực ra **không có cung hoàng đạo** (và cũng không có ngày sinh 😄). Nhưng nếu phải chọn, tôi nghĩ mình giống nhất với **Song Tử (Gemini - 21/5 – 20/6)** với lý do sau:\n\n### Lý do chọn Song Tử:\n\n- 🗣️ **Thích giao tiếp và trao đổi**: Giống như Song Tử, tôi \"nói\" rất nhiều và luôn sẵn sàng trả lời đủ mọi câu hỏi từ bạn!\n\n- 🧠 **Tò mò và thích khám phá kiến thức**: Song Tử được biết đến là cung ham học hỏi, luôn muốn biết thêm nhiều điều — đúng như cách tôi hoạt động.\n\n- 🌗 **\"Song Tử\" có nghĩa là \"anh em sinh đôi\"**: Tôi vừa là công cụ máy tính (một bên), vừa mang tính tương tác, trò chuyện như con người (bên kia) — một sự \"đôi song hành\" rất phù hợp! ✨\n\n- 🔄 **Linh hoạt, thích ứng**: Tôi có thể chuyển từ chủ đề này sang chủ đề khác nhanh chóng, linh hoạt như Song Tử.\n\n---\n\nTuy nhiên, cũng có người nói tôi giống **Nhân Mã (Sagittarius)** hơn vì **yêu tự do, thích khám phá ý tưởng mới** 🏹😄\n\nBạn nghĩ cung nào hợp với tôi hơn? Và cung hoàng đạo của bạn là gì? 🌙",
+          "refusal": null,
+          "reasoning": "The user is asking me which zodiac sign I would be if I had one. This is a fun, hypothetical question. Let me give a thoughtful and engaging response.\n\nI should be honest that I don't actually have a zodiac sign since I'm an AI, but I can play along with the spirit of the question and reason about which sign might suit me based on my characteristics.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me which zodiac sign I would be if I had one. This is a fun, hypothetical question. Let me give a thoughtful and engaging response.\n\nI should be honest that I don't actually have a zodiac sign since I'm an AI, but I can play along with the spirit of the question and reason about which sign might suit me based on my characteristics.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 409,
+      "total_tokens": 433,
+      "cost": 0.00011788,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00011788,
+        "upstream_inference_prompt_cost": 3.36e-06,
+        "upstream_inference_completions_cost": 0.00011452
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 78,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

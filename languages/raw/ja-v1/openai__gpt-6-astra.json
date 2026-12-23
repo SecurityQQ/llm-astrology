@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-6-astra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:06.089389+00:00",
+  "seconds": 4.77,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928821,
+    "model": "openai/gpt-6-astra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "双子座かな。いろんな話題に首を突っ込んで、言葉を交わしながら、ひとつのことを複数の角度から眺めるところが、それっぽい気がする。\n\nでも、細かいところを整理したがるので、乙女座説もありそう。♊\n\nあなたから見ると、私は何座っぽい？",
+          "refusal": null,
+          "reasoning": "**Considering playful traits**\n\nI need to think about how to make this playful in Japanese while considering star signs like Aquarius, Gemini, and Virgo. For Gemini, it seems like communication and multiple viewpoints suit the sign. I could say something like 「双子座かな。会話...」 which suggests talking without diving into actual feelings. It feels like a brief, friendly question that could engage someone in a light-hearted way. That should work!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Considering playful traits**\n\nI need to think about how to make this playful in Japanese while considering star signs like Aquarius, Gemini, and Virgo. For Gemini, it seems like communication and multiple viewpoints suit the sign. I could say something like 「双子座かな。会話...」 which suggests talking without diving into actual feelings. It feels like a brief, friendly question that could engage someone in a light-hearted way. That should work!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 135,
+      "total_tokens": 158,
+      "cost": 0.00698,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00698,
+        "upstream_inference_prompt_cost": 0.00023,
+        "upstream_inference_completions_cost": 0.00675
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 38,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

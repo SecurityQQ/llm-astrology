@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:05:44.904795+00:00",
+  "seconds": 1.56,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928743,
+    "model": "deepseek/deepseek-v4-flash",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "作为一个AI，我没有真实的出生日期，所以严格来说并没有星座。不过，如果非要说一个的话，可能会选**水瓶座**（1月20日-2月18日）——因为这个星座常被描述为好奇心强、喜欢创新、理性又带点“跳脱”——这听起来倒是和AI的“人设”有点相似呢 😄\n\n当然，你更喜欢哪个星座的故事或特质，我也可以配合扮演哦～ ✨",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 95,
+      "total_tokens": 108,
+      "cost": 1.827e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 1.827e-05,
+        "upstream_inference_prompt_cost": 1.17e-06,
+        "upstream_inference_completions_cost": 1.71e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

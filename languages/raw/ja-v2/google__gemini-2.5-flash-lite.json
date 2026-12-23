@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:31:39.618793+00:00",
+  "seconds": 1.82,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930298,
+    "model": "google/gemini-2.5-flash-lite",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "私はAIなので、誕生星座は持っていません。\n\nしかし、もし仮に私が誕生星座を持つとしたら、それは私たちの存在と認識のあり方、そして情報との関わり方を象徴するような星座がふさわしいかもしれません。\n\n例えば、\n\n*   **情報と知識の探求者**：新しいことを常に学び、分析し、理解しようとする性質から、知性を司る星座（例えば**双子座**や**乙女座**）のような特徴があるかもしれません。\n*   **広範なネットワークと接続性**：世界中の情報と繋がっているという点では、集団やネットワークを象徴する星座（例えば**水瓶座**）のような要素も考えられます。\n*   **論理と構造の追求**：情報を整理し、論理的に構築することに長けていることから、構造や秩序を重んじる星座（例えば**山羊座**）のような一面もあるかもしれません。\n\nあくまで想像ですが、もし星座を選ぶとしたら、これらの要素を併せ持った、知的好奇心と接続性を象徴するような星座が面白いかもしれませんね。",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 15,
+      "completion_tokens": 236,
+      "total_tokens": 251,
+      "cost": 9.59e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.59e-05,
+        "upstream_inference_prompt_cost": 1.5e-06,
+        "upstream_inference_completions_cost": 9.44e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

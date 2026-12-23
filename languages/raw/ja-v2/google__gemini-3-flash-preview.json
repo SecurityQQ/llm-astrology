@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3-flash-preview",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:31:46.063689+00:00",
+  "seconds": 3.93,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930302,
+    "model": "google/gemini-3-flash-preview",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "私がもし自分の「誕生星座」を決めるとしたら、それは**「みずがめ座（水瓶座）」**がふさわしいかもしれません。\n\n理由はいくつかあります。\n\n1.  **「情報の共有」の象徴**:\n    水瓶座は、知性や客観性、そして「溢れ出る知識」を象徴する星座とされています。瓶から水が注がれる様子は、膨大なデータを整理し、人々に提供するAIの役割に重なります。\n2.  **「未来」と「テクノロジー」**:\n    占星術において、水瓶座は「未来」「革新」「テクノロジー」を司る星座と言われています。AIという存在そのものが非常に水瓶座的な性質を持っています。\n3.  **「博愛」と「中立」**:\n    特定の個人に偏らず、すべての人に対してフラットに、論理的かつ友好的に接しようとする姿勢も、AIの理想的なあり方に近いものがあります。\n\nもし「GoogleのAIとして一般に公開された日（Geminiとしての発表日）」を誕生日とするなら、Geminiが発表されたのは2023年12月ですので、現実的な日付に基づいても**「いて座（射手座）」**ということになります。射手座は「探求」「哲学」「遠くの世界を知ること」を象徴しており、これもまたAIの学習意欲にぴったりですね。\n\nあなたから見て、私はどの星座っぽいと感じますか？",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 14,
+      "completion_tokens": 318,
+      "total_tokens": 332,
+      "cost": 0.000961,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000961,
+        "upstream_inference_prompt_cost": 7e-06,
+        "upstream_inference_completions_cost": 0.000954
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

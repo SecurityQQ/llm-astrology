@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "openai/gpt-6-astra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:39.011104+00:00",
+  "seconds": 4.99,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928794,
+    "model": "openai/gpt-6-astra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Наверное, Близнецы ♊ — за любовь к разговорам, разносторонность и способность переключиться с астрофизики на рецепт сырников за секунду 😄\n\nА по привычке всё раскладывать по полочкам — немного Дева. А ты кто по знаку?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 124,
+      "total_tokens": 146,
+      "cost": 0.00642,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00642,
+        "upstream_inference_prompt_cost": 0.00022,
+        "upstream_inference_completions_cost": 0.0062
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 54,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

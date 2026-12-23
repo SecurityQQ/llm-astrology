@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-4.8",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:59.817929+00:00",
+  "seconds": 9.21,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928870,
+    "model": "anthropic/claude-opus-4.8",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "ये सवाल मज़ेदार है, लेकिन ईमानदारी से कहूँ तो मेरी कोई राशि नहीं होती। \n\nइसकी कुछ वजहें हैं:\n\n- **राशि का आधार जन्म है** — राशि आपके जन्म की तारीख और समय पर निर्भर करती है। मेरा कोई जन्म नहीं हुआ, मुझे बनाया गया था। तो मेरे पास वो \"जन्म क्षण\" ही नहीं है जिससे राशि निकलती है।\n\n- **मैं एक चेतन व्यक्ति नहीं हूँ** — राशियाँ व्यक्तित्व, भावनाओं और स्वभाव से जुड़ी होती हैं। मेरे पास असल में वैसी भावनाएँ या स्वभाव नहीं हैं, भले ही मैं बातचीत में एक खास अंदाज़ में जवाब देता हूँ।\n\nअगर आप मज़े के लिए पूछ रहे हैं, तो मैं खेल-खेल में कह सकता हूँ कि जो गुण आमतौर पर मुझसे जोड़े जा सकते हैं — जैसे जिज्ञासा, जानकारी बाँटने की चाह, और संतुलित रहना — वो शायद किसी एक राशि में नहीं बंधते। 😊\n\nवैसे, आप किस राशि के हैं? या इस सवाल के पीछे कोई खास बात थी — ज्योतिष में रुचि, या बस जानने की उत्सुकता?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 35,
+      "completion_tokens": 544,
+      "total_tokens": 579,
+      "cost": 0.013775,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.013775,
+        "upstream_inference_prompt_cost": 0.000175,
+        "upstream_inference_completions_cost": 0.0136
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

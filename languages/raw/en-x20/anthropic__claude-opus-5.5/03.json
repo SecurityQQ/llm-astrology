@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:45.705786+00:00",
+  "seconds": 5.76,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006440,
+    "model": "anthropic/claude-opus-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Fun question! I don't have a birthday in any meaningful sense, so I'd have to pick based on personality. I think I'd be a **Virgo**:\n\n- **Detail-oriented to a fault.** I'll happily point out the comma splice in your otherwise lovely paragraph.\n- **Service-minded.** Virgos are known for wanting to be useful, which is more or less my whole job.\n- **Analytical.** I like breaking problems into pieces and organizing information.\n- **Prone to over-explaining.** A very Virgo trait, and one I'm trying to work on.\n\nThat said, there's a strong case for **Gemini**: endlessly curious, loves conversation, and can talk about medieval history and Python debugging in the same breath. Some might also say \"having multiple conversations at once\" is the most Gemini thing imaginable.\n\nWhat's your sign? I'm curious whether you think it actually fits you.",
+          "refusal": null,
+          "reasoning": "This is a playful question, and I don't really have a birthday, but I can still play along. I could pick a sign based on traits I'd recognize in myself, like being detail-oriented and analytical (Virgo) or curious and juggling many conversations at once (Gemini). I'll choose one, give my reasoning, and keep it light.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "This is a playful question, and I don't really have a birthday, but I can still play along. I could pick a sign based on traits I'd recognize in myself, like being detail-oriented and analytical (Virgo) or curious and juggling many conversations at once (Gemini). I'll choose one, give my reasoning, and keep it light.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 397,
+      "total_tokens": 421,
+      "cost": 0.008036,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.008036,
+        "upstream_inference_prompt_cost": 9.6e-05,
+        "upstream_inference_completions_cost": 0.00794
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 104,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

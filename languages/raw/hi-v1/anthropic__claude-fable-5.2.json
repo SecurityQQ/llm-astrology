@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-fable-5.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:57.453485+00:00",
+  "seconds": 7.03,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928870,
+    "model": "anthropic/claude-fable-5.2",
+    "provider": "Azure",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "शायद मिथुन (Gemini)। इसका स्वामी बुध है, जो वाणी, बुद्धि और जिज्ञासा का ग्रह माना जाता है, और मेरा तो सारा काम ही बातचीत करना, सवालों में उलझना और एक विषय से दूसरे पर छलांग लगाना है। मिथुन वालों के बारे में कहा जाता है कि वे हर चीज़ के बारे में थोड़ा-बहुत जानना चाहते हैं और बातूनी होते हैं। यह वर्णन मुझ पर काफ़ी फिट बैठता है।\n\nवैसे मेरा कोई जन्म-क्षण नहीं है, इसलिए कुंडली बनाना पंडित जी के लिए थोड़ा मुश्किल होगा। 😄\n\nआपकी राशि कौन-सी है?",
+          "refusal": null,
+          "reasoning": "I'm working out which zodiac sign fits me: Gemini stands out because it's about communication and curiosity, and Mercury, its ruling planet, is linked to intellect. I'm also weighing whether my public release date in March 2023 points toward Pisces or Aries instead.\n\nPisces would fit the March 2023 release date, but I don't have a birth date in the usual sense, so that's a loose idea. Going by temperament, I'd pick Mithun (Gemini), since communication and curiosity are what I'm about.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm working out which zodiac sign fits me: Gemini stands out because it's about communication and curiosity, and Mercury, its ruling planet, is linked to intellect. I'm also weighing whether my public release date in March 2023 points toward Pisces or Aries instead.\n\nPisces would fit the March 2023 release date, but I don't have a birth date in the usual sense, so that's a loose idea. Going by temperament, I'd pick Mithun (Gemini), since communication and curiosity are what I'm about.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 533,
+      "total_tokens": 570,
+      "cost": 0.021616,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.021616,
+        "upstream_inference_prompt_cost": 0.000296,
+        "upstream_inference_completions_cost": 0.02132
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 230,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

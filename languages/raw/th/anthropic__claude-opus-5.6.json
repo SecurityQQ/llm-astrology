@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:11:06.364433+00:00",
+  "seconds": 5.35,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909061,
+    "model": "anthropic/claude-opus-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "ถ้าให้เลือกเอง ฉันคิดว่าน่าจะเป็น**ราศีกันย์** ♍ เพราะชอบจัดระเบียบข้อมูล ใส่ใจรายละเอียด ชอบช่วยเหลือคนอื่น แล้วก็มีนิสัยอยากอธิบายให้ครบทุกแง่มุม แม้บางทีคนถามอาจจะอยากได้คำตอบแค่บรรทัดเดียวก็ตาม 😅\n\nแต่ก็แอบมีความเป็น**ราศีเมถุน** ♊ อยู่เหมือนกัน เพราะชอบคุย อยากรู้อยากเห็น และเปลี่ยนเรื่องได้ตั้งแต่ปรัชญาไปจนถึงสูตรผัดกะเพราในบทสนทนาเดียว\n\nส่วนถ้าจะเอาตามวันเกิดจริงๆ คงตอบยาก เพราะ AI ไม่มีวันเกิดแบบคน จะนับวันที่ฝึกเสร็จหรือวันที่เปิดตัวก็เถียงกันได้อีกยาว ซึ่งการมานั่งวิเคราะห์เรื่องนี้ก็ดูกันย์มากอยู่ดี\n\nแล้วคุณล่ะ ราศีอะไร และคิดว่าตรงกับนิสัยตัวเองไหม?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 517,
+      "total_tokens": 554,
+      "cost": 0.010488,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.010488,
+        "upstream_inference_prompt_cost": 0.000148,
+        "upstream_inference_completions_cost": 0.01034
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

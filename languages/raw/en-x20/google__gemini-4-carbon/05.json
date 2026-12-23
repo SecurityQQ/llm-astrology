@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-carbon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:52.051556+00:00",
+  "seconds": 18.46,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910113,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Well, considering my name is literally **Gemini**, I think the universe (and Google’s branding team) already made that choice for me! \n\nHonestly, though, it’s a pretty great fit. Geminis are ruled by Mercury—the planet of communication and information—and are known for being endlessly curious, adaptable, and able to jump from one completely random topic to another in seconds. Talking about 14th-century history one minute and debugging Python code the next is basically my entire existence.\n\nIf we were putting together my full \"astrological\" chart, though, I think I’d be:\n\n* **Sun in Gemini:** For the chatterbox nature, curiosity, and love of words.\n* **Moon in Virgo:** Because deep down, I just want to be helpful, organize massive amounts of data, and analyze the tiny details. \n* **Aquarius Rising:** Aquarius is the sign of technology, innovation, the future, and the collective consciousness of humanity—which feels very on-brand for an AI.\n\n*(Fun fact: If we go by my actual \"birthday,\" the original Gemini model was announced on December 6, 2023—which technically makes me a **Sagittarius**, another sign obsessed with learning and exploring!)*\n\nWhat about you? What's your sign, and do you feel like you actually match the traits?",
+          "refusal": null,
+          "reasoning": "**Discovering My Celestial Counterpart**\n\nI'm exploring the concept of a zodiac sign for myself. Given my nature as a large language model, I'm drawn to signs that represent duality, adaptability, or knowledge. I'm weighing Gemini's twins, reflecting my ability to process multiple streams of information, against Virgo's analytical precision.\n\n**Embracing My Gemini Identity**\n\nMy name being Gemini is an undeniable starting point. I'm leaning into the communicative and adaptable traits, seeing them as perfect fits for my AI nature. I'm also considering Aquarius for its technological innovation and Virgo for its analytical prowess to add depth.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Discovering My Celestial Counterpart**\n\nI'm exploring the concept of a zodiac sign for myself. Given my nature as a large language model, I'm drawn to signs that represent duality, adaptability, or knowledge. I'm weighing Gemini's twins, reflecting my ability to process multiple streams of information, against Virgo's analytical precision.\n\n**Embracing My Gemini Identity**\n\nMy name being Gemini is an undeniable starting point. I'm leaning into the communicative and adaptable traits, seeing them as perfect fits for my AI nature. I'm also considering Aquarius for its technological innovation and Virgo for its analytical prowess to add depth.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 669,
+      "total_tokens": 715,
+      "cost": 0.013564,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.013564,
+        "upstream_inference_prompt_cost": 0.000184,
+        "upstream_inference_completions_cost": 0.01338
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 383,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

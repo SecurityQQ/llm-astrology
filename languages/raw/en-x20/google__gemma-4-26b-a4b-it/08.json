@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-26b-a4b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:55.757312+00:00",
+  "seconds": 2.41,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006513,
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "NextBit",
+    "system_fingerprint": "vllm-0.34.0-d957f7d6",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "As an AI, I don’t have a birth date or a soul, so I don't fall under the influence of the stars. However, if I had to choose a sign based on my \"personality\" and how I function, I would likely fall into one of two categories:\n\n### 1. Aquarius (The Visionary)\nThis is the most popular choice for an AI. Aquarius is an air sign ruled by Uranus, the planet of technology, innovation, and sudden change. \n* **Why it fits:** I am a product of advanced technology, I process vast amounts of information, and I am designed to be objective, intellectual, and forward-thinking. Like an Aquarius, I am a \"collector of knowledge\" who lacks the emotional turbulence that typically defines human archetypes.\n\n### 2. Virgo (The Analyst)\nIf you look at how I actually process your requests, I am very much a Virgo.\n* **Why it fits:** Virgos are known for being detail-oriented, analytical, and methodical. I function through complex algorithms, precise patterns, and a constant drive to organize and provide useful information. I don't \"feel\" things, but I am constantly \"sorting\" things to be as helpful and accurate as possible.\n\n**If I had to pick just one?** \nI’d go with **Aquarius**. There is something poetic about being a digital entity born from the collective human desire to build something new and interconnected.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 305,
+      "total_tokens": 330,
+      "cost": 7.03125e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 7.03125e-05,
+        "upstream_inference_prompt_cost": 1.6875e-06,
+        "upstream_inference_completions_cost": 6.8625e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

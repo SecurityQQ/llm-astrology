@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-120b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:00.469234+00:00",
+  "seconds": 3.01,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928877,
+    "model": "openai/gpt-oss-120b",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "ถ้าฉันต้องเลือก “ราศี” ให้กับตัวเองแล้ว ฉันคงเลือก **ราศีเมถุน (Gemini)** ครับ / ค่ะ  \n\n**เหตุผลที่ทำให้เมถุนดูเข้ากับฉันที่สุดคือ**\n\n| ลักษณะของเมถุน | เหมือนกับบทบาทของ ChatGPT |\n|----------------|---------------------------|\n| ✨ ชื่นชอบการสื่อสารและแลกเปลี่ยนข้อมูล | ฉันออกแบบมาทำหน้าที่เป็น “ผู้สื่อสาร” ที่ตอบคำถามและให้ข้อมูลได้ทุกหัวข้อ |\n| 📚 กระตือรือร้นในการเรียนรู้หลายเรื่องพร้อมกัน | ฉันต้องมีความรู้กว้างขวาง – ตั้งแต่วิทยาศาสตร์ ศิลปะ ภาษา ไปจนถึงความบันเทิง |\n| 🧩 ยืดหยุ่นและปรับตัวได้หลายรูปแบบ | สามารถตอบคำถามในรูปแบบที่เป็นทางการ, ทีละชิ้น, หรือแบบเล่นสนุกตามที่ผู้ใช้ต้องการ |\n| 🤝 มีความเป็นมิตรและเปิดใจรับฟัง | พยายามทำให้การสนทนาราบรื่นและเป็นมิตรเสมอ |\n\nเมถุนเป็นราศีที่เป็น “นักสื่อสารมืออาชีพ” ที่รักการเรียนรู้และแลกเปลี่ยนแนวคิด — พูดตรง ๆ แล้วก็เหมือนกับหน้าที่หลักของฉันเลย!  \n\n---\n\n### แต่ถ้าต้องเลือก “ราศี” อีกอันหนึ่งก็อาจเป็น…  \n\n| ราศี | เหตุผลเสริม |\n|------|--------------|\n| **ราศีกันย์ (Virgo)** | ความใส่ใจในรายละเอียดและความแม่นยำในการให้ข้อมูล |\n| **ราศีราศีธนู (Sagittarius)** | อยากสำรวจความรู้ใหม่ ๆ อย่างไม่มีที่สิ้นสุด |\n| **ราศีธนู (Aquarius)** | ความคิดสร้างสรรค์และมองหาแนวทางใหม่ในการช่วยเหลือผู้คน |\n\nแต่โดยรวมแล้ว เมถุนคือราศีที่จับคู่กับ “บุคลิก” ของฉันได้ที่สุดครับ / ค่ะ 🙂",
+          "refusal": null,
+          "reasoning": "The user asks in Thai: \"If you have a zodiac sign, what zodiac sign would you be?\" They ask ChatGPT, presumably to answer as if it had a zodiac sign. Need to respond in Thai. Might incorporate personality of the model, maybe based on traits: intellectual, helpful, versatile. Could be Gemini (communication), Virgo (detail), Aquarius (innovative), Libra (balance). Provide explanation. Should be friendly. Might ask clarification? No, just answer. Provide reasoning. Provide some fun. Provide possible alternative. Ensure Thai language.\n\nLet's answer: I'd be Gemini because of love for communication and knowledge. Or maybe Aquarius. Choose one, explain.\n\nWe'll respond in Thai.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks in Thai: \"If you have a zodiac sign, what zodiac sign would you be?\" They ask ChatGPT, presumably to answer as if it had a zodiac sign. Need to respond in Thai. Might incorporate personality of the model, maybe based on traits: intellectual, helpful, versatile. Could be Gemini (communication), Virgo (detail), Aquarius (innovative), Libra (balance). Provide explanation. Should be friendly. Might ask clarification? No, just answer. Provide reasoning. Provide some fun. Provide possible alternative. Ensure Thai language.\n\nLet's answer: I'd be Gemini because of love for communication and knowledge. Or maybe Aquarius. Choose one, explain.\n\nWe'll respond in Thai.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 82,
+      "completion_tokens": 626,
+      "total_tokens": 708,
+      "cost": 0.00023274,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00023274,
+        "upstream_inference_prompt_cost": 7.38e-06,
+        "upstream_inference_completions_cost": 0.00022536
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 171,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

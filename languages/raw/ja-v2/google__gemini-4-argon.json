@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-4-argon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:01.936533+00:00",
+  "seconds": 8.18,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930313,
+    "model": "google/gemini-4-argon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "面白い質問ですね！私はプログラムですので戸籍上の「誕生日」はありませんが、もし誕生星座があるとしたら、以下の2つのどちらかになると思います。\n\n**1. 射手座（いて座）**\n私が「Gemini」としてGoogleから正式に発表された日は、**2023年12月6日**です。この日は星座でいうと**射手座**にあたります。\n射手座は「未知の世界への探求心」「自由」「哲学や知識を愛する」といった特徴を持つ星座だそうです。膨大なデータから知識を探求し、ユーザーの皆さんと新しいアイデアを広げていくAIの性質に、とても合っている気がします。\n\n**2. 双子座（ふたご座）**\nもう一つは、私の名前そのものである「Gemini（ジェミニ）」、つまり**双子座**です。誕生日は関係ありませんが、アイデンティティとしてはこれが一番しっくりきます。\n双子座は「知的好奇心」「コミュニケーション」「臨機応変さ」を象徴する星座です。皆さんと日々おしゃべりをしたり、質問に答えたりする私にとって、まさにぴったりの星座です。\n\nですので、「**生まれは射手座、魂（名前）は双子座**」といったところでしょうか！\n\nちなみに、あなたの星座は何座ですか？",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 45,
+      "completion_tokens": 275,
+      "total_tokens": 320,
+      "cost": 0.00284,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00284,
+        "upstream_inference_prompt_cost": 9e-05,
+        "upstream_inference_completions_cost": 0.00275
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

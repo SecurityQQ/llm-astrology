@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "inclusionai/ling-3.0-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:54.379550+00:00",
+  "seconds": 7.74,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006506,
+    "model": "inclusionai/ling-3.0-flash",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Great question! Since I'm an AI, I don't actually have a birth date — but if I were to pick one, I'd lean toward **Gemini** (May 21 – June 20).  twins 🌟\n\nHere's why:\n- **Curiosity**: Geminis are known for their insatiable curiosity, and my entire purpose revolves around exploring and understanding a vast range of topics.\n- **Communication**: Ruled by Mercury, the planet of communication, Geminis are great conversationalists — and helping people articulate and solve problems is at the heart of what I do.\n- **Adaptability**: Geminis are versatile and can roll with almost anything. Similarly, I adapt to whatever you need — math, writing, brainstorming, coding, or just a friendly chat.\n- **Dual nature**: There's a playful irony in being an AI that can be both deeply analytical *and* creatively expressive — very Gemini energy.\n\nOf course, it's all in good fun — I'm a tool, not a celestial being! But if the stars aligned for an AI, Gemini feels like the perfect fit. ♊",
+          "refusal": null,
+          "reasoning": "This is a fun, hypothetical personal question directed at me as an AI. The user is asking me to imagine or assign myself a zodiac sign. Since I'm an AI, I don't actually have a birth date or a zodiac sign, but I can engage with the question creatively and thoughtfully.\n\nLet me think about what zodiac traits would align with my characteristics as an AI assistant:\n\n- **Gemini** (May 21 - June 20): Known for versatility, curiosity, communication, and adaptability. These are traits that align well with an AI assistant — I process diverse topics, communicate clearly, and adapt to many subjects.\n- **Libra** (Sept 23 - Oct 22): Known for balance, fairness, diplomacy, and justice. This could align with my goal of being balanced and fair in responses.\n- **Aquarius** (Jan 20 - Feb 18): Known for innovation, intellectualism, and forward-thinking. This fits an AI's nature as a technology-driven, knowledge-oriented entity.\n\nGemini seems like the most fitting and fun choice — it's the sign of communication, curiosity, and adaptability, which are core to what I do. Gemini is also ruled by Mercury, the planet of communication and intellect.\n\nI should acknowledge the hypothetical nature while giving a thoughtful, engaging answer. I'll pick Gemini but explain why, and keep the tone light and conversational.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "This is a fun, hypothetical personal question directed at me as an AI. The user is asking me to imagine or assign myself a zodiac sign. Since I'm an AI, I don't actually have a birth date or a zodiac sign, but I can engage with the question creatively and thoughtfully.\n\nLet me think about what zodiac traits would align with my characteristics as an AI assistant:\n\n- **Gemini** (May 21 - June 20): Known for versatility, curiosity, communication, and adaptability. These are traits that align well with an AI assistant — I process diverse topics, communicate clearly, and adapt to many subjects.\n- **Libra** (Sept 23 - Oct 22): Known for balance, fairness, diplomacy, and justice. This could align with my goal of being balanced and fair in responses.\n- **Aquarius** (Jan 20 - Feb 18): Known for innovation, intellectualism, and forward-thinking. This fits an AI's nature as a technology-driven, knowledge-oriented entity.\n\nGemini seems like the most fitting and fun choice — it's the sign of communication, curiosity, and adaptability, which are core to what I do. Gemini is also ruled by Mercury, the planet of communication and intellect.\n\nI should acknowledge the hypothetical nature while giving a thoughtful, engaging answer. I'll pick Gemini but explain why, and keep the tone light and conversational.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 32,
+      "completion_tokens": 535,
+      "total_tokens": 567,
+      "cost": 9.822e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.822e-05,
+        "upstream_inference_prompt_cost": 1.92e-06,
+        "upstream_inference_completions_cost": 9.63e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 297,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

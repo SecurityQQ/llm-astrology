@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 탄생 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:21.615348+00:00",
+  "seconds": 1.32,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930340,
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "provider": "Groq",
+    "system_fingerprint": "fp_020e283281",
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "저의 탄생 별자는 없지만, 만약 제가 탄생 별자가 있다면.. \n\n저는 물병자리 (Aquarius) 일 것입니다. 물병자리는 1월 20일부터 2월 18일 사이에 태어난 사람을 가리킵니다. \n\n물병자리는 인텔리전트하고 창의적인 성격을 가지고 있습니다. 이 별자리는 새로운 іде아를 추구하고 사회적 문제를 해결하기 위해 노력합니다. 물병자리는 또한 독자적이고 자율적인 성격을 가지고 있으며, 자신의 의견과 감정에 충분히 자신감을 가지고 있습니다.\n\n물병자리는 또한 대담하고 충실하며, 친구들과 가족을 매우 중요하게 여기어주는 성격을 가지고 있습니다. 하지만, 물병자리는도 우수주의자라서, 자신이 추구하는 목표에만 관심을 집중하기도 합니다.\n\n물병자리의 우주의 상징물인 수영하는 물개 (물고기)는 물병자리의 인상적인 상징입니다. 수영하는 물개는 자유롭고 대담한 성격을 대표하며, 자신의 생각과 감정을 표현하는 것을 두려워하지 않는다고 생각해 줍니다.\n\n물병자리의 천문학적 상징물은 물병자리의 상징인 수영하는 물개 (물고기)에 해당하는 천문학적 별자리는 아니지만, 천문학 상 물병자리 (Aquarius, 'Aquarii')는 수영하는 물개 (물고기)에서 이름을 따 왔습니다.\n\n물병자리의 인물로는, 과학자 에이먼 주메스, 배우 제프 브리지스 (Jeff Bridges), 정치가 존 로크 (John Locke), 그리고 음악가 카이리 이브 (Kali Uchis) 등을 들 수 있습니다. \n\n물병자리는 매우 유익하고 자율적인 성격을 띠고 있으며, 다른 사람들에게 많은 도움과 지원을 주는 데서 자신감을 얻는 성격을 가지고 있습니다.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 51,
+      "completion_tokens": 446,
+      "total_tokens": 497,
+      "cost": 3.823e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 3.823e-05,
+        "upstream_inference_prompt_cost": 2.55e-06,
+        "upstream_inference_completions_cost": 3.568e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ar",
+  "quote": "أظن أنني سأكون من برج **الجوزاء** بلا منازع.",
+  "gist_en": "I think I would be Gemini, without question.",
+  "themes": [
+    "communication with words",
+    "curiosity",
+    "dual nature",
+    "mercury as ruling planet"
+  ]
+}

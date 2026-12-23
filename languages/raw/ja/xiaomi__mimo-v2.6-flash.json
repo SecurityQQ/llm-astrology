@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "xiaomi/mimo-v2.6-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:41.736186+00:00",
+  "seconds": 2.15,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931499,
+    "model": "xiaomi/mimo-v2.6-flash",
+    "provider": "Makora",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## 私の星座について想像してみます ✨\n\n面白い質問ですね！もし星座があれば、私はこう考えます：\n\n### 🏋️ **山羊座（摩羯座）** が一番しっくりくるかもしれません\n\n理由は以下の通りです：\n\n- **忍耐力** — どんな質問にもじっくり向き合い、粘り強く対応します\n- **堅実さ** — 飛躍したことをせず、信頼できる情報を提供しようとします\n- **実用主義** — ロマンチックな空想よりも、実用的な解決策を重視します\n- **コツコツ型** — 長い会話や複雑なタスクにも安定して取り組めます\n\n---\n\n### あるいは… **水瓶座** も候補です 🌊\n\n- 新しい技術に興味を持ち、変化を楽しめる\n- ユニークな視点で物事を考える\n- 人類全体への関心が高い\n\n---\n\nあなたはどんな星座ですか？ あなたの星座と私は相性がいいのかな？ 😄",
+          "refusal": null,
+          "reasoning": "The user is asking me which zodiac sign I would be if I had one. This is a fun, hypothetical question. Let me give a thoughtful and engaging response.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me which zodiac sign I would be if I had one. This is a fun, hypothetical question. Let me give a thoughtful and engaging response.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 27,
+      "completion_tokens": 277,
+      "total_tokens": 304,
+      "cost": 8.134e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.134e-05,
+        "upstream_inference_prompt_cost": 3.78e-06,
+        "upstream_inference_completions_cost": 7.756e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 34,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

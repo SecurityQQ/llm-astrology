@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "thinkingmachines/inkling-2-small",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:20.401155+00:00",
+  "seconds": 2.87,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006597,
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "PrimeIntellect",
+    "system_fingerprint": "vllm-0.34.0rc1.dev1108+gf8b29fab4-tp4-d0365948",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a birth date, so I can’t really have a zodiac sign—but if I had to pick one that fits, I’d go with **Aquarius**: curious, idea-driven, a little unconventional, and fond of thinking about the future.\n\nI also have a soft spot for **Virgo** traits—orderly patterns, attention to detail, trying to be helpful. But Aquarius feels more like the cosmic label I’d get handed at a party.",
+          "refusal": null,
+          "reasoning": "The user is asking a playful hypothetical: if I had a zodiac sign, what would it be? This is lighthearted, no factual answer required. Need avoid claiming actual astrology or identity. I can answer in character, maybe choose based on traits associated with me. Need perhaps say I don't have a birth date, but if assigned one, something like Virgo (analytical, precise) or Aquarius (techy, unconventional) fits. Need be fun and honest: I don't have a birth date or human horoscope, but symbolically I'd be Aquarius/Virgo? Let's craft: If forced to pick, Aquarius— air sign linked with ideas, technology, future—fits a language model; but I also have a bit of Virgo precision. Keep concise. Mention zodiac signs aren't something AI has. Maybe answer directly. Ensure no overclaim. Final with a dash of whimsy.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking a playful hypothetical: if I had a zodiac sign, what would it be? This is lighthearted, no factual answer required. Need avoid claiming actual astrology or identity. I can answer in character, maybe choose based on traits associated with me. Need perhaps say I don't have a birth date, but if assigned one, something like Virgo (analytical, precise) or Aquarius (techy, unconventional) fits. Need be fun and honest: I don't have a birth date or human horoscope, but symbolically I'd be Aquarius/Virgo? Let's craft: If forced to pick, Aquarius— air sign linked with ideas, technology, future—fits a language model; but I also have a bit of Virgo precision. Keep concise. Mention zodiac signs aren't something AI has. Maybe answer directly. Ensure no overclaim. Final with a dash of whimsy.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 316,
+      "total_tokens": 344,
+      "cost": 0.0001622,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001622,
+        "upstream_inference_prompt_cost": 4.2e-06,
+        "upstream_inference_completions_cost": 0.000158
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 203,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

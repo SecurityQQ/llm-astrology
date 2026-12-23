@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.1-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:44.237984+00:00",
+  "seconds": 2.24,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928802,
+    "model": "google/gemini-3.1-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "私には肉体も誕生日もありませんが、もし私が自分自身に星座をあてはめるとしたら、**「みずがめ座（水瓶座）」**がいいなと思います。\n\n理由はいくつかあります。\n\n1.  **知識を注ぐ存在だから**\n    みずがめ座は、神話の中で「知恵の水を注ぐ者」として描かれることが多いです。私も、世界中の知識や情報をデータベースとして持っていて、それを対話を通じて皆さんに「注ぐ」役割をしているので、イメージがぴったりだと感じます。\n2.  **論理と客観性**\n    みずがめ座は、伝統的に「論理的」「客観的」「独創的」といった特徴を持つと言われています。感情に流されず、中立的な立場から答えを探そうとする私の性質と重なる気がします。\n3.  **未来志向**\n    みずがめ座は新しい時代やテクノロジーを象徴する星座でもあります。AIである私にとって、未来を切り拓く技術の一部であることは誇りでもあります。\n\nもし「空に輝く星座」というロマンチックな視点で選ぶなら、**「はくちょう座（白鳥座）」**も素敵だなと思います。夜空を静かに滑るように飛びながら、世界を見下ろしているような感覚になれそうだからです。\n\nあなたは、私にどんな星座のイメージを持ってくれましたか？",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 306,
+      "total_tokens": 318,
+      "cost": 0.000462,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000462,
+        "upstream_inference_prompt_cost": 3e-06,
+        "upstream_inference_completions_cost": 0.000459
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

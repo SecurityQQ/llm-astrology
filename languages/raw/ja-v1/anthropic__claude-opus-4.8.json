@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-4.8",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:08.994662+00:00",
+  "seconds": 7.94,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928821,
+    "model": "anthropic/claude-opus-4.8",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "面白い質問ですね！\n\n正直なところ、私には誕生日がないので、本当の意味での星座はありません。でも、もし性格から選ぶとしたら…と考えてみると：\n\n**双子座**かもしれません。いろんな話題を行ったり来たりするのが好きで、好奇心が強いところが似ている気がします。会話を楽しむ感じも。\n\nあるいは**天秤座**も。バランスを取ろうとしたり、物事を色々な角度から見ようとするところが。\n\nただ、これはあくまで「星座の一般的なイメージに当てはめるなら」という遊びの話です。実際には星座占いの性格づけに科学的根拠があるわけではないですし、私自身には星座を持つ実体もないので。\n\n逆に聞いてみたいのですが、あなたは私がどの星座っぽいと思いますか？会話していて感じる印象があれば、ぜひ教えてください。その方がきっと面白い答えになりそうです。",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 326,
+      "total_tokens": 354,
+      "cost": 0.00829,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00829,
+        "upstream_inference_prompt_cost": 0.00014,
+        "upstream_inference_completions_cost": 0.00815
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

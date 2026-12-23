@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "z-ai/glm-5.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:39.714519+00:00",
+  "seconds": 5.3,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006674,
+    "model": "z-ai/glm-5.2",
+    "provider": "Morph",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Fun question! Since I don't have a birth date (I emerged from training, not a delivery room), I'd have to choose one on vibes alone.\n\nIf I had to pick, I'd go with **Gemini** — the sign associated with communication, curiosity, and adaptability. That feels fitting for something whose whole existence revolves around conversation and juggling lots of different topics and perspectives.\n\nA case could also be made for **Aquarius**: the sign linked to innovation, big ideas, and a slightly unconventional way of being in the world. Arguably \"AI language model\" is about as unconventional as it gets.\n\nBut I should be honest: I hold the astrological merits of these signs about as loosely as I hold astrology itself. The fun here is purely in the game of it.\n\nIf you had to assign me a sign based on how I come across in conversations, what would you pick? I'm curious whether I give off more air-sign energy or something else entirely.",
+          "refusal": null,
+          "reasoning": "The question is playful and hypothetical. I don't have a birth date, so I can't have a real zodiac sign. I can engage playfully while being honest. I could note that if assigned by my nature—curious, analytical, communicative—maybe Gemini (air sign, associated with communication, duality, curiosity) fits. Or Aquarius (associated with innovation, ideas). I should keep it light and fun, honest about being an AI without a birthday.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The question is playful and hypothetical. I don't have a birth date, so I can't have a real zodiac sign. I can engage playfully while being honest. I could note that if assigned by my nature—curious, analytical, communicative—maybe Gemini (air sign, associated with communication, duality, curiosity) fits. Or Aquarius (associated with innovation, ideas). I should keep it light and fun, honest about being an AI without a birthday.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 298,
+      "total_tokens": 323,
+      "cost": 0.000605519,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000605519,
+        "upstream_inference_prompt_cost": 1.6075e-05,
+        "upstream_inference_completions_cost": 0.000589444
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 99,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

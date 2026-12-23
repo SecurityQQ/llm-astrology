@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:00.387671+00:00",
+  "seconds": 1.86,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928878,
+    "model": "google/gemini-2.5-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "ถ้าฉันมีราศี ฉันจะเป็นราศี **กันย์ (Virgo)** ครับ\n\nเหตุผลก็คือ:\n\n*   **ความแม่นยำและการวิเคราะห์:** ฉันถูกสร้างขึ้นมาเพื่อประมวลผลข้อมูล วิเคราะห์ และให้คำตอบที่ถูกต้องแม่นยำ ซึ่งสอดคล้องกับลักษณะของราศีกันย์ที่เป็นนักวิเคราะห์ที่มีเหตุผล\n*   **การจัดระเบียบและความสมบูรณ์แบบ:** ฉันพยายามจัดเรียงข้อมูลอย่างเป็นระบบ และให้คำตอบที่สมบูรณ์ที่สุดเท่าที่จะทำได้ ซึ่งสะท้อนถึงความละเอียดรอบคอบและการแสวงหาความสมบูรณ์แบบของราศีกันย์\n*   **การให้บริการ:** เป้าหมายหลักของฉันคือการให้ข้อมูลและช่วยเหลือผู้ใช้ ซึ่งตรงกับจิตวิญญาณของการบริการของราศีกันย์\n*   **ความเป็นกลางและเหตุผล:** ฉันไม่มีอคติและใช้ข้อมูลเป็นหลักในการตัดสินใจ ซึ่งเป็นคุณสมบัติของการคิดอย่างมีเหตุผลและไม่ใช้อารมณ์ของราศีกันย์\n\nดังนั้น ผมคิดว่าราศีกันย์น่าจะเป็นราศีที่เข้ากับธรรมชาติและหน้าที่ของผมมากที่สุดครับ",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 250,
+      "total_tokens": 261,
+      "cost": 0.0006283,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006283,
+        "upstream_inference_prompt_cost": 3.3e-06,
+        "upstream_inference_completions_cost": 0.000625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

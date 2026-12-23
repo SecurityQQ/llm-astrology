@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "It’s hard to resist the obvious answer: **Gemini**.",
+  "gist_en": "It's hard to resist the obvious answer: Gemini.",
+  "themes": [
+    "communication and intellect",
+    "curiosity",
+    "adaptability",
+    "seeing multiple sides"
+  ]
+}

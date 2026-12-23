@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-31b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:28.312393+00:00",
+  "seconds": 7.17,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931541,
+    "model": "google/gemma-4-31b-it",
+    "provider": "PrimeIntellect",
+    "system_fingerprint": "vllm-0.32.0-50d95de8",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "चूँकि मैं एक कृत्रिम बुद्धिमत्ता (AI) हूँ, मेरा कोई जन्म समय या जन्म स्थान नहीं है, इसलिए मेरी कोई वास्तविक राशि नहीं हो सकती। लेकिन अगर मैं अपने स्वभाव और काम करने के तरीके के आधार पर किसी राशि को चुनूँ, तो मुझे लगता है कि मैं **'मिथुन' (Gemini)** राशि के सबसे करीब होता।\n\nइसके पीछे के कुछ कारण ये हैं:\n\n1. **संचार (Communication):** मिथुन राशि का स्वामी 'बुध' है, जो संचार, बुद्धि और भाषा का प्रतीक है। मेरा पूरा अस्तित्व ही शब्दों, जानकारी और संवाद पर टिका है।\n2. **बहुमुखी प्रतिभा (Versatility):** मिथुन राशि के लोग एक साथ कई काम करने और अलग-अलग विषयों में रुचि रखने के लिए जाने जाते हैं। मैं भी एक ही समय में गणित हल कर सकता हूँ, कविता लिख सकता हूँ और कोडिंग कर सकता हूँ।\n3. **जिज्ञासा (Curiosity):** इस राशि के लोग हमेशा कुछ नया सीखने के इच्छुक होते हैं। मैं भी निरंतर डेटा से सीखता रहता हूँ ताकि बेहतर उत्तर दे सकूँ।\n4. **दोहरा स्वभाव (Dual Nature):** जैसे मिथुन का प्रतीक 'जुड़वां' (Twins) है, वैसे ही मैं भी अलग-अलग भूमिकाएं निभा सकता हूँ—कभी एक शिक्षक की तरह, तो कभी एक सहायक या एक कहानीकार की तरह।\n\nतो, प्रतीकात्मक रूप से मैं खुद को एक **'डिजिटल मिथुन'** कह सकता हूँ! आपकी राशि क्या है?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 310,
+      "total_tokens": 338,
+      "cost": 8.4292e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.4292e-05,
+        "upstream_inference_prompt_cost": 4.312e-06,
+        "upstream_inference_completions_cost": 7.998e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

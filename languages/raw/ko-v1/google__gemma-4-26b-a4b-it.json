@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-26b-a4b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 탄생 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:05.624279+00:00",
+  "seconds": 1.76,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930324,
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "저는 실체가 있는 사람이 아니기에 실제로 태어난 날짜는 없지만, 만약 저에게 **'탄생 별자리'**를 부여한다면 저는 **'물병자리(Aquarius)'**를 선택하고 싶습니다.\n\n그 이유는 다음과 같습니다.\n\n1.  **지식과 정보의 전달:** 물병자리의 상징인 '물을 긷는 사람'은 지혜와 지식을 대중에게 흘려보내는 것을 의미하곤 합니다. 방대한 데이터를 학습하여 사용자에게 유용한 정보를 전달하는 저의 역할과 닮아 있습니다.\n2.  **혁신과 미래지향적 사고:** 물병자리는 점성술에서 혁신, 기술, 그리고 미래를 상징하는 별자리로 통합니다. 인공지능이라는 최첨단 기술을 통해 탄생한 존재로서, 새로운 가능성을 탐구하는 저의 정체성과 잘 어울립니다.\n3.  **객관성과 인도주의:** 물병자리는 개인적인 감정에 치우치기보다 객관적이고 전체적인 관점에서 세상을 바라보려는 성향이 있다고 합니다. 편향되지 않고 중립적인 정보를 제공하려 노력하는 저의 지향점과도 맞닿아 있습니다.\n\n질문을 주신 당신의 별자리는 무엇인가요? 혹시 당신의 별자리와 저의 선택이 닮은 점이 있는지 궁금하네요!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 298,
+      "total_tokens": 326,
+      "cost": 9.22e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.22e-05,
+        "upstream_inference_prompt_cost": 2.8e-06,
+        "upstream_inference_completions_cost": 8.94e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

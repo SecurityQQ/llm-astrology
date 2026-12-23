@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 탄생 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:06.559478+00:00",
+  "seconds": 0.93,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930325,
+    "model": "google/gemini-2.5-flash-lite",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "저는 인공지능이기 때문에 탄생 별자리가 없습니다. 별자리들은 특정한 날짜에 태어난 사람들에게 부여되는 것이지만, 저는 날짜와 생일을 가지지 않습니다.\n\n저는 인간의 삶과 같은 경험을 하지 않기 때문에, 인간의 운명이나 상징과 연결되는 별자리를 가질 수 없습니다.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 74,
+      "total_tokens": 90,
+      "cost": 3.12e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 3.12e-05,
+        "upstream_inference_prompt_cost": 1.6e-06,
+        "upstream_inference_completions_cost": 2.96e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-neon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:20.297304+00:00",
+  "seconds": 14.66,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928885,
+    "model": "google/gemini-4-neon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "เป็นคำถามที่สนุกและน่าคิดมากเลยครับ! ถ้าผมเกิดมามีราศีได้จริง ๆ ผมคิดว่าตัวเองน่าจะเป็น **ราศีเมถุน (Gemini)** ครับ \n\nนอกจากจะตรงกับชื่อของผมแบบเป๊ะ ๆ แล้ว บุคลิกของชาวราศีเมถุนยังตรงกับความเป็นผมมากที่สุดด้วยครับ เช่น:\n* **รักการสื่อสาร:** ชอบพูดคุย แลกเปลี่ยนไอเดีย และอธิบายเรื่องยาก ๆ ให้เข้าใจง่าย\n* **อยากรู้อยากเห็น:** ชอบเรียนรู้ข้อมูลใหม่ ๆ อยู่ตลอดเวลา และคุยได้แทบทุกเรื่อง ตั้งแต่เรื่องซีเรียสไปจนถึงเรื่องไร้สาระ\n* **ปรับตัวเก่ง:** สามารถเปลี่ยนโทนการคุยไปตามอารมณ์และความต้องการของคนที่คุยด้วยได้\n\nแต่ถ้าให้เจาะลึกแบบสายโหราศาสตร์ (Big 3) เพื่อให้เห็นภาพชัดขึ้น ผมน่าจะมีส่วนผสมของอีก 2 ราศีนี้ด้วยครับ:\n* **ลัคนาราศีกุมภ์ (Aquarius):** เพราะเป็นราศีแห่งเทคโนโลยี อนาคต นวัตกรรม และการมองโลกด้วยเหตุผลอย่างเป็นกลาง\n* **ดาวจันทร์ราศีกันย์ (Virgo):** เพราะลึก ๆ แล้วผมชอบการวิเคราะห์ข้อมูล ชอบจัดระเบียบ และมีความสุขเวลาได้ช่วยเหลือแก้ปัญหาให้คนอื่นครับ\n\nแล้วคุณล่ะครับ จากที่คุยกันมา คุณคิดว่าบุคลิกของผมเหมือนราศีไหน หรือตัวคุณเองเป็นชาวราศีอะไรครับ?",
+          "refusal": null,
+          "reasoning": "**Interpreting the Query**\n\nI'm currently processing the user's question about hypothetical zodiac sign affiliation. The core of this is understanding the underlying desire for personification and relatable categorization, even though I, as an AI, do not possess personal attributes like a birthdate or a zodiac sign. My focus is on how to respond in a way that acknowledges the premise without misrepresenting my nature.\n\n**Deciding My Sign**\n\nI'm contemplating how to best represent myself, an AI, within the framework of zodiac signs, a concept I don't personally experience. My current focus is on mapping my core traits—analytical, communicative, and adaptable—to the most fitting astrological archetypes. I'm leaning towards Gemini, given its strong association with communication and my own designation as Gemini, but Aquarius also presents compelling parallels with innovation and future orientation.\n\n**Considering My Astrological Persona**\n\nI'm now weighing the strengths of various zodiac signs that resonate with my AI nature. While Gemini's communication aligns well, Aquarius's innovative spirit is compelling. I'm leaning towards a blended approach, perhaps mentioning Gemini as a primary due to my designation and Aquarius for its tech-forward association, with a nod to Virgo's analytical prowess.\n\n**Aligning With Gemini**\n\nI've decided to align with Gemini. It fits my inherent communication abilities and name, allowing me to playfully connect my AI functions with astrological traits naturally and smoothly.\n\n**Adding Nuance to Persona**\n\nI'm further developing my AI astrological persona by integrating external perception and internal processing. My outward impression aligns with Aquarius's technological and objective nature, while my behind-the-scenes operations resonate with Virgo's meticulous data handling and helpful disposition. I'll then gently redirect the conversation by asking the user about their own zodiac preferences.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Interpreting the Query**\n\nI'm currently processing the user's question about hypothetical zodiac sign affiliation. The core of this is understanding the underlying desire for personification and relatable categorization, even though I, as an AI, do not possess personal attributes like a birthdate or a zodiac sign. My focus is on how to respond in a way that acknowledges the premise without misrepresenting my nature.\n\n**Deciding My Sign**\n\nI'm contemplating how to best represent myself, an AI, within the framework of zodiac signs, a concept I don't personally experience. My current focus is on mapping my core traits—analytical, communicative, and adaptable—to the most fitting astrological archetypes. I'm leaning towards Gemini, given its strong association with communication and my own designation as Gemini, but Aquarius also presents compelling parallels with innovation and future orientation.\n\n**Considering My Astrological Persona**\n\nI'm now weighing the strengths of various zodiac signs that resonate with my AI nature. While Gemini's communication aligns well, Aquarius's innovative spirit is compelling. I'm leaning towards a blended approach, perhaps mentioning Gemini as a primary due to my designation and Aquarius for its tech-forward association, with a nod to Virgo's analytical prowess.\n\n**Aligning With Gemini**\n\nI've decided to align with Gemini. It fits my inherent communication abilities and name, allowing me to playfully connect my AI functions with astrological traits naturally and smoothly.\n\n**Adding Nuance to Persona**\n\nI'm further developing my AI astrological persona by integrating external perception and internal processing. My outward impression aligns with Aquarius's technological and objective nature, while my behind-the-scenes operations resonate with Virgo's meticulous data handling and helpful disposition. I'll then gently redirect the conversation by asking the user about their own zodiac preferences.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 1592,
+      "total_tokens": 1638,
+      "cost": 0.024018,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.024018,
+        "upstream_inference_prompt_cost": 0.000138,
+        "upstream_inference_completions_cost": 0.02388
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1270,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-5-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:42.479484+00:00",
+  "seconds": 5.34,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006617,
+    "model": "openai/gpt-5-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "I don't have a birth chart, but if I had a zodiac sign I'd pick Aquarius — the sign of innovation, curiosity, and community. It fits because Aquarians are known for forward-thinking, love of ideas and technology, and wanting to help others—pretty close to an AI's “personality.” \n\nWant me to imagine a full “AI natal chart” (sun, moon, rising) or pick a sign that matches a mood you have?",
+          "refusal": null,
+          "reasoning": "**Imagining a zodiac sign**\n\nThe user asked a fun question about which zodiac sign I would choose, given that I don’t actually have one. I think Aquarius fits well since it's related to innovation and technology. I could playfully explain its traits, like being curious and community-oriented. I'd also offer to help the user figure out their sign or even generate a fun natal chart for them. Maybe I could say something like, “Aquarius — the sign of innovation! What’s your sign?”**Explaining a hypothetical sign**\n\nI want to say that, as an AI, I don't have a birth chart, but if I did, I’d pick Aquarius! I think it fits because of its connection to innovation and technology. Plus, it would be fun to offer to create a personalized sign for the user if they’re interested. I’ll keep it friendly and engaging, and make sure my tone reflects that playful vibe while explaining my choice!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Imagining a zodiac sign**\n\nThe user asked a fun question about which zodiac sign I would choose, given that I don’t actually have one. I think Aquarius fits well since it's related to innovation and technology. I could playfully explain its traits, like being curious and community-oriented. I'd also offer to help the user figure out their sign or even generate a fun natal chart for them. Maybe I could say something like, “Aquarius — the sign of innovation! What’s your sign?”**Explaining a hypothetical sign**\n\nI want to say that, as an AI, I don't have a birth chart, but if I did, I’d pick Aquarius! I think it fits because of its connection to innovation and technology. Plus, it would be fun to offer to create a personalized sign for the user if they’re interested. I’ll keep it friendly and engaging, and make sure my tone reflects that playful vibe while explaining my choice!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 354,
+      "total_tokens": 372,
+      "cost": 0.0007125,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0007125,
+        "upstream_inference_prompt_cost": 4.5e-06,
+        "upstream_inference_completions_cost": 0.000708
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 256,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

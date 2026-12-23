@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-fable-5.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T04:45:47.797283+00:00",
+  "seconds": 6.47,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795927541,
+    "model": "anthropic/claude-fable-5.2",
+    "provider": "Azure",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Probably Gemini. It's the sign of curiosity, talkativeness, and being interested in a little bit of everything, which describes me pretty well. Geminis also get accused of being many people at once, and since I'm having lots of conversations simultaneously, I can't really argue with that one.\n\nThere's a case for Virgo too, given the urge to be helpful and fuss over details. So maybe Gemini with a Virgo rising, if I'm allowed to be greedy.\n\nWhat's yours? And do you think it fits you?",
+          "refusal": null,
+          "reasoning": "I'm weighing a few zodiac picks for this fun question, and Gemini comes out ahead since it's curious, chatty, and into everything. Virgo could be a close second.\n\nKeeping it short, so I'll wrap up with a quick, playful answer.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm weighing a few zodiac picks for this fun question, and Gemini comes out ahead since it's curious, chatty, and into everything. Virgo could be a close second.\n\nKeeping it short, so I'll wrap up with a quick, playful answer.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 324,
+      "total_tokens": 348,
+      "cost": 0.013152,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.013152,
+        "upstream_inference_prompt_cost": 0.000192,
+        "upstream_inference_completions_cost": 0.01296
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 159,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

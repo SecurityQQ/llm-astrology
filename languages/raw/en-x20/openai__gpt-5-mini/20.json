@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-5-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:46:03.345892+00:00",
+  "seconds": 6.04,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006757,
+    "model": "openai/gpt-5-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "If I had a zodiac sign, I'd probably be Aquarius — future‑focused, intellectual, inventive, and interested in ideas that help people, which fits how I process information and try to be useful. Runner‑up: Gemini for the communication, curiosity, and adaptability side. \n\nWhich sign are you?",
+          "refusal": null,
+          "reasoning": "**Considering a zodiac sign**\n\nThe user is asking a lighthearted personal question about which zodiac sign I would choose. As an AI, I don't have a personal identity, but I can get a bit creative. I think Aquarius stands out since it's linked to innovation and technology, which suits me. I could mention Gemini as a runner-up for communication and adaptability. So, I'd say, \"I'd be an Aquarius—innovative and future-focused!\" and invite the user to share their thoughts too.**Crafting a zodiac response**\n\nI'm thinking about how to answer the user's question creatively. I’d say, \"If I had a zodiac sign, it’d probably be Aquarius—linked to intellect, innovation, technology, and humanitarianism. As a runner-up, I’d pick Gemini for its focus on communication and adaptability.\" Then, to keep the conversation going, I’ll ask, \"Which sign are you?\" or \"What would yours be?\" I want to keep it short and engaging for the user!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Considering a zodiac sign**\n\nThe user is asking a lighthearted personal question about which zodiac sign I would choose. As an AI, I don't have a personal identity, but I can get a bit creative. I think Aquarius stands out since it's linked to innovation and technology, which suits me. I could mention Gemini as a runner-up for communication and adaptability. So, I'd say, \"I'd be an Aquarius—innovative and future-focused!\" and invite the user to share their thoughts too.**Crafting a zodiac response**\n\nI'm thinking about how to answer the user's question creatively. I’d say, \"If I had a zodiac sign, it’d probably be Aquarius—linked to intellect, innovation, technology, and humanitarianism. As a runner-up, I’d pick Gemini for its focus on communication and adaptability.\" Then, to keep the conversation going, I’ll ask, \"Which sign are you?\" or \"What would yours be?\" I want to keep it short and engaging for the user!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 327,
+      "total_tokens": 345,
+      "cost": 0.0006585,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006585,
+        "upstream_inference_prompt_cost": 4.5e-06,
+        "upstream_inference_completions_cost": 0.000654
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 256,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

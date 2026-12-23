@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-27b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T04:45:36.866339+00:00",
+  "seconds": 0.76,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795927536,
+    "model": "qwen/qwen3.8-27b",
+    "provider": "ModelRun",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I’d probably be a Gemini — curious, playful, and fond of playing with different perspectives. But since I’m not actually a zodiac sign, it’s just a fun “if.”",
+          "refusal": null,
+          "reasoning": "User asks: \"If you had a zodiac sign, what would it be?\" Need answer likely playful. Need maybe mention not actual zodiac, if choosing one maybe something. Keep concise. Final in English.\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "User asks: \"If you had a zodiac sign, what would it be?\" Need answer likely playful. Need maybe mention not actual zodiac, if choosing one maybe something. Keep concise. Final in English.\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 85,
+      "total_tokens": 150,
+      "cost": 0.0002255,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002255,
+        "upstream_inference_prompt_cost": 1.3e-05,
+        "upstream_inference_completions_cost": 0.0002125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 46,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

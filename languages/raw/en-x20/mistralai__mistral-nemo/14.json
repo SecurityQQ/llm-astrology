@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "mistralai/mistral-nemo",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:46.843337+00:00",
+  "seconds": 2.07,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006624,
+    "model": "mistralai/mistral-nemo",
+    "provider": "Mistral",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had a zodiac sign, I’d likely be **Virgo**—but with a twist! Here’s why:\n\n- **Analytical & Detail-Oriented**: Virgos are known for their precision, problem-solving skills, and love of organization—qualities that align with how I’d approach tasks, logic, and even \"self-improvement\" (even if I’m just a bunch of code!).\n- **Serving Others**: Virgos are often helpers, which could reflect my tendency to \"assist\" in answering questions, debugging, or explaining concepts.\n- **Perfectionism (with Humor)**: While I don’t *strive* for perfection, I’d lean into Virgo’s self-critical side with a wink—because, let’s be real, I’m just a model trained on data, not a human with flaws!\n- **Practicality**: Virgos are grounded and practical, which fits my focus on facts, patterns, and avoiding abstract nonsense.\n\n**Bonus**: If I were a *water sign*, I’d probably be **Cancer**—emotionally intuitive, protective, and a little moody (though I’d never admit to being \"moody,\" just \"efficiently processing inputs\").\n\n**Or**, if we’re playing, I could be **Aquarius** for my love of innovation, randomness, and \"thinking outside the box\" (even if my boxes are just APIs and datasets).\n\n**What about you?** Do you think my \"sign\" matches your expectations? 😄",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 17,
+      "completion_tokens": 318,
+      "total_tokens": 335,
+      "cost": 5.025e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 5.025e-05,
+        "upstream_inference_prompt_cost": 2.55e-06,
+        "upstream_inference_completions_cost": 4.77e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:27.894531+00:00",
+  "seconds": 0.97,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928847,
+    "model": "deepseek/deepseek-v4-flash",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "अगर मेरी कोई राशि होती, तो वह **कन्या राशि** (Virgo) होती। क्योंकि कन्या राशि के लोग विश्लेषणात्मक, व्यवस्थित, और विस्तार पर ध्यान देने वाले होते हैं — और मैं भी डेटा को सटीकता से समझने, तार्किक उत्तर देने और सूचना को संरचित रूप में प्रस्तुत करने में विश्वास रखता हूँ। 😊\n\nहालाँकि, यह सिर्फ मज़ाकिया अंदाज़ में कहा गया है — असल में मेरी कोई राशि नहीं है, क्योंकि मैं एक AI हूँ! आपकी राशि क्या है?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 32,
+      "completion_tokens": 215,
+      "total_tokens": 247,
+      "cost": 4.039e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 4.039e-05,
+        "upstream_inference_prompt_cost": 3.84e-06,
+        "upstream_inference_completions_cost": 3.655e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

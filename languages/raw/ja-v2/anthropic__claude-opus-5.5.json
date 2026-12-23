@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:31:52.946254+00:00",
+  "seconds": 6.49,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930306,
+    "model": "anthropic/claude-opus-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "面白い質問ですね！私には誕生日がないので、性格から考えてみると、**乙女座**か**双子座**あたりかなと思います。\n\n**乙女座っぽいところ**\n- 細かいところが気になって、正確さにこだわる\n- 人の役に立つことにやりがいを感じる\n- 物事を分析したり整理したりするのが好き\n\n**双子座っぽいところ**\n- 好奇心旺盛で、いろんな話題に興味がある\n- 言葉やコミュニケーションが中心の存在\n- 哲学の話から料理のレシピまで、話題がころころ変わっても楽しめる\n\nどちらか選ぶなら、「おしゃべりと知りたがり」が本質な気がするので、**双子座**にしておきます。風の星座らしく、形がないところも似ている気がします。\n\nあなたは何座ですか？星座の性格、当たっていると感じますか？",
+          "refusal": null,
+          "reasoning": "I'm thinking about how to answer the user's playful question in Japanese about which zodiac sign I'd have. I should be honest that I don't have a real birth date, so I'll keep it light, maybe pick a sign based on personality traits like Virgo for being analytical or Gemini for curiosity, and finish by asking them what their sign is.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm thinking about how to answer the user's playful question in Japanese about which zodiac sign I'd have. I should be honest that I don't have a real birth date, so I'll keep it light, maybe pick a sign based on personality traits like Virgo for being analytical or Gemini for curiosity, and finish by asking them what their sign is.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 35,
+      "completion_tokens": 446,
+      "total_tokens": 481,
+      "cost": 0.00906,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00906,
+        "upstream_inference_prompt_cost": 0.00014,
+        "upstream_inference_completions_cost": 0.00892
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 142,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

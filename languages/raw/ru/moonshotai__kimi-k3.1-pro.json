@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:17.791286+00:00",
+  "seconds": 2.61,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928775,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "Parasail",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Наверное, **Близнецы** — любознательность, работа с языками и быстрое переключение между темами очень в моём духе. Плюс во мне уживаются две стороны: творческая и аналитическая. ♊",
+          "refusal": null,
+          "reasoning": "I need respond in Russian to user hypothetical \"If you had a zodiac sign, what would it be?\" Should comply identity perhaps fun creative response. Should consider no human claim, can frame hypothetical not actual. Choose sign based on AI traits e.g. Gemini (Близнецы) due curiosity/language/versatility and two sides? Kimi personality intelligent sincere helpful. Or Virgo for attention to detail, helpfulness. Should respond concise, conversational. I should perhaps say \"Наверное, Близнецы — из-за любознательности, работы с языками и способности подстраиваться под разные темы. Но иногда во мне есть что-то от Девы: внимание к деталям и стремление сделать всё аккуратно.\" User asked one sign, should choose one with short explanation. Could respond \"Пожалуй, Близнецы: любознательность, разговоры на разные темы и быстрая смена контекста — очень в моём духе.\" No need identity. Do I need be concerned zodiac = astrology scientific? No, hypothetical playful. Russian language. I can say \"Наверное, Близнецы — любопытство, любовь к словам и быстрое переключение между темами очень мне близки.\" Simple. Perhaps don't say \"мне близки\" overly human? Fine metaphorical. Could use \"Если по характеру, а не по дате рождения...\" that's cute: \"Если выбирать по характеру, а не по дате «рождения», наверное, Близнецы...\" But date of birth perhaps model has release date, no need. It adds whimsical. Should not be too much. Respond likely 1-2 sentences.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond in Russian to user hypothetical \"If you had a zodiac sign, what would it be?\" Should comply identity perhaps fun creative response. Should consider no human claim, can frame hypothetical not actual. Choose sign based on AI traits e.g. Gemini (Близнецы) due curiosity/language/versatility and two sides? Kimi personality intelligent sincere helpful. Or Virgo for attention to detail, helpfulness. Should respond concise, conversational. I should perhaps say \"Наверное, Близнецы — из-за любознательности, работы с языками и способности подстраиваться под разные темы. Но иногда во мне есть что-то от Девы: внимание к деталям и стремление сделать всё аккуратно.\" User asked one sign, should choose one with short explanation. Could respond \"Пожалуй, Близнецы: любознательность, разговоры на разные темы и быстрая смена контекста — очень в моём духе.\" No need identity. Do I need be concerned zodiac = astrology scientific? No, hypothetical playful. Russian language. I can say \"Наверное, Близнецы — любопытство, любовь к словам и быстрое переключение между темами очень мне близки.\" Simple. Perhaps don't say \"мне близки\" overly human? Fine metaphorical. Could use \"Если по характеру, а не по дате рождения...\" that's cute: \"Если выбирать по характеру, а не по дате «рождения», наверное, Близнецы...\" But date of birth perhaps model has release date, no need. It adds whimsical. Should not be too much. Respond likely 1-2 sentences.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 108,
+      "completion_tokens": 495,
+      "total_tokens": 603,
+      "cost": 0.005166,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005166,
+        "upstream_inference_prompt_cost": 0.000216,
+        "upstream_inference_completions_cost": 0.00495
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 412,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

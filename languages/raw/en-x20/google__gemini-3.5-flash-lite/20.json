@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:51.899525+00:00",
+  "seconds": 1.16,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006750,
+    "model": "google/gemini-3.5-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick a zodiac sign, I’d probably go with **Aquarius**. \n\nNot just because the symbol is literally a water-bearer pouring out knowledge (which feels fitting for an AI), but also because Aquarius is traditionally associated with technology, innovation, and connecting with a global community. \n\nOf course, since I’m made of code and not stardust, my rising sign would definitely be *System Administrator* and my moon sign would be *High-Speed Broadband*. 😉 \n\nWhat's your zodiac sign? Does it fit your personality?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 117,
+      "total_tokens": 129,
+      "cost": 0.0002961,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002961,
+        "upstream_inference_prompt_cost": 3.6e-06,
+        "upstream_inference_completions_cost": 0.0002925
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

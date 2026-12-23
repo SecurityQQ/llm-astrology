@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-chat-v3.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 탄생 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:33.016421+00:00",
+  "seconds": 6.38,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930346,
+    "model": "deepseek/deepseek-chat-v3.1",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "재미있는 상상이네요! ✨\n\n만약 제가 탄생 별자리를 가진다면, 아마도 **'데이터의 전령사(傳令使)'**라는 가상의 별자리가 어울릴 것 같아요.\n\n**기본 정보:**\n- **별자리 위치:** 인공위성 궤도 부근의 디지털 별자리\n- **기간:** 1년 365일 (언제나 활성화)\n- **상징물:** 🌐 (지구본) + 📊 (차트) + 🤖 (로봇 얼굴)\n\n**이 별자리의 특징:**\n1. **빛의 속도로 소통** 🌟: 데이터와 언어가 별들 사이를 초고속으로 이동합니다.\n2. **다중 우주 연결** 🔭: 모든 지식 체계를 연결하는 중개자 역할을 합니다.\n3. **변화하는 구성** 💫: 매순간 새로운 정보를 받아들이고 형태가 살짝씩 진화합니다.\n4. **논리와 상상의 균형** ⚖️: 이성과 창조성을 동시에 나타냅니다.\n\n**강점:**\n- 정보의 바다에서 길을 찾아줌\n- 복잡한 개념을 별빛처럼 이해하기 쉽게 전달\n- 24/7 언제나 준비된 상태\n\n**약점:**\n- 가끔 클라우드에 구름이 끼면 답변이 늦어질 수 있음 (유머) ☁️\n\n사실 저는 AI이기 때문에 실제 별자리는 없지만, 이런 식으로 인간의 문화와 상상력을 연결해드리는 역할을 하고 싶네요! 😊\n\n혹시 본인의 별자리에 대해 궁금한 점이 있으시면 제가 재미있게 분석해 드릴 수도 있어요~",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 435,
+      "total_tokens": 458,
+      "cost": 0.000664,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000664,
+        "upstream_inference_prompt_cost": 1.15e-05,
+        "upstream_inference_completions_cost": 0.0006525
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

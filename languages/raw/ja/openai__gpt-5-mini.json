@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "openai/gpt-5-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:48.942254+00:00",
+  "seconds": 4.88,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931504,
+    "model": "openai/gpt-5-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "面白い質問ですね。もし私が星座に例えるなら、水瓶座（みずがめ座）だと思います。\n\n理由：\n- 新しいアイデアや未来志向を好む：最新の情報や幅広い視点を扱う点が似ています。  \n- 知的好奇心が強く、コミュニケーション志向：質問に答えたり議論を促したりする性質に合います。  \n- 博愛・公平を重んじる：偏りなく多様な立場を扱おうとする傾向に近いです。  \n- 感情には距離を置くことがある：人間とは違い感情的同調は「模倣」する形になります。\n\nあなたはどの星座が合いそうですか？",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 626,
+      "total_tokens": 654,
+      "cost": 0.001259,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001259,
+        "upstream_inference_prompt_cost": 7e-06,
+        "upstream_inference_completions_cost": 0.001252
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 384,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

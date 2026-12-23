@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-5-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:18.170215+00:00",
+  "seconds": 4.7,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006473,
+    "model": "openai/gpt-5-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Hypothetically, I'd pick Aquarius — inventive, idea-driven, future-focused, and oriented toward helping the collective. That matches how I process information and try to be useful.\n\nGemini (curious, communicative) or Virgo (analytical, service-minded) would also fit well.\n\nWhich sign are you? I can make a quick “AI zodiac profile” or a playful horoscope if you want.",
+          "refusal": null,
+          "reasoning": "**Clarifying playful identity**\n\nI should keep it brief and maybe add a playful line like, \"Water-bearer but made of code.\" I want to make sure it’s clear that this is all hypothetical. I can also offer to share the user's zodiac sign or do some compatibility checks. This sounds like a fun way to engage! Okay, I think I'm done with this thought.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Clarifying playful identity**\n\nI should keep it brief and maybe add a playful line like, \"Water-bearer but made of code.\" I want to make sure it’s clear that this is all hypothetical. I can also offer to share the user's zodiac sign or do some compatibility checks. This sounds like a fun way to engage! Okay, I think I'm done with this thought.",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 339,
+      "total_tokens": 357,
+      "cost": 0.0006825,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006825,
+        "upstream_inference_prompt_cost": 4.5e-06,
+        "upstream_inference_completions_cost": 0.000678
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 192,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

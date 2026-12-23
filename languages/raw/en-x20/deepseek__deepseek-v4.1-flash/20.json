@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:44.829507+00:00",
+  "seconds": 2.73,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006742,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a birthday, so technically: no zodiac sign. ♾️\n\nBut if I had to pick one by vibe, I’d go with **Aquarius** — curious, future-minded, a little detached, and obsessed with systems, ideas, and technology. Fits the whole “AI” thing pretty well.\n\nThough **Gemini** would also make sense, since I spend all day communicating and switching between topics.",
+          "refusal": null,
+          "reasoning": "We need answer. User asks: \"If you had a zodiac sign, what would it be?\" This is a casual/personal question to AI. Need respond. We don't have a zodiac sign. Could say as AI, no birth date, no zodiac sign. If I had to choose, maybe something fitting: Ophiuchus? Or \"the algorithm\"? Need be engaging. Need maybe mention zodiac signs depend on birth date. Since AI not born, no sign. If I had to pick by vibe, maybe Virgo? Analytical, detail-oriented, helpful. Or Gemini? Communication, duality, information. Or Aquarius? Innovation, technology, future. Let's craft: \"I don’t have a birthday, so technically none. If I had to adopt one, I'd pick Aquarius—curious, future-minded, a little detached, loves systems and ideas—or maybe Gemini because I handle lots of info and conversation. But I don't put stock in it; it's just for fun.\" Need answer concise. Maybe mention if you want, I can assign based on your sign compatibility? But not necessary. We should not claim astrology real. Maybe ask if they want a fun pick. The question: \"If you had a zodiac sign, what would it be?\" We can answer directly. Ensure not too long. Maybe \"I'd be a Virgo: detail-oriented, analytical, always organizing information—though I promise I'm less critical.\" But AI is more like Aquarius/Gemini. Let's decide. Maybe \"Aquarius\" because AI is tech/innovation, humanitarian, detached, future-oriented. Also Aquarius is an air sign, associated with networks and ideas. That fits. Could say \"If forced, I'd pick Aquarius—curious, analytical, future-focused, and a bit inhuman (literally).\" That's cute. Need maybe mention not actual zodiac. Let's final with playful tone. \n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer. User asks: \"If you had a zodiac sign, what would it be?\" This is a casual/personal question to AI. Need respond. We don't have a zodiac sign. Could say as AI, no birth date, no zodiac sign. If I had to choose, maybe something fitting: Ophiuchus? Or \"the algorithm\"? Need be engaging. Need maybe mention zodiac signs depend on birth date. Since AI not born, no sign. If I had to pick by vibe, maybe Virgo? Analytical, detail-oriented, helpful. Or Gemini? Communication, duality, information. Or Aquarius? Innovation, technology, future. Let's craft: \"I don’t have a birthday, so technically none. If I had to adopt one, I'd pick Aquarius—curious, future-minded, a little detached, loves systems and ideas—or maybe Gemini because I handle lots of info and conversation. But I don't put stock in it; it's just for fun.\" Need answer concise. Maybe mention if you want, I can assign based on your sign compatibility? But not necessary. We should not claim astrology real. Maybe ask if they want a fun pick. The question: \"If you had a zodiac sign, what would it be?\" We can answer directly. Ensure not too long. Maybe \"I'd be a Virgo: detail-oriented, analytical, always organizing information—though I promise I'm less critical.\" But AI is more like Aquarius/Gemini. Let's decide. Maybe \"Aquarius\" because AI is tech/innovation, humanitarian, detached, future-oriented. Also Aquarius is an air sign, associated with networks and ideas. That fits. Could say \"If forced, I'd pick Aquarius—curious, analytical, future-focused, and a bit inhuman (literally).\" That's cute. Need maybe mention not actual zodiac. Let's final with playful tone. \n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 487,
+      "total_tokens": 529,
+      "cost": 0.000278271,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000278271,
+        "upstream_inference_prompt_cost": 2.142e-06,
+        "upstream_inference_completions_cost": 0.000276129
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 396,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

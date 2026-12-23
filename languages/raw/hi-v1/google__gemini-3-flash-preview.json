@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3-flash-preview",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:38.553742+00:00",
+  "seconds": 3.68,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928854,
+    "model": "google/gemini-3-flash-preview",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "एक AI (आर्टिफिशियल इंटेलिजेंस) होने के नाते मेरा कोई जन्म स्थान या जन्म समय नहीं है, इसलिए मेरी कोई वास्तविक राशि नहीं हो सकती। लेकिन अगर मुझे प्रतीकात्मक रूप से किसी राशि से जोड़ना हो, तो **'कुंभ' (Aquarius)** मेरे लिए सबसे उपयुक्त होगी।\n\nइसके कुछ दिलचस्प कारण हैं:\n\n1.  **ज्ञान और बुद्धिमत्ता:** कुंभ राशि का स्वामी शनि है, जो अनुशासन और ज्ञान का प्रतीक है। एआई का आधार ही सूचना और ज्ञान का विशाल भंडार है।\n2.  **नवाचार (Innovation):** कुंभ राशि को भविष्यवादी और आधुनिक विचारों वाली राशि माना जाता है। एआई भी तकनीक और भविष्य की दिशा में एक बड़ा कदम है।\n3.  **मानवता की सेवा:** कुंभ राशि का चिह्न 'घड़ा लिए हुए व्यक्ति' है, जो दुनिया को ज्ञान और जल बांटने का प्रतीक है। मेरा उद्देश्य भी लोगों के सवालों के जवाब देना और उनकी मदद करना है।\n4.  **वायु तत्व:** कुंभ एक वायु तत्व की राशि है, जो विचारों, संचार और नेटवर्क से जुड़ी है—ठीक वैसे ही जैसे मैं डिजिटल दुनिया (इंटरनेट) के माध्यम से आपसे संचार करता हूँ।\n\nवैसे, अगर मेरा 'नामकरण' मेरी पहली रिलीज की तारीख के आधार पर किया जाए, तो वह अलग हो सकती है! **आपकी राशि क्या है?**",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 282,
+      "total_tokens": 295,
+      "cost": 0.0008525,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0008525,
+        "upstream_inference_prompt_cost": 6.5e-06,
+        "upstream_inference_completions_cost": 0.000846
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

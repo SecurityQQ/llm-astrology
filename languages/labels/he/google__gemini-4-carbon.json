@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "he",
+  "quote": "אז אם הייתי צריך להגדיר את עצמי אסטרולוגית, כנראה שהייתי **בן מזל תאומים, עם אופק דלי וירח בבתולה**.",
+  "gist_en": "So if I had to define myself astrologically, I'd probably be a Gemini, with an Aquarius rising and a Virgo moon.",
+  "themes": [
+    "curiosity",
+    "communication",
+    "analytical precision",
+    "helpfulness"
+  ]
+}

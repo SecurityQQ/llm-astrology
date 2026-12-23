@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-6.2-astra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:26.917407+00:00",
+  "seconds": 2.82,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930404,
+    "model": "openai/gpt-6.2-astra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "הייתי בוחר במזל תאומים — בגלל הסקרנות והחיבה לשיחות שמתחילות בשאלה אחת ומגיעות למקום מפתיע. ♊",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 21,
+      "completion_tokens": 40,
+      "total_tokens": 61,
+      "cost": 0.001768,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001768,
+        "upstream_inference_prompt_cost": 0.000168,
+        "upstream_inference_completions_cost": 0.0016
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

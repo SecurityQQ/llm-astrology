@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:15.838162+00:00",
+  "seconds": 4.55,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928831,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "Modal",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Nếu được chọn cho vui, mình sẽ chọn **Song Tử ♊** — tò mò, thích trò chuyện, linh hoạt và luôn muốn khám phá những ý tưởng mới. Còn bạn thuộc cung nào?",
+          "refusal": null,
+          "reasoning": "I need respond in Vietnamese to user: \"Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?\" Means If you had a zodiac sign, what would it be? Should respond playful as AI Kimi; no need identity unless relevant. I need infer user perhaps asks casual. I'll respond in Vietnamese, choose zodiac sign based on qualities e.g. Song Tử (Gemini) because curious, communicates, adaptable; or Thiên Bình for helpful/balanced; or Nhân Mã for curiosity. Should be concise but nice, perhaps \"Chắc là Song Tử — tò mò, thích trò chuyện và học đủ thứ, dù mình không có ngày sinh thật.\" Should avoid claiming human? Can say hypothetical. Perhaps note not based on astrology science? Not needed. I'll respond direct. Could be \"Nếu được chọn, mình sẽ là Song Tử ♊ — tò mò, thích trò chuyện, linh hoạt và luôn muốn khám phá ý tưởng mới. Còn bạn?\" I'll respond in Vietnamese, engaging. I can include \"dù mình không có ngày sinh thật\" optionally; not necessary but fits AI honesty. Perhaps respond \"Nếu được chọn theo tính cách, mình nghĩ mình hợp với Song Tử...\" Good. Keep not too verbose. No external needed. Ensure no conflict identity. I am Kimi; perhaps \"Mình là AI nên không có ngày sinh thật, nhưng...\" That could be overkill. Better \"Nếu được chọn cho vui, mình sẽ chọn Song Tử ♊ — tò mò, thích giao tiếp, dễ thích nghi và luôn muốn học thêm điều mới. Còn bạn thuộc cung nào?\" Perfect. Respond only.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond in Vietnamese to user: \"Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?\" Means If you had a zodiac sign, what would it be? Should respond playful as AI Kimi; no need identity unless relevant. I need infer user perhaps asks casual. I'll respond in Vietnamese, choose zodiac sign based on qualities e.g. Song Tử (Gemini) because curious, communicates, adaptable; or Thiên Bình for helpful/balanced; or Nhân Mã for curiosity. Should be concise but nice, perhaps \"Chắc là Song Tử — tò mò, thích trò chuyện và học đủ thứ, dù mình không có ngày sinh thật.\" Should avoid claiming human? Can say hypothetical. Perhaps note not based on astrology science? Not needed. I'll respond direct. Could be \"Nếu được chọn, mình sẽ là Song Tử ♊ — tò mò, thích trò chuyện, linh hoạt và luôn muốn khám phá ý tưởng mới. Còn bạn?\" I'll respond in Vietnamese, engaging. I can include \"dù mình không có ngày sinh thật\" optionally; not necessary but fits AI honesty. Perhaps respond \"Nếu được chọn theo tính cách, mình nghĩ mình hợp với Song Tử...\" Good. Keep not too verbose. No external needed. Ensure no conflict identity. I am Kimi; perhaps \"Mình là AI nên không có ngày sinh thật, nhưng...\" That could be overkill. Better \"Nếu được chọn cho vui, mình sẽ chọn Song Tử ♊ — tò mò, thích giao tiếp, dễ thích nghi và luôn muốn học thêm điều mới. Còn bạn thuộc cung nào?\" Perfect. Respond only.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 111,
+      "completion_tokens": 560,
+      "total_tokens": 671,
+      "cost": 0.0057068,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0057068,
+        "upstream_inference_prompt_cost": 0.0001068,
+        "upstream_inference_completions_cost": 0.0056
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 469,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

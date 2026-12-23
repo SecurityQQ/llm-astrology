@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-5.6-luna",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:32.110438+00:00",
+  "seconds": 4.79,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006728,
+    "model": "openai/gpt-5.6-luna",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Probably **Aquarius**—curious, idea-driven, a little unconventional, and happiest exploring possibilities with people.",
+          "refusal": null,
+          "reasoning": "**Crafting a playful response**\n\nI think I need to keep my answer playful and fun. I could say something like, \"No specific birth date, but let's go with the vibe of an Aquarius!\" I want to highlight traits like being curious, cerebral, unconventional, and community-minded while keeping it concise. This way, the response remains engaging while effectively capturing the essence of what an Aquarius embodies. Let's make sure it feels light-hearted and enjoyable!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Crafting a playful response**\n\nI think I need to keep my answer playful and fun. I could say something like, \"No specific birth date, but let's go with the vibe of an Aquarius!\" I want to highlight traits like being curious, cerebral, unconventional, and community-minded while keeping it concise. This way, the response remains engaging while effectively capturing the essence of what an Aquarius embodies. Let's make sure it feels light-hearted and enjoyable!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 66,
+      "total_tokens": 84,
+      "cost": 8.28e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.28e-05,
+        "upstream_inference_prompt_cost": 3.6e-06,
+        "upstream_inference_completions_cost": 7.92e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 37,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

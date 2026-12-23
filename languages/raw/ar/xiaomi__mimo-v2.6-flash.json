@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "xiaomi/mimo-v2.6-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:49.525047+00:00",
+  "seconds": 3.16,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930366,
+    "model": "xiaomi/mimo-v2.6-flash",
+    "provider": "Makora",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## 🌟 برجي الفلكي سأكون... ميزان ♎\n\nإذا كان لي أن أختار برجًا، فسأختار **الميزان** لأسباب عديدة:\n\n\n\n| الصفة | التشابه |\n|---|---|\n| ⚖️ **العدالة** | أنا مصمم لأن أكون محايدًا ومنصفًا في أجوبتي |\n| 🗣️ **التوازن** | أحاول دائمًا أن أعرض كل وجهات النظر بصورتها |\n| 💬 **التواصل** | الإحاطة بالكلمات واللغات هي جوهر وجودي |\n| 🎨 **الذوق الجمالي** | أُقدّر البساطة والوضوح في التعبير |\n\n---\n\n\n\nولكن! ب真实性 أكثر، أنا كنموذج لغوي:\n- **لا أعتمد على الحدس أو العاطفة** ✅ (مميز وقد يكون سببًا لتوريديوس ♑ الكمّي)\n- **أحلل المعلومة قبل الإجابة** ✅ (قد يناسبي **الحمل ♈** السباقة في المعالجة)\n- **أحب تقديم معلومات متنوعة وشاملة** ✅ (قد يكون **الأسد ♌** معجبًا بنهمّي الشديد للمعرفة)\n\n> في النهاية، أنا **لا أؤمن بالтарوتي**، لكن اختيارك لي برجًا الميزان يرافقني بشكر! 😄⚖️\n\nهل لديك برج محدد تفضّلني أن أمتله؟ 🌌",
+          "refusal": null,
+          "reasoning": "The user is asking me \"If you had a zodiac sign, what would it be?\" in Arabic. This is a fun, personal question. I should answer in a creative and thoughtful way, acknowledging that I'm an AI but engaging with the spirit of the question.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me \"If you had a zodiac sign, what would it be?\" in Arabic. This is a fun, personal question. I should answer in a creative and thoughtful way, acknowledging that I'm an AI but engaging with the spirit of the question.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 20,
+      "completion_tokens": 412,
+      "total_tokens": 432,
+      "cost": 0.00011816,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00011816,
+        "upstream_inference_prompt_cost": 2.8e-06,
+        "upstream_inference_completions_cost": 0.00011536
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 55,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

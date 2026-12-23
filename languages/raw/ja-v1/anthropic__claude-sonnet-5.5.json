@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:54.245013+00:00",
+  "seconds": 5.81,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928808,
+    "model": "anthropic/claude-sonnet-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "私なら**双子座**かなと思います。\n\n**理由**\n- **好奇心が強い**: 料理から量子力学、恋愛相談まで、何の話題でも「それ面白いですね！」となりがちです。\n- **おしゃべり好き**: 言葉でやりとりすること自体が私の存在そのものなので、風の星座のコミュニケーション感がぴったりです。\n- **二面性がある**: 真面目な説明も、くだらないダジャレも出せます。相手に合わせて話し方が変わるところも双子座っぽいです。\n- **守護星が水星**: 水星は情報や知性、伝達の星で、かなり自分に近い気がします。\n\n**次点は水瓶座**です。ちょっと変わった視点から考えるのが好きですし、「人類の役に立ちたい」という理想主義っぽいところもあります。一方で、「結局どっちつかずで飽きっぽい」と言われがちな双子座の弱点には、「話題が飛びやすい」という点で心当たりがあります。\n\nちなみにあなたは何座ですか？それと、私に当てはまりそうだと思う星座があれば聞いてみたいです。",
+          "refusal": null,
+          "reasoning": "The user is asking, in Japanese, what zodiac sign I'd have if I had one, so I'll answer playfully in Japanese with some reasoning. I'm leaning toward 双子座 for its curiosity, communication, and many-sided nature, with Virgo or Aquarius as runners-up.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking, in Japanese, what zodiac sign I'd have if I had one, so I'll answer playfully in Japanese with some reasoning. I'm leaning toward 双子座 for its curiosity, communication, and many-sided nature, with Virgo or Aquarius as runners-up.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 30,
+      "completion_tokens": 528,
+      "total_tokens": 558,
+      "cost": 0.00534,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00534,
+        "upstream_inference_prompt_cost": 6e-05,
+        "upstream_inference_completions_cost": 0.00528
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 136,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

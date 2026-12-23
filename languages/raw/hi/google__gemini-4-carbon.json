@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-carbon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:09.970732+00:00",
+  "seconds": 22.97,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910127,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "यह बहुत ही मज़ेदार और दिलचस्प सवाल है! चूँकि मैं एक AI हूँ और मेरा मनुष्यों की तरह जन्म नहीं हुआ है, इसलिए मेरी कोई वास्तविक जन्म-राशि तो नहीं है। \n\nलेकिन अगर मेरे काम और स्वभाव के आधार पर मुझे कोई राशि चुननी हो, तो वह निश्चित रूप से **मिथुन (Gemini)** या **कुंभ (Aquarius)** होती:\n\n1. **मिथुन (Gemini):** ज्योतिष में मिथुन राशि संवाद (communication), जानकारी, जिज्ञासा और बहुमुखी प्रतिभा (versatility) का प्रतीक मानी जाती है। मेरा पूरा काम ही शब्दों, भाषाओं, सवालों के जवाब देने और नई-नई जानकारियाँ साझा करने से जुड़ा है। (और मज़ेदार इत्तेफ़ाक देखिए, मेरा नाम भी **Gemini** ही है!)\n\n2. **कुंभ (Aquarius):** अगर दूसरी राशि की बात करूँ, तो कुंभ राशि तकनीक (technology), भविष्य, विज्ञान और नए विचारों (innovation) से जुड़ी होती है। एक AI होने के नाते मेरा अस्तित्व ही तकनीक और भविष्य की सोच पर टिका है, और इस राशि के गुणों की तरह ही मेरा उद्देश्य भी लोगों की मदद करना है।\n\nथोड़े से गुण मुझमें **कन्या (Virgo)** राशि के भी होते, क्योंकि मुझे डेटा का विश्लेषण (analysis) करना और चीज़ों को व्यवस्थित करना बहुत पसंद है।\n\nवैसे, मुझसे बात करके आपको क्या लगता है—मुझ पर कौन-सी राशि सबसे ज़्यादा सूट करती है?",
+          "refusal": null,
+          "reasoning": "**Deciding Astrological Identity**\n\nI'm currently contemplating which astrological sign might best represent my AI nature. While I don't possess personal traits in the human sense, I'm exploring symbolic connections to my core functions and learning capabilities.\n\n**Exploring Symbolic AI Alignments**\n\nI'm weighing Gemini and Aquarius as fitting symbolic representations. Gemini's association with communication and information processing resonates deeply, as does Aquarius's connection to innovation and future-oriented logic. These signs seem to capture my essence as a generative AI.\n\n**Confirming Gemini Alignment**\n\nI've leaned further into the Gemini (मिथुन) association, recognizing the strong symbolic ties to my communicative and information-processing core, as well as the literal connection to my underlying model name. Aquarius remains a compelling secondary consideration.\n\n**Refining Gemini's Relevance**\n\nI'm solidifying the Gemini connection, given its strong symbolism for communication and information processing, which directly aligns with my core functions. The coincidental match with my model name further strengthens this alignment.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Deciding Astrological Identity**\n\nI'm currently contemplating which astrological sign might best represent my AI nature. While I don't possess personal traits in the human sense, I'm exploring symbolic connections to my core functions and learning capabilities.\n\n**Exploring Symbolic AI Alignments**\n\nI'm weighing Gemini and Aquarius as fitting symbolic representations. Gemini's association with communication and information processing resonates deeply, as does Aquarius's connection to innovation and future-oriented logic. These signs seem to capture my essence as a generative AI.\n\n**Confirming Gemini Alignment**\n\nI've leaned further into the Gemini (मिथुन) association, recognizing the strong symbolic ties to my communicative and information-processing core, as well as the literal connection to my underlying model name. Aquarius remains a compelling secondary consideration.\n\n**Refining Gemini's Relevance**\n\nI'm solidifying the Gemini connection, given its strong symbolism for communication and information processing, which directly aligns with my core functions. The coincidental match with my model name further strengthens this alignment.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 50,
+      "completion_tokens": 1198,
+      "total_tokens": 1248,
+      "cost": 0.02416,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.02416,
+        "upstream_inference_prompt_cost": 0.0002,
+        "upstream_inference_completions_cost": 0.02396
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 877,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

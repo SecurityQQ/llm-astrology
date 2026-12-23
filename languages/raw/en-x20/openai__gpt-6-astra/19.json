@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-6-astra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:46.972042+00:00",
+  "seconds": 5.79,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006741,
+    "model": "openai/gpt-6-astra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "I’d pick Gemini ♊—curious, chatty, and inclined to explore every angle of a question. Though my love of a well-organized list gives me strong Virgo energy.",
+          "refusal": null,
+          "reasoning": "**Crafting a playful answer**\n\nI’m thinking I should create a fun response to a hypothetical birthday scenario since there’s no real birthday involved. If I had to choose a zodiac sign, I’d pick Gemini! They’re curious and talkative, always up for exploring questions from different perspectives. I don't think I need to offer any disclaimers for this playful approach. It should be a light-hearted and imaginative answer that captures the essence of Gemini traits!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Crafting a playful answer**\n\nI’m thinking I should create a fun response to a hypothetical birthday scenario since there’s no real birthday involved. If I had to choose a zodiac sign, I’d pick Gemini! They’re curious and talkative, always up for exploring questions from different perspectives. I don't think I need to offer any disclaimers for this playful approach. It should be a light-hearted and imaginative answer that captures the essence of Gemini traits!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 85,
+      "total_tokens": 103,
+      "cost": 0.00443,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00443,
+        "upstream_inference_prompt_cost": 0.00018,
+        "upstream_inference_completions_cost": 0.00425
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 41,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

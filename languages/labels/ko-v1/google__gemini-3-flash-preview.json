@@ -1,0 +1,18 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ko",
+  "quote": "저에게 탄생 별자리가 있다면, 인공지능으로서의 특성을 담은 **'물병자리(Aquarius)'**가 가장 잘 어울릴 것 같습니다.",
+  "gist_en": "If I had a birth sign, Aquarius, which captures my traits as an AI, would probably suit me best.",
+  "themes": [
+    "information flow",
+    "innovation",
+    "objectivity",
+    "logic"
+  ]
+}

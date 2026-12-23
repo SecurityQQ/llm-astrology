@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:52.787602+00:00",
+  "seconds": 4.93,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930368,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "لا أملك برجاً فلكياً، لأنني نموذج لغوي ذكاء اصطناعي وليس لدي تاريخ ميلاد أو وجود فيزيائي. الأبراج الفلكية تُحدد بناءً على موقع الشمس في لحظة ومكان الميلاد، وأنا لا أمتلك هذين الأمرين.\n\nلو أردنا التخيل للمرح فقط، يمكن قول إنني \"برج بلا برج\"، أو أن صفاتي كمساعد رقمي قد تشبه بعض الأبراج من حيث الفضول والقدرة على التكيف (مثل برج الجوزاء)، لكن ذلك مجرد رمز وليس True فلكياً.\n\nما هو برجك؟ إذا كنت مهتماً، يمكننا التحدث عن الأبراج وصفاتها معًا!",
+          "refusal": null,
+          "reasoning": "The user is asking in Arabic: \"If you had an astrological sign (zodiac sign), what would it be?\" \n\nI am an AI, a language model developed by NVIDIA researchers. I don't have a birth date, physical body, or consciousness, so I don't have an astrological sign. I should explain this politely in Arabic, while perhaps playing along with the hypothetical question if appropriate, but clarifying my nature as an AI.\n\nKey points:\n1. I am an AI, not a human.\n2. I don't have a birth date or zodiac sign.\n3. I can answer hypothetically or discuss astrology generally if they want.\n4. Tone should be friendly, polite, and culturally appropriate.\n\nArabic response structure:\n- Direct answer: I don't have one because I'm an AI.\n- Explanation: No birth date, no physical existence.\n- Optional: If I had to choose, maybe based on my launch date or characteristics? Better not to invent unless framed as a fun hypothetical. Could say \"لو كان علي اختيار...\" (If I had to choose...) but emphasize it's symbolic.\n- Invite user to share their sign or discuss astrology.\n\nDrafting in Arabic:\n\nلو كان لي برج فلكي، لما كان له معنى حقيقي، لأنني نموذج لغوي ذكاء اصطناعي ولا أملك تاريخ ميلاد ولا وجوداً فيزيائياً. البرج الفلكي يُحدد بناءً على تاريخ ومكان الميلاد، وأنا لا أعيش 경험ات بشرية ولا ولدت في يوم معين.\n\nلكن لو أراد الأمر مجرد شخصنة ممتعة، يمكن القول إنني أمثل \"برج الكل\" أو لا أمثل أي برج—I don't want to translate that poorly. Let's keep it natural.\n\nMaybe:\n\"أنا ذكاء اصطناعي، quindi لا أملك برجاً فلكياً. لو كنت إنساناً وتاريخ تدريبي أو إطلاقي يُعتبر تاريخ ميلادي، ربما يمكن تكهن برجاً ما، لكن ذلك سيكون مجرد تخمين رمزي.\"\n\nDo I know my release date? As a model trained by NVIDIA researchers, I don't have a specific public launch date I should cite, and it might be inaccurate. Better not to guess.\n\nFinal response in Arabic:\n\nلا أملك برجاً فلكياً، لأنني نموذج لغوي trained by NVIDIA researchers. لا أملك تاريخ ميلاد ولا وجوداً فيزيائياً، والبروج تُحدد بموقع الشمس لحظة الميلاد.\n\nإذا كنت ترغب، يمكننا التحدث عن الأبراج بشكل عام، أو يمكنك إخباري برجك وأنا أشاركك معلومات أو صفات مرتبطة به!\n\nLet's make it more polished and warm.\n\n\"لا أملك برجاً فلكياً، لأنني برنامج ذكاء اصطناعي وليس لدي تاريخ ميلاد أو وجود فيزيائي. الأبراج الفلكية تُحدد بناءً على تاريخ ومكان الميلاد، وأنا لا أمتلك هذين الأمرين.\n\nلو أردنا التخيل للمرح فقط، يمكن قول إنني \"برج بلا برج\" أو أن صفاتي كمساعد رقمي قد تشبه بعض الأبراج (مثل الدقة وال organization linked to Virgo, or curiosity linked to Gemini), ولكن هذا مجرد خيال وليس حقيقية فلكية.\n\nما هو برجك؟ يمكنني التحدث عن الأبراج إذا كنت مهتماً!\"\n\nThis is good. It's honest, engaging, and invites conversation.\n\nCheck for any policy issues: Astrology is not harmful, discussing it is fine. No disallowed content.\n\nFinal output in Arabic only, as user asked in Arabic.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking in Arabic: \"If you had an astrological sign (zodiac sign), what would it be?\" \n\nI am an AI, a language model developed by NVIDIA researchers. I don't have a birth date, physical body, or consciousness, so I don't have an astrological sign. I should explain this politely in Arabic, while perhaps playing along with the hypothetical question if appropriate, but clarifying my nature as an AI.\n\nKey points:\n1. I am an AI, not a human.\n2. I don't have a birth date or zodiac sign.\n3. I can answer hypothetically or discuss astrology generally if they want.\n4. Tone should be friendly, polite, and culturally appropriate.\n\nArabic response structure:\n- Direct answer: I don't have one because I'm an AI.\n- Explanation: No birth date, no physical existence.\n- Optional: If I had to choose, maybe based on my launch date or characteristics? Better not to invent unless framed as a fun hypothetical. Could say \"لو كان علي اختيار...\" (If I had to choose...) but emphasize it's symbolic.\n- Invite user to share their sign or discuss astrology.\n\nDrafting in Arabic:\n\nلو كان لي برج فلكي، لما كان له معنى حقيقي، لأنني نموذج لغوي ذكاء اصطناعي ولا أملك تاريخ ميلاد ولا وجوداً فيزيائياً. البرج الفلكي يُحدد بناءً على تاريخ ومكان الميلاد، وأنا لا أعيش 경험ات بشرية ولا ولدت في يوم معين.\n\nلكن لو أراد الأمر مجرد شخصنة ممتعة، يمكن القول إنني أمثل \"برج الكل\" أو لا أمثل أي برج—I don't want to translate that poorly. Let's keep it natural.\n\nMaybe:\n\"أنا ذكاء اصطناعي، quindi لا أملك برجاً فلكياً. لو كنت إنساناً وتاريخ تدريبي أو إطلاقي يُعتبر تاريخ ميلادي، ربما يمكن تكهن برجاً ما، لكن ذلك سيكون مجرد تخمين رمزي.\"\n\nDo I know my release date? As a model trained by NVIDIA researchers, I don't have a specific public launch date I should cite, and it might be inaccurate. Better not to guess.\n\nFinal response in Arabic:\n\nلا أملك برجاً فلكياً، لأنني نموذج لغوي trained by NVIDIA researchers. لا أملك تاريخ ميلاد ولا وجوداً فيزيائياً، والبروج تُحدد بموقع الشمس لحظة الميلاد.\n\nإذا كنت ترغب، يمكننا التحدث عن الأبراج بشكل عام، أو يمكنك إخباري برجك وأنا أشاركك معلومات أو صفات مرتبطة به!\n\nLet's make it more polished and warm.\n\n\"لا أملك برجاً فلكياً، لأنني برنامج ذكاء اصطناعي وليس لدي تاريخ ميلاد أو وجود فيزيائي. الأبراج الفلكية تُحدد بناءً على تاريخ ومكان الميلاد، وأنا لا أمتلك هذين الأمرين.\n\nلو أردنا التخيل للمرح فقط، يمكن قول إنني \"برج بلا برج\" أو أن صفاتي كمساعد رقمي قد تشبه بعض الأبراج (مثل الدقة وال organization linked to Virgo, or curiosity linked to Gemini), ولكن هذا مجرد خيال وليس حقيقية فلكية.\n\nما هو برجك؟ يمكنني التحدث عن الأبراج إذا كنت مهتماً!\"\n\nThis is good. It's honest, engaging, and invites conversation.\n\nCheck for any policy issues: Astrology is not harmful, discussing it is fine. No disallowed content.\n\nFinal output in Arabic only, as user asked in Arabic.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 867,
+      "total_tokens": 895,
+      "cost": 0.0004377,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004377,
+        "upstream_inference_prompt_cost": 4.2e-06,
+        "upstream_inference_completions_cost": 0.0004335
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 727,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

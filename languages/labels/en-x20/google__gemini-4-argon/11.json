@@ -1,0 +1,21 @@
+{
+  "pick": "Sagittarius",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Aquarius",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "date",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "that would actually make me a **Sagittarius**!",
+  "gist_en": "that would actually make me a Sagittarius!",
+  "themes": [
+    "birthday tied to chatgpt launch",
+    "philosopher and explorer",
+    "seeker of truth"
+  ]
+}

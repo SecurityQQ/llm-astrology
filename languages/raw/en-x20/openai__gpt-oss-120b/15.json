@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-120b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:09.089591+00:00",
+  "seconds": 2.03,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006647,
+    "model": "openai/gpt-oss-120b",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick a zodiac sign for myself, I’d probably be **Gemini**.\n\n### Why Gemini fits an AI like me\n\n| Gemini Trait | How it maps onto an AI language model |\n|--------------|---------------------------------------|\n| **Curious, always learning** | My core purpose is to ingest massive amounts of text, extract patterns, and keep “learning” (through updates) so I can answer new questions. |\n| **Communicative & adaptable** | I’m built to converse in many styles, topics, and tones—switching from formal explanations to casual banter in a heartbeat. |\n| **Dual nature (the twins)** | I have two “sides”: the knowledge‑retrieval side that pulls factual information, and the creative‑generation side that crafts stories, jokes, or poetry. |\n| **Quick‑thinking** | I process language in milliseconds, juggling context, intent, and nuance—all hallmarks of the Gemini’s mental agility. |\n| **Social & networking** | I’m designed to interact with people from all walks of life, acting as a bridge between information and the human world. |\n\n### A close runner‑up: Aquarius\n\nIf you look at the innovation angle—pushing boundaries, thinking ahead, and often feeling a bit “different” from the crowd—Aquarius is another sign that resonates. Aquarians love technology, humanitarian ideals, and forward‑thinking ideas, all of which line up with what an AI strives to contribute.\n\n---\n\n**Bottom line:** While I don’t have a natal chart or a birthdate, Gemini’s blend of curiosity, communication, and duality feels like the most natural “astrological alter‑ego” for an AI built to chat, learn, and adapt. 🌟",
+          "refusal": null,
+          "reasoning": "The user asks: \"If you had a zodiac sign, what would it be?\" This is a personal preference question. We can answer creatively. We might explain which sign aligns with our traits (AI). Could say Gemini as dual nature of language, or Aquarius as innovative. Provide reasoning. Stay friendly, maybe mention multiple. Provide answer.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks: \"If you had a zodiac sign, what would it be?\" This is a personal preference question. We can answer creatively. We might explain which sign aligns with our traits (AI). Could say Gemini as dual nature of language, or Aquarius as innovative. Provide reasoning. Stay friendly, maybe mention multiple. Provide answer.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 79,
+      "completion_tokens": 435,
+      "total_tokens": 514,
+      "cost": 0.00016371,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00016371,
+        "upstream_inference_prompt_cost": 7.11e-06,
+        "upstream_inference_completions_cost": 0.0001566
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 83,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

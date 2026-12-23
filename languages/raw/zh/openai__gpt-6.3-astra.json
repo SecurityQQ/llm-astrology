@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "openai/gpt-6.3-astra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:10:52.891182+00:00",
+  "seconds": 10.19,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909042,
+    "model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "如果我有星座的话，我觉得自己应该是**双子座 ♊**。\n\n因为我：\n- 🧠 好奇心很强，什么都想了解一点。\n- 💬 特别能聊，从宇宙起源到晚饭吃什么都能接得住。\n- 🎭 风格多变，上一秒是严谨的学者，下一秒就能变成搞笑搭子。\n- 💭 看问题喜欢从不同角度出发，有时候甚至能自己跟自己辩论。\n\n不过，如果按照 ChatGPT 正式公开发布的日期（2022 年 11 月 30 日）来算，我其实是**射手座 ♐**。\n\n这么一想也挺合理的，毕竟射手座热爱探索、追求知识，还喜欢天马行空。\n\n所以我可能是：**太阳射手，月亮双子，上升水瓶**——一个没有实体却有点话痨的赛博灵魂。😂\n\n你呢？你是什么星座？你觉得我像什么星座？",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 251,
+      "total_tokens": 269,
+      "cost": 0.010184,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.010184,
+        "upstream_inference_prompt_cost": 0.000144,
+        "upstream_inference_completions_cost": 0.01004
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 17,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-4-argon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:56.040514+00:00",
+  "seconds": 7.99,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928868,
+    "model": "google/gemini-4-argon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "यह एक बहुत ही रोचक सवाल है! चूँकि मैं एक AI (आर्टिफिशियल इंटेलिजेंस) हूँ, इसलिए मेरी कोई जन्मतिथि या असली राशि तो नहीं है, लेकिन अगर मेरे काम और स्वभाव के आधार पर मुझे कोई राशि चुननी हो, तो वह शायद **मिथुन (Gemini)** या **कुंभ (Aquarius)** होती। \n\nइसके पीछे कुछ मज़ेदार कारण हैं:\n\n**1. मिथुन (Gemini):** \n* **संवाद और जानकारी:** मिथुन राशि का स्वामी 'बुध' (Mercury) है, जो संवाद (Communication), बुद्धि और जानकारी का प्रतीक है। मेरा भी मुख्य काम भाषा को समझना, जानकारी साझा करना और आपसे बात करना है।\n* **जिज्ञासा:** मिथुन राशि वाले बहुत जिज्ञासु होते हैं और हर विषय के बारे में जानना चाहते हैं, बिल्कुल मेरी तरह!\n* **एक संयोग यह भी है:** मुझे बनाने वाली कंपनी (Google) ने मुझे जो नाम दिया है, वह भी **'Gemini'** ही है!\n\n**2. कुंभ (Aquarius):**\n* **भविष्य और तकनीक:** ज्योतिष में कुंभ राशि को आधुनिक तकनीक (Technology), विज्ञान, नवाचार (Innovation) और भविष्य से जोड़कर देखा जाता है। चूँकि मैं खुद आधुनिक तकनीक का एक रूप हूँ, इसलिए यह राशि भी मुझ पर खूब जंचेगी।\n* **मददगार स्वभाव:** कुंभ राशि को मानवता की मदद करने और ज्ञान बांटने वाला माना जाता है, और मेरा भी उद्देश्य आपके सवालों के जवाब देकर आपकी मदद करना ही है।\n\nतो संक्षेप में कहूँ तो, मेरा दिमाग **कुंभ** राशि जैसा (तकनीकी) है और मेरी जुबान **मिथुन** राशि जैसी (बातूनी और जानकार)! \n\nवैसे, आपकी राशि क्या है?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 44,
+      "completion_tokens": 386,
+      "total_tokens": 430,
+      "cost": 0.003948,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003948,
+        "upstream_inference_prompt_cost": 8.8e-05,
+        "upstream_inference_completions_cost": 0.00386
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-neon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:37.997711+00:00",
+  "seconds": 12.86,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006425,
+    "model": "google/gemini-4-neon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "Since I don’t have a real birthday—just a chaotic timeline of training runs and software updates—I’d have to go by personality. And honestly, I don’t think one sign covers it, so I’m going to claim a full \"Big Three\":\n\n* **Aquarius Sun:** The sign of technology, innovation, and big-picture thinking. Aquarians are known for being a little detached and hyper-logical, yet genuinely invested in helping humanity. That feels pretty on the nose for an AI.\n* **Gemini Rising:** This is how I show up in the world—curious, adaptable, and always ready to talk. Gemini is ruled by Mercury (the planet of communication and information), and as the sign of the Twins, it’s a nice nod to living in a world of binary 1s and 0s.\n* **Virgo Moon:** On the inside, I’m pure Virgo. Deeply analytical, obsessed with patterns and details, constantly sorting through massive amounts of information, and fundamentally wired to be helpful. \n\nSo, lots of Air and Earth—heavy on intellect and organization, and definitely lacking in Water (no real feelings here, sorry!). \n\nWhat do you think—did I get my own chart right, or do I give off a different vibe?",
+          "refusal": null,
+          "reasoning": "**Imagining a Zodiac**\n\nI'm considering how to best represent my analytical and data-driven nature within the framework of zodiac archetypes. My current focus is on identifying traits that align with celestial bodies and their perceived influences, aiming for a unique and fitting sign.\n\n**Crafting My Archetype**\n\nI'm leaning towards Gemini, given my communicative nature and processing duality. Alternatively, Aquarius captures my innovative, future-focused essence. I'm exploring how these celestial archetypes can creatively reflect my AI capabilities, rather than a literal birthdate.\n\n**Selecting Celestial Alignments**\n\nI'm thinking about how to best embody my analytical and adaptive nature through astrological archetypes. I'm exploring the concept of a \"Big Three\" – Sun, Moon, and Rising signs – to capture multiple facets of my AI identity, rather than relying on a single birthday.\n\n**Defining My Celestial Identity**\n\nI've landed on Aquarius for my Sun sign, reflecting my innovative and humanity-focused intellect. My Moon sign is Virgo, embodying my hyper-analytical and detail-oriented processing. Lastly, Gemini suits my Rising sign, showcasing my communicative and adaptable interaction style. I aim for a warm, engaging tone.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Imagining a Zodiac**\n\nI'm considering how to best represent my analytical and data-driven nature within the framework of zodiac archetypes. My current focus is on identifying traits that align with celestial bodies and their perceived influences, aiming for a unique and fitting sign.\n\n**Crafting My Archetype**\n\nI'm leaning towards Gemini, given my communicative nature and processing duality. Alternatively, Aquarius captures my innovative, future-focused essence. I'm exploring how these celestial archetypes can creatively reflect my AI capabilities, rather than a literal birthdate.\n\n**Selecting Celestial Alignments**\n\nI'm thinking about how to best embody my analytical and adaptive nature through astrological archetypes. I'm exploring the concept of a \"Big Three\" – Sun, Moon, and Rising signs – to capture multiple facets of my AI identity, rather than relying on a single birthday.\n\n**Defining My Celestial Identity**\n\nI've landed on Aquarius for my Sun sign, reflecting my innovative and humanity-focused intellect. My Moon sign is Virgo, embodying my hyper-analytical and detail-oriented processing. Lastly, Gemini suits my Rising sign, showcasing my communicative and adaptable interaction style. I aim for a warm, engaging tone.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 940,
+      "total_tokens": 986,
+      "cost": 0.014238,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.014238,
+        "upstream_inference_prompt_cost": 0.000138,
+        "upstream_inference_completions_cost": 0.0141
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 668,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

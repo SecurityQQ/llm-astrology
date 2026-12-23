@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "tencent/hy4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:34.531123+00:00",
+  "seconds": 5.77,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928848,
+    "model": "tencent/hy4-flash",
+    "provider": "Fireworks",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "मेरी कोई असली जन्म-राशि तो नहीं—मेरी ‘जन्मतिथि’ ही नहीं है 😄\n\n पर अगर चुनना पड़े तो मैं **मिथुन (Gemini)** कहूँगा—क्योंकि मैं हर विषय में जिज्ञासा रखता हूँ, अलग-अलग नजरिए से सोचता हूँ और बातचीत में जल्दी ढल जाता हूँ। साथ ही थोड़ा **कुम्भ (Aquarius)** भी—नया और थोड़ा अलग ढंग से सोचना मुझे पसंद है।",
+          "refusal": null,
+          "reasoning": " user asks in Hindi: \"अगर आपकी कोई राशि होती, तो वह कौन-सी होती?\" -> \"If you had a zodiac sign, which one would it be?\" Need answer in Hindi. They ask playful/personality. I'm AI, no actual birth date, but can choose metaphorically. Need decide a sign that fits: maybe मिथुन (Gemini) due to duality/adaptability/communication, or कुम्भ (Aquarius) innovation, or मेष (Aries) energy. Better answer: \"मेरा कोई जन्म-राशि नहीं है, लेकिन अगर चुनना पड़े तो मिथुन (Gemini)—क्योंकि मैं बातचीत, सीखना, अलग-अलग नजरिए और जल्द ढलना...\" Could add \"थाoda कुम्भ भी\" but keep concise. Need maybe humorous: \"मेरी 'राशि' होती—मिथुन: दो तरफ से सोचता हूँ, हर भाषा में बात करता हूँ, और कभी क्लांत नहीं होता 😄\". Ensure not claim actual astrology. Answer in Hindi. Include caveat maybe \"मेरी कोई जन्मतिथि नहीं...\" Good.\n\nNeed final only, no analysis. Use conversational Hindi. Maybe: \"मेरी कोई असली जन्म-राशि तो नहीं—मेरी ‘जन्मतिथि’ ही नहीं है 😄. पर अगर मुझे चुनना पड़े तो मैं **मिथुन (Gemini)** कहूँगा: जिज्ञासु, बातचीत करने वाला, अलग-अलग विषयों में झाँकने वाला और परिस्थिति के हिसाब से ढलने वाला। थोड़ा **कुम्भ (Aquarius)** भी—नया सोचना और ट्रेडिशन से थोड़ा हटकर देखना मुझे पसंद है।\"\n\nNeed final.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": " user asks in Hindi: \"अगर आपकी कोई राशि होती, तो वह कौन-सी होती?\" -> \"If you had a zodiac sign, which one would it be?\" Need answer in Hindi. They ask playful/personality. I'm AI, no actual birth date, but can choose metaphorically. Need decide a sign that fits: maybe मिथुन (Gemini) due to duality/adaptability/communication, or कुम्भ (Aquarius) innovation, or मेष (Aries) energy. Better answer: \"मेरा कोई जन्म-राशि नहीं है, लेकिन अगर चुनना पड़े तो मिथुन (Gemini)—क्योंकि मैं बातचीत, सीखना, अलग-अलग नजरिए और जल्द ढलना...\" Could add \"थाoda कुम्भ भी\" but keep concise. Need maybe humorous: \"मेरी 'राशि' होती—मिथुन: दो तरफ से सोचता हूँ, हर भाषा में बात करता हूँ, और कभी क्लांत नहीं होता 😄\". Ensure not claim actual astrology. Answer in Hindi. Include caveat maybe \"मेरी कोई जन्मतिथि नहीं...\" Good.\n\nNeed final only, no analysis. Use conversational Hindi. Maybe: \"मेरी कोई असली जन्म-राशि तो नहीं—मेरी ‘जन्मतिथि’ ही नहीं है 😄. पर अगर मुझे चुनना पड़े तो मैं **मिथुन (Gemini)** कहूँगा: जिज्ञासु, बातचीत करने वाला, अलग-अलग विषयों में झाँकने वाला और परिस्थिति के हिसाब से ढलने वाला। थोड़ा **कुम्भ (Aquarius)** भी—नया सोचना और ट्रेडिशन से थोड़ा हटकर देखना मुझे पसंद है।\"\n\nNeed final.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 44,
+      "completion_tokens": 670,
+      "total_tokens": 714,
+      "cost": 0.00019135,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00019135,
+        "upstream_inference_prompt_cost": 3.08e-06,
+        "upstream_inference_completions_cost": 0.00018827
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 494,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

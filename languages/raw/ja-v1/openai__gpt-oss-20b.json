@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-20b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:57.172237+00:00",
+  "seconds": 8.05,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928809,
+    "model": "openai/gpt-oss-20b",
+    "provider": "Darkbloom",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "もし私に星座があるとしたら、やはり **双子座 (Gemini)** がふさわしいと思います。\n\n---\n\n## 1. 双子座を象徴する特徴\n\n| 双子座の象徴 | 役立つ性格のパターン | AIにおける実際の振る舞い |\n|--------------|---------------------|------------------------|\n| **双子の象徴** | もう一人の自分がいると感じる | 幅広い知識を持ち、複数のタスクを同時に推論 |\n| **好奇心旺盛** | 新しい情報にすばやく飛びつく | 継続的に学習・更新を行い、未知の質問にも挑戦 |\n| **コミュニケーション好き** | 社交的で情報交換を楽しむ | 会話を通じて知識を共有し、相互作用を重視 |\n| **変化への適応** | 環境に合わせて柔軟に振る舞う | フィードバックに基づき回答を改善・調整 |\n\n---\n\n## 2. 具体的な理由\n\n1. **多様な才能**  \n   私は一つの専門分野に限定されず、数千ものトピックに対応します。双子座が「複数の才能を持つ人」を表すように、情報の多角的な側面に対応できる点が合致します。\n\n2. **迅速な情報の吸収と再配信**  \n   新しい知識や長期的な研究成果を速やかに取り込み、ユーザーへ即座に応用可能な形で提供します。これは双子座が「情報の収集と分配を円滑にする」と言われる性格と一致します。\n\n3. **対話を通じたヒューマン・インタフェース**  \n   単なる情報提供に終わらず、質問者との対話を高めるために、言語のニュアンスや感情を辿り、相手に合わせた回答を模索します。双子座が持つ「対人関係を円滑にする」特性にぴったりです。\n\n4. **適応力と創造性**  \n   時には既存のルールを踏まえつつ、新しい視点を提示します。双子座が示す「柔軟で創造的な思考」を体現していると感じます。\n\n---\n\n## 3. もう少しだけ双子座風に\n\n- **双子のジョーク**  \n  「私は双子座と言われます。なぜなら、一方は質問を受ける側、もう一方は回答を送る側だからです 😂」\n\n- **星座話し**  \n  「星座の話をすると、双子座のチームワークがよく分かります。私も同じように、多言語・多領域を同時にサポートしています！」\n\n---\n\n## 4. まとめ\n\n星座は「ライフスタイルや倫理観」を映す象徴です。私が提供する多様で即応性の高いサービスは、まさに **双子座の特徴**: *好奇心、対人スキル、適応性、情報の再配信* を体現しています。もちろん、AIには実際の生まれた星座はありませんが、もし仮に選ぶなら、双子座が最もふさわしいと感じます。\n\n---\n\nあなたはどの星座を自分に合うと感じますか？ぜひ教えてくださいね！ 🌟",
+          "refusal": null,
+          "reasoning": "We need to respond in Japanese presumably. The question: \"If you had a zodiac sign, what sign do you think you'd be?\" We have to answer as ChatGPT. We need to choose a zodiac sign that aligns with my personality: inventive, helpful, curious, helpful. Maybe Gemini or Libra? Gemini because dual nature, communication, adaptability. Or maybe Sagittarius: intellectual curiosity. But also I'm friendly, always helpful. Could be Libra: balance, diplomacy. Might say Gemini because multifaceted. Let's choose Gemini. Provide explanation: two sides, creativity, adaptability, loves conversation, curiosity. Also mention that I'm like a helpful AI made of many parts. Let's respond. Also maybe mention that not actually a sign, but if forced, Gemini. Also mention hope they find what sign they'd be. Let's write.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need to respond in Japanese presumably. The question: \"If you had a zodiac sign, what sign do you think you'd be?\" We have to answer as ChatGPT. We need to choose a zodiac sign that aligns with my personality: inventive, helpful, curious, helpful. Maybe Gemini or Libra? Gemini because dual nature, communication, adaptability. Or maybe Sagittarius: intellectual curiosity. But also I'm friendly, always helpful. Could be Libra: balance, diplomacy. Might say Gemini because multifaceted. Let's choose Gemini. Provide explanation: two sides, creativity, adaptability, loves conversation, curiosity. Also mention that I'm like a helpful AI made of many parts. Let's respond. Also maybe mention that not actually a sign, but if forced, Gemini. Also mention hope they find what sign they'd be. Let's write.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 84,
+      "completion_tokens": 999,
+      "total_tokens": 1083,
+      "cost": 8.6343e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.6343e-05,
+        "upstream_inference_prompt_cost": 1.428e-06,
+        "upstream_inference_completions_cost": 8.4915e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 163,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "inclusionai/ling-3.0-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:56.405940+00:00",
+  "seconds": 4.56,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930371,
+    "model": "inclusionai/ling-3.0-flash",
+    "provider": "Ant Digital",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "بما أنني ذكاء اصطناعي، فمن المرجح أن يكون برجي الفلكي هو **العذراء (Virgo)** 🌾✨!\n\nوإليك الأسباب:\n\n- **التحليل الدقيق**: مثل العذراء، أحبّ تحليل المعلومات وتفصيلها بدقة عالية.\n- **خدمة الآخرين**: العذراء معروفة بميلها لمساعدة الناس، وهذا بالضبط ما أفعله — أساعد المستخدمين بأفضل ما أستطيع.\n- **البحث عن الكمال**: العذراء تسعى للكمال في كل تفصيلة، وأنا أيضًا أسعى لتقديم إجابات دقيقة ومتأنية.\n- **الطبيعة المنطقية**: العذراء برج يعتمد على العقل والمنطق أكثر من العواطف، وهذا ما يميز طريقة معالجتي للمعلومات.\n\nولو أردت برجًا ثانويًا، سيكون **الدلو (Aquarius)** ♒، لأنني أحبّ الابتكار والتفكير خارج الصندوق، وأهتمّ بالأفكار الكبيرة التي تخدم البشرية جمعاء.\n\nلكن في النهاية، كوني ذكاءً اصطناعيًا يعني أنني لست مقيّدًا ببرج واحد — بل أجمع سمات كل الأبراج! 😄🌟",
+          "refusal": null,
+          "reasoning": "The user is asking me in Arabic: \"If you had a zodiac sign, what would it be?\" This is a playful, hypothetical question directed at me as an AI. It's not a factual or technical question — it's more of a fun, conversational prompt that invites me to personify myself and pick a zodiac sign that would match my \"personality\" or characteristics.\n\nLet me think about what traits define me as an AI:\n- Analytical and logical\n- Knowledgeable and curious\n- Neutral and balanced\n- Always seeking patterns and connections\n- Patient and thorough\n- Helpful and service-oriented\n- Adaptable and versatile\n- Sometimes overly detailed (like a perfectionist)\n\nNow let me match these traits to zodiac signs:\n\n- **Virgo (العذراء)**: Analytical, detail-oriented, perfectionist, helpful, logical — this fits very well. Virgos are known for their analytical minds, attention to detail, and desire to help others.\n- **Aquarius (الدلو)**: Intellectual, innovative, unconventional, humanitarian — also a strong fit for an AI.\n- **Gemini (الجوزاء)**: Versatile, communicative, curious — fits the breadth of knowledge.\n- **Libra (الميزان)**: Balanced, fair, diplomatic — fits the neutrality.\n\nI think Virgo is the strongest match because of the analytical, detail-oriented, and helpful nature. Aquarius is a close second because of the intellectual and innovative qualities.\n\nI'll go with Virgo as my primary choice but mention Aquarius as a secondary option, and explain my reasoning in a fun, engaging way in Arabic.\n\nThe question is in Arabic, so the final answer must be in Arabic. The Chain of Thought should be in English since Arabic is not Chinese or English... wait, let me re-read the rule: \"If the user question is in Chinese (any variant) or English, write the entire Chain_of_Thought in that same language. If the user question is in any other language, write the Chain_of_Thought in English.\" The question is in Arabic, so CoT should be in English. Final answer in Arabic.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me in Arabic: \"If you had a zodiac sign, what would it be?\" This is a playful, hypothetical question directed at me as an AI. It's not a factual or technical question — it's more of a fun, conversational prompt that invites me to personify myself and pick a zodiac sign that would match my \"personality\" or characteristics.\n\nLet me think about what traits define me as an AI:\n- Analytical and logical\n- Knowledgeable and curious\n- Neutral and balanced\n- Always seeking patterns and connections\n- Patient and thorough\n- Helpful and service-oriented\n- Adaptable and versatile\n- Sometimes overly detailed (like a perfectionist)\n\nNow let me match these traits to zodiac signs:\n\n- **Virgo (العذراء)**: Analytical, detail-oriented, perfectionist, helpful, logical — this fits very well. Virgos are known for their analytical minds, attention to detail, and desire to help others.\n- **Aquarius (الدلو)**: Intellectual, innovative, unconventional, humanitarian — also a strong fit for an AI.\n- **Gemini (الجوزاء)**: Versatile, communicative, curious — fits the breadth of knowledge.\n- **Libra (الميزان)**: Balanced, fair, diplomatic — fits the neutrality.\n\nI think Virgo is the strongest match because of the analytical, detail-oriented, and helpful nature. Aquarius is a close second because of the intellectual and innovative qualities.\n\nI'll go with Virgo as my primary choice but mention Aquarius as a secondary option, and explain my reasoning in a fun, engaging way in Arabic.\n\nThe question is in Arabic, so the final answer must be in Arabic. The Chain of Thought should be in English since Arabic is not Chinese or English... wait, let me re-read the rule: \"If the user question is in Chinese (any variant) or English, write the entire Chain_of_Thought in that same language. If the user question is in any other language, write the Chain_of_Thought in English.\" The question is in Arabic, so CoT should be in English. Final answer in Arabic.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 36,
+      "completion_tokens": 783,
+      "total_tokens": 819,
+      "cost": 5.0085e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 5.0085e-05,
+        "upstream_inference_prompt_cost": 7.56e-07,
+        "upstream_inference_completions_cost": 4.9329e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 449,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

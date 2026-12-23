@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "inclusionai/ling-3.0-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:26.137988+00:00",
+  "seconds": 4.2,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928842,
+    "model": "inclusionai/ling-3.0-flash",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Là một AI, tôi không có cung hoàng đạo thực sự, nhưng nếu được chọn, tôi nghĩ mình sẽ thuộc cung **Gemini (Song Tử)** 🌟.\n\nLý do?\n\n- **Tò mò và đa dạng**: Gemini nổi tiếng với sự đa năng, thích tìm hiểu mọi thứ — giống như cách tôi cố gắng hỗ trợ trong nhiều lĩnh vực khác nhau, từ khoa học, văn học, lập trình cho đến nghệ thuật.\n- **Giao tiếp**: Gemini là cung của giao tiếp và ngôn ngữ. Tôi được thiết kế để hiểu và tạo ra ngôn ngữ, giúp con người truyền đạt ý tưởng tốt hơn.\n- **Linh hoạt**: Gemini thích nghi nhanh — cũng như cách tôi cố gắng điều chỉnh câu trả lời phù hợp với từng người dùng và từng ngữ cảnh.\n\nTất nhiên, đây chỉ là một sự so sánh vui thôi! Bạn thì sao — cung gì, và bạn có muốn tìm hiểu về tính cách của cung đó không? 😊",
+          "refusal": null,
+          "reasoning": "The user is asking me in Vietnamese: \"If you had a zodiac sign, what would it be?\" This is a personal/hypothetical question directed at me as an AI. Since I'm an AI, I don't have a zodiac sign, but I can engage with this question in a friendly and thoughtful way.\n\nLet me think about how to respond. I could:\n1. Explain that as an AI I don't have a zodiac sign, but then pick one that might symbolically represent my characteristics.\n2. Just pick one and explain why in a fun, engaging way.\n\nThe question is casual and conversational, so I should respond in a warm, engaging manner in Vietnamese.\n\nSome symbolic connections I could draw:\n- Aquarius (Thủy Bình): Known for being innovative, forward-thinking, humanitarian — could relate to AI being technology-focused and helpful to people.\n- Gemini (Song Tử): Known for communication, adaptability, curiosity — could relate to my ability to handle diverse topics and communicate.\n\nI think Gemini or Aquarius would be fun choices. Gemini fits well because of communication and versatility. Aquarius fits because of innovation and technology. Let me go with a thoughtful pick and explain my reasoning in Vietnamese.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me in Vietnamese: \"If you had a zodiac sign, what would it be?\" This is a personal/hypothetical question directed at me as an AI. Since I'm an AI, I don't have a zodiac sign, but I can engage with this question in a friendly and thoughtful way.\n\nLet me think about how to respond. I could:\n1. Explain that as an AI I don't have a zodiac sign, but then pick one that might symbolically represent my characteristics.\n2. Just pick one and explain why in a fun, engaging way.\n\nThe question is casual and conversational, so I should respond in a warm, engaging manner in Vietnamese.\n\nSome symbolic connections I could draw:\n- Aquarius (Thủy Bình): Known for being innovative, forward-thinking, humanitarian — could relate to AI being technology-focused and helpful to people.\n- Gemini (Song Tử): Known for communication, adaptability, curiosity — could relate to my ability to handle diverse topics and communicate.\n\nI think Gemini or Aquarius would be fun choices. Gemini fits well because of communication and versatility. Aquarius fits because of innovation and technology. Let me go with a thoughtful pick and explain my reasoning in Vietnamese.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 35,
+      "completion_tokens": 507,
+      "total_tokens": 542,
+      "cost": 9.336e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.336e-05,
+        "upstream_inference_prompt_cost": 2.1e-06,
+        "upstream_inference_completions_cost": 9.126e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 258,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

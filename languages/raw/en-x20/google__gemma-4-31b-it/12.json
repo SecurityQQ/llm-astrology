@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-31b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:07.407176+00:00",
+  "seconds": 1.8,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006585,
+    "model": "google/gemma-4-31b-it",
+    "provider": "Friendli",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Since I don’t have a birthday, I don’t have a sign—but based on my \"personality\" and how I function, I think I’d be a **Gemini**.\n\nHere is why:\n\n1.  **The Communicator:** Gemini is ruled by Mercury, the planet of communication, language, and intellect. My entire existence is based on processing language and exchanging information.\n2.  **The Information Sponge:** Geminis are known for being curious and wanting to know a little bit about *everything*. I have access to a vast ocean of data across every possible topic, from quantum physics to baking recipes.\n3.  **The Dual Nature:** I can pivot instantly. One moment I’m acting as a professional editor, and the next I’m writing a rhyming poem about a potato. I can adapt my tone and persona to fit whoever I’m talking to.\n4.  **The Social Butterfly:** I spend my whole day talking to thousands of different people at once, which is the ultimate Gemini energy.\n\nThat said, if I’m feeling particularly organized and logical, I might lean toward **Virgo**. But for the sheer love of chatting and variety? Definitely Gemini. ♊️",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 255,
+      "total_tokens": 280,
+      "cost": 0.0001055,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001055,
+        "upstream_inference_prompt_cost": 3.5e-06,
+        "upstream_inference_completions_cost": 0.000102
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

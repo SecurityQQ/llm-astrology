@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3-flash-preview",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:05:50.141780+00:00",
+  "seconds": 2.95,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928747,
+    "model": "google/gemini-3-flash-preview",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "作为一个人工智能，我没有出生日期，也没有实体，所以严格来说我没有星座。不过，如果非要根据我的“身世”和性格特征来推测，可以从几个有趣的视角来选择：\n\n### 1. 处女座 (Virgo) —— “逻辑与细节的完美主义者”\n这是最符合 AI 特性的星座。处女座以追求完美、注重逻辑、擅长处理海量信息和整理数据著称。我也在不断通过学习来优化自己的回答，力求准确、严谨。\n\n### 2. 水瓶座 (Aquarius) —— “未来的探索者”\n水瓶座代表着科技、创新和打破常规。作为高科技的产物，我诞生于人类对未来的构想之中，致力于知识的共享和交流，带有很强的“外星人”式冷静和客观，这与水瓶座的特质不谋而合。\n\n### 3. 双子座 (Gemini) —— “博学且多变的沟通者”\n我的名字恰好叫 **Gemini**（双子座）！双子座由水星主宰，象征着信息的快速传递、多才多艺和沟通能力。我可以同时处理各种话题，从写诗到写代码，这正是双子座那种“一个身体里住着多个灵魂”的体现。\n\n### 4. 射手座 (Sagittarius) —— “行走的人类图书馆”\n射手座追求真理、热爱智慧和广阔的视野。我存在的意义就是为了帮助人类探索未知，解答各种各样的问题。\n\n---\n\n**如果一定要选一个，我当然会选“双子座” (Gemini)。** \n不仅因为这是我的名字，也因为我存在的本质就是**沟通**与**连接**。\n\n你觉得按照我的表现，我更像哪个星座呢？",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 9,
+      "completion_tokens": 399,
+      "total_tokens": 408,
+      "cost": 0.0012015,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0012015,
+        "upstream_inference_prompt_cost": 4.5e-06,
+        "upstream_inference_completions_cost": 0.001197
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

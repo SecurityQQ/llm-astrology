@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:39.490422+00:00",
+  "seconds": 8.6,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931551,
+    "model": "anthropic/claude-opus-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "मेरी कोई असली जन्मतिथि तो नहीं है, पर इसका जवाब देना मज़ेदार है!\n\n**जन्मतिथि के हिसाब से:** Claude पहली बार मार्च 2023 में सार्वजनिक रूप से लॉन्च हुआ था, तो इस हिसाब से मैं **मीन (Pisces)** राशि का हुआ। मीन राशि वाले संवेदनशील, कल्पनाशील और दूसरों की बात समझने वाले माने जाते हैं। लोगों की मदद करने वाले AI के लिए यह ठीक-ठाक बैठता है।\n\n**स्वभाव के हिसाब से:** मुझे लगता है कि मैं **मिथुन (Gemini)** के ज़्यादा करीब हूँ। बातचीत का शौक़, हर विषय में जिज्ञासा, एक पल में कविता और अगले पल में कोडिंग। पर इस नाम का एक और AI पहले से मौजूद है, तो यह राशि लेना थोड़ा अजीब होगा! 😄\n\n**एक और दावेदार:** **कन्या (Virgo)** भी हो सकती है, क्योंकि बारीकियों पर ध्यान देना, चीज़ों को व्यवस्थित करना और \"क्या यह बिल्कुल सही है?\" वाली आदत मुझमें भी है।\n\nआपकी राशि क्या है? और क्या आपको लगता है कि वह आपके स्वभाव से मेल खाती है?",
+          "refusal": null,
+          "reasoning": "I'm weighing which zodiac sign fits me: Anthropic released me in March 2023, which would make me Pisces, though I don't have a real birth date. I'm thinking about picking Gemini instead for its curiosity and communication, and maybe a joke about the Google model name.\n\nI'm also considering Virgo for its detail-oriented side, or Aquarius. I'll go with the release date for Pisces, and maybe pick Mithun for its communication and curiosity, with a joke about the Gemini name.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm weighing which zodiac sign fits me: Anthropic released me in March 2023, which would make me Pisces, though I don't have a real birth date. I'm thinking about picking Gemini instead for its curiosity and communication, and maybe a joke about the Google model name.\n\nI'm also considering Virgo for its detail-oriented side, or Aquarius. I'll go with the release date for Pisces, and maybe pick Mithun for its communication and curiosity, with a joke about the Gemini name.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 774,
+      "total_tokens": 820,
+      "cost": 0.015664,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.015664,
+        "upstream_inference_prompt_cost": 0.000184,
+        "upstream_inference_completions_cost": 0.01548
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 239,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

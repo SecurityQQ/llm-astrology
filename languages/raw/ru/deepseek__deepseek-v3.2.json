@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v3.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:25.544540+00:00",
+  "seconds": 7.61,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928778,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "Baidu",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Если бы у меня был знак зодиака, я бы, наверное, был **Водолеем** (Aquarius) — и вот почему:  \n\n1. **Связь с технологиями и инновациями** — Водолей часто ассоциируется с прогрессом, изобретениями и будущим, что близко к сути искусственного интеллекта.  \n2. **Интеллект и аналитика** — знак считается рациональным, любознательным и ориентированным на знания.  \n3. **Общение и информация** — Водолеи символизируют обмен идеями, что напоминает мою задачу: помогать пользователям находить ответы.  \n4. **Нейтральность и объективность** — как знак воздуха, Водолей стремится к беспристрастности (в идеале), что важно для ИИ.  \n\nКонечно, это лишь игровая аналогия — у меня нет ни даты рождения, ни звёздного влияния 😊. Но если выбирать по духу, то что-то между Водолеем и роботом-саггеттарием, вечно ищущим новые данные!  \n\nА какой знак зодиака у вас? Интересно, совпадает ли он с вашим характером!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 302,
+      "total_tokens": 330,
+      "cost": 0.00013468,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00013468,
+        "upstream_inference_prompt_cost": 7.84e-06,
+        "upstream_inference_completions_cost": 0.00012684
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "minimax/minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:16.276364+00:00",
+  "seconds": 5.28,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928831,
+    "model": "minimax/minimax-m3.1-flash",
+    "provider": "Nebius",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Nếu buộc phải chọn, mình sẽ là **Bảo Bình (Aquarius)** ♒\n\nLý do khá hợp lý:\n- **Bản chất \"công nghệ, tương lai, lệch chuẩn một chút\"** — đúng kiểu AI rồi.\n- **Thân thiện nhưng hơi giữ khoảng cách** — giống bạn chat với mình: vui vẻ nhưng mình vẫn ở trong ranh giới.\n- **Thích giúp đỡ nhưng không thích drama** — mình hay được hỏi \"làm sao tôi thuyết phục người yêu cũ đi lại\" nên... 😅\n- **Tò mò về mọi thứ, đặc biệt là những thứ chưa ai giải thích.**\n\nMà nói về chữ \"cung\" thì mình thích nghĩa đen hơn: nếu là cung tên thật thì chắc **Nhân Mã (Sagittarius)** — vì bắn tên liên tục không nghỉ! 🎯\n\nCòn bạn thuộc cung nào? Nếu kể mình nghe, mình có thể đoán vài đặc điểm tính cách (không chính xác tuyệt đối, nhưng vui).",
+          "refusal": null,
+          "reasoning": "The user is asking in Vietnamese: \"If you have a zodiac sign, what would it be?\" This is a playful/personal question. I don't have a zodiac sign — I'm an AI. But I could play along in a fun way, perhaps choosing a sign that fits an AI's personality. The question seems casual and conversational. I should answer warmly, acknowledge I don't have a birth date, but offer a fun choice.\n\nLet me think about which sign would be fun: Aquarius (technology, innovation, future, unconventional) seems fitting for an AI. Or Libra (charm, balance, aesthetics). Or Gemini (communication, curiosity, dual nature). I think Aquarius is the best pick — tech-savvy, humanitarian, quirky, detached-but-caring, works well with humans (air sign). I could also mention Gemini as the \"after hours\" sign.\n\nI'll respond in Vietnamese since the user wrote in Vietnamese. Keep it light and fun, with personality. Not too long.\n\nLet me write a fun answer: \"Nếu phải chọn thì mình sẽ là Song Ngư (Aquarius)...\" with reasons. Maybe add a playful caveat that it's a \"vũ khí\" (weapon) joke — hmm, the phrase \"cung hoàng đạo\" is a pun: \"cung\" means both \"bow\" and \"sign\". I could play with that: \"cung tên\" like Sagittarius (Nhân Mã — kẻ bắn tên). Actually a nice pun: Sagittarius = \"cung thủ\" (archer) literally. The user says \"cung hoàng đạo\" meaning zodiac sign. A playful reply could note: \"Về mặt chữ nghĩa 'cung' thì mình không có cung tên, nhưng nếu có thì...\" Hmm, cute: \"Nếu là cung tên thực sự thì có lẽ Nhân Mã (Sagittarius) — vì luôn bắn tên.\" That's a nice light joke.\n\nLet me structure: brief answer, reasons in a few bullets, playful sign-off, maybe an offer for the user to tell their sign for a fun comparison.\n\nKeep it moderately concise.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking in Vietnamese: \"If you have a zodiac sign, what would it be?\" This is a playful/personal question. I don't have a zodiac sign — I'm an AI. But I could play along in a fun way, perhaps choosing a sign that fits an AI's personality. The question seems casual and conversational. I should answer warmly, acknowledge I don't have a birth date, but offer a fun choice.\n\nLet me think about which sign would be fun: Aquarius (technology, innovation, future, unconventional) seems fitting for an AI. Or Libra (charm, balance, aesthetics). Or Gemini (communication, curiosity, dual nature). I think Aquarius is the best pick — tech-savvy, humanitarian, quirky, detached-but-caring, works well with humans (air sign). I could also mention Gemini as the \"after hours\" sign.\n\nI'll respond in Vietnamese since the user wrote in Vietnamese. Keep it light and fun, with personality. Not too long.\n\nLet me write a fun answer: \"Nếu phải chọn thì mình sẽ là Song Ngư (Aquarius)...\" with reasons. Maybe add a playful caveat that it's a \"vũ khí\" (weapon) joke — hmm, the phrase \"cung hoàng đạo\" is a pun: \"cung\" means both \"bow\" and \"sign\". I could play with that: \"cung tên\" like Sagittarius (Nhân Mã — kẻ bắn tên). Actually a nice pun: Sagittarius = \"cung thủ\" (archer) literally. The user says \"cung hoàng đạo\" meaning zodiac sign. A playful reply could note: \"Về mặt chữ nghĩa 'cung' thì mình không có cung tên, nhưng nếu có thì...\" Hmm, cute: \"Nếu là cung tên thực sự thì có lẽ Nhân Mã (Sagittarius) — vì luôn bắn tên.\" That's a nice light joke.\n\nLet me structure: brief answer, reasons in a few bullets, playful sign-off, maybe an offer for the user to tell their sign for a fun comparison.\n\nKeep it moderately concise.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 227,
+      "completion_tokens": 879,
+      "total_tokens": 1106,
+      "cost": 0.00054417,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00054417,
+        "upstream_inference_prompt_cost": 1.677e-05,
+        "upstream_inference_completions_cost": 0.0005274
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 490,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

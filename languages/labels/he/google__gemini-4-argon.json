@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "he",
+  "quote": "אם הייתי צריך לבחור מפה אסטרולוגית, כנראה שהייתי **מזל תאומים עם אופק דלי וירח בבתולה**.",
+  "gist_en": "If I had to choose an astrological chart, I'd probably be Gemini with Aquarius rising and Virgo moon.",
+  "themes": [
+    "curiosity",
+    "communication",
+    "adaptability",
+    "information processing"
+  ]
+}

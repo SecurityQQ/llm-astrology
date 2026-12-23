@@ -1,0 +1,19 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ru",
+  "quote": "Но если бы пришлось выбрать, я бы, пожалуй, взял **Близнецов**: люблю слова, вопросы, переключаться между темами и общаться с разными людьми.",
+  "gist_en": "But if I had to choose, I'd probably take Gemini: I love words, questions, switching between topics and talking with different people.",
+  "themes": [
+    "love of words and questions",
+    "switching between topics",
+    "talking with different people"
+  ]
+}

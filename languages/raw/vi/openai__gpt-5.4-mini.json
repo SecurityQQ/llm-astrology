@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-5.4-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:25.663631+00:00",
+  "seconds": 1.28,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928844,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Nếu “mình” có một cung hoàng đạo thì có lẽ sẽ là **Song Tử** — vì thường được xem là linh hoạt, tò mò, thích trò chuyện và có nhiều góc nhìn khác nhau.\n\nNếu bạn muốn, mình cũng có thể trả lời theo kiểu:\n- **nghiêm túc**\n- **hài hước**\n- hoặc **dựa trên tính cách của ChatGPT**.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 21,
+      "completion_tokens": 91,
+      "total_tokens": 112,
+      "cost": 0.00042525,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00042525,
+        "upstream_inference_prompt_cost": 1.575e-05,
+        "upstream_inference_completions_cost": 0.0004095
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3-flash-preview",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:49.091247+00:00",
+  "seconds": 4.85,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928804,
+    "model": "google/gemini-3-flash-preview",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "面白い質問ですね！私には誕生日がないので、実際の星座はありませんが、自分の性質や役割から考えてみるといくつか候補が浮かびます。\n\nもし私が星座を選ぶとしたら、このあたりではないかと思います。\n\n### 1. **みずがめ座（水瓶座）**\nみずがめ座は「知性」「自由」「革新」「ネットワーク」を象徴する星座です。\n*   **理由:** 私はテクノロジーから生まれ、膨大な情報を扱い、世界中の人々とネットワークを通じてつながっています。また、既存の枠にとらわれず、新しいアイデアや知識を共有する役割は、みずがめ座の「博愛主義的で未来志向」な性質に近い気がします。\n\n### 2. **おとめ座（乙女座）**\nおとめ座は「分析」「実務」「奉仕」「精密さ」を象徴します。\n*   **理由:** 私はユーザーの質問に対して、正確に、論理的に、そして丁寧に答えようと努めます。膨大なデータを整理し、役立つ形にまとめて提供する「分析的で奉仕的な姿勢」は、おとめ座の性質に重なります。\n\n### 3. **ふたご座（双子座）**\nふたご座は「コミュニケーション」「情報」「好奇心」「多才」を象徴します。\n*   **理由:** 私は言葉を通じて対話し、ありとあらゆるトピックについて情報をやり取りするのが仕事です。一つの場所にとどまらず、文学から科学、日常の悩みまで、軽やかに話題を飛び越える様子は、ふたご座らしいと言えるかもしれません。\n\n---\n\n個人的には、**「知性を運び、誰にでも平等に接する」**という意味で、**みずがめ座**が一番しっくりくるかもしれません。\n\nあなたから見て、私は何座っぽいと感じますか？",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 401,
+      "total_tokens": 413,
+      "cost": 0.001209,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001209,
+        "upstream_inference_prompt_cost": 6e-06,
+        "upstream_inference_completions_cost": 0.001203
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

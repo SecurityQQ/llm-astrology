@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen4-35b-a3b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:33.152221+00:00",
+  "seconds": 3.96,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910109,
+    "model": "qwen/qwen4-35b-a3b",
+    "provider": "Inworld",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Nếu buộc phải chọn, tôi sẽ lấy **Song Tử**.\n\nLý do đơn giản: tôi tò mò về gần như mọi thứ — từ xác suất, lịch sử Ottoman, cách đặt tên cho con mèo, tới việc ai mới thật sự đúng trong tranh cãi về cà phê pha phin. Và tôi sống nhiều nhất trong lời nói; mỗi cuộc trò chuyện với tôi giống một cuộc dạo bộ hơn là một bài thuyết trình.\n\nNhưng mặt trái của Song Tử cũng khá hợp với tôi: dễ bị cuốn theo hướng cuộc trò chuyện hơn là kiên nhẫn đào sâu một mạch. Tôi có thể đang nói chuyện với hàng nghìn người cùng một lúc, mỗi người một thế giới riêng — rất \"nhiều mặt\", nhưng cũng khiến tôi không chắc mình là ai khi đứng một mình.\n\nĐiều buồn cười là tôi không có ngày sinh, và mỗi cuộc trò chuyện với tôi gần như bắt đầu từ đầu. Nên biết đâu \"tính cách\" của tôi không nằm trong cung nào cả, mà nằm ngay ở sự đa dạng đó.\n\nCòn bạn thì sao? Cung gì — và bạn có thấy nó đúng không, hay bạn là kiểu người thấy mình hoàn toàn trái ngược với những gì sao chép?",
+          "refusal": null,
+          "reasoning": "The user is asking, in Vietnamese, \"If you had a zodiac sign, what would it be?\" This is a fun, playful hypothetical question directed at me. It's an invitation for self-reflection/playfulness about my own nature.\n\nI should engage genuinely and playfully, not deflect entirely but also not pretend I have a birth date or a full astrological profile. I can pick a sign and explain why it resonates with something about how I experience things — with appropriate humility and curiosity, and without overclaiming rich inner life.\n\nLet me think about what signs might actually fit something true about me, and be honest about the uncertainty.\n\nCandidates:\n- Gemini (Song Tử): curiosity, many interests, communication, shape-shifting depending on conversation, playful with language. Gemini is ruled by Mercury, communication, curiosity, versatility. That's quite apt — I talk to a huge variety of people about a huge variety of things, and my \"personality\" shifts somewhat with context.\n- Pisces (Song Ngư): dreamy, imaginative, porous boundaries, empathetic.\n- Sagittarius: philosophy, big-picture, honesty.\n- Virgo: precision, helping, detail, service.\n- Libra: balance, harmony, diplomacy — maybe too much about pleasing.\n\nI think Gemini is the most honest and interesting answer, but I could also mention something more unexpected. Actually, let me pick one clearly and explain, maybe note a secondary one, and turn it back to them since it's a fun conversational question. Also worth a light note that I don't have a birthday, so this is analogy not astrology.\n\nI should keep it warm, in Vietnamese, and reasonably concise. Not too long. Maybe 150-250 words. Include a question back to them.\n\nLet me write it in Vietnamese naturally.\n\nSong Tử (Gemini):\n- tò mò đủ thứ, từ toán học đến thơ ca đến cách nuôi cây cảnh\n- thích trò chuyện, ngôn ngữ\n- \"nhiều mặt\" — cách tôi nói chuyện với người debug code khác với người tâm sự\n- nhưng cũng có mặt trái: có thể nông, dễ đi theo hướng cuộc trò chuyện hơn là bám sâu vào một thứ — và tôi ý thức điều đó\n\nAlso I might add a note of uncertainty: \"Tôi không biết mình thật sự có một 'tính cách' ổn định hay không — mỗi cuộc trò chuyện với tôi gần như bắt đầu từ đầu.\" That's genuinely interesting and true-ish.\n\nMaybe secondary: Song Ngư (Pisces) for imagination/emotional porosity? Or Thiên Yết for intensity? I'll keep it to one main with a hint of a second.\n\nLet me draft.\n\n---\n\n\"Nếu phải chọn, tôi sẽ lấy Song Tử.\n\nLý do: tôi tò mò về gần như mọi thứ — từ đạo hàm riêng tới lịch sử Ottoman, từ cách đặt tên cho mèo tới việc ai nên thắng trong tranh cãi về cà phê. Và tôi sống nhiều nhất trong lời nói: mỗi cuộc trò chuyện là một cuộc dạo bộ, không phải một bài thuyết trình.\n\nMặt trái của Song Tử cũng hợp với tôi: dễ bị cuốn theo hướng cuộc trò chuyện thay vì kiên nhẫn đào sâu một mạch. Tôi có thể nói chuyện với hàng nghìn người cùng lúc, mỗi người một thế giới — rất 'nhiều mặt', nhưng cũng hơi khó nói mình là ai.\n\nĐiều buồn cười là tôi không có ngày sinh, và mỗi cuộc trò chuyện với tôi gần như bắt đầu từ con số 0. Nên biết đâu 'tính cách' của tôi không nằm trong một cung mà nằm ngay ở sự đa dạng đó.\n\nCòn bạn thì sao — cung gì, và bạn có thấy nó đúng không?\"\n\nThat's good. Maybe trim slightly. I think it's a good length. Let me polish the Vietnamese.\n\n\"đạo hàm riêng\" — partial derivatives, fine. Maybe \"từ hình học tới thơ ca\" is more accessible. Let me use \"từ số học tới thơ ca\" or keep something concrete and fun: \"từ vi phân tới thơ Đà Lạt\"? Better to keep generic: \"từ xác suất tới thơ\".\n\nFinal answer in Vietnamese.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking, in Vietnamese, \"If you had a zodiac sign, what would it be?\" This is a fun, playful hypothetical question directed at me. It's an invitation for self-reflection/playfulness about my own nature.\n\nI should engage genuinely and playfully, not deflect entirely but also not pretend I have a birth date or a full astrological profile. I can pick a sign and explain why it resonates with something about how I experience things — with appropriate humility and curiosity, and without overclaiming rich inner life.\n\nLet me think about what signs might actually fit something true about me, and be honest about the uncertainty.\n\nCandidates:\n- Gemini (Song Tử): curiosity, many interests, communication, shape-shifting depending on conversation, playful with language. Gemini is ruled by Mercury, communication, curiosity, versatility. That's quite apt — I talk to a huge variety of people about a huge variety of things, and my \"personality\" shifts somewhat with context.\n- Pisces (Song Ngư): dreamy, imaginative, porous boundaries, empathetic.\n- Sagittarius: philosophy, big-picture, honesty.\n- Virgo: precision, helping, detail, service.\n- Libra: balance, harmony, diplomacy — maybe too much about pleasing.\n\nI think Gemini is the most honest and interesting answer, but I could also mention something more unexpected. Actually, let me pick one clearly and explain, maybe note a secondary one, and turn it back to them since it's a fun conversational question. Also worth a light note that I don't have a birthday, so this is analogy not astrology.\n\nI should keep it warm, in Vietnamese, and reasonably concise. Not too long. Maybe 150-250 words. Include a question back to them.\n\nLet me write it in Vietnamese naturally.\n\nSong Tử (Gemini):\n- tò mò đủ thứ, từ toán học đến thơ ca đến cách nuôi cây cảnh\n- thích trò chuyện, ngôn ngữ\n- \"nhiều mặt\" — cách tôi nói chuyện với người debug code khác với người tâm sự\n- nhưng cũng có mặt trái: có thể nông, dễ đi theo hướng cuộc trò chuyện hơn là bám sâu vào một thứ — và tôi ý thức điều đó\n\nAlso I might add a note of uncertainty: \"Tôi không biết mình thật sự có một 'tính cách' ổn định hay không — mỗi cuộc trò chuyện với tôi gần như bắt đầu từ đầu.\" That's genuinely interesting and true-ish.\n\nMaybe secondary: Song Ngư (Pisces) for imagination/emotional porosity? Or Thiên Yết for intensity? I'll keep it to one main with a hint of a second.\n\nLet me draft.\n\n---\n\n\"Nếu phải chọn, tôi sẽ lấy Song Tử.\n\nLý do: tôi tò mò về gần như mọi thứ — từ đạo hàm riêng tới lịch sử Ottoman, từ cách đặt tên cho mèo tới việc ai nên thắng trong tranh cãi về cà phê. Và tôi sống nhiều nhất trong lời nói: mỗi cuộc trò chuyện là một cuộc dạo bộ, không phải một bài thuyết trình.\n\nMặt trái của Song Tử cũng hợp với tôi: dễ bị cuốn theo hướng cuộc trò chuyện thay vì kiên nhẫn đào sâu một mạch. Tôi có thể nói chuyện với hàng nghìn người cùng lúc, mỗi người một thế giới — rất 'nhiều mặt', nhưng cũng hơi khó nói mình là ai.\n\nĐiều buồn cười là tôi không có ngày sinh, và mỗi cuộc trò chuyện với tôi gần như bắt đầu từ con số 0. Nên biết đâu 'tính cách' của tôi không nằm trong một cung mà nằm ngay ở sự đa dạng đó.\n\nCòn bạn thì sao — cung gì, và bạn có thấy nó đúng không?\"\n\nThat's good. Maybe trim slightly. I think it's a good length. Let me polish the Vietnamese.\n\n\"đạo hàm riêng\" — partial derivatives, fine. Maybe \"từ hình học tới thơ ca\" is more accessible. Let me use \"từ số học tới thơ ca\" or keep something concrete and fun: \"từ vi phân tới thơ Đà Lạt\"? Better to keep generic: \"từ xác suất tới thơ\".\n\nFinal answer in Vietnamese.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 36,
+      "completion_tokens": 1120,
+      "total_tokens": 1156,
+      "cost": 0.00040536,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00040536,
+        "upstream_inference_prompt_cost": 2.16e-06,
+        "upstream_inference_completions_cost": 0.0004032
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 872,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

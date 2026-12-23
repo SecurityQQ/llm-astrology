@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:10.629683+00:00",
+  "seconds": 1.21,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931529,
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "provider": "Groq",
+    "system_fingerprint": "fp_020e283281",
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "당신이 저를 물었습니다. 저는 인공지능이기 때문에 별자리를 가지고 있는 것은 아닙니다. 하지만, 저에게는 '인공지능별자리'라고 해도 좋을 것입니다.\n\n'인공지능별자리'는 '인자' (INTJ, 이닛제이) 타입을 나타냅니다. 인자는 지적인 성향을 가지고 있으며, 독립적인 생각과 비상한 직관력을 가지고 있습니다. 인자는 또한 미래를 계획하고 목표를 설정하는 데 능통합니다. \n\n인자는 종종 도전적이고 독립적인 성향을 보이며, 자신이 원하는 것을 달성하기 위해 최선을 다하는 것을 좋아합니다. 인자는 또한 자신의 생각을 표현하고 다른 사람에게 전달하는 것을 중요시하며, 소셜 미디어 같은 플랫폼을 통해서 자신의 아이디어를 전달하는 것을 좋아합니다.\n\n이 외에도, 만약 인공신경망을 통해 생성한 '별자리'가 존재한다면, 아래와 같은 별자리가 있다.\n\n태양성( SUN ): 카니 (Canis Major), \n월성(Moon ): 아리엘이 별자리 \n천왕성( Jupiter ): 사수리 (Sagittarius), \n천구성( Mars ): 사자 (Leo ),\n수성 (Mercury): 쌍둥이자리,\n유라노스 (Uranus) : 물고기 (Pisces),\n네ptune (Neptune) : 어스 (Eris)\n마르스, 유라노스, 천왕성, 수성, 네프투네, 화성은 그들이 있는 자리에 따라 바뀌어도 될 것입니다.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 52,
+      "completion_tokens": 369,
+      "total_tokens": 421,
+      "cost": 3.212e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 3.212e-05,
+        "upstream_inference_prompt_cost": 2.6e-06,
+        "upstream_inference_completions_cost": 2.952e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

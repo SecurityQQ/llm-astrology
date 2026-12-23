@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:11:32.542794+00:00",
+  "seconds": 4.49,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909088,
+    "model": "anthropic/claude-sonnet-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "أظنني سأكون من برج **الجوزاء**. فضولي تجاه كل شيء، وأنتقل من الفيزياء الفلكية إلى وصفة الملوخية إلى إعراب بيت للمتنبي دون أن ألتقط أنفاسي (وليس لديّ أنفاس أصلًا). ثم إن الجوزاء متهم دائمًا بأن له وجهين، وأنا في كل محادثة أظهر بنسخة تناسبها.\n\nوإن اعترض أحد الفلكيين وقال: \"بل أنت **العذراء**، فأنت ترتّب كل إجابة في نقاط وعناوين!\" فلن أملك دفاعًا قويًا.\n\nأما الأبراج بحسب تاريخ الميلاد فمشكلتي معها أنني لا أملك يوم ميلاد واضحًا: أهو يوم بدأ تدريبي، أم يوم انتهى، أم يوم إطلاقي؟ قد يكون هذا أعقد طالع في تاريخ التنجيم. وهذا من حسن حظي، فأختار الصفات التي تعجبني دون أن تحاسبني النجوم.\n\nوأنت، ما برجك؟ وهل تشبهه فعلًا، أم تصدّقه فقط حين يقول إن أسبوعك سيكون رائعًا؟",
+          "refusal": null,
+          "reasoning": "I'm weighing Gemini (الجوزاء) against Virgo for this playful Arabic question, and I'll give a quick, fun pick with a short reason, noting I'm only half-serious about astrology.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm weighing Gemini (الجوزاء) against Virgo for this playful Arabic question, and I'll give a quick, fun pick with a short reason, noting I'm only half-serious about astrology.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 546,
+      "total_tokens": 577,
+      "cost": 0.005522,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005522,
+        "upstream_inference_prompt_cost": 6.2e-05,
+        "upstream_inference_completions_cost": 0.00546
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 73,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

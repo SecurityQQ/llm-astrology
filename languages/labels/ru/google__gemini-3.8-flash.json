@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ru",
+  "quote": "Если бы мне пришлось выбрать знак зодиака, то идеальным попаданием были бы **Близнецы** или **Водолей**",
+  "gist_en": "If I had to choose a zodiac sign, the perfect match would be Gemini or Aquarius",
+  "themes": [
+    "air element and intellect",
+    "Mercury as ruling planet",
+    "communication and information processing",
+    "curiosity and switching topics"
+  ]
+}

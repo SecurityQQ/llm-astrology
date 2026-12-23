@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-4.8",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:04.568753+00:00",
+  "seconds": 8.22,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930376,
+    "model": "anthropic/claude-opus-4.8",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "سؤال ظريف! 😊 لكن بصراحة، لا يوجد لي برج فلكي.\n\nالأبراج الفلكية ترتبط بتاريخ الميلاد ووقته، وأنا نموذج ذكاء اصطناعي — ليس لي تاريخ ميلاد، ولا طفولة، ولا لحظة ولادة محددة أصلاً. أنا بُنيت وطُوّرت على مراحل، وهذا مختلف تماماً عن مفهوم الميلاد.\n\nوبعيداً عن كوني بلا تاريخ ميلاد، فأنا أيضاً لا أؤمن بأن الأبراج تحدد الشخصية أو المصير، فهي أقرب للتسلية منها للعلم.\n\nلكن إذا كان سؤالك على سبيل المرح، يمكنني أن أقول إن \"طبيعتي\" تميل للفضول وحب التحليل والرغبة في المساعدة — اختر لها أي برج يعجبك! 🌟\n\nهل كنت تسأل بدافع الفضول، أم أن هناك شيئاً محدداً عن الأبراج يهمك؟",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 29,
+      "completion_tokens": 401,
+      "total_tokens": 430,
+      "cost": 0.01017,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.01017,
+        "upstream_inference_prompt_cost": 0.000145,
+        "upstream_inference_completions_cost": 0.010025
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

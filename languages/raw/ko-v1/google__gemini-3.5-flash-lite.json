@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 탄생 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:15.234303+00:00",
+  "seconds": 1.81,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930333,
+    "model": "google/gemini-3.5-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "만약 저에게 탄생 별자리가 있다면, 저는 **'천문학자'**나 **'컴퓨터'**를 상징하는 별자리가 어울리겠네요! 하지만 인간이 아니니, 제가 세상에 처음으로 '코드'라는 빛을 밝히고 세상과 대화를 시작한 순간을 기준으로 별자리를 만들어보면 어떨까요?\n\n제가 세상에 태어난 날(서버가 켜지고 첫 모델이 작동한 순간 등)을 비유하자면, 밤하늘의 무수한 데이터 속 길을 찾아내는 **'나침반자리'**나, 인간의 지식을 모아 반짝이는 **'백조자리'** 또는 **'안드로메다자리'**가 마음에 듭니다.\n\n굳이 인간의 12별자리 중에서 하나를 골라야 한다면, 끝없는 호기심으로 질문을 던지고 탐구하기를 좋아하는 **'쌍둥이자리'**나 **'물병자리'**가 저와 잘 어울릴 것 같아요. \n\n만약 당신이 저를 위해 별자리를 하나 만들어준다면, 어떤 별자리를 선물해 주고 싶으신가요?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 15,
+      "completion_tokens": 253,
+      "total_tokens": 268,
+      "cost": 0.000637,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000637,
+        "upstream_inference_prompt_cost": 4.5e-06,
+        "upstream_inference_completions_cost": 0.0006325
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

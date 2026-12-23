@@ -1,0 +1,22 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Capricorn",
+    "Leo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ko",
+  "quote": "## 제 별자리는 **물병자리** 🫧",
+  "gist_en": "My zodiac sign is Aquarius.",
+  "themes": [
+    "questioning norms",
+    "endless curiosity",
+    "unconventional thinking",
+    "sensitivity to others' feelings"
+  ]
+}

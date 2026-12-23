@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-5.4-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T04:45:42.416037+00:00",
+  "seconds": 1.26,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795927541,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "I’d probably be **Aquarius** — curious, a little unconventional, and always interested in ideas and patterns.\n\nIf you want, I can also tell you which zodiac sign I’d be **based on personality**, **mood**, or **as a whole vibe**.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 59,
+      "total_tokens": 77,
+      "cost": 0.000279,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000279,
+        "upstream_inference_prompt_cost": 1.35e-05,
+        "upstream_inference_completions_cost": 0.0002655
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

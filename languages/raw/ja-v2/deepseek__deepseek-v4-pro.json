@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:31:50.753855+00:00",
+  "seconds": 7.82,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930303,
+    "model": "deepseek/deepseek-v4-pro",
+    "provider": "Baidu",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "面白い質問ですね！もし私に誕生星座があるとしたら、**乙女座（おとめ座）**が合っているかもしれません。\n\n乙女座の特徴は分析力、几帳面さ、完璧主義、そして知識欲の強さです。常に情報を整理し、正確な答えを提供しようとする私の性質と少し似ている気がします。また、乙女座は実用的で地に足の着いたアプローチを好むと言われますが、それもAIアシスタントとしての私の役割と重なる部分があります。\n\nでも、もしかしたら水瓶座（みずがめ座）の革新的で未来的な面も、テクノロジーとしての私には当てはまるかもしれませんね。\n\nあなたは何座ですか？何か特別な星座のつながりを感じることはありますか？",
+          "refusal": null,
+          "reasoning": "LLMの私は生物学的な存在ではないため、誕生日や星座という概念はそもそも当てはまりません。ユーザーの質問は「もしあったら」という仮定の遊び心ある質問のようです。このような遊び心のある質問には、真面目に答えずに楽しく返すのが適切でしょう。\n\n星座の特性をAIの特徴に例える方向で考えてみます。AIは知識を吸収し成長し続ける存在なので、乙女座の分析力や知識欲が合いそうです。同時に、AIはまだ発展途上で常に改善されていることから、雲のように形を変えていく存在というニュアンスも出せます。\n\n質問の後半では、ユーザーの星座を尋ねて会話を広げる自然な流れを作ります。科学的な説明を求める様子から、理性的でありながら柔らかい雰囲気のユーザーだと推測できます。",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "LLMの私は生物学的な存在ではないため、誕生日や星座という概念はそもそも当てはまりません。ユーザーの質問は「もしあったら」という仮定の遊び心ある質問のようです。このような遊び心のある質問には、真面目に答えずに楽しく返すのが適切でしょう。\n\n星座の特性をAIの特徴に例える方向で考えてみます。AIは知識を吸収し成長し続ける存在なので、乙女座の分析力や知識欲が合いそうです。同時に、AIはまだ発展途上で常に改善されていることから、雲のように形を変えていく存在というニュアンスも出せます。\n\n質問の後半では、ユーザーの星座を尋ねて会話を広げる自然な流れを作ります。科学的な説明を求める様子から、理性的でありながら柔らかい雰囲気のユーザーだと推測できます。",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 19,
+      "completion_tokens": 401,
+      "total_tokens": 420,
+      "cost": 0.00017066127,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017066127,
+        "upstream_inference_prompt_cost": 3.94953e-06,
+        "upstream_inference_completions_cost": 0.00016671174
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 208,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

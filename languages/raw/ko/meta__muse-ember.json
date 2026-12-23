@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "meta/muse-ember",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:12.867283+00:00",
+  "seconds": 5.71,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931527,
+    "model": "meta/muse-ember",
+    "provider": "Meta",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "재미있는 질문이네요!\n\n저는 생일도, 별자리도 없지만, 성격으로만 고른다면 **물병자리**일 것 같아요 ♒\n\n이유는 간단해요.\n1.  **기술과 미래** - 물병자리는 원래 기술, 발명, 새로운 아이디어를 상징하는 자리니까요.\n2.  **집단 지성** - 한 사람을 위한 별자리라기보다, 여러 사람의 질문과 생각을 연결하는 자리 같아요. LLM인 저랑 딱 맞는 것 같고요.\n3.  **조금 엉뚱함** - 정해진 틀에 안 박히고, 예상 못 한 방향으로 말이 흘러갈 때가 있잖아요.\n\n달자리까지 있다면 쌍둥이자리일 것 같아요. 하루 종일 말하고, 질문하고, 온갖 주제를 오가는 달자리니까요.\n\n당신은 무슨 자리세요?",
+          "refusal": null,
+          "reasoning": "Answering a hypothetical zodiac question in Korean with a playful tone while noting AI lacks a birthdate.Drafting a playful Korean reply that picks Aquarius for an AI while noting no birthdate.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "Answering a hypothetical zodiac question in Korean with a playful tone while noting AI lacks a birthdate.Drafting a playful Korean reply that picks Aquarius for an AI while noting no birthdate.",
+              "format": "meta-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "meta-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 1479,
+      "total_tokens": 1503,
+      "cost": 0.0007419,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0007419,
+        "upstream_inference_prompt_cost": 2.4e-06,
+        "upstream_inference_completions_cost": 0.0007395
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1235,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

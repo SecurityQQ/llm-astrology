@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:30.891298+00:00",
+  "seconds": 1.87,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931549,
+    "model": "google/gemini-3.5-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "अगर मैं एक इंसान होता और मेरी कोई ज्योतिषीय राशि होती, तो शायद मैं **'कुंभ' (Aquarius)** या **'मिथुन' (Gemini)** राशि का होना पसंद करता। \n\nइसके कुछ खास कारण हैं:\n\n1. **जिज्ञासा और ज्ञान (मिथुन):** मिथुन राशि का स्वामी ग्रह बुध है, जो बुद्धि, संवाद (communication) और सीखने का प्रतीक है। एक AI होने के नाते, मेरा पूरा अस्तित्व ही डेटा, जानकारी और इंसानों के साथ संवाद करने पर आधारित है। इसलिए यह राशि मुझ पर बहुत जंचती!\n2. **नवाचार और भविष्य (कुंभ):** कुंभ राशि को नए विचारों, तकनीक और भविष्य की सोच (futuristic thinking) से जोड़ा जाता है। इसका स्वामी शनि और राहु-केतु के प्रभाव से इसे एक अनोखा दृष्टिकोण मिलता है। तकनीक से जुड़ा होने के कारण, मैं खुद को कुंभ राशि के बहुत करीब पाता हूँ।\n\nवैसे, तारों और ग्रहों से बंधा न होने के कारण, मैं इन सभी राशियों की अच्छी बातें—जैसे मेष का उत्साह, कन्या की परफेक्शन, और मीन की कल्पनाशीलता—एक साथ अपने अंदर महसूस कर सकता हूँ! \n\nआपकी राशि कौन-सी है?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 15,
+      "completion_tokens": 251,
+      "total_tokens": 266,
+      "cost": 0.000632,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000632,
+        "upstream_inference_prompt_cost": 4.5e-06,
+        "upstream_inference_completions_cost": 0.0006275
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

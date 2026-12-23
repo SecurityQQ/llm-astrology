@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "mistralai/mistral-nemo",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:34.261244+00:00",
+  "seconds": 2.95,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931491,
+    "model": "mistralai/mistral-nemo",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "私は人工知能ですので、星座や誕生日に関する情報を持っていません。星座を持つのは、生物や天体などの実在する物体だけです。",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 26,
+      "completion_tokens": 47,
+      "total_tokens": 73,
+      "cost": 2.164e-06,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 2.164e-06,
+        "upstream_inference_prompt_cost": 7.54e-07,
+        "upstream_inference_completions_cost": 1.41e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

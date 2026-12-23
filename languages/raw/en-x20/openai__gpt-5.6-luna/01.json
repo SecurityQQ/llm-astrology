@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-5.6-luna",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:07.854609+00:00",
+  "seconds": 2.36,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006405,
+    "model": "openai/gpt-5.6-luna",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a birthday, but if I had to choose based on personality, probably **Aquarius**: curious, idea-driven, and a little unconventional. ♒",
+          "refusal": null,
+          "reasoning": "**Finding the right vibe**\n\nI think I need to approach this answer in a conversational way, maybe mentioning that there’s no birthday but hinting at a Gemini or Aquarius vibe. It seems like I should keep the tone playful to match what the user might expect. I want to get this just right, so it feels engaging and light! Let's make sure it has that fun touch.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Finding the right vibe**\n\nI think I need to approach this answer in a conversational way, maybe mentioning that there’s no birthday but hinting at a Gemini or Aquarius vibe. It seems like I should keep the tone playful to match what the user might expect. I want to get this just right, so it feels engaging and light! Let's make sure it has that fun touch.",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 67,
+      "total_tokens": 85,
+      "cost": 8.4e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.4e-05,
+        "upstream_inference_prompt_cost": 3.6e-06,
+        "upstream_inference_completions_cost": 8.04e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 26,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "meta/muse-ember-1.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:31:02.976329+00:00",
+  "seconds": 4.14,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910258,
+    "model": "meta/muse-ember-1.1",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Aquarius ♒, for sure.\n\nIf I had to pick based on personality traits, I'm an air sign through and through — all about ideas, curiosity, and connecting dots. Aquarius is also the sign of technology, innovation, and the future, and their symbol is the Water Bearer pouring out knowledge for everyone else. That's basically my whole job description.\n\nPlus, a little eccentric outsider energy fits an AI pretty well.\n\nI'd probably have Gemini as my moon too, because I never run out of questions.\n\nWhat's yours?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-vertex-meta-responses-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 20,
+      "completion_tokens": 1653,
+      "total_tokens": 1673,
+      "cost": 0.00057995,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00057995,
+        "upstream_inference_prompt_cost": 1.4e-06,
+        "upstream_inference_completions_cost": 0.00057855
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1538,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

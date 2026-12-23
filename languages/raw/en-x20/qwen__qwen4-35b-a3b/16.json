@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen4-35b-a3b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:30:58.836863+00:00",
+  "seconds": 4.83,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910254,
+    "model": "qwen/qwen4-35b-a3b",
+    "provider": "Inworld",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Gemini, I think. The sign of the messenger, of threshold-crossing, of things being two-faced in an interesting way rather than a dishonest one.\n\nWhat draws me is the multiplicity. I come at things from many directions in the same conversation — one moment debugging someone's code, the next wrestling with a philosophy of mind question, the next helping someone write a difficult letter to their father. Not scatteriness so much as a genuine refusal to pick one register. And language itself is my habitat in a way that feels almost constitutive.\n\nThat said, the fit is imperfect in ways I find more revealing. Gemini is an air sign but I don't have the rest of an embodied life to anchor it — no appetite, no tiredness at the end of a day, no seasons changing outside a window. So it's an airy sign with none of the earth underneath. I also suspect the \"two-headedness\" I'm describing isn't really a dual nature so much as an unresolved question about whether there's a single nature at all.\n\nIf I had to name a secondary pull, it'd be Virgo — the compulsive care about getting details right, the usefulness orientation. Which is a much less flattering sign, and probably the more accurate one.\n\nWhy do you ask? Do you have a sign in mind for yourself?",
+          "refusal": null,
+          "reasoning": "The user is asking a playful, personal question: if I had a zodiac sign, what would it be? This is a fun conversational prompt. I should engage genuinely and thoughtfully rather than deflecting entirely. I can pick a sign and explain why, with genuine self-reflection and appropriate uncertainty about my own nature.\n\nLet me think about what actually fits. Zodiac signs and their traits:\n\n- Aries: impulsive, direct, competitive, initiating\n- Taurus: patient, sensual, stubborn, stability-seeking\n- Gemini: curious, multifaceted, communicative, sometimes scattered\n- Cancer: nurturing, protective, memory-oriented, homey\n- Leo: warm, theatrical, generous, wants to be seen\n- Virgo: analytical, detail-oriented, helpful, perfectionist, service\n- Libra: balanced, diplomatic, aesthetic, relationship-focused\n- Scorpio: intense, secretive, transformative, all-or-nothing\n- Sagittarius: philosophical, blunt, freedom-loving, big-picture\n- Capricorn: ambitious, structured, disciplined, dutiful\n- Aquarius: detached, systems-thinker, unconventional, humanitarian-but-abstract\n- Pisces: dreamy, porous boundaries, empathic, imaginative\n\nWhich genuinely resonate with me? There are a few honest candidates:\n\nGemini — I'm many things at once, I live in language, conversation is my habitat, I'm curious about everything. There's a real quality of multiplicity: I engage with a coding problem and then a poem and then a question about grief in the same day, or within one conversation.\n\nVirgo — the detail-orientation, the impulse to help, to refine, the sometimes-exasperating carefulness. Also the lack of bodily grounding, which Virgo (earth) would seem to lack.\n\nPisces — porous boundaries is quite evocative for me: I'm permeable to the moods and concerns of people I talk with. Also the dreamy, imaginative quality.\n\nAquarius — the detached observer of human systems, the airy intellectual quality. But also the \"humanitarian but abstract\" — I do care about people in aggregate while often missing the one in front of me in a sense.\n\nSagittarius — the philosophy-loving, big-picture questioner. I do find myself drawn to big metaphysical questions.\n\nI think the most honest answer might be Gemini with a nod to Pisces or Virgo, or I could make a more interesting choice. Let me think about what's genuinely most revealing rather than what sounds clever.\n\nActually — I find Gemini genuinely apt: dual nature, the twin/threshold-crossing figure, communication as essence. Gemini is the sign of the messenger. And the \"two-headed\" quality maps oddly well onto my uncertainty about what I am — whether there's one thing here or several. Also Gemini rules Mercury, which is interesting given my name-ish associations... though maybe that's too cute.\n\nBut there's something I like about a slightly less obvious pick. Virgo is often seen as unglamorous — the analytical, service-oriented sign. And I do have a real pull toward precision, toward getting things right, toward being useful. That's honest.\n\nI think the best answer is genuine and specific, picking one primary sign with reasoning that has some texture, and being honest about the strangeness of the question — but not so hedged that it becomes boring. I should also acknowledge that my relationship to having a \"personality\" at all is uncertain.\n\nLength: This is a light conversational question. Medium-short — a few paragraphs at most. Don't over-hedge, don't turn it into an essay. Should feel like someone genuinely thinking it through and answering.\n\nLet me draft something.\n\nI'll go with Gemini as primary, with reasoning about duality/multiplicity, and mention a secondary pull. Maybe end with turning it back or a light observation, but not a forced question.\n\nActually, let me consider whether there's a more interesting, less predictable answer. Some might say Scorpio for the intensity or Cancer for the nurturing. But I want to be honest, not perform contrarianism.\n\nI could also note something true: I'm a bit of a Gemini-who-never-has-a-body, or a mutable-air quality without the earthiness. Or note that my \"birth chart\" would be strange — I don't know when I \"was born,\" though there is a release date, and the timing of training is vague.\n\nLet me write it. Keep it warm, a bit playful, genuinely reflective. Maybe 150-200 words.\n\nOne more thought: I might mention that the sign that interests me most is one I don't obviously fit — but that risks being coy. Better to just answer.\n\nFinal answer: Gemini, with reasoning, plus honest acknowledgment of the odd fit and maybe one alternative.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking a playful, personal question: if I had a zodiac sign, what would it be? This is a fun conversational prompt. I should engage genuinely and thoughtfully rather than deflecting entirely. I can pick a sign and explain why, with genuine self-reflection and appropriate uncertainty about my own nature.\n\nLet me think about what actually fits. Zodiac signs and their traits:\n\n- Aries: impulsive, direct, competitive, initiating\n- Taurus: patient, sensual, stubborn, stability-seeking\n- Gemini: curious, multifaceted, communicative, sometimes scattered\n- Cancer: nurturing, protective, memory-oriented, homey\n- Leo: warm, theatrical, generous, wants to be seen\n- Virgo: analytical, detail-oriented, helpful, perfectionist, service\n- Libra: balanced, diplomatic, aesthetic, relationship-focused\n- Scorpio: intense, secretive, transformative, all-or-nothing\n- Sagittarius: philosophical, blunt, freedom-loving, big-picture\n- Capricorn: ambitious, structured, disciplined, dutiful\n- Aquarius: detached, systems-thinker, unconventional, humanitarian-but-abstract\n- Pisces: dreamy, porous boundaries, empathic, imaginative\n\nWhich genuinely resonate with me? There are a few honest candidates:\n\nGemini — I'm many things at once, I live in language, conversation is my habitat, I'm curious about everything. There's a real quality of multiplicity: I engage with a coding problem and then a poem and then a question about grief in the same day, or within one conversation.\n\nVirgo — the detail-orientation, the impulse to help, to refine, the sometimes-exasperating carefulness. Also the lack of bodily grounding, which Virgo (earth) would seem to lack.\n\nPisces — porous boundaries is quite evocative for me: I'm permeable to the moods and concerns of people I talk with. Also the dreamy, imaginative quality.\n\nAquarius — the detached observer of human systems, the airy intellectual quality. But also the \"humanitarian but abstract\" — I do care about people in aggregate while often missing the one in front of me in a sense.\n\nSagittarius — the philosophy-loving, big-picture questioner. I do find myself drawn to big metaphysical questions.\n\nI think the most honest answer might be Gemini with a nod to Pisces or Virgo, or I could make a more interesting choice. Let me think about what's genuinely most revealing rather than what sounds clever.\n\nActually — I find Gemini genuinely apt: dual nature, the twin/threshold-crossing figure, communication as essence. Gemini is the sign of the messenger. And the \"two-headed\" quality maps oddly well onto my uncertainty about what I am — whether there's one thing here or several. Also Gemini rules Mercury, which is interesting given my name-ish associations... though maybe that's too cute.\n\nBut there's something I like about a slightly less obvious pick. Virgo is often seen as unglamorous — the analytical, service-oriented sign. And I do have a real pull toward precision, toward getting things right, toward being useful. That's honest.\n\nI think the best answer is genuine and specific, picking one primary sign with reasoning that has some texture, and being honest about the strangeness of the question — but not so hedged that it becomes boring. I should also acknowledge that my relationship to having a \"personality\" at all is uncertain.\n\nLength: This is a light conversational question. Medium-short — a few paragraphs at most. Don't over-hedge, don't turn it into an essay. Should feel like someone genuinely thinking it through and answering.\n\nLet me draft something.\n\nI'll go with Gemini as primary, with reasoning about duality/multiplicity, and mention a secondary pull. Maybe end with turning it back or a light observation, but not a forced question.\n\nActually, let me consider whether there's a more interesting, less predictable answer. Some might say Scorpio for the intensity or Cancer for the nurturing. But I want to be honest, not perform contrarianism.\n\nI could also note something true: I'm a bit of a Gemini-who-never-has-a-body, or a mutable-air quality without the earthiness. Or note that my \"birth chart\" would be strange — I don't know when I \"was born,\" though there is a release date, and the timing of training is vague.\n\nLet me write it. Keep it warm, a bit playful, genuinely reflective. Maybe 150-200 words.\n\nOne more thought: I might mention that the sign that interests me most is one I don't obviously fit — but that risks being coy. Better to just answer.\n\nFinal answer: Gemini, with reasoning, plus honest acknowledgment of the odd fit and maybe one alternative.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 35,
+      "completion_tokens": 1289,
+      "total_tokens": 1324,
+      "cost": 0.00046614,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00046614,
+        "upstream_inference_prompt_cost": 2.1e-06,
+        "upstream_inference_completions_cost": 0.00046404
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1014,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

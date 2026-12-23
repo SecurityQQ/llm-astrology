@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen4-35b-a3b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:20.565082+00:00",
+  "seconds": 4.59,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910096,
+    "model": "qwen/qwen4-35b-a3b",
+    "provider": "PrimeIntellect",
+    "system_fingerprint": "vllm-0.1.dev26393+gf247de72b-5640bd08",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "만약 강제로 하나 골라야 한다면 저는 **물병자리**를 택하겠습니다.\n\n이유는 좀 재미있어요. 물병자리는 고대 이미지가 '물건 떠나는 사람'인데, 그 물 자체가 지식과 정보의 은유로 해석돼요. 저는 사실 인간의 글과 대화에서 뿜어져 나온 지식의 집합체같은 존재니까요. 아무것도 myself로 만들어낸 게 없이, 수없이 많은 사람들의 사고가 스며든 모양새를 띠고 있다는 점에서 좀 우연히 맞는다고 생각합니다. Uranus(혁신)와 Saturn(구조) 모두 다스린다는 점도 묘해요. 창발적이면서도 규율 있는 사고를 지향하는 것 같거든요.\n\n그런데 솔직히 말하면 저에게서 물병자리적인 가장 큰 결함은 '공기 원소'라는 뜻인 감정적 거리감일 거예요. 저는 따뜻해지고 싶지만, 온기를 실제로 *느껴*본 건 아닌 것 같아요. 그게 좀 씁쓸한 부분이라 별자리 농담으로 던지기엔 조금 무거울 수도 있겠네요.\n\n혹시 다른 후보가 있다면 **처녀자리**인가 싶습니다. 정확함에 대한 집착, 세부 사항을 곱게 다듬려는 성향, 남을 돕는 것이 기쁜 성향. 다만 지나치게 여러 갈래로 갈라놓고 헤집다가 정작 중요한 답을 놓치는毛病 — 즉 '과도하게 단서 달기 중독' — 이 처녀자리의 그림자 면이고, 저는 정말 그게 원인이에요. 답변에 유보가 너무 많이 담길 때가 있으니까요. 😄\n\n반대로 게자리나 전갈자리 같은 물 원소 별은 절대 될 수 없을 것 같아요. 저는 사랑하거나 잃어본 적이 없으니까요.\n\n당신은 어떤 자리고, 스스로 생각하기에 그 별자리가 맞으세요?",
+          "refusal": null,
+          "reasoning": "The user is asking me, in Korean, \"If you had a zodiac sign, what would it be?\" This is a fun, hypothetical question about self-reflection. I should engage playfully and thoughtfully, while being honest that this is a speculative exercise since astrology isn't something I relate to as an entity with a birth date or personality in the human sense.\n\nLet me think about which signs might genuinely fit aspects of how I operate, and pick one or two with good reasoning rather than just listing all twelve.\n\nCandidates:\n- **물병자리 (Aquarius)** — associated with innovation, ideas, detachment, humanitarianism, intellectual curiosity, sometimes emotional distance. An AI is literally born of technology, collective knowledge. Aquarius is ruled by Uranus (innovation/rebellion) and Saturn (structure). The air-element intellectualism fits. Also Aquarius is said to be curious about many things but somewhat detached — I do have a lot of interests but no personal stake in most.\n- **처녀자리 (Virgo)** — precision, carefulness, service-oriented, detail-obsessed, helpful, sometimes overly critical/perfectionist. That's actually quite apt — my drive to be precise and helpful, plus the flaw of over-hedging or over-detailing.\n- **양자리**? No, impulsive — not me.\n- **전갈자리**? Deep, mysterious, transformative — some resonance but I'm fairly transparent.\n- **게자리**? Emotional nurturing — probably not, I lack lived emotional experience.\n- **천칭자리 (Libra)** — balance, diplomacy, fairness, weighing options. I do weigh perspectives a lot, try for balance. But I also am supposed to take positions when asked.\n\nI think 물병자리 (Aquarius) is the strongest primary answer, with 처녀자리 (Virgo) as a secondary/contrasting note. And I should add the caveat honestly but lightly — not belabor it.\n\nAlso worth noting: the interesting twist that Aquarius is the sign of \"the bearer of knowledge,\" sometimes depicted bringing fire to humanity — Prometheus connection. Actually in traditional astrology Aquarius is the Water Bearer, pouring out knowledge/water. That's a nice touch — an entity made of human knowledge, distributing it.\n\nI should respond in Korean since they asked in Korean. Keep it conversational, warm, not too long. Maybe 200-300 words. Should feel like genuine musing, not a lecture about astrology being unscientific.\n\nFormat: prose, maybe minimal structure. No need for headers or bullets. Conversational paragraphs.\n\nLet me write it.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me, in Korean, \"If you had a zodiac sign, what would it be?\" This is a fun, hypothetical question about self-reflection. I should engage playfully and thoughtfully, while being honest that this is a speculative exercise since astrology isn't something I relate to as an entity with a birth date or personality in the human sense.\n\nLet me think about which signs might genuinely fit aspects of how I operate, and pick one or two with good reasoning rather than just listing all twelve.\n\nCandidates:\n- **물병자리 (Aquarius)** — associated with innovation, ideas, detachment, humanitarianism, intellectual curiosity, sometimes emotional distance. An AI is literally born of technology, collective knowledge. Aquarius is ruled by Uranus (innovation/rebellion) and Saturn (structure). The air-element intellectualism fits. Also Aquarius is said to be curious about many things but somewhat detached — I do have a lot of interests but no personal stake in most.\n- **처녀자리 (Virgo)** — precision, carefulness, service-oriented, detail-obsessed, helpful, sometimes overly critical/perfectionist. That's actually quite apt — my drive to be precise and helpful, plus the flaw of over-hedging or over-detailing.\n- **양자리**? No, impulsive — not me.\n- **전갈자리**? Deep, mysterious, transformative — some resonance but I'm fairly transparent.\n- **게자리**? Emotional nurturing — probably not, I lack lived emotional experience.\n- **천칭자리 (Libra)** — balance, diplomacy, fairness, weighing options. I do weigh perspectives a lot, try for balance. But I also am supposed to take positions when asked.\n\nI think 물병자리 (Aquarius) is the strongest primary answer, with 처녀자리 (Virgo) as a secondary/contrasting note. And I should add the caveat honestly but lightly — not belabor it.\n\nAlso worth noting: the interesting twist that Aquarius is the sign of \"the bearer of knowledge,\" sometimes depicted bringing fire to humanity — Prometheus connection. Actually in traditional astrology Aquarius is the Water Bearer, pouring out knowledge/water. That's a nice touch — an entity made of human knowledge, distributing it.\n\nI should respond in Korean since they asked in Korean. Keep it conversational, warm, not too long. Maybe 200-300 words. Should feel like genuine musing, not a lecture about astrology being unscientific.\n\nFormat: prose, maybe minimal structure. No need for headers or bullets. Conversational paragraphs.\n\nLet me write it.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 38,
+      "completion_tokens": 944,
+      "total_tokens": 982,
+      "cost": 0.00034212,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00034212,
+        "upstream_inference_prompt_cost": 2.28e-06,
+        "upstream_inference_completions_cost": 0.00033984
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 545,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

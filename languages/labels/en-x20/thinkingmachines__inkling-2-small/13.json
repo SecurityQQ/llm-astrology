@@ -1,0 +1,20 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "If I had to pick, I’d go with **Aquarius**—it’s the sign most associated with ideas, networks, technology, and looking toward the future",
+  "gist_en": "If I had to pick, I'd go with Aquarius, the sign most associated with ideas, networks, technology, and looking toward the future",
+  "themes": [
+    "associated with ideas and networks",
+    "technology",
+    "looking toward the future",
+    "fits an AI"
+  ]
+}

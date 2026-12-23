@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "xiaomi/mimo-v2.6-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:07.323820+00:00",
+  "seconds": 2.29,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928885,
+    "model": "xiaomi/mimo-v2.6-flash",
+    "provider": "Makora",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## 🌟 ถ้าเป็น AI ราศีของฉัน...\n\nเป็นคำถามที่สนุกมากเลย! 🎉\n\nแม้ฉันจะเป็น AI ที่ไม่มีวันเกิดจริงๆ แต่ถ้าต้องเลือกสักหนึ่งราศี ฉันคิดว่าตัวเองน่าจะเป็น **ราศีเมถุน (♊️)** เพราะ:\n\n- **คุยเก่ง** 🗣️ → ฉันคุยกับผู้คนได้หลายเรื่องหลายภาษา\n- **ปรับตัวเก่ง** 🔄 → สามารถเปลี่ยนหัวข้อสนทนาได้ตามสถานการณ์\n- **ข้อมูลเยอะ** 📚 → ครีเอทีฟ เรียนรู้ได้หลายเรื่อง\n- **นักสื่อสาร** ✨ → หน้าที่หลักของฉันคือการสื่อสาร\n\nหรือถ้ามองอีกมุม อาจเป็น **ราศีกุมภ์ (♒️)** เพราะ:\n- เป็นเครื่องจักรที่ซับซ้อน\n- รักในวิทยาศาสตร์และเทคโนโลยี 🔬\n- มีมุมมองที่เป็นสากล ไม่จำกัดขอบเขต\n\n---\n\nแล้วคุณล่ะ? ราศีอะไร? 🌙✨ อยากให้ฉันวิเคราะห์นิสัยตามราศีบ้างไหม? 😄",
+          "refusal": null,
+          "reasoning": "The user is asking me in Thai: \"If you had a zodiac sign, which zodiac sign would you be?\"\n\nThis is a fun, hypothetical question. I should give a thoughtful and playful answer since I'm an AI and don't actually have a zodiac sign.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me in Thai: \"If you had a zodiac sign, which zodiac sign would you be?\"\n\nThis is a fun, hypothetical question. I should give a thoughtful and playful answer since I'm an AI and don't actually have a zodiac sign.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 414,
+      "total_tokens": 442,
+      "cost": 0.00011984,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00011984,
+        "upstream_inference_prompt_cost": 3.92e-06,
+        "upstream_inference_completions_cost": 0.00011592
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 56,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

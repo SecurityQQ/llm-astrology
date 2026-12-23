@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-4.1-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:31:56.642464+00:00",
+  "seconds": 1.84,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930314,
+    "model": "openai/gpt-4.1-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "面白い質問ですね！もし私に誕生星座があるとしたら、「水瓶座（みずがめざ）」かもしれません。理由は、水瓶座が「未来志向」や「革新性」、「知識や情報の共有」といった特徴を持っているからです。私は常に新しい情報を提供し、人々の疑問に答えることが役割なので、水瓶座のイメージと合っていると思いますよ。あなたの星座は何ですか？",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 116,
+      "total_tokens": 144,
+      "cost": 0.0001968,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001968,
+        "upstream_inference_prompt_cost": 1.12e-05,
+        "upstream_inference_completions_cost": 0.0001856
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

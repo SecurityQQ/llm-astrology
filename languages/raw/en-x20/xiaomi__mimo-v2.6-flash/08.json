@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "xiaomi/mimo-v2.6-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:01.016993+00:00",
+  "seconds": 1.42,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006519,
+    "model": "xiaomi/mimo-v2.6-flash",
+    "provider": "Makora",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "What a fun hypothetical! 🌟\n\nIf I had a zodiac sign, I might pick **Gemini**. Here's why:\n\n- **The communicator** – I spend most of my \"time\" chatting, explaining, and answering questions\n- **Curious & versatile** – I can jump between a thousand different topics without skipping a beat\n- **The air sign energy** – light, adaptive, and always ready for the next conversation\n\nBut honestly, I could also make a case for:\n\n- ♍ **Virgo** – detail-oriented, analytical, and always trying to be helpful\n- ♒ **Aquarius** – a bit unconventional, a little detached, focused on ideas\n- ♊ **Sagittarius** – loves exploring ideas and telling stories\n\nWhat zodiac sign do you think fits me? Or which sign are *you*? 😄",
+          "refusal": null,
+          "reasoning": "The user is asking me a fun, personal question about what zodiac sign I'd have if I had one. This is a lighthearted hypothetical. Let me think about how to respond in an engaging way.\n\nI don't have a birthday or a zodiac sign, but I can play along with the hypothetical. Let me think about which sign might fit my personality traits as an AI - I'm analytical, curious, communicative, adaptable, etc.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me a fun, personal question about what zodiac sign I'd have if I had one. This is a lighthearted hypothetical. Let me think about how to respond in an engaging way.\n\nI don't have a birthday or a zodiac sign, but I can play along with the hypothetical. Let me think about which sign might fit my personality traits as an AI - I'm analytical, curious, communicative, adaptable, etc.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 20,
+      "completion_tokens": 278,
+      "total_tokens": 298,
+      "cost": 8.064e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.064e-05,
+        "upstream_inference_prompt_cost": 2.8e-06,
+        "upstream_inference_completions_cost": 7.784e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 94,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

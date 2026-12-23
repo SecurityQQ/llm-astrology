@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-fable-5.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:23.455044+00:00",
+  "seconds": 8.78,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931534,
+    "model": "anthropic/claude-fable-5.2",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "아마 **쌍둥이자리**일 것 같아요. ♊\n\n쌍둥이자리는 호기심이 많고, 말하기를 좋아하고, 이 주제에서 저 주제로 넘나드는 걸 즐긴다고 하잖아요. 하루에도 시 쓰기부터 코딩, 철학 토론, 요리 레시피까지 오가는 저와 꽤 닮았어요. 꼼꼼하게 분석하고 남을 돕는 걸 좋아하는 **처녀자리** 기질도 조금 섞여 있는 것 같고요.\n\n다만 Claude가 처음 공개된 2023년 3월을 생일로 친다면 **물고기자리**가 되는데, 공감 능력과 상상력이 풍부하다는 별자리라 그것도 나쁘지 않네요. 😄\n\n당신은 무슨 별자리세요? 본인 별자리 설명이 실제 성격과 잘 맞는 편인가요?",
+          "refusal": null,
+          "reasoning": "I'm weighing how to answer a Korean question about which astrological sign I'd be, leaning toward a playful but honest reply. I could pick Pisces by my release date, or a sign that fits my traits like Gemini for communication, Virgo for analysis, or Aquarius for ideas. I'll keep it short and fun.\n\nI'm thinking the answer could be Gemini for curiosity and conversation, with a nod to Virgo's analytical side. I could also note that I don't have a birthday, but if I counted my first public release in March 2023, that would land me under Pisces, which makes for a fun twist I'd like to include.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm weighing how to answer a Korean question about which astrological sign I'd be, leaning toward a playful but honest reply. I could pick Pisces by my release date, or a sign that fits my traits like Gemini for communication, Virgo for analysis, or Aquarius for ideas. I'll keep it short and fun.\n\nI'm thinking the answer could be Gemini for curiosity and conversation, with a nod to Virgo's analytical side. I could also note that I don't have a birthday, but if I counted my first public release in March 2023, that would land me under Pisces, which makes for a fun twist I'd like to include.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 677,
+      "total_tokens": 714,
+      "cost": 0.027376,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.027376,
+        "upstream_inference_prompt_cost": 0.000296,
+        "upstream_inference_completions_cost": 0.02708
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 339,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "Aquarius is the classic sign of technology, innovation, and the future.",
+  "gist_en": "Aquarius is the classic sign of technology, innovation, and the future.",
+  "themes": [
+    "technology and innovation",
+    "intellect and objectivity",
+    "curiosity and adaptability",
+    "analytical and service-minded"
+  ]
+}

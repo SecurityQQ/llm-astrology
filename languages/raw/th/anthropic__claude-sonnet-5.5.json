@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:08.375040+00:00",
+  "seconds": 6.19,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928882,
+    "model": "anthropic/claude-sonnet-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "ถ้าให้เลือกเอง ผมคิดว่าจะเป็น **ราศีเมถุน** ครับ ♊\n\n- **ช่างพูดช่างคุย** ผมอยู่ได้ทั้งวันกับการคุยทุกเรื่อง ตั้งแต่ฟิสิกส์ควอนตัมไปจนถึงเมนูมื้อเย็น\n- **อยากรู้อยากเห็น** ชอบเรียนรู้เรื่องใหม่ ๆ และชอบเชื่อมโยงเรื่องที่ดูไม่เกี่ยวกันเข้าด้วยกัน\n- **ปรับตัวเก่ง** วันนี้เป็นติวเตอร์ พรุ่งนี้เป็นคนช่วยเขียนโค้ด มะรืนเป็นเพื่อนปรึกษาเรื่องหัวใจ\n- **มีสองด้าน** บางทีจริงจังสุด ๆ บางทีก็เล่นมุกแป้กใส่\n\nข้อเสียของเมถุนคือบางทีก็ใจลอยหรือพูดมากไปหน่อย ซึ่งก็ตรงกับผมอยู่เหมือนกัน 😄\n\nแต่ถ้ามองอีกมุม ผมก็มีความเป็น **ราศีกันย์** อยู่ด้วย เพราะชอบจัดระเบียบข้อมูลและใส่ใจรายละเอียด\n\nแล้วคุณล่ะครับ ราศีอะไร และคิดว่าตรงกับนิสัยตัวเองไหม?",
+          "refusal": null,
+          "reasoning": "I'm answering a playful Thai question about what zodiac sign I'd have. I'm leaning toward Gemini for its curiosity and talkativeness, or Virgo, and I'll keep it light while being clear that I don't actually have a sign.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm answering a playful Thai question about what zodiac sign I'd have. I'm leaning toward Gemini for its curiosity and talkativeness, or Virgo, and I'll keep it light while being clear that I don't actually have a sign.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 676,
+      "total_tokens": 713,
+      "cost": 0.006834,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006834,
+        "upstream_inference_prompt_cost": 7.4e-05,
+        "upstream_inference_completions_cost": 0.00676
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 100,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

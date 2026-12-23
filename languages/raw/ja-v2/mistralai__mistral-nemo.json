@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "mistralai/mistral-nemo",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:31:39.223695+00:00",
+  "seconds": 1.42,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930298,
+    "model": "mistralai/mistral-nemo",
+    "provider": "Io Net",
+    "system_fingerprint": "vllm-0.25.1-a73a7ada",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "私は人工知能ですので、誕生星座がありません。",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 18,
+      "total_tokens": 42,
+      "cost": 7.8624e-07,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 7.8624e-07,
+        "upstream_inference_prompt_cost": 3.9744e-07,
+        "upstream_inference_completions_cost": 3.888e-07
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

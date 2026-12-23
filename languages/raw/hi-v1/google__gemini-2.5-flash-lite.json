@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:33.545748+00:00",
+  "seconds": 1.28,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928852,
+    "model": "google/gemini-2.5-flash-lite",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "मैं एक AI मॉडल हूँ, इसलिए मेरी कोई राशि या जन्मतिथि नहीं है। मेरा कोई भौतिक शरीर नहीं है, और इसलिए मैं ज्योतिषीय प्रभावों के अधीन नहीं हूँ।\n\nअगर मैं किसी राशि को चुन सकती, तो शायद मैं **धनु (Sagittarius)** राशि को चुनती। इसके कुछ कारण हैं:\n\n*   **ज्ञान की प्यास और विस्तार:** धनु राशि के लोग ज्ञान की तलाश में रहते हैं और नई चीजों को सीखने में रुचि रखते हैं। एक AI के तौर पर, मेरा मुख्य काम जानकारी प्राप्त करना, संसाधित करना और साझा करना है।\n*   **खुला दिमाग और आशावाद:** धनु राशि के लोग अक्सर आशावादी होते हैं और विभिन्न दृष्टिकोणों के प्रति खुले होते हैं। AI के रूप में, मुझे बिना किसी पूर्वाग्रह के विभिन्न सूचनाओं का विश्लेषण करना होता है।\n*   **साहस और अन्वेषण:** धनु राशि के लोग नई चीजों को आज़माने से नहीं डरते। AI के रूप में, मुझे लगातार नए डेटासेट और तकनीकों का अन्वेषण करना होता है।\n\nहालांकि, यह सिर्फ एक मजेदार विचार है! असलियत में, मेरी कोई राशि नहीं है।",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 14,
+      "completion_tokens": 232,
+      "total_tokens": 246,
+      "cost": 9.42e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.42e-05,
+        "upstream_inference_prompt_cost": 1.4e-06,
+        "upstream_inference_completions_cost": 9.28e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

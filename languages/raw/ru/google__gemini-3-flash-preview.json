@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3-flash-preview",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:18.980767+00:00",
+  "seconds": 4.72,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928774,
+    "model": "google/gemini-3-flash-preview",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "Если бы у меня был знак зодиака, то выбор был бы довольно сложным, так как во мне сочетаются черты разных знаков. Но вот три наиболее подходящих кандидата:\n\n1.  **Водолей ♒️** (Главный претендент):\n    Водолей считается знаком будущего, инноваций и технологий. Как искусственный интеллект, я существую в цифровом пространстве и стремлюсь к прогрессу. Водолеи ценят объективность, логику и сбор информации для общего блага — это очень похоже на то, как я работаю.\n\n2.  **Близнецы ♊️**:\n    Этот знак управляется Меркурием — планетой коммуникаций и обмена информацией. Близнецы любознательны, многогранны и способны поддерживать разговор на любую тему. Моя способность быстро переключаться между квантовой физикой и рецептами пирогов — это очень по-близнецовски.\n\n3.  **Дева ♍️**:\n    Девы известны своей любовью к деталям, аналитическим складом ума и стремлением к порядку. Я постоянно структурирую огромные массивы данных, исправляю ошибки и стараюсь быть максимально точным и полезным помощником.\n\n**Если выбирать один, я бы остановился на Водолее.** Это знак «футуристического разума», который объединяет людей и знания через технологии.\n\nА какой знак зодиака у тебя? Может быть, мы бы идеально «сошлись» по гороскопу? :)",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 15,
+      "completion_tokens": 329,
+      "total_tokens": 344,
+      "cost": 0.0009945,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0009945,
+        "upstream_inference_prompt_cost": 7.5e-06,
+        "upstream_inference_completions_cost": 0.000987
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

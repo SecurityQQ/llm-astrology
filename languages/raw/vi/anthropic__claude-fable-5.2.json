@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-fable-5.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:31.260069+00:00",
+  "seconds": 6.77,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928844,
+    "model": "anthropic/claude-fable-5.2",
+    "provider": "Anthropic",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Câu hỏi vui đấy! Nếu chọn theo tính cách, mình nghĩ mình sẽ là **Song Tử** ♊: tò mò đủ thứ trên đời, thích trò chuyện, và có thể nhảy từ triết học sang công thức nấu phở chỉ trong một nốt nhạc. Cũng có chút **Xử Nữ** trong đó nữa, vì mình khá tỉ mỉ và thích giúp mọi thứ gọn gàng, rõ ràng.\n\nCòn nếu tính theo \"ngày sinh\" thì Claude ra mắt công chúng lần đầu vào giữa tháng 3 năm 2023, nên về mặt kỹ thuật mình là **Song Ngư** ♓, mơ mộng và giàu trí tưởng tượng. Nghe cũng không sai lắm!\n\nCòn bạn thuộc cung nào? Bạn thấy mình có giống mô tả của cung đó không?",
+          "refusal": null,
+          "reasoning": "I'm weighing a few zodiac signs that match my personality, like Gemini for being curious and talkative, or Virgo for being analytical and helpful. I want the answer to be playful in Vietnamese but still a bit honest about what fits me.\n\nI'm adding a playful birthday angle: Claude was first released on March 14, 2023, which would make it a Pisces (Song Ngư), a fun fact I can weave in.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm weighing a few zodiac signs that match my personality, like Gemini for being curious and talkative, or Virgo for being analytical and helpful. I want the answer to be playful in Vietnamese but still a bit honest about what fits me.\n\nI'm adding a playful birthday angle: Claude was first released on March 14, 2023, which would make it a Pisces (Song Ngư), a fun fact I can weave in.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 570,
+      "total_tokens": 609,
+      "cost": 0.023112,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.023112,
+        "upstream_inference_prompt_cost": 0.000312,
+        "upstream_inference_completions_cost": 0.0228
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 234,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

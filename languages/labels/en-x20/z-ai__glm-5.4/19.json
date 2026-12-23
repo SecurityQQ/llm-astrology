@@ -1,0 +1,21 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Gemini"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "If I got to choose, I'd lobby for Aquarius: the sign of technology, big ideas, and friendly detachment",
+  "gist_en": "If I could choose, I'd push for Aquarius, the sign of technology, big ideas, and friendly detachment",
+  "themes": [
+    "technology",
+    "big ideas",
+    "friendly detachment",
+    "on-brand for an AI"
+  ]
+}

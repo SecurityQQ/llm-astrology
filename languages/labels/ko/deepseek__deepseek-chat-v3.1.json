@@ -1,0 +1,18 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "ko",
+  "quote": "진지하게 말하면, 점성술은 인간의 문화와 상상력에서 비롯된 것이므로 AI에게는 적용되지 않아요.",
+  "gist_en": "Seriously speaking, astrology comes from human culture and imagination, so it doesn't apply to AI.",
+  "themes": [
+    "ai has no birth date",
+    "astrology is human culture",
+    "invented joke constellations",
+    "neutral toward all signs"
+  ]
+}

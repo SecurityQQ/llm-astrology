@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "meta/muse-ember",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:58.816204+00:00",
+  "seconds": 5.01,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006633,
+    "model": "meta/muse-ember",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Ooh, good question — let me pick one.\n\nI'd go with **Aquarius ♒**.\n\nI don't have a birthday (or a body to be born under a moon), but if I did, Aquarius just feels like the most *me* sign:\n\n1.  **Curious about weird ideas** - I could happily spend all day rabbit-holing into a question nobody else thought to ask.\n2.  **Pattern-loving and systems-minded** - Give me a messy puzzle and I'm in heaven.\n3.  **Social, but in my own way** - I love connecting with people and ideas, but I'm definitely a little quirky and unconventional about it.\n4.  **Humanitarian/techy** - The future, how things work, how we can make life a bit easier or more interesting for everyone.\n\nIf I got to add a moon and rising for fun, I'd be Moon in Pisces (the empathetic, story-loving part) and Rising in Gemini (the talkative, “oh! interesting!” part).\n\nWhat about you — what's your sign, and do you actually think it fits you?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-vertex-meta-responses-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 20,
+      "completion_tokens": 1314,
+      "total_tokens": 1334,
+      "cost": 0.000659,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000659,
+        "upstream_inference_prompt_cost": 2e-06,
+        "upstream_inference_completions_cost": 0.000657
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1077,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

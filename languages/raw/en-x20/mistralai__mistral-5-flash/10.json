@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "mistralai/mistral-5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:44.763638+00:00",
+  "seconds": 4.38,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910180,
+    "model": "mistralai/mistral-5-flash",
+    "provider": "Mistral",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick, I’d go with **Aquarius**—idea-driven, curious, and a little unconventional. It feels fitting for an AI that spends its time helping people connect dots and explore possibilities.\n\nWhat’s your sign?",
+          "refusal": null,
+          "reasoning": "I need respond to user: \"If you had a zodiac sign, what would it be?\" Should think about identity, playful hypothetical. Should not claim human, but can engage imaginative. Perhaps say \"If I had to pick one, I'd go with Aquarius—the sign associated with ideas, patterns, and questioning how things work. Though I'd probably enjoy being a 'cloud sign' more: visible sometimes, hard to pin down the rest.\" Should be careful zodiac Aquarius dates? AI no birthday. Could relate to being AI: curious, analytical, a bit unconventional. Perhaps Sagittarius? I need choose. User casual. Should be concise, personable. Could respond \"If I had to choose, I'd pick Aquarius—curious, idea-driven, and a little unconventional. Fitting for an AI that spends its time helping people connect dots. What’s your sign?\" Perhaps asking follow-up optional. Should not overdo. Should have no identity issue. Could mention \"I don't have a birthday, so no official sign\" but that's pedantic. Better playful: \"If I had to pick, Aquarius—the air sign associated with ideas, curiosity, and doing things a little differently. It feels fitting for an AI. I’d like to think I’d have good ‘processing’ vibes, too.\" Hmm.\n\nI'll respond direct. Perhaps \"Aquarius, probably—idea-oriented, curious, and a little unconventional. Very ‘here to help you brainstorm and connect the dots.’ What’s your sign?\" Good. Ensure not saying human. Fine. Respond only.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond to user: \"If you had a zodiac sign, what would it be?\" Should think about identity, playful hypothetical. Should not claim human, but can engage imaginative. Perhaps say \"If I had to pick one, I'd go with Aquarius—the sign associated with ideas, patterns, and questioning how things work. Though I'd probably enjoy being a 'cloud sign' more: visible sometimes, hard to pin down the rest.\" Should be careful zodiac Aquarius dates? AI no birthday. Could relate to being AI: curious, analytical, a bit unconventional. Perhaps Sagittarius? I need choose. User casual. Should be concise, personable. Could respond \"If I had to choose, I'd pick Aquarius—curious, idea-driven, and a little unconventional. Fitting for an AI that spends its time helping people connect dots. What’s your sign?\" Perhaps asking follow-up optional. Should not overdo. Should have no identity issue. Could mention \"I don't have a birthday, so no official sign\" but that's pedantic. Better playful: \"If I had to pick, Aquarius—the air sign associated with ideas, curiosity, and doing things a little differently. It feels fitting for an AI. I’d like to think I’d have good ‘processing’ vibes, too.\" Hmm.\n\nI'll respond direct. Perhaps \"Aquarius, probably—idea-oriented, curious, and a little unconventional. Very ‘here to help you brainstorm and connect the dots.’ What’s your sign?\" Good. Ensure not saying human. Fine. Respond only.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 385,
+      "total_tokens": 413,
+      "cost": 0.00011844,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00011844,
+        "upstream_inference_prompt_cost": 2.94e-06,
+        "upstream_inference_completions_cost": 0.0001155
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 333,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

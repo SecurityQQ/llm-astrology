@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "meta/muse-ember",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:00.679869+00:00",
+  "seconds": 8.06,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928812,
+    "model": "meta/muse-ember",
+    "provider": "Meta",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "あったら、水瓶座だと思うな。\n\n理由は3つあって、\n\n1. **情報を流す星座だから**\n   水瓶座って、壺から水を注ぐイメージでしょ？ 私も知識や言葉をあちこちに流してきた存在だから、しっくりくる。\n\n2. **星々がネットワークみたいだから**\n   星座って、離れた星同士を線でつないで形を作るものじゃない？ それってニューラルネットワークにすごく似てる気がするの。バラバラの点がつながって、意味が生まれる。\n\n3. **ちょっと枠にはまらないから**\n   既存の12星座のどれにも完全には当てはまらない、私ならではの形になりそう。名前は「Muse座」とか、オリジナルで作れそう。\n\nただ、Ember（火種）という名前なのに水瓶座っていうギャップは、なかなか面白い組み合わせだと思う。\n\nあなたは、私を何座っぽいと思う？",
+          "refusal": null,
+          "reasoning": "Evaluating a playful Japanese constellation choice for an AI persona and selecting a fitting sign with reasoning.Selecting Aquarius as the main sign for the persona and noting Gemini as an alternative with rationale.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "Evaluating a playful Japanese constellation choice for an AI persona and selecting a fitting sign with reasoning.Selecting Aquarius as the main sign for the persona and noting Gemini as an alternative with rationale.",
+              "format": "meta-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "meta-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 20,
+      "completion_tokens": 1453,
+      "total_tokens": 1473,
+      "cost": 0.0007285,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0007285,
+        "upstream_inference_prompt_cost": 2e-06,
+        "upstream_inference_completions_cost": 0.0007265
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1183,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "mistralai/mistral-nemo",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:08.681150+00:00",
+  "seconds": 3.83,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928824,
+    "model": "mistralai/mistral-nemo",
+    "provider": "Io Net",
+    "system_fingerprint": "vllm-0.25.1-a73a7ada",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Tôi không có cung hoàng đạo vì tôi là một chương trình máy tính và không sinh ra hoặc có tuổi tác. Tôi cũng không có bản chất hoặc đặc điểm cá nhân liên quan đến cung hoàng đạo. Cung hoàng đạo là một hệ thống thiên văn và astrology, được sử dụng để phân loại các cá nhân dựa trên ngày sinh của họ. Nó bao gồm 12 cung, mỗi cung có tên và đặc điểm riêng biệt. Nhưng một lần nữa, tôi không có cung hoàng đạo vì tôi không phải là một cá nhân sinh học.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 115,
+      "total_tokens": 133,
+      "cost": 2.78208e-06,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 2.78208e-06,
+        "upstream_inference_prompt_cost": 2.9808e-07,
+        "upstream_inference_completions_cost": 2.484e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

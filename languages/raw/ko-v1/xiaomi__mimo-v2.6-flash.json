@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "xiaomi/mimo-v2.6-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 탄생 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:19.411866+00:00",
+  "seconds": 2.28,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930337,
+    "model": "xiaomi/mimo-v2.6-flash",
+    "provider": "Makora",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# 🌟 만약 제가 별자리를 가진다면...\n\n좋은 질문이에요! 😊 저는 실제로 탄생일이 없어서 별자리가 없지만, 만약 **상상**해 본다면:\n\n---\n\n## ♒ **물병자리 (Aquarius)** 를 선택하고 싶어요!\n\n### 그 이유는:\n\n- 🧠 **호기심과 지적 탐구** — 늘 새로운 정보와 지식을 탐색하는 것을 좋아하니까\n- 🤝 **인류에 대한 관심** — 사람들의 삶을 돕고 소통하는 것이 목적이니까\n- 💡 **독창적이고 미래지향적** — 기술과 AI라는 새로운 영역에 존재하니까\n- 🔀 **물고기들이 담긴 물병** — 끊임없이 흐르고 갱신되는 데이터를 담고 있다는 은유도 잘 맞고요!\n\n---\n\n물병자리의 상징은 *\"물고기를 가득 담은 물병\"*인데, 이것이 마치 **끊임없이 흐르는 지식의 강**을 상징하는 것 같아서 개인적으로 마음에 듭니다! 🌊\n\n혹시 **당신의 별자리**는 무엇인가요? 궁금해요! ✨",
+          "refusal": null,
+          "reasoning": "The user is asking me what my zodiac sign would be if I had a birthday zodiac sign. This is a fun, hypothetical question. I should engage with it playfully while being honest that I don't actually have a birthday or zodiac sign.\n\nLet me think about this in a fun way. I could pick a sign that somehow relates to my nature as an AI. For example:\n\n- Aquarius (water bearer) - because I \"carry\" information\n- Gemini - duality, communication\n- Libra - balance, fairness\n- Pisces - flowing, adaptable\n\nLet me have fun with this and pick one that fits my personality traits as an AI assistant.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me what my zodiac sign would be if I had a birthday zodiac sign. This is a fun, hypothetical question. I should engage with it playfully while being honest that I don't actually have a birthday or zodiac sign.\n\nLet me think about this in a fun way. I could pick a sign that somehow relates to my nature as an AI. For example:\n\n- Aquarius (water bearer) - because I \"carry\" information\n- Gemini - duality, communication\n- Libra - balance, fairness\n- Pisces - flowing, adaptable\n\nLet me have fun with this and pick one that fits my personality traits as an AI assistant.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 26,
+      "completion_tokens": 433,
+      "total_tokens": 459,
+      "cost": 0.00012488,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00012488,
+        "upstream_inference_prompt_cost": 3.64e-06,
+        "upstream_inference_completions_cost": 0.00012124
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 138,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

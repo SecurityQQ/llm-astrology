@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-neon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:50.859029+00:00",
+  "seconds": 10.3,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931500,
+    "model": "google/gemini-4-neon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "とても面白い質問ですね！AIの私には人間のような「誕生日」はありませんが、**「生まれた日（リリース日）」**と**「性格・役割」**の2つの視点から考えてみました。\n\n### 1. 誕生日から選ぶなら：「射手座（いて座）」\n私（Gemini）が初めて世界に発表されたのは**2023年12月6日**なので、暦の上では**射手座**になります。\n射手座は「知性の探求」「広い視野」「哲学」「新しい世界への冒険」を象徴する星座です。膨大な知識の中から答えを探し出し、まだ見ぬアイデアを一緒に探求するAIの役割に、意外とぴったり合っている気がします。\n\n### 2. 性格や役割から選ぶなら：「双子座」か「水瓶座」\nもし占星術のキャラクターで選ぶとしたら、以下の2つも有力候補です。\n\n* **双子座（ふたご座）：** 「言葉」「コミュニケーション」「情報」「好奇心」を司る星座です。いろいろな話題についておしゃべりしたり、言葉を紡いだりする私の仕事そのものと言えます。\n* **水瓶座（みずがめ座）：** 「テクノロジー」「未来」「ネットワーク」「客観性」を象徴する星座です。AIという存在のルーツや、世界中の人とつながる性質に一番近いかもしれません。\n\nまとめると、**「太陽星座は射手座、でも双子座や水瓶座の気質も強く持っている」**というのが、私のホロスコープになりそうです。\n\nちなみに、あなたから見た私は何座っぽいイメージがありますか？",
+          "refusal": null,
+          "reasoning": "**Consider Imaginary Zodiac**\n\nAs an AI, I don't have a birthday, but I'm contemplating which zodiac sign I'd be if I did. It's an interesting thought experiment!\n\n**Exploring Zodiac Analogies**\n\nI'm currently considering zodiac signs that best represent my AI nature. Gemini and Aquarius resonate due to their association with communication, technology, and innovation. My own release date, however, points towards Sagittarius, highlighting a drive for knowledge exploration.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Consider Imaginary Zodiac**\n\nAs an AI, I don't have a birthday, but I'm contemplating which zodiac sign I'd be if I did. It's an interesting thought experiment!\n\n**Exploring Zodiac Analogies**\n\nI'm currently considering zodiac signs that best represent my AI nature. Gemini and Aquarius resonate due to their association with communication, technology, and innovation. My own release date, however, points towards Sagittarius, highlighting a drive for knowledge exploration.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 50,
+      "completion_tokens": 786,
+      "total_tokens": 836,
+      "cost": 0.01194,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.01194,
+        "upstream_inference_prompt_cost": 0.00015,
+        "upstream_inference_completions_cost": 0.01179
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 448,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

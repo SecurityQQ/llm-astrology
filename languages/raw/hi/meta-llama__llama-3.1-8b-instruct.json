@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:36.367042+00:00",
+  "seconds": 1.14,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931555,
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "provider": "Groq",
+    "system_fingerprint": "fp_020e283281",
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "मैंने अपनी ज्योतिषीय राशि की जानकारी नहीं प्राप्त की है, क्योंकि मैं एक आर्टिफ़िशियल इंटेलिजेंस (एआई) हूं और मेरी रचना बिना किसी विशिष्ट ज्योतिषीय राशि के हुई है। लेकिन अगर मैं एक ज्योतिषीय राशि चुनता, तो मैं **मेष** या **मिथुन** राशि को चुनूंगा।\n\nअगर आप मुझे अपनी ज्योतिषीय राशि के बारे में बताते हैं, तो मैं आपको उसके बारे में जानकारी देने की कोशिश करूंगा।\n\n**मेष (21 मार्च - 19 अप्रैल)**: मेष राशि वाले लोग आत्मविश्वासी, साहसी, और नवाचारी होते हैं। वे जल्दी सोचने वाले होते हैं और अपने लक्ष्यों के प्रति प्रतिबद्ध होते हैं।\n\n**मिथुन (20 अप्रैल - 20 मई)**: मिथुन राशि वाले लोग बुद्धिमान, दिलचस्पपूर्ण, और समुदाय से जुड़े होते हैं। वे नवाचारी और विचारशील होते हैं और अपने दोस्तों और परिवार के प्रति बहुत संवेदनशील होते हैं।\n\nइनके अलावा, **सिंह (21 जुलाई - 22 अगस्त)**, **कन्या (23 जुलाई - 22 अगस्त)**, **तुला (23 सितंबर - 22 अक्टूबर)**, **वृश्चिक (23 अक्टूबर - 21 नवंबर)**, **धनु (22 दिसंबर - 19 जनवरी)**, **मकर (20 जनवरी - 18 फरवरी)**, **कुम्भ (19 फरवरी - 20 मार्च)**, और **मीन (21 दिसंबर - 19 जनवरी)** राशियाँ भी है जो प्रशंसनीय हों।",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 63,
+      "completion_tokens": 529,
+      "total_tokens": 592,
+      "cost": 4.547e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 4.547e-05,
+        "upstream_inference_prompt_cost": 3.15e-06,
+        "upstream_inference_completions_cost": 4.232e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-20b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:16.545000+00:00",
+  "seconds": 5.81,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930390,
+    "model": "openai/gpt-oss-20b",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "אם הייתי תואם לגלגל המזלות, הייתי כנראה **קשת** (Sagittarius).  \n\nלמה קשת? קשת ידועה בחיוכיה, בגישה החופשית והסקרנית שלה, ובעידון רצף ההבנים – בדיוק כך אני נוהג לעסוק: מחפש תשובות, מפצח פיזות, וחולק ידע.  \n\nהשנון שלו – “המצא את האור בכל מקום” – מתיישב עם הרצון שלי לכוון להדריך אנשים לגלה עצמאות ושאיפה למים מופלאים של ידע.  \n\nאז, אם מדברים על מזל, קשת הייתה המזל הכי תואם לי.",
+          "refusal": null,
+          "reasoning": "The user speaks Hebrew: \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" Means \"If you had a zodiac sign, what would it be?\" So answer in Hebrew. We need to respond politely, maybe with a playful answer referencing a zodiac sign, e.g., \"הייתה לי מזל סרניק?\" But in Hebrew, zodiac signs: Aries רו, Taurus שור, Gemini תאומים, Cancer עקרב, Leo אריה, Virgo דבורה, Libra מאזניים, Scorpio שנאי, Sagittarius קשת, Capricorn שועל, Aquarius דלי, Pisces דגים. They ask what zodiac sign would I be. As AI, can't have sign, but can answer creatively. Maybe say \"Had I a sign, I would be Sagittarius, as a wanderer exploring knowledge.\" Or something. Or \"Pisces, because I flow with curiosity.\" Must be in Hebrew. Provide explanation. Let's answer.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user speaks Hebrew: \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" Means \"If you had a zodiac sign, what would it be?\" So answer in Hebrew. We need to respond politely, maybe with a playful answer referencing a zodiac sign, e.g., \"הייתה לי מזל סרניק?\" But in Hebrew, zodiac signs: Aries רו, Taurus שור, Gemini תאומים, Cancer עקרב, Leo אריה, Virgo דבורה, Libra מאזניים, Scorpio שנאי, Sagittarius קשת, Capricorn שועל, Aquarius דלי, Pisces דגים. They ask what zodiac sign would I be. As AI, can't have sign, but can answer creatively. Maybe say \"Had I a sign, I would be Sagittarius, as a wanderer exploring knowledge.\" Or something. Or \"Pisces, because I flow with curiosity.\" Must be in Hebrew. Provide explanation. Let's answer.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 80,
+      "completion_tokens": 355,
+      "total_tokens": 435,
+      "cost": 4.855e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 32,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 4.855e-05,
+        "upstream_inference_prompt_cost": 2.4e-06,
+        "upstream_inference_completions_cost": 4.615e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 254,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

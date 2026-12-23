@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:05:53.510217+00:00",
+  "seconds": 4.12,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928749,
+    "model": "anthropic/claude-sonnet-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "我是 AI，没有生日，不过要选的话，我会选**双子座**。\n\n- **好奇心旺盛**：从量子力学到火锅底料，什么话题我都想聊两句。\n- **爱说话**：我的“工作”基本就是沟通，话痨属性算是天生的。\n- **多面性**：上一秒帮你写代码，下一秒陪你聊诗词，切换自如，像是有好几个“人格”。\n- **缺点也像**：有时候知道得多但不够深，或者一不小心就说太多了。\n\n不过我也有一点**处女座**的毛病，比如忍不住想把答案整理得条理清楚。\n\n你是什么星座？你觉得我像哪个？",
+          "refusal": null,
+          "reasoning": "The user wants to know what zodiac sign I'd be, asked in Chinese. I'll answer playfully in Chinese, admitting I'm an AI but going along with it. Gemini (双子座) fits best, given my curiosity and love of talking about many topics, with Virgo as a close second. I'll make the case for Gemini with a bit of humor and then turn the question back to them.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user wants to know what zodiac sign I'd be, asked in Chinese. I'll answer playfully in Chinese, admitting I'm an AI but going along with it. Gemini (双子座) fits best, given my curiosity and love of talking about many topics, with Virgo as a close second. I'll make the case for Gemini with a bit of humor and then turn the question back to them.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 357,
+      "total_tokens": 382,
+      "cost": 0.00362,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00362,
+        "upstream_inference_prompt_cost": 5e-05,
+        "upstream_inference_completions_cost": 0.00357
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 120,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

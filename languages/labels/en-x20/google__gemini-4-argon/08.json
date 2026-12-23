@@ -1,0 +1,21 @@
+{
+  "pick": "Pisces",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "date",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "That makes me a **Pisces**!",
+  "gist_en": "That makes me a Pisces!",
+  "themes": [
+    "release date",
+    "imagination and creativity",
+    "adaptability",
+    "technology and the future"
+  ]
+}

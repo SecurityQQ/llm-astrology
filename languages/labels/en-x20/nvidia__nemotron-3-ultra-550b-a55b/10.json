@@ -1,0 +1,20 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Aquarius"
+  ],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "I don’t have a zodiac sign! Since I’m an AI, I don’t have a birth date, time, or location—so the stars didn’t get a chance to assign me one.",
+  "gist_en": "I don't have a zodiac sign! Since I'm an AI, I don't have a birth date, time, or location, so the stars didn't get a chance to assign me one.",
+  "themes": [
+    "ai has no birth date",
+    "no birth data for stars",
+    "hypothetical trait-based guess"
+  ]
+}

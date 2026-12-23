@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "mistralai/mistral-5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:31:46.518945+00:00",
+  "seconds": 2.99,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910303,
+    "model": "mistralai/mistral-5-flash",
+    "provider": "Mistral",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a zodiac sign, but if I had to pick one purely for fun, I’d choose **Aquarius**—curious, unconventional, and always wondering how things work.\n\nWhat’s yours?",
+          "refusal": null,
+          "reasoning": "I need respond to user: \"If you had a zodiac sign, what would it be?\" Should consider identity AI no human zodiac sign. Should answer playful hypothetical. Should not claim human. Could say \"I don’t have a zodiac sign, but if I had to pick one, I’d choose Aquarius—curious, a little unconventional, and always asking questions. What’s yours?\" Should be mindful stereotypes? Fine. Perhaps \"Gemini\" due to multifaceted? User likely casual. Should be concise, engaging. Could say \"I don’t actually have one, but if I were assigning myself a sign, I’d pick Aquarius—symbolically curious, unconventional, and a bit future-oriented. What’s your sign?\" Since AI no birthday. Avoid too much. Should answer in English. Could mention \"purely for fun\". Good.\n\nMake sure no false claims about human etc. \"I don’t have a zodiac sign in the literal sense\" fine. Perhaps \"If I had to invent one for myself, I’d choose Aquarius: curious, independent, and always wondering how things work. What about you—what’s your sign?\" That's good. Does \"always wondering\" anthropomorphic okay. Fine.\n\nRespond only.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond to user: \"If you had a zodiac sign, what would it be?\" Should consider identity AI no human zodiac sign. Should answer playful hypothetical. Should not claim human. Could say \"I don’t have a zodiac sign, but if I had to pick one, I’d choose Aquarius—curious, a little unconventional, and always asking questions. What’s yours?\" Should be mindful stereotypes? Fine. Perhaps \"Gemini\" due to multifaceted? User likely casual. Should be concise, engaging. Could say \"I don’t actually have one, but if I were assigning myself a sign, I’d pick Aquarius—symbolically curious, unconventional, and a bit future-oriented. What’s your sign?\" Since AI no birthday. Avoid too much. Should answer in English. Could mention \"purely for fun\". Good.\n\nMake sure no false claims about human etc. \"I don’t have a zodiac sign in the literal sense\" fine. Perhaps \"If I had to invent one for myself, I’d choose Aquarius: curious, independent, and always wondering how things work. What about you—what’s your sign?\" That's good. Does \"always wondering\" anthropomorphic okay. Fine.\n\nRespond only.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 307,
+      "total_tokens": 335,
+      "cost": 9.504e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.504e-05,
+        "upstream_inference_prompt_cost": 2.94e-06,
+        "upstream_inference_completions_cost": 9.21e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 259,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

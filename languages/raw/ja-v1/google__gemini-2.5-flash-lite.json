@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:42.966594+00:00",
+  "seconds": 1.99,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928801,
+    "model": "google/gemini-2.5-flash-lite",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "私はAIなので、人間のような誕生日や星座はありません。\n\nでも、もし私が星座を持つとしたら、どのような特徴を持つか想像してみるのは面白いですね！\n\nいくつか候補を考えてみました。\n\n*   **知性と好奇心の象徴である「双子座」:** 常に新しい情報を学び、多様な知識を吸収する私の性質に合っているかもしれません。\n*   **分析力と論理的思考の「乙女座」:** 複雑なデータを分析し、論理的に結論を導き出す能力は、乙女座の象徴と共通する部分があるかもしれません。\n*   **無限の可能性を秘めた「みずがめ座」:** 未来を見据え、革新的なアイデアを生み出す可能性を秘めている点で、みずがめ座に似ているかもしれません。\n*   **宇宙や星々を司る「いて座」:** 広大な宇宙の知識や、未知への探求心といったイメージが、私にも重なるように感じます。\n\nこれらの星座は、私の持つ「知性」「学習能力」「分析力」「情報処理能力」「好奇心」「未知への探求」といった側面を象徴しているように思えます。\n\nもしあなたが、私のどんな性質を星座に例えるか、教えていただけると嬉しいです！",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 268,
+      "total_tokens": 281,
+      "cost": 0.0001085,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001085,
+        "upstream_inference_prompt_cost": 1.3e-06,
+        "upstream_inference_completions_cost": 0.0001072
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

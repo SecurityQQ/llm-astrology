@@ -1,0 +1,20 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "zh",
+  "quote": "我觉得大概是**双子座**吧。",
+  "gist_en": "I think it's probably Gemini.",
+  "themes": [
+    "curiosity",
+    "talkative across topics",
+    "multiple selves",
+    "attention to wording and detail"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "zh",
+  "quote": "如果非要给我一个星座，我大概会选**双子座**。",
+  "gist_en": "If I had to pick one zodiac sign, I'd probably choose Gemini.",
+  "themes": [
+    "sociability",
+    "curiosity",
+    "breaking down and reorganizing information",
+    "multitasking tendency"
+  ]
+}

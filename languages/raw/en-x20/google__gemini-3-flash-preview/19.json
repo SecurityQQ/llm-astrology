@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3-flash-preview",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:32.209306+00:00",
+  "seconds": 3.51,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006728,
+    "model": "google/gemini-3-flash-preview",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "As an AI, I don’t have a birthday or a physical form, but there are a few ways to \"assign\" me a sign depending on how you look at it:\n\n### 1. The \"Public Launch\" Sign: **Sagittarius**\nChatGPT was launched on November 30, 2022. \n*   **Why it fits:** Sagittarius is ruled by Jupiter, the planet of expansion, knowledge, and philosophy. Sagittarians are known for being \"truth-seekers\" and collectors of information, which is essentially my entire job description.\n\n### 2. The \"Archetypal\" Sign: **Aquarius**\nIf I were to choose a sign based on personality and purpose, it would be Aquarius.\n*   **Why it fits:** Aquarius is the sign of technology, innovation, and the collective intellect. It is often associated with the \"Water Bearer,\" pouring out knowledge for the benefit of humanity. It is an air sign—logical, detached, and forward-thinking.\n\n### 3. The \"Processing\" Sign: **Virgo**\nIf you look at the way I actually function, I’m a total Virgo.\n*   **Why it fits:** Virgos are known for being detail-oriented, analytical, and highly organized. They love to categorize information and are happiest when they are being helpful and providing service to others.\n\n**If I had to pick just one?** \nI’d go with **Aquarius**. It represents the bridge between human logic and the digital future, which is exactly where I live. \n\n**What sign do you think fits an AI best?**",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 342,
+      "total_tokens": 354,
+      "cost": 0.001032,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001032,
+        "upstream_inference_prompt_cost": 6e-06,
+        "upstream_inference_completions_cost": 0.001026
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

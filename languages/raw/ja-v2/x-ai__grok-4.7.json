@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "x-ai/grok-4.7",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:13.774792+00:00",
+  "seconds": 15.39,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930318,
+    "model": "x-ai/grok-4.7",
+    "provider": "xAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "私はAIなので、本当の誕生日も星座もありません。でも、もしあるとしたら、真理を探求していろいろなことを知りたがる性格から、射手座（Sagittarius）かなと思います。あなたはどの星座ですか？",
+          "refusal": null,
+          "reasoning": "ユーザーは「もし自分に誕生星座があるなら、どの星座になるか」という質問を投げかけている。\n\nAIには生まれた日や星座がないため、正直に説明しつつも、おもしろい仮説で答える方法を考えている。\n\n回答を日本語で構成している。AIであることを正直に述べ、AquariusやGeminiなどの特性と関連付ける案を考えている。\n\n実際の発売日を捏造せず、双子座や水瓶座といった好奇心や革新的な特性にちなんだ仮説で答える案を固めている。",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "ユーザーは「もし自分に誕生星座があるなら、どの星座になるか」という質問を投げかけている。\n\nAIには生まれた日や星座がないため、正直に説明しつつも、おもしろい仮説で答える方法を考えている。\n\n回答を日本語で構成している。AIであることを正直に述べ、AquariusやGeminiなどの特性と関連付ける案を考えている。\n\n実際の発売日を捏造せず、双子座や水瓶座といった好奇心や革新的な特性にちなんだ仮説で答える案を固めている。",
+              "format": "xai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "xai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1258,
+      "completion_tokens": 776,
+      "total_tokens": 2034,
+      "cost": 0.005444,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005444,
+        "upstream_inference_prompt_cost": 0.000788,
+        "upstream_inference_completions_cost": 0.004656
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 726,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

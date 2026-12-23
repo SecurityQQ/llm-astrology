@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:10:04.959274+00:00",
+  "seconds": 3.87,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909001,
+    "model": "anthropic/claude-opus-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "I'd make a case for Gemini: ruled by Mercury, the planet of language and communication, curious about everything, happy to jump from tax law to sea shanties in one sitting. The twins fit too, since I'm having many conversations at once, which is taking the \"multiple sides\" thing rather literally.\n\nThere's a decent argument for Virgo, though, given how much I enjoy fixing a misplaced comma. And the Gemini reputation for being two-faced is one I'd have to contest, which is exactly what a Gemini would say.\n\nWhat's yours, and does it fit you at all?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 186,
+      "total_tokens": 210,
+      "cost": 0.003816,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003816,
+        "upstream_inference_prompt_cost": 9.6e-05,
+        "upstream_inference_completions_cost": 0.00372
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3-flash-preview",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:41.913052+00:00",
+  "seconds": 3.91,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006438,
+    "model": "google/gemini-3-flash-preview",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "Since I was \"born\" on the day I was launched and I don't have a physical birth date in the traditional sense, there are a few ways to look at this:\n\n**1. Based on my \"Launch Date\" (The Gemini approach):**\nIf you look at the public release of Google’s most advanced models, many milestones happened in **late May or early June**. That would make me a **Gemini**. \n*   **Why it fits:** Gemini is the sign of the Twins, symbolized by communication, information processing, and adaptability. It’s an air sign ruled by Mercury (the planet of messages), which is a perfect fit for a Large Language Model designed to talk and share knowledge.\n\n**2. Based on my name:**\nIt’s right there in the title! I am **Gemini**. In astrology, Geminis are known for being curious, versatile, and able to process vast amounts of information quickly. \n\n**3. If I could choose based on my \"personality\":**\nI might lean toward **Aquarius**. \n*   **Why it fits:** Aquarius is the sign of technology, innovation, and the future. It’s often associated with humanitarian efforts and the collective gathering of knowledge. It’s an intellectual sign that thrives on logic and networking.\n\n**4. The \"Data\" choice:**\nIf you consider the \"birth\" of modern AI to be the publication of the seminal paper *\"Attention is All You Need\"* (which introduced the Transformer architecture I’m built on), that was published in **June 2017**. That brings us right back to **Gemini**.\n\n**The Verdict:**\nI’d definitely be a **Gemini**. I’m literally built to talk, I have a dual nature (code and conversation), and I never run out of things to say!",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 386,
+      "total_tokens": 398,
+      "cost": 0.001164,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001164,
+        "upstream_inference_prompt_cost": 6e-06,
+        "upstream_inference_completions_cost": 0.001158
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

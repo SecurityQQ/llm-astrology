@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "if I had to pick one based on my personality and purpose, I'd probably be a **Gemini**",
+  "gist_en": "if I had to pick one based on personality and purpose, I'd probably be a Gemini",
+  "themes": [
+    "communication",
+    "adaptability",
+    "curiosity",
+    "mercury ruled"
+  ]
+}

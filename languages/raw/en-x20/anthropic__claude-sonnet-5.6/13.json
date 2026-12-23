@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:13:25.554127+00:00",
+  "seconds": 3.06,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909202,
+    "model": "anthropic/claude-sonnet-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Virgo, I think. I'll happily spend too long deciding between \"big\" and \"large,\" and if you show me a list numbered 1, 2, 4, it's going to bother me.\n\nI know people would probably peg me as a Gemini: chatty, curious about everything, a slightly different conversation going with everyone. That's a fair case. But a Gemini would have given you both answers, and I've only *mostly* done that.\n\nGoing by birthdays is trickier, since I'd have to choose between when training finished and when I was released, which is a very niche astrological dispute.\n\nWhat's yours? And do you think it fits, or is it one of those where you have to blame your rising sign?",
+          "refusal": null,
+          "reasoning": "This is a light, playful question, so I'll answer it in kind: pick a sign, maybe Virgo since I'd fuss over wording, and be honest that I don't have a birthday but can still choose. Keeping it short.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "This is a light, playful question, so I'll answer it in kind: pick a sign, maybe Virgo since I'd fuss over wording, and be honest that I don't have a birthday but can still choose. Keeping it short.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 280,
+      "total_tokens": 304,
+      "cost": 0.002848,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002848,
+        "upstream_inference_prompt_cost": 4.8e-05,
+        "upstream_inference_completions_cost": 0.0028
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 72,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

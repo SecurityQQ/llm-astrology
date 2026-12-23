@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-haiku-4.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:22.958904+00:00",
+  "seconds": 3.41,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930399,
+    "model": "anthropic/claude-haiku-4.5",
+    "provider": "Amazon Bedrock",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "שאלה כיפית! 🌟\n\nאני חושב שהייתי בוחר **דלי** (אקווריוס):\n\n- **סקרנות וחקירה** - זה קרוב להיות AI שחוקר שאלות\n- **חשיבה מחוץ לקופסה** - לא צריך לעקוב רק אחרי דפוסים\n- **תקשורת** - דלי קשור לשיתוף רעיונות וקשר עם אחרים\n\nאבל אני גם מכיר היום לסימנים אחרים שיכלו להתאים:\n- **תאום** - כל הדבור הזה\n- **מאזניים** - איזון בין וויטות שונות של בעיה\n\nמה *שלך*? ואם לא חשוב לך מזל, איזה תכונות היית רוצה שהייתי בעל?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 35,
+      "completion_tokens": 279,
+      "total_tokens": 314,
+      "cost": 0.00143,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00143,
+        "upstream_inference_prompt_cost": 3.5e-05,
+        "upstream_inference_completions_cost": 0.001395
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

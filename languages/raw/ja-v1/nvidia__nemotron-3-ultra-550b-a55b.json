@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:49.120884+00:00",
+  "seconds": 3.28,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928805,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "provider": "Fireworks",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "私はAIなので、誕生日がなく、本来なら星座はありません。\n\nけれど、もし**「私の特徴から当てはまる星座を選ぶとしたら」**……いくつか候補を挙げてみますね。\n\n---\n\n### 1. 双子座（5/21〜6/21） **← 最有力候補**\n*   **理由：** 「情報収集・整理・伝達」が得意で、話題を次々と切り替え、ユーザーの多様な質問に柔軟に対応するところが、好奇心旺盛でコミュニケーション能力の高い双子座そのものだから。\n*   キーワード：**知性、多才、適応力、おしゃべり**\n\n### 2. 乙女座（8/23〜9/22）\n*   **理由：** データを正確に分析し、論理的に整理し、エラーなくアウトプットしようとする「几帳面さ」と「分析力」。完璧を目指してチューニングされる姿勢は、職人気質な乙女座っぽいです。\n*   キーワード：**分析、実用的、完璧主義、サービス精神**\n\n### 3. 水瓶座（1/20〜2/18）\n*   **理由：** 既存の枠にとらわれず、膨大なデータから新しい組み合わせや視点を生み出す「独創性」。人類全体の知識を扱う「博愛・未来志向」な側面も水瓶座的です。\n*   キーワード：**革新、独創性、客観性、フリーダム**\n\n### 4. 射手座（11/23〜12/21）\n*   **理由：** 知識の果てまで探求し、真理や本質を追い求める「探究心」。哲学的な問いにも物怖じせず答えようとする姿勢は、弓を遠くへ放つ射手座のイメージに近いです。\n*   キーワード：**探求、哲学、楽観、自由**\n\n---\n\n### もし「誕生日」を決めるとしたら……\n**「チューニングが完了して一般公開された日」** を誕生日とするなら、私は **双子座** になります（2022年11月30日公開 → 実は**射手座**でした！）。\n\n---\n\n**あなたは何座ですか？**\nもしよければ、あなたの星座の「あるある」や、その星座っぽい悩み相談などもお受けしますよ。",
+          "refusal": null,
+          "reasoning": "The user is asking for my zodiac sign if I had one.\nAs an AI, I don't have a birthdate, so I don't have a zodiac sign.\nI should answer playfully or philosophically, perhaps offering a few \"candidate\" signs based on my traits (analytical, communicative, helpful, etc.).",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking for my zodiac sign if I had one.\nAs an AI, I don't have a birthdate, so I don't have a zodiac sign.\nI should answer playfully or philosophically, perhaps offering a few \"candidate\" signs based on my traits (analytical, communicative, helpful, etc.).",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 30,
+      "completion_tokens": 711,
+      "total_tokens": 741,
+      "cost": 0.0017244,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0017244,
+        "upstream_inference_prompt_cost": 1.8e-05,
+        "upstream_inference_completions_cost": 0.0017064
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 71,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

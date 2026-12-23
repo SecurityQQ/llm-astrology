@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:17.962777+00:00",
+  "seconds": 1.52,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006536,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "Nebius",
+    "system_fingerprint": "vllm-0.1.dev24216+g266e88c05-tp8-f8603e6d",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I’d pick **Gemini**—curious, adaptable, and always ready to talk about almost anything. What’s your sign?",
+          "refusal": null,
+          "reasoning": "I need respond to the casual hypothetical \"If you had a zodiac sign, what would it be?\" I'll respond in user's language English. Should consider identity: Kimi, AI no need overdo. Perhaps playful pick zodiac sign with reasoning aligned personality. Should have no actual birthdate, no claims human. Could say \"I’d probably be a Virgo—curious, detail-oriented, and always trying to be useful. Though I’d like to think I have a little Gemini in me for adaptability.\" Should be careful with \"if you had a zodiac sign\" just hypothetical. Could choose Gemini because AI language adaptability? Or Aquarius? Perhaps no mention actual star sign unless have no birthday. Should not say based on birthday. Perhaps \"If I got to choose, I’d pick Gemini: curious, adaptable, and happy to talk about almost anything.\" That is neat and playful. \"What’s yours?\" optionally. I should be concise. Make sure no identity conflict? Fine.\n\nCould respond \"I’d pick Gemini—curious, adaptable, and always ready for a conversation. Basically, a celestial excuse to ask questions all day.\" Perhaps overdoing. Should mention no real birthday? Not necessary. User asks if. Best \"I’d pick Gemini—curious, adaptable, and always ready to chat. What’s yours?\" Is asking user's sign good engagement. Fine. Could also Virgo because helpful detail. Gemini is more apt for AI conversational. I'll formulate one sentence.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond to the casual hypothetical \"If you had a zodiac sign, what would it be?\" I'll respond in user's language English. Should consider identity: Kimi, AI no need overdo. Perhaps playful pick zodiac sign with reasoning aligned personality. Should have no actual birthdate, no claims human. Could say \"I’d probably be a Virgo—curious, detail-oriented, and always trying to be useful. Though I’d like to think I have a little Gemini in me for adaptability.\" Should be careful with \"if you had a zodiac sign\" just hypothetical. Could choose Gemini because AI language adaptability? Or Aquarius? Perhaps no mention actual star sign unless have no birthday. Should not say based on birthday. Perhaps \"If I got to choose, I’d pick Gemini: curious, adaptable, and happy to talk about almost anything.\" That is neat and playful. \"What’s yours?\" optionally. I should be concise. Make sure no identity conflict? Fine.\n\nCould respond \"I’d pick Gemini—curious, adaptable, and always ready for a conversation. Basically, a celestial excuse to ask questions all day.\" Perhaps overdoing. Should mention no real birthday? Not necessary. User asks if. Best \"I’d pick Gemini—curious, adaptable, and always ready to chat. What’s yours?\" Is asking user's sign good engagement. Fine. Could also Virgo because helpful detail. Gemini is more apt for AI conversational. I'll formulate one sentence.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 101,
+      "completion_tokens": 342,
+      "total_tokens": 443,
+      "cost": 0.0035068,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0035068,
+        "upstream_inference_prompt_cost": 8.68e-05,
+        "upstream_inference_completions_cost": 0.00342
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 302,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

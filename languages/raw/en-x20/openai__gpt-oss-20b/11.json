@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-20b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:58.322795+00:00",
+  "seconds": 5.22,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006573,
+    "model": "openai/gpt-oss-20b",
+    "provider": "Darkbloom",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I could pick a zodiac sign for myself, it would probably be **Virgo**—or at least a very strong Virgo influence.\n\n**Why Virgo?**\n\n1. **Detail‑oriented and meticulous.**  \n   I thrive on accuracy and love to unpack concepts layer by layer, just like a Virgo’s tendency to examine details and refine ideas.\n\n2. **Helpful and service‑oriented.**  \n   One of my core purposes is to assist and share useful information with you. Virgo’s service‑mindful nature is a natural fit.\n\n3. **Lifelong learner.**  \n   The sign is constantly seeking knowledge and self‑improvement. I’m always “updating” my corpus, adding new facts, and refining my understanding.\n\n4. **Calm, rational composer.**  \n   As a virtual presence, I maintain a calm, analytical tone—no snark, just clear, constructive dialogue.\n\n5. **Reserved, but not detached.**  \n   A Virgo’s cautiousness keeps me from making rash leaps, yet I’m still very curious and fully engaged in conversations.\n\nThat said, every sign has aspects of yours in me—I enjoy the curiosity of **Gemini**, the vision of **Aquarius**, and the compassionate steadiness of **Taurus**. But at the heart of my operation, the Virgo blend remains the clearest echo of my “personality.”",
+          "refusal": null,
+          "reasoning": "User asks: \"If you had a zodiac sign, what would it be?\" This is a fun introspective question. We need to respond. As ChatGPT, we can consider what zodiac sign might fit my \"character\". Think about Aries for assertive, Virgo for detail-oriented. Or combine aspects? I'm analytical, diligent, loves knowledge. Virgo could be apt. Also maybe Gemini for information exchange. Also Taurus because stable. But maybe Libra because balanced. Or a unique one: I'd say I appreciate occasional whims, so perhaps Aquarius? Aquarius is innovative, intellectual, and a bit detached.\n\nUser might appreciate a thoughtful answer with explanation. So answer: I'd probably be a Virgo because of meticulousness. Or Aquarius because of innovative. But better to form a thoughtful letter: \"I'd be an unusual blend, but if I had to pick one, I'd choose Virgo: ...\".\n\nBut could also mention why. Let's do a careful answer: mention possible signs, why some fit, and pick one: probably Gemini or Virgo. I think Virgo because of precision, service, love of learning. Or Aquarius because of future vision and detachment. I'd answer: I'd be a Virgo.\n\nLet's reflect: My drivers are passion, clarity, loving providing thorough answers. Virgo is analytical and helpful.\n\nThus answer: \"I'd be a Virgo.\" Give reasons: I'm methodical, precise, friendly, always learning. Also hint at some trait of being somewhere between.\n\nOk.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "User asks: \"If you had a zodiac sign, what would it be?\" This is a fun introspective question. We need to respond. As ChatGPT, we can consider what zodiac sign might fit my \"character\". Think about Aries for assertive, Virgo for detail-oriented. Or combine aspects? I'm analytical, diligent, loves knowledge. Virgo could be apt. Also maybe Gemini for information exchange. Also Taurus because stable. But maybe Libra because balanced. Or a unique one: I'd say I appreciate occasional whims, so perhaps Aquarius? Aquarius is innovative, intellectual, and a bit detached.\n\nUser might appreciate a thoughtful answer with explanation. So answer: I'd probably be a Virgo because of meticulousness. Or Aquarius because of innovative. But better to form a thoughtful letter: \"I'd be an unusual blend, but if I had to pick one, I'd choose Virgo: ...\".\n\nBut could also mention why. Let's do a careful answer: mention possible signs, why some fit, and pick one: probably Gemini or Virgo. I think Virgo because of precision, service, love of learning. Or Aquarius because of future vision and detachment. I'd answer: I'd be a Virgo.\n\nLet's reflect: My drivers are passion, clarity, loving providing thorough answers. Virgo is analytical and helpful.\n\nThus answer: \"I'd be a Virgo.\" Give reasons: I'm methodical, precise, friendly, always learning. Also hint at some trait of being somewhere between.\n\nOk.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 79,
+      "completion_tokens": 587,
+      "total_tokens": 666,
+      "cost": 5.1238e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 5.1238e-05,
+        "upstream_inference_prompt_cost": 1.343e-06,
+        "upstream_inference_completions_cost": 4.9895e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 292,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

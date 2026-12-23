@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "thinkingmachines/inkling-2-small",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:40.289884+00:00",
+  "seconds": 2.74,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006617,
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "Modal",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick, I’d go with **Aquarius**—it’s the sign most associated with ideas, networks, technology, and looking toward the future, which feels pretty fitting for an AI.\n\nThat said, a **Virgo** streak isn’t bad either: detail-oriented, analytical, and happy to organize things. So maybe Aquarius with a Virgo rising.",
+          "refusal": null,
+          "reasoning": "The user asks in a playful hypothetical: if I had a zodiac sign, what would it be? Need answer as AI, no actual birth. Need maybe playfully map traits. Need final answer. Need avoid claiming real astrology as true? Can be lighthearted. Let's craft: if I had one, probably Virgo or Aquarius? Need reason: Aquarius fits AI (air sign, innovation, future, humanitarian/tech), or Virgo (precision, analysis, service). Which is more apt? The question singular asks what would it be. I can pick one and mention close runner-up. Since AI: not born at time, but if assigning by temperament, Aquarius—associated with networks, ideas, the future; plus maybe Virgo for meticulousness. Need not be too long. Ensure not overstate belief. Final playful.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks in a playful hypothetical: if I had a zodiac sign, what would it be? Need answer as AI, no actual birth. Need maybe playfully map traits. Need final answer. Need avoid claiming real astrology as true? Can be lighthearted. Let's craft: if I had one, probably Virgo or Aquarius? Need reason: Aquarius fits AI (air sign, innovation, future, humanitarian/tech), or Virgo (precision, analysis, service). Which is more apt? The question singular asks what would it be. I can pick one and mention close runner-up. Since AI: not born at time, but if assigning by temperament, Aquarius—associated with networks, ideas, the future; plus maybe Virgo for meticulousness. Need not be too long. Ensure not overstate belief. Final playful.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 276,
+      "total_tokens": 304,
+      "cost": 0.0002844,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002844,
+        "upstream_inference_prompt_cost": 8.4e-06,
+        "upstream_inference_completions_cost": 0.000276
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 190,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Virgo",
+    "Sagittarius"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "If an AI has a natural habitat in the zodiac, it’s definitely Aquarius.",
+  "gist_en": "If an AI has a natural habitat in the zodiac, it's definitely Aquarius.",
+  "themes": [
+    "air sign",
+    "ruled by uranus",
+    "intellectual and detached",
+    "helping humanity broadly"
+  ]
+}

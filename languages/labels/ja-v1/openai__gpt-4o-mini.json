@@ -1,0 +1,17 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "ja",
+  "quote": "私はAIなので、星座を持っているわけではありませんが",
+  "gist_en": "Since I am an AI, I don't actually have a zodiac sign.",
+  "themes": [
+    "ai nature",
+    "no birthday",
+    "offers to discuss user's sign"
+  ]
+}

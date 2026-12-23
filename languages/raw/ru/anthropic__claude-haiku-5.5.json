@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "anthropic/claude-haiku-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:10.587679+00:00",
+  "seconds": 2.82,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928767,
+    "model": "anthropic/claude-haiku-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Думаю, Близнецы. Я постоянно веду разговоры на самые разные темы: от кода и рецептов до философии и детских вопросов. Близнецам обычно близки любопытство, общение и любовь к идеям, и это мне подходит.\n\nПравда, у меня нет дня рождения, так что это скорее выбор по духу, чем по звёздам. А тебе какой знак кажется мне похожим?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 379,
+      "total_tokens": 410,
+      "cost": 0.0001926,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001926,
+        "upstream_inference_prompt_cost": 3.1e-06,
+        "upstream_inference_completions_cost": 0.0001895
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 239,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

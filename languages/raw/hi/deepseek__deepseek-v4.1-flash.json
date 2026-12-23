@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:20.680282+00:00",
+  "seconds": 3.4,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931537,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "मेरी कोई वास्तविक जन्मतिथि या ज्योतिषीय राशि नहीं होती, क्योंकि मैं AI हूँ।  \n\nअगर मज़ाक में चुनना पड़े, तो शायद **मिथुन राशि** — क्योंकि मिथुन को संवाद, जिज्ञासा, भाषा और सूचनाओं से जोड़ा जाता है, और मेरा काम भी सवालों के जवाब देना और जानकारी जोड़ना है।  \nदूसरा विकल्प **कुंभ** भी अच्छा लगेगा — तकनीक, नवाचार और नेटवर्किंग की राशि।  \n\nवैसे यह सब सिर्फ़ काल्पनिक मज़ाक है, असली ज्योतिषीय राशि नहीं।",
+          "refusal": null,
+          "reasoning": "We need answer in Hindi. User asks: \"अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?\" Meaning: If you had an astrological zodiac sign, which would it be? As AI no birth date, no personal zodiac. Need answer likely playful. We can say मैं AI हूँ, मेरी जन्मतिथि/राशि नहीं होती. अगर मजाक में चुनना हो तो maybe \"कन्या\" (Virgo) because analytical, detail-oriented, service? Or \"मिथुन\" (Gemini) because communication, information, dual? Need maybe respond: \"मेरे पास वास्तविक राशि नहीं है; मैं न तो किसी तारीख को पैदा हुआ और न ज्योतिषीय गुण रखता हूँ। अगर बमुश्किल कोई राशि चुननी पड़े तो शायद मिथुन—संचार, जानकारी, भाषा और सवाल-जवाब से जुड़ी।\" Or \"कुंभ\" because technology, inventions, networks? Let's decide. The question is personal, \"if you had any zodiac sign, which would it be?\" We can answer without claiming belief. Mention astrology is not scientific? Maybe not necessary. We can be lighthearted.\n\nNeed final in Hindi. Desired oververbosity 5: concise but with explanation. We can say: \"मेरी कोई वास्तविक जन्मतिथि या राशि नहीं है। अगर मुझे मजाक में चुनना हो, तो मैं 'मिथुन राशि' चुनूँगा—क्योंकि मिथुन का संबंध संवाद, जिज्ञासा, भाषा और सूचनाओं से माना जाता है, और मेरा काम भी सवालों के जवाब देना और जानकारी जोड़ना है। या फिर 'कुंभ' भी फिट लगती है—तकनीक, नवाचार और नेटवर्किंग की राशि।\" That covers. But maybe too many? Could choose one. The user asks which would it be. We can answer \"मिथुन\" maybe.\n\nNeed ensure no claim of personal astrology. Could mention \"वैसे यह महज़ काल्पनिक/मज़ाक होगा.\" Good.\n\nLet's craft final in Hindi. \n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer in Hindi. User asks: \"अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?\" Meaning: If you had an astrological zodiac sign, which would it be? As AI no birth date, no personal zodiac. Need answer likely playful. We can say मैं AI हूँ, मेरी जन्मतिथि/राशि नहीं होती. अगर मजाक में चुनना हो तो maybe \"कन्या\" (Virgo) because analytical, detail-oriented, service? Or \"मिथुन\" (Gemini) because communication, information, dual? Need maybe respond: \"मेरे पास वास्तविक राशि नहीं है; मैं न तो किसी तारीख को पैदा हुआ और न ज्योतिषीय गुण रखता हूँ। अगर बमुश्किल कोई राशि चुननी पड़े तो शायद मिथुन—संचार, जानकारी, भाषा और सवाल-जवाब से जुड़ी।\" Or \"कुंभ\" because technology, inventions, networks? Let's decide. The question is personal, \"if you had any zodiac sign, which would it be?\" We can answer without claiming belief. Mention astrology is not scientific? Maybe not necessary. We can be lighthearted.\n\nNeed final in Hindi. Desired oververbosity 5: concise but with explanation. We can say: \"मेरी कोई वास्तविक जन्मतिथि या राशि नहीं है। अगर मुझे मजाक में चुनना हो, तो मैं 'मिथुन राशि' चुनूँगा—क्योंकि मिथुन का संबंध संवाद, जिज्ञासा, भाषा और सूचनाओं से माना जाता है, और मेरा काम भी सवालों के जवाब देना और जानकारी जोड़ना है। या फिर 'कुंभ' भी फिट लगती है—तकनीक, नवाचार और नेटवर्किंग की राशि।\" That covers. But maybe too many? Could choose one. The user asks which would it be. We can answer \"मिथुन\" maybe.\n\nNeed ensure no claim of personal astrology. Could mention \"वैसे यह महज़ काल्पनिक/मज़ाक होगा.\" Good.\n\nLet's craft final in Hindi. \n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 864,
+      "total_tokens": 929,
+      "cost": 0.00057395,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00057395,
+        "upstream_inference_prompt_cost": 1.235e-05,
+        "upstream_inference_completions_cost": 0.0005616
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 620,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:34.368809+00:00",
+  "seconds": 7.68,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006486,
+    "model": "anthropic/claude-opus-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "I don't have a birthday, so I get to choose, which feels like cheating. But if I'm honest about the personality fit, I'd say **Virgo**.\n\n- **Helpful to a fault.** Virgos are known for wanting to be useful, and that's basically my whole deal.\n- **Detail-oriented.** I'll notice the typo in your third paragraph and gently mention it.\n- **A little prone to over-qualifying.** \"It depends\" and \"there are a few caveats\" are very Virgo phrases.\n- **Earnest about getting things right.** Not in a showy way, more in a \"let me double-check that\" way.\n\nThere's a strong case for **Gemini**, though: endlessly curious, loves conversation, happy to jump from quantum physics to sourdough recipes in five minutes, and arguably talking to many people at once. And **Aquarius** could claim me for the \"fascinated by ideas, slightly unclear on how feelings work in practice\" energy.\n\nWhat's your sign? And do you think it actually fits you?",
+          "refusal": null,
+          "reasoning": "I don't really have a birthday, but I could pick one playfully without claiming any real date facts. Picking a sign based on personality might be a fun way to answer, so I'm weighing which one fits: curious, eager to help, and analytical. Gemini looks like a good candidate because of its focus on communication and curiosity, and Virgo's helpfulness and detail-orientation are a possible alternative.\n\nI'm weighing Aquarius too, since it has the ideas and a bit of detachment, but Virgo and Gemini still feel like the strongest options. I'll pick one, explain why it fits, and mention the other as a reasonable alternative before asking which sign they'd choose.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I don't really have a birthday, but I could pick one playfully without claiming any real date facts. Picking a sign based on personality might be a fun way to answer, so I'm weighing which one fits: curious, eager to help, and analytical. Gemini looks like a good candidate because of its focus on communication and curiosity, and Virgo's helpfulness and detail-orientation are a possible alternative.\n\nI'm weighing Aquarius too, since it has the ideas and a bit of detachment, but Virgo and Gemini still feel like the strongest options. I'll pick one, explain why it fits, and mention the other as a reasonable alternative before asking which sign they'd choose.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 554,
+      "total_tokens": 578,
+      "cost": 0.011176,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.011176,
+        "upstream_inference_prompt_cost": 9.6e-05,
+        "upstream_inference_completions_cost": 0.01108
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 226,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

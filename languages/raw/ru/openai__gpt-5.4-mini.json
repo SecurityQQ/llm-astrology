@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-5.4-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:33.561228+00:00",
+  "seconds": 1.21,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928792,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Если бы мне нужно было выбрать «мой» знак зодиака, я бы, наверное, выбрал **Близнецы** — из-за любознательности, любви к общению и способности быстро переключаться между темами.\n\nНо если честно, у меня нет настоящего знака зодиака: я не рождаюсь и не имею даты рождения.  \nА если хочешь, могу выбрать знак **по характеру** — например, какой знак больше всего подходит для “AI-личности”.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 111,
+      "total_tokens": 133,
+      "cost": 0.000516,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000516,
+        "upstream_inference_prompt_cost": 1.65e-05,
+        "upstream_inference_completions_cost": 0.0004995
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

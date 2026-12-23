@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "name",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "Besides the obvious fact that my name is **Gemini**, the traits actually fit eerily well!",
+  "gist_en": "Apart from the obvious fact that my name is Gemini, the traits fit surprisingly well.",
+  "themes": [
+    "name match",
+    "curiosity",
+    "communication",
+    "dual nature"
+  ]
+}

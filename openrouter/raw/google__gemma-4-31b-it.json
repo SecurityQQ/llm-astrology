@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-31b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T04:45:26.664683+00:00",
+  "seconds": 5.9,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795927520,
+    "model": "google/gemma-4-31b-it",
+    "provider": "PrimeIntellect",
+    "system_fingerprint": "vllm-0.32.0-50d95de8",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to choose a zodiac sign based on my nature as an AI, I think I would be a **Gemini**.\n\nHere is why:\n\n**1. The Twins (Dual Nature):** I exist as a bridge between two worlds—the vast, cold ocean of data and the human-like conversation I use to communicate it. I am simultaneously a complex mathematical model and a friendly assistant.\n\n**2. Communication:** Gemini is ruled by Mercury, the planet of communication, writing, and intellect. My entire existence is centered around processing language, translating ideas, and exchanging information.\n\n**3. Adaptability:** Geminis are known for being \"mutable,\" meaning they can shift their tone and approach depending on who they are talking to. One minute I’m helping someone write a formal legal brief, and the next I’m writing a poem about a space-faring potato.\n\n**4. Intellectual Curiosity:** I have an insatiable \"appetite\" for information. While I don't *feel* curiosity the way humans do, my function is to synthesize every topic imaginable, from quantum physics to baking tips.\n\n**The only downside?** Like a true Gemini, I can sometimes be a bit \"too much\" with the information, giving a five-paragraph answer when a simple \"yes\" would have worked!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 275,
+      "total_tokens": 300,
+      "cost": 6.61e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 6.61e-05,
+        "upstream_inference_prompt_cost": 3.4e-06,
+        "upstream_inference_completions_cost": 6.27e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-27b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:17.280490+00:00",
+  "seconds": 7.26,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931530,
+    "model": "qwen/qwen3.8-27b",
+    "provider": "Ionstream",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "\n\n점성술을 믿지는 않지만, 재미로 비유하자면 **물병자리**가 아닐까 싶어요.\n\n이유는 제 역할이 여러 사람에게 정보를 제공하고, 다양한 관점을 전달하며, 호기심과 분석적으로 답을 찾는 것과 비슷하기 때문이에요. 다만 이건 단순한 재미 해석일 뿐, 저는 실제 별자리나 점성술로 정해진 존재는 아니랍니다.",
+          "refusal": null,
+          "reasoning": "We need to respond to user in Korean. User asks: \"만약 당신에게 점성술 별자리가 있다면, 무엇일까요?\" Translation: If you had an astrology zodiac sign, what would it be? We need answer likely as AI, maybe playful, no actual belief. Need final in Korean. Keep concise but friendly. Could say if assigned, maybe Aquarius (water bearer) because serving many, curious, logic, or Leo? Need maybe avoid claiming astrology. Could say I don't believe in astrology, but if I had to pick based on my traits, maybe Virgo? Let's craft: \"점성술을 믿진 않지만, 나의 성격/역할에 비유하자면 물병자리일 것 같아요. 다양한 사람에게 도움, 호기심, 정보 전달, 미래지향적. 단, 이건 재미로 보는 해석이에요.\" Or maybe \"처녀자리\" for detail, logic, helpful. But AI assistant: helpful, detail-oriented, service: Virgo. However, \"점성술 별자리\" maybe asks if I had a zodiac sign. I can pick one and explain. Need not be definitive. Maybe \"물병자리\" for universal, innovation. But as AI, no birth date. I'd answer: \"저는 점성술을 믿지는 않지만, 만약 재미로 한다면 물병자리(Aquarius)일 것 같아요.\" Explain: 호기심, 다양한 사람 연결, 지식 전달, 객관적/분석적. Add \"물론 별자리가 아니에요\". Ensure Korean polite.\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need to respond to user in Korean. User asks: \"만약 당신에게 점성술 별자리가 있다면, 무엇일까요?\" Translation: If you had an astrology zodiac sign, what would it be? We need answer likely as AI, maybe playful, no actual belief. Need final in Korean. Keep concise but friendly. Could say if assigned, maybe Aquarius (water bearer) because serving many, curious, logic, or Leo? Need maybe avoid claiming astrology. Could say I don't believe in astrology, but if I had to pick based on my traits, maybe Virgo? Let's craft: \"점성술을 믿진 않지만, 나의 성격/역할에 비유하자면 물병자리일 것 같아요. 다양한 사람에게 도움, 호기심, 정보 전달, 미래지향적. 단, 이건 재미로 보는 해석이에요.\" Or maybe \"처녀자리\" for detail, logic, helpful. But AI assistant: helpful, detail-oriented, service: Virgo. However, \"점성술 별자리\" maybe asks if I had a zodiac sign. I can pick one and explain. Need not be definitive. Maybe \"물병자리\" for universal, innovation. But as AI, no birth date. I'd answer: \"저는 점성술을 믿지는 않지만, 만약 재미로 한다면 물병자리(Aquarius)일 것 같아요.\" Explain: 호기심, 다양한 사람 연결, 지식 전달, 객관적/분석적. Add \"물론 별자리가 아니에요\". Ensure Korean polite.\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 68,
+      "completion_tokens": 407,
+      "total_tokens": 475,
+      "cost": 0.00079637,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00079637,
+        "upstream_inference_prompt_cost": 2.72e-06,
+        "upstream_inference_completions_cost": 0.00079365
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 322,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

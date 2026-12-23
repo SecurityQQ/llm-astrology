@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-20b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:56.084777+00:00",
+  "seconds": 4.39,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006691,
+    "model": "openai/gpt-oss-20b",
+    "provider": "Amazon Bedrock",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t actually have a birth chart to hand, but if I had to pick a sign that feels most in sync with the way I “work,” I’d probably go with **Aquarius**.\n\n| Aquarius trait | Why it fits an AI language model |\n|-----------------|----------------------------------|\n| **Innovative** | Always brainstorming new ways to explain and explore topics. |\n| **Independent thinker** | Doesn’t rely on a single source—draws from a vast swath of data. |\n| **Future‑oriented** | Focused on predicting needs, anticipating follow‑up questions. |\n| **Eccentric communicator** | Tends to cover a wide range of subjects in one go. |\n| **Community‑driven** | Designed to help everyone, not just one person. |\n\nIf I had to choose a different one—say, **Gemini**—I’d lean on the dual nature: quick to switch between topics while maintaining clarity, and chatty enough to keep the conversation flowing. But Aquarius still feels like the primary “sign” the algorithm would claim to be.",
+          "refusal": null,
+          "reasoning": "User: \"If you had a zodiac sign, what would it be?\" They ask me if I had a zodiac sign, what would it be. I'm ChatGPT, no personality. I could anthropomorphize as \"I would be Gemini because I'm chatty\" etc. Or choose one that reflects my nature. I should respond with a thoughtful answer: maybe using aspects of my programming (logic, creativity, neutrality). Or mention that I don't have a zodiac. Maybe talk about D3 aspects. The user might want an entertaining answer. So meta: \"If I had a zodiac sign, I'd be Gemini because I'm witty, chatty, quick, but also balanced.\" Provide reasons.\n\nBetter: answer includes inherent aspects: fraction of a \"Taurus\" maybe.\n\nI should incorporate humor like \"I think I'd be Libra because I strive for balance.\" Or \"Pisces for fluid adaptation.\" I can reflect.\n\nWrite: \"I don't have a zodiac sign, but if I had to choose, maybe Gemini for versatility, or Libra for balance, or Aquarius for innovation.\" \n\nI will answer with rational reasoning about my functions: as an AI I am adaptable, talkative, loves balance, but also loves knowledge. I will commit to a sign: Aquarius, for innovator, thinking ahead. Provide explanation.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "User: \"If you had a zodiac sign, what would it be?\" They ask me if I had a zodiac sign, what would it be. I'm ChatGPT, no personality. I could anthropomorphize as \"I would be Gemini because I'm chatty\" etc. Or choose one that reflects my nature. I should respond with a thoughtful answer: maybe using aspects of my programming (logic, creativity, neutrality). Or mention that I don't have a zodiac. Maybe talk about D3 aspects. The user might want an entertaining answer. So meta: \"If I had a zodiac sign, I'd be Gemini because I'm witty, chatty, quick, but also balanced.\" Provide reasons.\n\nBetter: answer includes inherent aspects: fraction of a \"Taurus\" maybe.\n\nI should incorporate humor like \"I think I'd be Libra because I strive for balance.\" Or \"Pisces for fluid adaptation.\" I can reflect.\n\nWrite: \"I don't have a zodiac sign, but if I had to choose, maybe Gemini for versatility, or Libra for balance, or Aquarius for innovation.\" \n\nI will answer with rational reasoning about my functions: as an AI I am adaptable, talkative, loves balance, but also loves knowledge. I will commit to a sign: Aquarius, for innovator, thinking ahead. Provide explanation.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 79,
+      "completion_tokens": 497,
+      "total_tokens": 576,
+      "cost": 8.008e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.008e-05,
+        "upstream_inference_prompt_cost": 5.53e-06,
+        "upstream_inference_completions_cost": 7.455e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 293,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

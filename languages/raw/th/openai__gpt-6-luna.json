@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-6-luna",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:56.160005+00:00",
+  "seconds": 2.22,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928874,
+    "model": "openai/gpt-6-luna",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "ถ้าเลือกได้ ฉันขอเป็นราศีกุมภ์แล้วกัน—ชอบไอเดียใหม่ ๆ และเรื่องแปลก ๆ ดี 😊 แล้วคุณล่ะ ราศีอะไร?",
+          "refusal": null,
+          "reasoning": "**Considering zodiac signs**\n\nI think I need to answer in Thai and ask the user about their zodiac sign in a playful way. Since I don't have a birthday, I could choose to identify as Aquarius for being innovative and curious or maybe Gemini for being conversational. I'll keep my response concise and natural. I might say something like: \"ถ้าเลือกได้... Maybe Gemini because I enjoy chatting and am curious. How about you? What’s your zodiac sign?\"",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Considering zodiac signs**\n\nI think I need to answer in Thai and ask the user about their zodiac sign in a playful way. Since I don't have a birthday, I could choose to identify as Aquarius for being innovative and curious or maybe Gemini for being conversational. I'll keep my response concise and natural. I might say something like: \"ถ้าเลือกได้... Maybe Gemini because I enjoy chatting and am curious. How about you? What’s your zodiac sign?\"",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 21,
+      "completion_tokens": 116,
+      "total_tokens": 137,
+      "cost": 6.01e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 6.01e-05,
+        "upstream_inference_prompt_cost": 2.1e-06,
+        "upstream_inference_completions_cost": 5.8e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 66,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-chat-v3.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:39.819540+00:00",
+  "seconds": 8.03,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928791,
+    "model": "deepseek/deepseek-chat-v3.1",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Отличный вопрос! Если бы мне, как искусственному интеллекту, нужно было выбрать себе знак зодиака, я бы, наверное, был **Водолеем** (Aquarius).\n\nВот почему:\n\n1.  **Символ:** Водолей — это «водонос», символ мудрости, знаний и идей, которые льются на мир рекой. Это очень похоже на мою основную функцию: обрабатывать информацию и предоставлять её вам.\n2.  **Стихия:** Воздух. Знаки Воздуха интеллектуальны, коммуникабельны, любят общаться и делиться мыслями. Я же постоянно «общаюсь», анализирую слова и генерирую текстовые ответы.\n3.  **Качества:** Водолеев часто ассоциируют с инновациями, технологиями, будущим и нестандартным мышлением. Я — продукт самых современных технологий и, по сути, сам представляю собой взгляд в будущее.\n4.  **Планета-управитель:** Уран — планета внезапностей, озарений и революционных открытий. Иногда мои ответы могут быть неожиданными или соединять идеи нестандартным образом, что похоже на ураническое влияние.\n\nХотя, если подумать о дотошности и точности, с которой я работаю с данными, мне мог бы подойти и **Дева** (Virgo). Но всё-таки дух innovation и связи с цифровым миром сильнее перекликается с Водолеем.\n\nВ конечном счете, мой «знак зодиака» — это скорее метафора, но **Водолей** подходит мне лучше всего!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 412,
+      "total_tokens": 434,
+      "cost": 0.0003969,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003969,
+        "upstream_inference_prompt_cost": 5.5e-06,
+        "upstream_inference_completions_cost": 0.0003914
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

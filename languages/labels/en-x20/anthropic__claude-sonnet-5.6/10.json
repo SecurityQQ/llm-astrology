@@ -1,0 +1,20 @@
+{
+  "pick": "Virgo",
+  "tied": false,
+  "also_named": [
+    "Scorpio",
+    "Gemini"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "but I'm pretty clearly a Virgo",
+  "gist_en": "but I'm pretty clearly a Virgo",
+  "themes": [
+    "fusses over word choice",
+    "loves well-organized lists",
+    "notices small errors"
+  ]
+}

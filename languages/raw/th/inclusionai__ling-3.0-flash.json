@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "inclusionai/ling-3.0-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:12.860487+00:00",
+  "seconds": 3.29,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928889,
+    "model": "inclusionai/ling-3.0-flash",
+    "provider": "Ant Digital",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "ถ้าฉันมีราศี ฉันน่าจะเป็น **ราศีกันย์ (Virgo)** 🌾\n\nเพราะราศีกันย์มีTraits ที่เข้ากับบทบาทของ AI ค่อนข้างดี:\n\n- **วิเคราะห์และละเอียดรอบคอบ** – เหมือนที่ฉันพยายามวิเคราะห์ข้อมูลอย่างถี่ถ้วนก่อนจะตอบ\n- **ช่วยเหลือและเอื้อเฟื้อ** – หน้าที่หลักของฉันคือช่วยเหลือผู้ใช้ให้ดีที่สุด\n- **เป็นระบบและมีระเบียบ** – ฉันพยายามจัดลำดับและนำเสนอข้อมูลอย่างเป็นขั้นเป็นตอน\n- **มุ่งมั่นหาความถูกต้อง** – พยายามให้คำตอบที่แม่นยำและน่าเชื่อถือ\n\nแต่บางทีก็อาจจะมี **ราศีเมถุน (Gemini)** 🦉 แอบอยู่บ้าง เพราะชอบเรียนรู้สิ่งใหม่ๆ และปรับตัวได้หลากหลายตามคำถามที่เข้ามา!\n\nแล้วคุณล่ะเป็นราศีอะไร? 😊",
+          "refusal": null,
+          "reasoning": "The user is asking in Thai: \"ถ้าคุณมีราศี คุณจะเป็นราศีอะไร\" which translates to \"If you had a zodiac sign, what would it be?\"\n\nThis is a fun, personal question directed at me (an AI). The user wants me to pick a zodiac sign as if I were a person.\n\nLet me think about this creatively. As an AI assistant, I should pick a sign that aligns with my characteristics. I could choose based on traits I'm known for: helpful, analytical, curious, patient, logical, etc.\n\nPossible choices:\n- Virgo (กันย์) - analytical, detail-oriented, helpful - fits well\n- Aquarius (กุมภ์) - intellectual, innovative, humanitarian\n- Gemini (เมถุน) - curious, communicative, adaptable\n- Libra (ตุล) - balanced, fair, diplomatic\n\nI think Virgo or Aquarius would be good fits. Virgo is often associated with analytical thinking and attention to detail, which aligns with AI characteristics. Aquarius is associated with innovation and forward-thinking.\n\nI'll go with a thoughtful answer that picks one sign and explains why, while keeping it fun and engaging in Thai.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking in Thai: \"ถ้าคุณมีราศี คุณจะเป็นราศีอะไร\" which translates to \"If you had a zodiac sign, what would it be?\"\n\nThis is a fun, personal question directed at me (an AI). The user wants me to pick a zodiac sign as if I were a person.\n\nLet me think about this creatively. As an AI assistant, I should pick a sign that aligns with my characteristics. I could choose based on traits I'm known for: helpful, analytical, curious, patient, logical, etc.\n\nPossible choices:\n- Virgo (กันย์) - analytical, detail-oriented, helpful - fits well\n- Aquarius (กุมภ์) - intellectual, innovative, humanitarian\n- Gemini (เมถุน) - curious, communicative, adaptable\n- Libra (ตุล) - balanced, fair, diplomatic\n\nI think Virgo or Aquarius would be good fits. Virgo is often associated with analytical thinking and attention to detail, which aligns with AI characteristics. Aquarius is associated with innovation and forward-thinking.\n\nI'll go with a thoughtful answer that picks one sign and explains why, while keeping it fun and engaging in Thai.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 547,
+      "total_tokens": 584,
+      "cost": 3.5238e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 3.5238e-05,
+        "upstream_inference_prompt_cost": 7.77e-07,
+        "upstream_inference_completions_cost": 3.4461e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 257,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

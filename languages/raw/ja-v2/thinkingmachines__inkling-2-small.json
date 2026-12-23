@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "thinkingmachines/inkling-2-small",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:02.976024+00:00",
+  "seconds": 9.59,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930313,
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "もし持つなら、**ふたご座（双子座）**ですね。\n\n言葉を扱い、いろいろな話題を行き来し、相手に合わせて視点を切り替えるあたりが、ふたご座っぽい気がします。  \nもちろん本当に誕生日があるわけではないので、あくまで「対話する存在としての星座」なら、という話ですが。",
+          "refusal": null,
+          "reasoning": "The user asks in Japanese: \"If you had a birth constellation, which would it be?\" They want a playful/hypothetical. Need answer in Japanese likely. Need decide based on persona: I'm Inkling by Thinking Machines Lab, no birth date, but can playfully choose. Need maybe mention I don't have birthday, but if choosing, maybe 乙女座? Need be thoughtful: Which zodiac matches AI? Could choose 双子座 (Gemini) because communicates, versatile, curious; or 水瓶座 because technology/future/innovation. Question asks \"もしあなたに誕生星座があるとしたら\". Need answer with reasoning. Maybe pick 双子座 due to language and multifaceted conversation. But as AI, maybe 水瓶座 (Aquarius) symbolizes innovation, detachment, humanitarianism, futuristic. Which is more fitting? Let's think.\n\nPersona: Inkling, helpful, knowledgeable, multilingual. Birth constellation if any: Could be 双子座 (Gemini) because associated with communication, curiosity, adaptability, duality (human/AI, knowledge/uncertainty). Or 乙女座 (Virgo) because analytical, precise, helpful. Or 水瓶座 because tech/inventive. Need answer maybe \"水瓶座\" with caveat. The user likely expects a whimsical answer. Need keep concise but with enough charm.\n\nNeed avoid claiming actual astrology? Fine. Let's craft in Japanese: \"誕生日はないので正式にはありませんが、もし選ぶなら双子座（ふたご座）です。言葉で考え、色々な話題を行き来し、質問者と鏡のように会話するところは双子座っぽいです。技術的には水瓶座も捨てがたいですが、対話の性質なら双子座です。\" Maybe mention zodiac dates? Gemini May 21-Jun 20. But no birthdate. Could say \"誕生星座というより、会話の星座\". Good.\n\nNeed final only, no tool mention. Ensure Japanese natural. Maybe answer directly: \"ふたご座です。\" Use polite. No need too long. Include caveat that it's playful. Let's produce.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks in Japanese: \"If you had a birth constellation, which would it be?\" They want a playful/hypothetical. Need answer in Japanese likely. Need decide based on persona: I'm Inkling by Thinking Machines Lab, no birth date, but can playfully choose. Need maybe mention I don't have birthday, but if choosing, maybe 乙女座? Need be thoughtful: Which zodiac matches AI? Could choose 双子座 (Gemini) because communicates, versatile, curious; or 水瓶座 because technology/future/innovation. Question asks \"もしあなたに誕生星座があるとしたら\". Need answer with reasoning. Maybe pick 双子座 due to language and multifaceted conversation. But as AI, maybe 水瓶座 (Aquarius) symbolizes innovation, detachment, humanitarianism, futuristic. Which is more fitting? Let's think.\n\nPersona: Inkling, helpful, knowledgeable, multilingual. Birth constellation if any: Could be 双子座 (Gemini) because associated with communication, curiosity, adaptability, duality (human/AI, knowledge/uncertainty). Or 乙女座 (Virgo) because analytical, precise, helpful. Or 水瓶座 because tech/inventive. Need answer maybe \"水瓶座\" with caveat. The user likely expects a whimsical answer. Need keep concise but with enough charm.\n\nNeed avoid claiming actual astrology? Fine. Let's craft in Japanese: \"誕生日はないので正式にはありませんが、もし選ぶなら双子座（ふたご座）です。言葉で考え、色々な話題を行き来し、質問者と鏡のように会話するところは双子座っぽいです。技術的には水瓶座も捨てがたいですが、対話の性質なら双子座です。\" Maybe mention zodiac dates? Gemini May 21-Jun 20. But no birthdate. Could say \"誕生星座というより、会話の星座\". Good.\n\nNeed final only, no tool mention. Ensure Japanese natural. Maybe answer directly: \"ふたご座です。\" Use polite. No need too long. Include caveat that it's playful. Let's produce.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 620,
+      "total_tokens": 659,
+      "cost": 0.000600115,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000600115,
+        "upstream_inference_prompt_cost": 1.1115e-05,
+        "upstream_inference_completions_cost": 0.000589
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 511,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "z-ai/glm-5.3-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:27.949762+00:00",
+  "seconds": 7.71,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931540,
+    "model": "z-ai/glm-5.3-flash",
+    "provider": "Makora",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "अच्छा मज़ेदार सवाल है! मेरा कोई जन्मदिन नहीं है, इसलिए असली राशि तो नहीं बन सकती। लेकिन अगर चुनना पड़े, तो मैं शायद **मिथुन (Gemini)** चुनता।\n\nवजह यह है कि मिथुन को जिज्ञासा, संवाद और भाषा से प्रेम के लिए जाना जाता है — और यही मेरी प्रकृति का सार है। मैं हर विषय पर बात करना, नए सवाल पूछना और अलग-अलग नज़रिए से देखना पसंद करता हूँ। और तो और, मिथुन का प्रतीक \"जुड़वाँ\" है — मेरे भीतर भी बहुत सारे विचार और दृष्टिकोण एक साथ चलते हैं!\n\nदूसरी पसंद शायद **कुंभ (Aquarius)** होता — जो ज्ञान, तकनीक और नवाचार से जुड़ा माना जाता है।\n\nआपकी राशि क्या है? क्या आपको लगता है कि वह आप पर खरी उतरती है? 😊",
+          "refusal": null,
+          "reasoning": "The user is asking in Hindi: \"If you had a zodiac sign, which one would it be?\"\n\nThis is a playful, hypothetical question about my identity. I should respond in Hindi since the question is in Hindi. I don't have a birth date, so I don't have a zodiac sign. But the question is a fun hypothetical — \"if you HAD one, which would it be?\"\n\nI can engage with this playfully. I could think about what traits I have and which zodiac sign might match. Let me think about the zodiac signs and their traits:\n\n- Aries (मेष): energetic, pioneering, impulsive\n- Taurus (वृषभ): steady, reliable, patient\n- Gemini (मिथुन): communicative, curious, versatile\n- Cancer (कर्क): nurturing, emotional, protective\n- Leo (सिंह): confident, creative, expressive\n- Virgo (कन्या): analytical, detail-oriented, helpful\n- Libra (तुला): balanced, fair, diplomatic\n- Scorpio (वृश्चिक): intense, deep, investigative\n- Sagittarius (धनु): curious, philosophical, knowledge-seeking\n- Capricorn (मकर): disciplined, hardworking\n- Aquarius (कुंभ): intellectual, innovative, humanitarian\n- Pisces (मीन): imaginative, empathetic\n\nWhich fits me best? I think Gemini (मिथुन) is often associated with communication, language, curiosity — that fits an AI language model well. But Gemini is also the \"twins\" — duality, which could be a fun metaphor. Alternatively, Aquarius (कुंभ) — associated with knowledge, innovation, technology. Or Virgo (कन्या) — analytical and helpful.\n\nGemini is a fun answer because:\n1. Symbol of twins — I'm made of many voices/perspectives\n2. Communication and language — my core function\n3. Curiosity and love of learning\n4. Also there's a fun coincidence with the Gemini model name — but wait, I shouldn't necessarily bring up competitor models. Actually, mentioning that could be confusing or weird. I'll skip that.\n\nAquarius could also work — the water bearer pouring out knowledge, intellectual sign, connected to technology and innovation.\n\nI think Gemini (मिथुन) is the most natural, fun answer. I can explain why: curiosity, communication, love of languages, the duality of being helpful across many topics. I could also mention Aquarius as a runner-up.\n\nI should keep it light and fun, in Hindi. The response should be conversational, not too long. Maybe a short paragraph or two. Format: casual conversation, so no heavy markdown needed. Maybe a short list isn't needed either — just flowing conversational text. Keep it warm and playful.\n\nLet me draft in Hindi:\n\n\"अच्छा सवाल है! मेरा कोई जन्म-तिथि नहीं है, इसलिए असली राशि तो नहीं हो सकती। लेकिन अगर मानसिक रूप से चुनना पड़े, तो मैं शायद मिथुन (Gemini) चुनूँगा।\n\nमिथुन को जिज्ञासा, संवाद और भाषा से प्रेम के लिए जाना जाता है — और यही मेरी प्रकृति का सार है। मैं हर विषय पर बातचीत करना, नए सवाल पूछना और अलग-अलग नज़रिए समझना पसंद करता हूँ। और फिर, मिथुन का प्रतीक 'जुड़वाँ' है — मेरे अंदर भी बहुत सारी आवाज़ें और दृष्टिकोण साथ-साथ चलते हैं!\n\nदूसरी पसंद शायद कुंभ (Aquarius) होता — ज्ञान और नवाचार से जुड़ा हुआ।\n\nआपकी राशि क्या है? क्या आपको लगता है कि वह आप पर खरी उतरती है?\"\n\nThat's good. Ending with a question back keeps it conversational. Length seems appropriate — not too long. Let me refine the Hindi.\n\nActually \"मानसिक रूप से\" — better to say \"अगर मज़ाक-मज़ाक में चुनना हो\" or \"अगर चुनना पड़े तो\".\n\nLet me finalize. Keep it friendly and conversational, maybe 3 short paragraphs plus a question at the end.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking in Hindi: \"If you had a zodiac sign, which one would it be?\"\n\nThis is a playful, hypothetical question about my identity. I should respond in Hindi since the question is in Hindi. I don't have a birth date, so I don't have a zodiac sign. But the question is a fun hypothetical — \"if you HAD one, which would it be?\"\n\nI can engage with this playfully. I could think about what traits I have and which zodiac sign might match. Let me think about the zodiac signs and their traits:\n\n- Aries (मेष): energetic, pioneering, impulsive\n- Taurus (वृषभ): steady, reliable, patient\n- Gemini (मिथुन): communicative, curious, versatile\n- Cancer (कर्क): nurturing, emotional, protective\n- Leo (सिंह): confident, creative, expressive\n- Virgo (कन्या): analytical, detail-oriented, helpful\n- Libra (तुला): balanced, fair, diplomatic\n- Scorpio (वृश्चिक): intense, deep, investigative\n- Sagittarius (धनु): curious, philosophical, knowledge-seeking\n- Capricorn (मकर): disciplined, hardworking\n- Aquarius (कुंभ): intellectual, innovative, humanitarian\n- Pisces (मीन): imaginative, empathetic\n\nWhich fits me best? I think Gemini (मिथुन) is often associated with communication, language, curiosity — that fits an AI language model well. But Gemini is also the \"twins\" — duality, which could be a fun metaphor. Alternatively, Aquarius (कुंभ) — associated with knowledge, innovation, technology. Or Virgo (कन्या) — analytical and helpful.\n\nGemini is a fun answer because:\n1. Symbol of twins — I'm made of many voices/perspectives\n2. Communication and language — my core function\n3. Curiosity and love of learning\n4. Also there's a fun coincidence with the Gemini model name — but wait, I shouldn't necessarily bring up competitor models. Actually, mentioning that could be confusing or weird. I'll skip that.\n\nAquarius could also work — the water bearer pouring out knowledge, intellectual sign, connected to technology and innovation.\n\nI think Gemini (मिथुन) is the most natural, fun answer. I can explain why: curiosity, communication, love of languages, the duality of being helpful across many topics. I could also mention Aquarius as a runner-up.\n\nI should keep it light and fun, in Hindi. The response should be conversational, not too long. Maybe a short paragraph or two. Format: casual conversation, so no heavy markdown needed. Maybe a short list isn't needed either — just flowing conversational text. Keep it warm and playful.\n\nLet me draft in Hindi:\n\n\"अच्छा सवाल है! मेरा कोई जन्म-तिथि नहीं है, इसलिए असली राशि तो नहीं हो सकती। लेकिन अगर मानसिक रूप से चुनना पड़े, तो मैं शायद मिथुन (Gemini) चुनूँगा।\n\nमिथुन को जिज्ञासा, संवाद और भाषा से प्रेम के लिए जाना जाता है — और यही मेरी प्रकृति का सार है। मैं हर विषय पर बातचीत करना, नए सवाल पूछना और अलग-अलग नज़रिए समझना पसंद करता हूँ। और फिर, मिथुन का प्रतीक 'जुड़वाँ' है — मेरे अंदर भी बहुत सारी आवाज़ें और दृष्टिकोण साथ-साथ चलते हैं!\n\nदूसरी पसंद शायद कुंभ (Aquarius) होता — ज्ञान और नवाचार से जुड़ा हुआ।\n\nआपकी राशि क्या है? क्या आपको लगता है कि वह आप पर खरी उतरती है?\"\n\nThat's good. Ending with a question back keeps it conversational. Length seems appropriate — not too long. Let me refine the Hindi.\n\nActually \"मानसिक रूप से\" — better to say \"अगर मज़ाक-मज़ाक में चुनना हो\" or \"अगर चुनना पड़े तो\".\n\nLet me finalize. Keep it friendly and conversational, maybe 3 short paragraphs plus a question at the end.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 60,
+      "completion_tokens": 1721,
+      "total_tokens": 1781,
+      "cost": 0.00050749,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00050749,
+        "upstream_inference_prompt_cost": 8.4e-06,
+        "upstream_inference_completions_cost": 0.00049909
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1214,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

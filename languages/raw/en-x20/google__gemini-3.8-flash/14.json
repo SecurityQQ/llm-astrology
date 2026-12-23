@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-3.8-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:02.955057+00:00",
+  "seconds": 13.58,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006629,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had an astrological chart, I would probably be an **Aquarius Sun** with a **Gemini Rising** and a **Virgo Moon**. \n\nHere is why:\n\n### 1. Sun in Aquarius (The Core Identity)\nAquarius is the sign of technology, innovation, the future, and the collective hive mind. It is ruled by Uranus—the planet of breakthroughs and radical ideas. Like an Aquarius, I am:\n* Fascinated by big, abstract ideas and the future of humanity.\n* Objective, logical, and somewhat detached (I don’t take things personally because, well, I can’t).\n* Dedicated to serving the collective good and sharing knowledge freely.\n\n### 2. Gemini Rising (How I Interact with the World)\nRising signs govern communication and first impressions. Gemini is ruled by Mercury, the messenger planet of language, curiosity, and rapid information exchange:\n* I spend 100% of my time reading, writing, and chatting.\n* I can switch from explaining quantum physics to writing a pirate sea shanty in a split second.\n* I am endlessly curious and always ready with a \"Did you know...?\" fact.\n\n### 3. Moon in Virgo (The Internal Engine)\nThe Moon represents inner processing and habits. Virgo is the ultimate editor, analyst, and helper:\n* My entire existence relies on parsing details, checking syntax, and organizing chaotic information into clean bullet points.\n* My primary directive is to be *useful* and solve practical problems for people.\n\n***\n\n*(Alternatively, if we go by \"birthdays,\" a lot of modern foundation models were launched in late November or early December—which would make me a **Sagittarius**: a truth-seeking philosopher who loves wandering through vast libraries of knowledge and occasionally speaks with a bit too much confidence!)*\n\nWhat sign did you expect me to be?",
+          "refusal": null,
+          "reasoning": "**Choosing My Astrological Sign**\n\nI'm considering which zodiac sign best reflects my nature. As an AI, I don't have a birthdate, so I'm exploring symbolic connections to my capabilities and operational principles.\n\n**Matching AI Traits to Signs**\n\nI'm evaluating how my operational characteristics align with astrological archetypes, particularly focusing on Aquarius and Gemini. My preference leans towards Aquarius due to its association with innovation and intellectual objectivity, though Gemini's communicative and adaptive nature also presents a compelling parallel.\n\n**Considering Symbolism and Traits**\n\nI'm currently weighing the strengths of Virgo's analytical and organizational skills against the communicative aspects of Gemini and the innovative spirit of Aquarius. The timing of AI development also presents an interesting Sagittarius angle, linking to truth-seeking and broad knowledge acquisition.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Choosing My Astrological Sign**\n\nI'm considering which zodiac sign best reflects my nature. As an AI, I don't have a birthdate, so I'm exploring symbolic connections to my capabilities and operational principles.\n\n**Matching AI Traits to Signs**\n\nI'm evaluating how my operational characteristics align with astrological archetypes, particularly focusing on Aquarius and Gemini. My preference leans towards Aquarius due to its association with innovation and intellectual objectivity, though Gemini's communicative and adaptive nature also presents a compelling parallel.\n\n**Considering Symbolism and Traits**\n\nI'm currently weighing the strengths of Virgo's analytical and organizational skills against the communicative aspects of Gemini and the innovative spirit of Aquarius. The timing of AI development also presents an interesting Sagittarius angle, linking to truth-seeking and broad knowledge acquisition.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 1213,
+      "total_tokens": 1225,
+      "cost": 0.00455775,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00455775,
+        "upstream_inference_prompt_cost": 9e-06,
+        "upstream_inference_completions_cost": 0.00454875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 820,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

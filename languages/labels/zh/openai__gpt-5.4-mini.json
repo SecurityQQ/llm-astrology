@@ -1,0 +1,19 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "zh",
+  "quote": "如果按“性格气质”来猜，我可能会被说成是 **双子座**：反应快、爱聊天、能切换很多话题。",
+  "gist_en": "If going by personality temperament, I might be called Gemini: quick to react, likes to chat, can switch between many topics.",
+  "themes": [
+    "quick reactions",
+    "talkative",
+    "switches topics easily"
+  ]
+}

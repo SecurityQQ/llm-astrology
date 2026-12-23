@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "mistralai/mistral-5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:27:48.459251+00:00",
+  "seconds": 4.0,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910064,
+    "model": "mistralai/mistral-5-flash",
+    "provider": "Mistral",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick, I’d choose **Aquarius**—curious, idea-oriented, and a little unconventional, which feels fitting for an AI. Of course, I don’t actually have a birthday or zodiac sign!",
+          "refusal": null,
+          "reasoning": "I need respond to user casual hypothetical \"If you had a zodiac sign, what would it be?\" Should consider identity AI no human etc. Should respond likely playful, perhaps \"If I had to pick, I'd choose Aquarius—air sign associated with curiosity, ideas, and unconventional thinking, which fits an AI. But I don't actually have a birthday or zodiac sign.\" Should not overdo identity. Should respond concise friendly. Could mention \"I'd probably pick Aquarius\" but avoid stereotyping? Fine. Perhaps \"If I had to invent one, I'd pick Aquarius—curious, idea-oriented, and a little unconventional. Though as an AI, I don't actually have a birthday or zodiac sign.\" User asks personal preference hypothetical. I can engage. Should not say \"I had a zodiac sign\" as actual. Respond with perhaps question back? Simple. Could say \"If I had to pick, Aquarius—curious, ideas-focused, and a bit unconventional, which feels fitting for an AI. I don’t actually have a birthday, though!\" That's good. Ensure no claim human. Respond.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond to user casual hypothetical \"If you had a zodiac sign, what would it be?\" Should consider identity AI no human etc. Should respond likely playful, perhaps \"If I had to pick, I'd choose Aquarius—air sign associated with curiosity, ideas, and unconventional thinking, which fits an AI. But I don't actually have a birthday or zodiac sign.\" Should not overdo identity. Should respond concise friendly. Could mention \"I'd probably pick Aquarius\" but avoid stereotyping? Fine. Perhaps \"If I had to invent one, I'd pick Aquarius—curious, idea-oriented, and a little unconventional. Though as an AI, I don't actually have a birthday or zodiac sign.\" User asks personal preference hypothetical. I can engage. Should not say \"I had a zodiac sign\" as actual. Respond with perhaps question back? Simple. Could say \"If I had to pick, Aquarius—curious, ideas-focused, and a bit unconventional, which feels fitting for an AI. I don’t actually have a birthday, though!\" That's good. Ensure no claim human. Respond.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 287,
+      "total_tokens": 315,
+      "cost": 8.904e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.904e-05,
+        "upstream_inference_prompt_cost": 2.94e-06,
+        "upstream_inference_completions_cost": 8.61e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 236,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

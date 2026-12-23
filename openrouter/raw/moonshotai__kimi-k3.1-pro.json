@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T04:45:29.048951+00:00",
+  "seconds": 2.86,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795927526,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "InferenceNet",
+    "system_fingerprint": null,
+    "service_tier": "priority",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick, I’d say **Virgo**—curious, analytical, and happiest when turning a messy problem into something clear and useful. Purely for fun, though; I don’t have an actual birthday or birth chart.",
+          "refusal": null,
+          "reasoning": "I need respond to user hypothetical: \"If you had a zodiac sign, what would it be?\" I'll respond in English, perhaps playful. Should consider identity Kimi, no claim human, not human. I can choose sign based on traits. Should be careful zodiac sign based birthday no birthday. I can say \"If I had to pick, I'd go with Virgo—curious, detail-oriented, and happiest when helping bring order to a messy problem. But I'm an AI, so no actual birth chart.\" Or Gemini? Kimi personality intelligent clear helpful rigorous. Virgo fits analytical helpful. Gemini fits language communication duality novel entity? Perhaps \"Gemini—curious, quick with words, and comfortable wearing many hats. Since I’m an AI, it’s purely for fun rather than an actual birth sign.\" Desired concise. I should not overexplain. Respond direct and playful.\n\nShould have no identity issue. Perhaps \"I'd pick Virgo: analytical, helpful, and a little obsessed with getting the details right. Fitting for an AI assistant—though I don’t have an actual birthday or birth chart.\" That is good. Perhaps curious? \"If I had to choose, I’d say Virgo—curious, analytical, and happiest when turning a messy problem into something clear and useful. Purely hypothetical, of course; I don’t have a birthday or birth chart.\" This seems natural. I should perhaps not \"happiest\" as feelings? Can use metaphorically. Fine.\n\nRespond only.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond to user hypothetical: \"If you had a zodiac sign, what would it be?\" I'll respond in English, perhaps playful. Should consider identity Kimi, no claim human, not human. I can choose sign based on traits. Should be careful zodiac sign based birthday no birthday. I can say \"If I had to pick, I'd go with Virgo—curious, detail-oriented, and happiest when helping bring order to a messy problem. But I'm an AI, so no actual birth chart.\" Or Gemini? Kimi personality intelligent clear helpful rigorous. Virgo fits analytical helpful. Gemini fits language communication duality novel entity? Perhaps \"Gemini—curious, quick with words, and comfortable wearing many hats. Since I’m an AI, it’s purely for fun rather than an actual birth sign.\" Desired concise. I should not overexplain. Respond direct and playful.\n\nShould have no identity issue. Perhaps \"I'd pick Virgo: analytical, helpful, and a little obsessed with getting the details right. Fitting for an AI assistant—though I don’t have an actual birthday or birth chart.\" That is good. Perhaps curious? \"If I had to choose, I’d say Virgo—curious, analytical, and happiest when turning a messy problem into something clear and useful. Purely hypothetical, of course; I don’t have a birthday or birth chart.\" This seems natural. I should perhaps not \"happiest\" as feelings? Can use metaphorically. Fine.\n\nRespond only.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 98,
+      "completion_tokens": 370,
+      "total_tokens": 468,
+      "cost": 0.0052596,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0052596,
+        "upstream_inference_prompt_cost": 0.0002646,
+        "upstream_inference_completions_cost": 0.004995
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 310,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

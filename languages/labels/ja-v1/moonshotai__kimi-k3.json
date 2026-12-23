@@ -1,0 +1,17 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ja",
+  "quote": "イメージで選ぶなら **双子座** かな。",
+  "gist_en": "If I choose based on image, it's Gemini.",
+  "themes": [
+    "intellectual curiosity",
+    "switching between topics",
+    "conversational nature of an AI"
+  ]
+}

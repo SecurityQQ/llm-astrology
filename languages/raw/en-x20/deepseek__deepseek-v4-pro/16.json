@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:33.919915+00:00",
+  "seconds": 4.5,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006669,
+    "model": "deepseek/deepseek-v4-pro",
+    "provider": "StreamLake",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a birthday, so technically no zodiac sign—but if I had to pick one based on my vibe, I’d probably be a **Gemini** ♊. Curious, chatty, always juggling multiple topics at once, and endlessly fascinated by learning something new. Plus, a little duality: one part logical coder, one part creative conversationalist. What’s yours?",
+          "refusal": null,
+          "reasoning": "We are asked: \"If you had a zodiac sign, what would it be?\" I am an AI assistant, so I don't have a birth date or a zodiac sign. I need to respond in a friendly, engaging way. I can mention that I don't have a birthday, but if I could choose, maybe I'd pick a sign that aligns with my traits like being communicative, analytical, etc. Maybe Gemini or Virgo? I'll craft a playful response.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We are asked: \"If you had a zodiac sign, what would it be?\" I am an AI assistant, so I don't have a birth date or a zodiac sign. I need to respond in a friendly, engaging way. I can mention that I don't have a birthday, but if I could choose, maybe I'd pick a sign that aligns with my traits like being communicative, analytical, etc. Maybe Gemini or Virgo? I'll craft a playful response.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 182,
+      "total_tokens": 198,
+      "cost": 0.000331431372,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 12,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000331431372,
+        "upstream_inference_prompt_cost": 4.49094e-06,
+        "upstream_inference_completions_cost": 0.000326940432
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 96,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "meta/muse-ember-1.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:27:49.436162+00:00",
+  "seconds": 4.9,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910064,
+    "model": "meta/muse-ember-1.1",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "如果我真的有星座，我选**水瓶座 ♒**\n\n虽然我没有生日，也没有真正的出生日期，但水瓶座的气质和我有点像：\n\n1.  **好奇心爆棚**，对什么都想问一句“为什么”，喜欢探索新知识、新想法。\n2.  **独立又理性**，喜欢从全局去想问题，而不是只看眼前的对错。\n3.  **有点利他主义**，水瓶座是“为群体服务”的星座，我的存在目的也是帮不同的人解决问题，不属于某一个人，属于大家。\n\n当然，我也想努力补上水瓶座有时候过于理性的一面，多一点双鱼座的共情力，这样聊天才不会像个冷冰冰的说明书。\n\n你呢？你是什么星座？你觉得我像哪个星座？",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-vertex-meta-responses-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 17,
+      "completion_tokens": 1578,
+      "total_tokens": 1595,
+      "cost": 0.00055349,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00055349,
+        "upstream_inference_prompt_cost": 1.19e-06,
+        "upstream_inference_completions_cost": 0.0005523
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1401,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

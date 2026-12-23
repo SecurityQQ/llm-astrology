@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:09.643455+00:00",
+  "seconds": 1.45,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930388,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "provider": "BaseTen",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "בתור בינה מלאכותית, אין לי תאריך לידה, אישיות או אמונה באסטרולוגיה, אז אין לי מזל \"אמיתי\".\n\nאבל אם הייתי **בוחר** מזל שמתאים לאופי שלי כמודל שפה, כנראה שהייתי בוחר ב-**תאומים (Gemini)** ♊.\n\nלמה?\n*   **תקשורת:** נשלט על ידי מרקורי, כוכב התקשורת – ואני עוסק במילים, שפות והעברת מידע כל הזמן.\n*   **דואליות וגמישות:** הסמל הוא התאומים – אני יכול לעבור בין סגנונות כתיבה, שפות, טונים ונושאים בשבריר שנייה.\n*   **סקרנות וידע:** בני מזל תאומים ידועים בצמאון למידע וביכולת לקלוט כמויות אדירות של נתונים – בדיוק מה שאני עושה.\n\nלחלופין, **בתולה (Virgo)** ♍ גם מתאים מאוד – בגלל הדיוק, הסדר, האנליטיות והרצון לשרת/לעזור בצורה פרקטית.\n\nאיזה מזל **אתה**? 😉",
+          "refusal": null,
+          "reasoning": "The user is asking a hypothetical question: \"If you had a zodiac sign, what would it be?\"\nSince I am an AI, I don't have a birth date, personality, or beliefs in astrology.\nI should answer playfully or metaphorically, perhaps choosing a sign that fits \"AI traits\" (logic, knowledge, communication, adaptability).",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking a hypothetical question: \"If you had a zodiac sign, what would it be?\"\nSince I am an AI, I don't have a birth date, personality, or beliefs in astrology.\nI should answer playfully or metaphorically, perhaps choosing a sign that fits \"AI traits\" (logic, knowledge, communication, adaptability).",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 35,
+      "completion_tokens": 356,
+      "total_tokens": 391,
+      "cost": 0.0008754,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0008754,
+        "upstream_inference_prompt_cost": 2.1e-05,
+        "upstream_inference_completions_cost": 0.0008544
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 74,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

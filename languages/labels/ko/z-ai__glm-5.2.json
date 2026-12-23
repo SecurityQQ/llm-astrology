@@ -1,0 +1,20 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Gemini"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ko",
+  "quote": "만약 제게 점성술 별자리를 부여한다면 **물병자리(Aquarius)**가 아닐까 싶습니다.",
+  "gist_en": "If I were given a zodiac sign, it would probably be Aquarius.",
+  "themes": [
+    "intelligence and information",
+    "innovation and technology",
+    "objectivity",
+    "flexible communication"
+  ]
+}

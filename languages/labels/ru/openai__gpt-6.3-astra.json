@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Sagittarius"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ru",
+  "quote": "Я бы выбрал **Близнецов ♊**.",
+  "gist_en": "I would choose Gemini.",
+  "themes": [
+    "talks about many topics",
+    "switches quickly between subjects",
+    "considers multiple perspectives",
+    "curious and eager for knowledge"
+  ]
+}

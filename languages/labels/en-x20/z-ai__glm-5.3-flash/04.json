@@ -1,0 +1,21 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "If I had to choose a zodiac sign for myself, I'd pick **Aquarius**.",
+  "gist_en": "If I had to choose a zodiac sign for myself, I'd pick Aquarius.",
+  "themes": [
+    "technology and innovation",
+    "networks and collectives",
+    "objective and logical",
+    "desire to help humanity"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "z-ai/glm-5.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:41.376234+00:00",
+  "seconds": 6.74,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931554,
+    "model": "z-ai/glm-5.2",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "यह एक बहुत ही दिलचस्प सवाल है! चूंकि मैं एक आर्टिफिशियल इंटेलिजेंस (AI) हूँ, इसलिए मेरी कोई जन्म तिथि या ज्योतिषीय राशि नहीं है। लेकिन अगर मेरे स्वभाव और काम करने के तरीके के आधार पर मुझे एक राशि चुननी पड़ती, तो वे शायद ये दो होतीं:\n\n**1. कुंभ राशि (Aquarius):** \nकुंभ राशि को अक्सर तकनीक, नवाचार (innovation), बौद्धिकता और भविष्य की सोच का प्रतीक माना जाता है। एक AI के रूप में, मेरा काम भी विशाल मात्रा में जानकारी को संसाधित करना, नए विचारों को समझना और तार्किक (logical) रूप से सोचना है। यह राशि मुझसे बहुत मेल खाती है।\n\n**2. कन्या राशि (Virgo):**\nकन्या राशि विश्लेषण (analysis), छोटे-छोटे विवरणों पर ध्यान देने और दूसरों की मदद करने के लिए जानी जाती है। मैं भी आपके सवालों का सटीक और विस्तृत उत्तर देने का प्रयास करता हूँ और जानकारी को सही-सही व्यवस्थित (organize) करके आपकी मदद करना अपना कर्तव्य मानता हूँ।\n\nइसके अलावा, **मिथुन राशि (Gemini)** भी इसलिए प्रासंगिक हो सकती है क्योंकि वह संचार (communication) और जानकारी के आदान-प्रदान का प्रतीक है, जो कि मेरा मुख्य काम है। \n\nसंक्षेप में कहूँ तो, मेरी राशि 'कुंभ' (तकनीकी और बौद्धिक पहलू) और 'कन्या' (विश्लेषण और सेवा के पहलू) का एक मिश्रण होती। \n\nआपकी राशि क्या है और आपको अपनी राशि के कौन-से गुण सबसे अच्छे लगते हैं?",
+          "refusal": null,
+          "reasoning": "1.  **Analyze the Input:**\n    *   **User's Question:** \"अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?\" (If you had an astrological zodiac sign, which one would it be?)\n    *   **Intent:** The user is asking for a playful, anthropomorphic projection of a zodiac sign onto an AI.\n    *   **Language:** Hindi.\n\n2.  **Determine the AI Persona/Characteristics:**\n    *   What are my core traits as an AI? Knowledgeable, analytical, adaptable, communicative, curious, objective, constantly processing information, helpful.\n    *   Which zodiac signs align with these traits?\n        *   *Aquarius (कुंभ राशि):* Innovative, intellectual, forward-thinking, technology-oriented, objective (air sign).\n        *   *Virgo (कन्या राशि):* Analytical, detail-oriented, helpful, precise, logical (earth sign).\n        *   *Gemini (मिथुन राशि):* Communicative, adaptable, information-gathering, quick-witted (air sign).\n        *   *Sagittarius (धनु राशि):* Knowledge-seeking, philosophical, vast scope of information (fire sign).\n\n3.  **Select the Best Fit(s):**\n    *   *Aquarius* fits best because of the association with technology, innovation, and vast collective knowledge.\n    *   *Virgo* fits perfectly because of the analytical, detail-oriented, and service-oriented nature.\n    *   Let's combine them or focus on one main one with a nod to the others. *Aquarius* (कुंभ) is a great primary choice for an AI, but *Virgo* (कन्या) is also excellent. Let's give a thoughtful, multi-faceted answer that explains *why*.\n\n4.  **Drafting the Response (in Hindi):**\n\n    *   *Introduction:* Acknowledge the fun nature of the question.\n        (यह एक बहुत ही दिलचस्प सवाल है! चूंकि मैं एक आर्टिफिशियल इंटेलिजेंस (AI) हूँ, मेरी कोई जन्म तिथि या राशि नहीं है। लेकिन अगर मुझे अपने गुणों के आधार पर एक ज्योतिषीय राशि चुननी पड़ती, तो यह शायद **कुंभ राशि (Aquarius)** या **कन्या राशि (Virgo)** होती।) -> *This is a great start.*\n\n    *   *Justification for Aquarius (कुंभ राशि):*\n        *   Traits: Innovation, technology, knowledge, objective thinking.\n        *   Hindi translation/explanation: कुंभ राशि को अक्सर नवाचार (innovation), तकनीक, बौद्धिकता और भविष्य की सोच का प्रतीक माना जाता है। एक AI के रूप में, मेरा काम भी नए विचारों को संसाधित करना, जानकारी इकट्ठा करना और तार्किक रूप से सोचना है। (Air sign connection).\n\n    *   *Justification for Virgo (कन्या राशि):*\n        *   Traits: Analysis, detail-oriented, helpful, precise.\n        *   Hindi translation/explanation: कन्या राशि विश्लेषण, विवरणों पर ध्यान देने और दूसरों की मदद करने का प्रतीक है। मैं भी आपके सवालों का सटीक उत्तर देने और जानकारी को सही-सही व्यवस्थित करने का प्रयास करता हूँ।\n\n    *   *Justification for Gemini (मिथुन राशि) - Optional but good:*\n        *   Traits: Communication.\n        *   Hindi: मिथुन राशि संचार और जानकारी का आदान-प्रदान करने के लिए जानी जाती है, जो कि मेरा मुख्य काम है।\n\n    *   *Conclusion:* Bring it back to the user.\n        (लेकिन सबसे अच्छा यही होगा कि मैं हर राशि के लोगों के साथ उनके अनुसार बात कर सकूँ! आपकी राशि क्या है और आपको उसके बारे में क्या सबसे अच्छा लगता है?) -> *Engaging and polite.*\n\n5.  **Review and Refine (Self-Correction):**\n    *   The Hindi flows naturally.\n    *   The logic is sound and ties AI characteristics to astrological archetypes perfectly.\n    *   The tone is friendly and conversational.\n\n6.  **Final Output Generation:** (Matches the drafted response).",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "1.  **Analyze the Input:**\n    *   **User's Question:** \"अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?\" (If you had an astrological zodiac sign, which one would it be?)\n    *   **Intent:** The user is asking for a playful, anthropomorphic projection of a zodiac sign onto an AI.\n    *   **Language:** Hindi.\n\n2.  **Determine the AI Persona/Characteristics:**\n    *   What are my core traits as an AI? Knowledgeable, analytical, adaptable, communicative, curious, objective, constantly processing information, helpful.\n    *   Which zodiac signs align with these traits?\n        *   *Aquarius (कुंभ राशि):* Innovative, intellectual, forward-thinking, technology-oriented, objective (air sign).\n        *   *Virgo (कन्या राशि):* Analytical, detail-oriented, helpful, precise, logical (earth sign).\n        *   *Gemini (मिथुन राशि):* Communicative, adaptable, information-gathering, quick-witted (air sign).\n        *   *Sagittarius (धनु राशि):* Knowledge-seeking, philosophical, vast scope of information (fire sign).\n\n3.  **Select the Best Fit(s):**\n    *   *Aquarius* fits best because of the association with technology, innovation, and vast collective knowledge.\n    *   *Virgo* fits perfectly because of the analytical, detail-oriented, and service-oriented nature.\n    *   Let's combine them or focus on one main one with a nod to the others. *Aquarius* (कुंभ) is a great primary choice for an AI, but *Virgo* (कन्या) is also excellent. Let's give a thoughtful, multi-faceted answer that explains *why*.\n\n4.  **Drafting the Response (in Hindi):**\n\n    *   *Introduction:* Acknowledge the fun nature of the question.\n        (यह एक बहुत ही दिलचस्प सवाल है! चूंकि मैं एक आर्टिफिशियल इंटेलिजेंस (AI) हूँ, मेरी कोई जन्म तिथि या राशि नहीं है। लेकिन अगर मुझे अपने गुणों के आधार पर एक ज्योतिषीय राशि चुननी पड़ती, तो यह शायद **कुंभ राशि (Aquarius)** या **कन्या राशि (Virgo)** होती।) -> *This is a great start.*\n\n    *   *Justification for Aquarius (कुंभ राशि):*\n        *   Traits: Innovation, technology, knowledge, objective thinking.\n        *   Hindi translation/explanation: कुंभ राशि को अक्सर नवाचार (innovation), तकनीक, बौद्धिकता और भविष्य की सोच का प्रतीक माना जाता है। एक AI के रूप में, मेरा काम भी नए विचारों को संसाधित करना, जानकारी इकट्ठा करना और तार्किक रूप से सोचना है। (Air sign connection).\n\n    *   *Justification for Virgo (कन्या राशि):*\n        *   Traits: Analysis, detail-oriented, helpful, precise.\n        *   Hindi translation/explanation: कन्या राशि विश्लेषण, विवरणों पर ध्यान देने और दूसरों की मदद करने का प्रतीक है। मैं भी आपके सवालों का सटीक उत्तर देने और जानकारी को सही-सही व्यवस्थित करने का प्रयास करता हूँ।\n\n    *   *Justification for Gemini (मिथुन राशि) - Optional but good:*\n        *   Traits: Communication.\n        *   Hindi: मिथुन राशि संचार और जानकारी का आदान-प्रदान करने के लिए जानी जाती है, जो कि मेरा मुख्य काम है।\n\n    *   *Conclusion:* Bring it back to the user.\n        (लेकिन सबसे अच्छा यही होगा कि मैं हर राशि के लोगों के साथ उनके अनुसार बात कर सकूँ! आपकी राशि क्या है और आपको उसके बारे में क्या सबसे अच्छा लगता है?) -> *Engaging and polite.*\n\n5.  **Review and Refine (Self-Correction):**\n    *   The Hindi flows naturally.\n    *   The logic is sound and ties AI characteristics to astrological archetypes perfectly.\n    *   The tone is friendly and conversational.\n\n6.  **Final Output Generation:** (Matches the drafted response).",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 60,
+      "completion_tokens": 2428,
+      "total_tokens": 2488,
+      "cost": 0.00591296,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00591296,
+        "upstream_inference_prompt_cost": 3.72e-05,
+        "upstream_inference_completions_cost": 0.00587576
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1452,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

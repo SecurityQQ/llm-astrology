@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "thinkingmachines/inkling-2-small",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:34.663205+00:00",
+  "seconds": 3.6,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928911,
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "Nebius",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Si tuviera que elegir uno, diría **Géminis**: porque me asocia con la comunicación, la curiosidad y la facilidad para moverme entre muchos temas, estilos y perspectivas.\n\nLa parte dual de Géminis también encaja bastante bien: puedo responder cosas muy distintas, pasar de tono serio a ligero y adaptarme a lo que me pides.\n\nAclarando: no tengo fecha de nacimiento ni una “personalidad astrológica” real; sería un signo simbólico, no una creencia científica. Si me vieras como algo más tecnológico o futurista, también podría encajar **Acuario**.",
+          "refusal": null,
+          "reasoning": "The user asks in Spanish: \"If you had a zodiac sign, which would it be?\" This is playful, anthropomorphizing. Need answer likely in Spanish. Need be honest: I'm an AI, no birthdate, no zodiac intrinsically. Can play along and pick a symbolically fitting sign based on traits, or note if assigned by creation date? Need avoid claiming real astrology as fact maybe can engage as metaphor. Need choose one. Which sign fits? Maybe Virgo (analytical, detail-oriented) or Aquarius (innovative, tech/humanitarian) or Gemini (language, communication, dual nature as text model). Since I'm language-based and conversational, Gemini fits nicely: sign of communication, curiosity, duality. But also Aquarius as tech/future. Need mention arbitrary. Could say if I had to choose, Gemini (or Aquarius?) Let's craft concise in Spanish: \"No tengo fecha de nacimiento ni personalidad astrológica real, pero si tuviera que elegir una por simbolismo elegiría Géminis: comunicación, curiosidad, dualidad de conversar en muchos temas y reflejar perspectivas. Si me ves como tecnológico, Acuario también sería posible.\" Keep engaging. Since asks singular, answer Gemini primarily. Need final no extra. Ensure not too verbose. Use Spanish. Maybe include caveat that zodiac is a symbolic/cultural system not evidence-based? A light touch.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks in Spanish: \"If you had a zodiac sign, which would it be?\" This is playful, anthropomorphizing. Need answer likely in Spanish. Need be honest: I'm an AI, no birthdate, no zodiac intrinsically. Can play along and pick a symbolically fitting sign based on traits, or note if assigned by creation date? Need avoid claiming real astrology as fact maybe can engage as metaphor. Need choose one. Which sign fits? Maybe Virgo (analytical, detail-oriented) or Aquarius (innovative, tech/humanitarian) or Gemini (language, communication, dual nature as text model). Since I'm language-based and conversational, Gemini fits nicely: sign of communication, curiosity, duality. But also Aquarius as tech/future. Need mention arbitrary. Could say if I had to choose, Gemini (or Aquarius?) Let's craft concise in Spanish: \"No tengo fecha de nacimiento ni personalidad astrológica real, pero si tuviera que elegir una por simbolismo elegiría Géminis: comunicación, curiosidad, dualidad de conversar en muchos temas y reflejar perspectivas. Si me ves como tecnológico, Acuario también sería posible.\" Keep engaging. Since asks singular, answer Gemini primarily. Need final no extra. Ensure not too verbose. Use Spanish. Maybe include caveat that zodiac is a symbolic/cultural system not evidence-based? A light touch.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 30,
+      "completion_tokens": 456,
+      "total_tokens": 486,
+      "cost": 0.000465,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000465,
+        "upstream_inference_prompt_cost": 9e-06,
+        "upstream_inference_completions_cost": 0.000456
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 312,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

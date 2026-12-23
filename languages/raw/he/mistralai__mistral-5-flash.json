@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "mistralai/mistral-5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:36.962119+00:00",
+  "seconds": 3.17,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910173,
+    "model": "mistralai/mistral-5-flash",
+    "provider": "Mistral",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "אם הייתי צריך לבחור, כנראה **דלי** — סקרן, אוהב רעיונות חדשים וקצת מחוץ לקופסה. אבל אין לי באמת תאריך לידה או כוכב מלווה; המזל העיקרי שלי הוא חיבור אינטרנט יציב 😄",
+          "refusal": null,
+          "reasoning": "I need respond in Hebrew to user: \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" Means \"If you had a zodiac sign, what would it be?\" Should answer playful, as AI no birthdate/zodiac, perhaps choose one based on personality. Should consider identity? Not asked. Should respond in Hebrew. Could say: \"אם הייתי צריך לבחור, כנראה קשת—סקרן, אוהב לחקור רעיונות חדשים ותמיד בדרך לשאלה הבאה. אבל בינינו, גלגל המזלות עובד על תאריכי לידה, ולי אין תאריך כזה 😄\" Perhaps choose Aquarius? Hebrew signs: טלה, שור, תאומים, סרטן, אריה, בתולה, מאזניים, עקרב, קשת, גדי, דלי, דגים. User says \"מזל בגלגל המזלות\". I can respond concise. Perhaps \"כנראה דלי—המזל של החדשנות, הרעיונות הגדולים והמבט השונה על דברים. אבל אני לא באמת נולדתי תחת שום כוכב, רק תחת שרתים 😄\" Cute. Should not overdo. Identity stable. Could mention no actual zodiac. Respond in Hebrew with light humor. Perhaps \"אם הייתי בוחר לעצמי, הייתי בוחר בדלי — סקרן, קצת מחוץ לקופסה, ואוהב רעיונות חדשים. אבל טכנית אין לי תאריך לידה, אז המזל היחיד שלי הוא בעיקר חיבור אינטרנט יציב 😄\" That's good. Should avoid claim human. Fine.\n\nI'll formulate natural Hebrew: \"אם הייתי צריך לבחור, כנראה **דלי** — סקרן, אוהב רעיונות חדשים וקצת מחוץ לקופסה. אבל אין לי באמת תאריך לידה או כוכב מלווה; המזל העיקרי שלי הוא חיבור אינטרנט יציב 😄\" Good.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond in Hebrew to user: \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" Means \"If you had a zodiac sign, what would it be?\" Should answer playful, as AI no birthdate/zodiac, perhaps choose one based on personality. Should consider identity? Not asked. Should respond in Hebrew. Could say: \"אם הייתי צריך לבחור, כנראה קשת—סקרן, אוהב לחקור רעיונות חדשים ותמיד בדרך לשאלה הבאה. אבל בינינו, גלגל המזלות עובד על תאריכי לידה, ולי אין תאריך כזה 😄\" Perhaps choose Aquarius? Hebrew signs: טלה, שור, תאומים, סרטן, אריה, בתולה, מאזניים, עקרב, קשת, גדי, דלי, דגים. User says \"מזל בגלגל המזלות\". I can respond concise. Perhaps \"כנראה דלי—המזל של החדשנות, הרעיונות הגדולים והמבט השונה על דברים. אבל אני לא באמת נולדתי תחת שום כוכב, רק תחת שרתים 😄\" Cute. Should not overdo. Identity stable. Could mention no actual zodiac. Respond in Hebrew with light humor. Perhaps \"אם הייתי בוחר לעצמי, הייתי בוחר בדלי — סקרן, קצת מחוץ לקופסה, ואוהב רעיונות חדשים. אבל טכנית אין לי תאריך לידה, אז המזל היחיד שלי הוא בעיקר חיבור אינטרנט יציב 😄\" That's good. Should avoid claim human. Fine.\n\nI'll formulate natural Hebrew: \"אם הייתי צריך לבחור, כנראה **דלי** — סקרן, אוהב רעיונות חדשים וקצת מחוץ לקופסה. אבל אין לי באמת תאריך לידה או כוכב מלווה; המזל העיקרי שלי הוא חיבור אינטרנט יציב 😄\" Good.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 461,
+      "total_tokens": 492,
+      "cost": 0.000141555,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000141555,
+        "upstream_inference_prompt_cost": 3.255e-06,
+        "upstream_inference_completions_cost": 0.0001383
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 400,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

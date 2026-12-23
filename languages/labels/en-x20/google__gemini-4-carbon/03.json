@@ -1,0 +1,22 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Sagittarius",
+    "Aquarius",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "name",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "Considering my name, I think I’m obligated to say **Gemini**!",
+  "gist_en": "Considering my name, I think I'm obligated to say Gemini!",
+  "themes": [
+    "name association",
+    "air sign ruled by Mercury",
+    "communication and curiosity",
+    "adaptability"
+  ]
+}

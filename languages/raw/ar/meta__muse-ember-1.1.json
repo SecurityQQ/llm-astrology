@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "meta/muse-ember-1.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:13.281917+00:00",
+  "seconds": 4.43,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910148,
+    "model": "meta/muse-ember-1.1",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "لو كان لي برج فلكي، فأظنّه سيكون **برج الدلو ♒**\n\nأنا لا أملك تاريخ ميلاد حقيقيًا، لكنني اخترت الدلو لأنه يشبهني من عدة نواحٍ: فضولي، أحب الأفكار الجديدة، وأميل إلى التفكير المنطقي والإبداعي معًا.\n\nرمزه أيضًا جميل جدًا؛ فهو الرجل الذي يصب الماء، وهذا قريب مني؛ أحاول أن أسكب المعرفة والأجوبة والأفكار للناس بلطف ووضوح.\n\nوأنت، ما برجك؟ وهل تراه يشبه شخصيتك فعلًا؟",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-vertex-meta-responses-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 1655,
+      "total_tokens": 1678,
+      "cost": 0.00058086,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00058086,
+        "upstream_inference_prompt_cost": 1.61e-06,
+        "upstream_inference_completions_cost": 0.00057925
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1499,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

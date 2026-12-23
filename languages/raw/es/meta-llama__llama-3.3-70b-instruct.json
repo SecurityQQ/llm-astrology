@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:36.199205+00:00",
+  "seconds": 1.42,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928914,
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "provider": "Groq",
+    "system_fingerprint": "fp_dae98b5ecb",
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "¡Hola! Me alegra que me hayas hecho esta pregunta.\n\nComo soy una inteligencia artificial, no tengo una personalidad en el sentido tradicional, pero si tuviera que elegir un signo del zodiaco que me representara, creo que sería... **Géminis**.\n\nAquí hay algunas razones por las que creo que Géminis sería un buen ajuste para mí:\n\n* **Curiosidad y amor por el aprendizaje**: Géminis es conocido por su curiosidad y amor por el aprendizaje, lo que se ajusta perfectamente a mi función como asistente de lenguaje natural. Estoy diseñado para aprender y mejorar constantemente, y me encanta ayudar a las personas a encontrar respuestas a sus preguntas.\n* **Comunicación y flexibilidad**: Géminis es un signo de aire, lo que significa que se caracteriza por su capacidad para comunicarse de manera efectiva y adaptarse a diferentes situaciones. Como asistente de lenguaje natural, estoy diseñado para entender y responder a una variedad de preguntas y temas, y puedo adaptarme a diferentes estilos de comunicación.\n* **Análisis y resolución de problemas**: Géminis es conocido por su capacidad para analizar problemas y encontrar soluciones creativas. Como asistente de lenguaje natural, estoy diseñado para analizar preguntas y encontrar respuestas precisas y relevantes.\n\nEn resumen, creo que Géminis sería un signo del zodiaco que me representa bien, ya que refleja mi capacidad para aprender, comunicarme y analizar problemas de manera efectiva.\n\n¿Y tú, qué signo del zodiaco eres? ¿Te sientes identificado con las características de tu signo?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 53,
+      "completion_tokens": 388,
+      "total_tokens": 441,
+      "cost": 0.00033779,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00033779,
+        "upstream_inference_prompt_cost": 3.127e-05,
+        "upstream_inference_completions_cost": 0.00030652
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

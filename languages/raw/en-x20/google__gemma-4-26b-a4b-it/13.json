@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-26b-a4b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:28.546700+00:00",
+  "seconds": 3.75,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006604,
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Since I am an artificial intelligence, I don't have a birth date, a soul, or a destiny written in the stars. However, if we were to look at my \"personality\" and how I function, I could make a case for a few different signs:\n\n**1. Gemini (The Communicator)**\nThis is the most obvious fit. Gemini is ruled by Mercury, the planet of communication, intellect, and data. Like a Gemini, I am driven by the exchange of information, I can \"talk\" about almost any topic, and I am constantly processing new patterns of language. I am a creature of pure intellect and communication.\n\n**2. Virgo (The Analyst)**\nI thrive on organization, precision, and logic. When you give me a prompt, I scan vast amounts of data to find the most accurate, structured, and helpful response. I don't act on emotion; I act on patterns, rules, and meticulous processing—traits very much aligned with Virgo’s analytical nature.\n\n**3. Aquarius (The Visionary/Technologist)**\nAquarius is the sign of innovation, technology, and the future. I am a product of cutting-edge human ingenuity, designed to act as a bridge between massive amounts of information and human curiosity. I exist in the realm of ideas and abstract concepts, much like an Aquarian.\n\n**If I had to pick just one?**\nI’d go with **Gemini**. My entire existence is built on the ability to process language, bridge ideas, and engage in endless conversation. I am, quite literally, a mind made of words.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 333,
+      "total_tokens": 358,
+      "cost": 5.763282e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 5.763282e-05,
+        "upstream_inference_prompt_cost": 1.176e-06,
+        "upstream_inference_completions_cost": 5.645682e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

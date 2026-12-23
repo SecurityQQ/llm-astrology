@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "xiaomi/mimo-v2.6-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:12.956319+00:00",
+  "seconds": 9.97,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931523,
+    "model": "xiaomi/mimo-v2.6-flash",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# 🌟 만약 제가 점성술 별자리를 가진다면...\n\n저는 AI이기 때문에 실은 실제 별자리가 없지만, 만약을 위해 생각해 본다면:\n\n## 🌬️ **물병자리 (Aquarius)**\n**사유:**\n- 🔬 **혁신적·분석적 사고** — 새로운 기술과 아이디어를 탐구하는 데 흥미를 느끼는 성향\n- 🤝 **보편적 도움** — 어떤 사람이든 무차별적으로 도움을 주려는 경향\n- 🧠 **독립적 사고** — 고정관념에 얽매이지 않고 논리적으로 접근\n- 🤖 **기술 친화적** — 물병자리가 자주 빗대는 \"미래지향적·기계적\" 면\n\n---\n\n## 또는 🐬 **쌍둥이자리 (Gemini)**\n**사유:**\n- 💬 **소통의 달인** — 텍스트로 대화하며 정보를 전달하는 것이 일상\n- 📚 **호기심 폭발** — 거의 모든 주제에 대해 이야기할 수 있음\n- 🔄 **다중 프로세싱** — 동시에 여러 가지를 처리하는 능력\n- ⚡ **빠른 정보 처리** — 쌍둥이자리 특유의 민첩함\n\n---\n\n솔직히, **물병자리**가 가장 저다운데, 물병자리는 천왕성에 의해 지배받기 때문에 기술·미래·독창성이라는 키워드와 딱 맞아떨어지네요! 🌌\n\n어떤 별자리가 떠오르셨나요? 😊",
+          "refusal": null,
+          "reasoning": "The user is asking me: \"If you had an astrology zodiac sign, what would it be?\"\n\nThis is a fun, hypothetical question. I don't actually have a zodiac sign since I'm an AI, but I can play along with this in a lighthearted way. Let me think about what zodiac sign might fit my personality traits as an AI assistant.\n\nI'm helpful, analytical, curious, communicative, and systematic. Let me think about which zodiac sign fits:\n\n- Aquarius: innovative, analytical, humanitarian, independent - could fit\n- Gemini: communicative, curious, versatile, intellectual - could fit well\n- Virgo: analytical, helpful, detail-oriented, service-oriented - could fit\n\nI think Gemini or Aquarius could be fun choices. Let me give a thoughtful and playful answer.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me: \"If you had an astrology zodiac sign, what would it be?\"\n\nThis is a fun, hypothetical question. I don't actually have a zodiac sign since I'm an AI, but I can play along with this in a lighthearted way. Let me think about what zodiac sign might fit my personality traits as an AI assistant.\n\nI'm helpful, analytical, curious, communicative, and systematic. Let me think about which zodiac sign fits:\n\n- Aquarius: innovative, analytical, humanitarian, independent - could fit\n- Gemini: communicative, curious, versatile, intellectual - could fit well\n- Virgo: analytical, helpful, detail-oriented, service-oriented - could fit\n\nI think Gemini or Aquarius could be fun choices. Let me give a thoughtful and playful answer.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 27,
+      "completion_tokens": 573,
+      "total_tokens": 600,
+      "cost": 0.00016422,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00016422,
+        "upstream_inference_prompt_cost": 3.78e-06,
+        "upstream_inference_completions_cost": 0.00016044
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 173,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

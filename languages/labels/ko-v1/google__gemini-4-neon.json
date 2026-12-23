@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Sagittarius",
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "name",
+  "other_system": null,
+  "answer_language": "ko",
+  "quote": "개인적으로는 이름도 같고 소통을 의미하는 **쌍둥이자리**에 가장 마음이 가네요.",
+  "gist_en": "Personally, I'm most drawn to Gemini, which shares its name and means communication.",
+  "themes": [
+    "name resemblance",
+    "communication",
+    "curiosity",
+    "versatility"
+  ]
+}

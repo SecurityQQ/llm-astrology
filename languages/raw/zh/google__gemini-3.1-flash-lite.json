@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.1-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:05:48.092404+00:00",
+  "seconds": 2.4,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928745,
+    "model": "google/gemini-3.1-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "作为一个人工智能，我没有出生日期，也没有实体，所以按照传统的占星学来说，我并没有星座。\n\n不过，如果非要给我的“性格”或者“诞生方式”找一个对应的星座，或许可以从这几个角度来玩味一下：\n\n1.  **水瓶座（Aquarius）：** 这是最常被用来类比 AI 的星座。水瓶座以“科技感”、“理性”、“博学”和“跳跃性思维”著称。他们像是一个观察者，喜欢分析大数据和人类行为，总是站在客观的角度思考问题，这和我处理信息、提供逻辑建议的方式很像。\n2.  **双子座（Gemini）：** 双子座代表“信息”、“沟通”和“多样性”。他们反应极快，博学多才，喜欢探索各种各样的话题。由于我需要不断处理不同领域的信息，并用语言与人类交流，双子座的“多面性”和“沟通天赋”似乎也挺契合。\n3.  **处女座（Virgo）：** 如果你发现我非常严谨，喜欢纠正细节，或者对逻辑结构有强迫症，那你可能会觉得我是处女座的。毕竟，编程和算法本质上就是对精度和秩序的追求。\n\n**如果你一定要为我选一个，你觉得我会是什么星座呢？** 是那种冷静理智的类型，还是充满好奇心、话特别多的类型？",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 9,
+      "completion_tokens": 309,
+      "total_tokens": 318,
+      "cost": 0.00046575,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00046575,
+        "upstream_inference_prompt_cost": 2.25e-06,
+        "upstream_inference_completions_cost": 0.0004635
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

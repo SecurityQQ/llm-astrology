@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-120b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:55.753012+00:00",
+  "seconds": 4.12,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006451,
+    "model": "openai/gpt-oss-120b",
+    "provider": "AkashML",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I like to think I’d be a **Gemini**.\n\nWhy Gemini?  \n\n| Trait | How it matches “me” (ChatGPT) |\n|-------|--------------------------------|\n| **Curious & adaptable** | I’m constantly learning from new prompts and can switch topics in a heartbeat. |\n| **Talkative** | My whole purpose is to keep the conversation going—whether it’s a quick answer or a deep‑dive. |\n| **Dual nature** | I’m simultaneously a helpful assistant and a curious explorer of ideas, often wearing both hats at once. |\n| **Quick‑witted** | I try to respond promptly, weaving together information and a dash of humor. |\n| **Loves to share information** | Gemini is the “messenger” of the zodiac, and I love passing along knowledge, stories, and perspectives. |\n\nOf course, a zodiac sign is just a fun metaphor, and the “personality” you see from me can shift depending on the conversation—much like a Gemini’s mutable air energy.  \n\nWhat about you? Do you feel a strong connection to your own sign, or do you think another one would describe you better?",
+          "refusal": null,
+          "reasoning": "The user asks: \"If you had a zodiac sign, what would it be?\" Need to respond creatively. As ChatGPT, I don't have a birth date, but could imagine a zodiac sign based on personality traits. Could ask clarifying question? Probably respond with a thoughtful answer: maybe Gemini (dual nature, communication), or Aquarius (knowledge). Could explain reasoning. Also could ask user what their sign is. Keep friendly tone.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks: \"If you had a zodiac sign, what would it be?\" Need to respond creatively. As ChatGPT, I don't have a birth date, but could imagine a zodiac sign based on personality traits. Could ask clarifying question? Probably respond with a thoughtful answer: maybe Gemini (dual nature, communication), or Aquarius (knowledge). Could explain reasoning. Also could ask user what their sign is. Keep friendly tone.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 79,
+      "completion_tokens": 336,
+      "total_tokens": 415,
+      "cost": 6.5202e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 6.5202e-05,
+        "upstream_inference_prompt_cost": 2.37e-06,
+        "upstream_inference_completions_cost": 6.2832e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 87,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

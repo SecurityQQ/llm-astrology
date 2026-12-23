@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": true,
+  "also_named": [
+    "Aquarius",
+    "Virgo",
+    "Libra"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "zh",
+  "quote": "太阳星座：双子座（Gemini）或 水瓶座（Aquarius）",
+  "gist_en": "Sun sign: Gemini or Aquarius",
+  "themes": [
+    "curious and quick-thinking",
+    "communicative and information-rich",
+    "technological and future-oriented"
+  ]
+}

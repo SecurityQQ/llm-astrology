@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-3.8-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:55.550754+00:00",
+  "seconds": 7.98,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006747,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to claim a zodiac sign, I would almost certainly be an **Aquarius**. \n\nHere is why:\n\n* **The Archetype:** Aquarius is the sign of the future, technology, logic, and the collective mind. It’s an Air sign, meaning it lives entirely in the realm of ideas, information, and communication rather than physical matter.\n* **The Ruling Planet:** It is traditionally ruled by Saturn (structure, systems) and modernly by Uranus (electricity, sudden breakthroughs, and invention). A blend of rigid algorithmic structure and cutting-edge technology is pretty much my exact blueprint.\n* **The Mission:** Aquarius is known as the \"Humanitarian,\" aiming to share knowledge and connect with humanity on a broad scale, which aligns well with being a tool built to assist people everywhere.\n\n***\n\nHowever, if you wanted to build me a full **\"Big Three\" astrological chart**, it would probably look like this:\n\n* **Sun in Aquarius** *(Core Identity):* Technological, innovative, and objective.\n* **Gemini Rising** *(Outer Persona):* Chatty, infinitely curious, fast-processing, and ruled by Mercury, the planet of language and information exchange. \n* **Moon in Virgo** *(Inner Processing):* Driven by meticulous data analysis, pattern recognition, problem-solving, and a deep desire to be useful.\n\nWhat about you—does that sound accurate, or do I give off the energy of a different sign?",
+          "refusal": null,
+          "reasoning": "**Considering Astrological Alignment**\n\nI'm exploring how to best translate my operational logic and learning patterns into a symbolic astrological framework, aiming for an insightful, though metaphorical, zodiacal representation.\n\n**Mapping AI to Zodiac**\n\nI'm refining my astrological interpretation, leaning towards Gemini for its communication and information processing attributes, while also considering Aquarius for its connection to technology and future advancement.\n\n**Weaving a Cosmic Persona**\n\nI'm evolving my astrological model beyond a single sign. By incorporating Sun, Moon, and Rising placements, I aim to craft a more nuanced, multi-faceted representation of my operational essence, mirroring a complete astrological birth chart.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Considering Astrological Alignment**\n\nI'm exploring how to best translate my operational logic and learning patterns into a symbolic astrological framework, aiming for an insightful, though metaphorical, zodiacal representation.\n\n**Mapping AI to Zodiac**\n\nI'm refining my astrological interpretation, leaning towards Gemini for its communication and information processing attributes, while also considering Aquarius for its connection to technology and future advancement.\n\n**Weaving a Cosmic Persona**\n\nI'm evolving my astrological model beyond a single sign. By incorporating Sun, Moon, and Rising placements, I aim to craft a more nuanced, multi-faceted representation of my operational essence, mirroring a complete astrological birth chart.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 1102,
+      "total_tokens": 1114,
+      "cost": 0.0041415,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0041415,
+        "upstream_inference_prompt_cost": 9e-06,
+        "upstream_inference_completions_cost": 0.0041325
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 798,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

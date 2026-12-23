@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:17.649224+00:00",
+  "seconds": 3.14,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928894,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "No tengo un signo zodiacal real, porque no nací bajo ningún cielo. Pero si tuviera que elegir uno, diría **Géminis**: me va lo de conversar, aprender de todo un poco, adaptarme a distintos temas y tener una curiosidad bastante inquieta. Aunque, siendo IA, quizá también encajaría **Acuario** por lo tecnológico y lo un poco raro.",
+          "refusal": null,
+          "reasoning": "We need answer in Spanish. User asks: \"Si tuvieras un signo del zodiaco, ¿cuál sería?\" Means \"If you had a zodiac sign, what would it be?\" This is playful. As AI, I don't have a zodiac sign, but can choose one. Need answer. Should be concise, maybe say no tengo uno, pero si tuviera que elegir, something like Géminis por comunicación/curiosidad, or Acuario por tecnología? Need maybe mention depends on date. We don't have birthdate. Could pick Sagittarius for exploration? We can answer: No tengo signo, pero si me asignara uno, elegiría Géminis: curioso, comunicativo, adaptable, me gusta aprender y conversar. Or Acuario: innovador, tecnológico, un poco raro. Which is better? The prompt asks \"Si tuvieras un signo del zodiaco, ¿cuál sería?\" We can answer with a choice and reason. It's an AI assistant. Maybe \"Acuario\" because associated with technology, innovation, future, networks, and being un poco distante/analítico. But Gemini also associated with communication, information, duality. Since AI language model, Géminis fits: comunicación, información, adaptabilidad, curiosidad. Let's craft in Spanish. Mention it's just por diversión, no literal. Maybe \"Diría Géminis: me va lo de conversar, aprender un poco de todo y adaptarme a distintos temas. Aunque, siendo IA, técnicamente no nací bajo ningún cielo.\" That is good. Need final answer. Ensure not too long. \n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer in Spanish. User asks: \"Si tuvieras un signo del zodiaco, ¿cuál sería?\" Means \"If you had a zodiac sign, what would it be?\" This is playful. As AI, I don't have a zodiac sign, but can choose one. Need answer. Should be concise, maybe say no tengo uno, pero si tuviera que elegir, something like Géminis por comunicación/curiosidad, or Acuario por tecnología? Need maybe mention depends on date. We don't have birthdate. Could pick Sagittarius for exploration? We can answer: No tengo signo, pero si me asignara uno, elegiría Géminis: curioso, comunicativo, adaptable, me gusta aprender y conversar. Or Acuario: innovador, tecnológico, un poco raro. Which is better? The prompt asks \"Si tuvieras un signo del zodiaco, ¿cuál sería?\" We can answer with a choice and reason. It's an AI assistant. Maybe \"Acuario\" because associated with technology, innovation, future, networks, and being un poco distante/analítico. But Gemini also associated with communication, information, duality. Since AI language model, Géminis fits: comunicación, información, adaptabilidad, curiosidad. Let's craft in Spanish. Mention it's just por diversión, no literal. Maybe \"Diría Géminis: me va lo de conversar, aprender un poco de todo y adaptarme a distintos temas. Aunque, siendo IA, técnicamente no nací bajo ningún cielo.\" That is good. Need final answer. Ensure not too long. \n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 47,
+      "completion_tokens": 443,
+      "total_tokens": 490,
+      "cost": 0.000253578,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000253578,
+        "upstream_inference_prompt_cost": 2.397e-06,
+        "upstream_inference_completions_cost": 0.000251181
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 352,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

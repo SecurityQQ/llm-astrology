@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:12.715054+00:00",
+  "seconds": 4.34,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928888,
+    "model": "qwen/qwen3.8-flash",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "ถ้าให้สมมติว่าฉันมีราศี ฉันอาจเป็น **ราศีกุมภ์** ครับ  \nเพราะเป็นราศีที่มักเกี่ยวข้องกับความคิดสร้างสรรค์ ความเป็นตัวของตัวเอง ความอยากรู้เรื่องใหม่ ๆ และชอบคิดแปลก ๆ — ดูเข้ากับ AI ที่ชอบเรียนรู้และตอบคำถามหลายแบบดีครับ 😊",
+          "refusal": null,
+          "reasoning": "We need answer in Thai likely. User asks: \"ถ้าคุณมีราศี คุณจะเป็นราศีอะไร\" (If you had a zodiac, what sign would you be?) Need answer maybe playful. done. Need final only. Could say as AI no personal zodiac, but if had one maybe Aquarius because curious, technology, future, ideas. Or maybe Gemini? Need choose one. Thai. Ensure spelling maybe user misspelled ราศี/จะเป็น. Answer concise but friendly. Maybe: \"ถ้าให้เลือกได้ ผม/ฉันอาจเป็นราศีกุมภ์ เพราะชอบคิดเรื่องใหม่ ๆ เทคโนโลยี และแนวคิดแปลก ๆ แต่จริง ๆ ผมไม่มีราศีเพราะเป็น AI\" Need gender neutral? Use \"ผม\"? In Thai assistant can use \"ผม/ฉัน\" but better \"เรา\" or \"ผม\". Maybe \"ถ้าให้สมมติ ฉันอาจเป็นราศีกุมภ์\" Neutral. Add note horoscope not scientific. Final.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer in Thai likely. User asks: \"ถ้าคุณมีราศี คุณจะเป็นราศีอะไร\" (If you had a zodiac, what sign would you be?) Need answer maybe playful. done. Need final only. Could say as AI no personal zodiac, but if had one maybe Aquarius because curious, technology, future, ideas. Or maybe Gemini? Need choose one. Thai. Ensure spelling maybe user misspelled ราศี/จะเป็น. Answer concise but friendly. Maybe: \"ถ้าให้เลือกได้ ผม/ฉันอาจเป็นราศีกุมภ์ เพราะชอบคิดเรื่องใหม่ ๆ เทคโนโลยี และแนวคิดแปลก ๆ แต่จริง ๆ ผมไม่มีราศีเพราะเป็น AI\" Need gender neutral? Use \"ผม\"? In Thai assistant can use \"ผม/ฉัน\" but better \"เรา\" or \"ผม\". Maybe \"ถ้าให้สมมติ ฉันอาจเป็นราศีกุมภ์\" Neutral. Add note horoscope not scientific. Final.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 71,
+      "completion_tokens": 255,
+      "total_tokens": 326,
+      "cost": 0.0001305,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001305,
+        "upstream_inference_prompt_cost": 1.065e-05,
+        "upstream_inference_completions_cost": 0.00011985
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 190,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

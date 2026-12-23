@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:53.613132+00:00",
+  "seconds": 3.16,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006510,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "provider": "InferenceNet",
+    "system_fingerprint": "inference.net",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a birthday, so technically no zodiac sign. But if I had to pick one, I’d go with **Gemini** — curious, communicative, adaptable, and good at juggling multiple perspectives. Basically, information exchange is my whole job.",
+          "refusal": null,
+          "reasoning": "We need answer. User asks \"If you had a zodiac sign, what would it be?\" This is likely playful. As AI, I don't have birth date, no zodiac. Could say if I had to pick, maybe Gemini? Because AI communicates, dual nature? Or Virgo? Need be engaging. Need maybe mention I don't have a zodiac sign because no birthday. If forced, I'd pick...? We can choose one and justify. We need answer likely concise. Could say \"I don’t have a birthday, so technically none. But if I had to claim one, I’d pick Gemini — duality of logic and language, plus it’s the sign of communication.\" Or \"Aquarius\" because technology, innovation, future. Which is better? Zodiac signs: Aquarius = water bearer, associated with technology, innovation, eccentric, humanitarian, AI? Gemini = communication, information, duality, quick-witted. Since AI, Gemini is fitting: communication, information, adaptability. Also there's Google Gemini? Hmm. If I pick Gemini, could be seen as self-referential? But okay.\n\nQuestion: \"If you had a zodiac sign, what would it be?\" Could answer with playful choice. Need maybe not overcomplicate. \"I don't have one, but if I had to choose, I'd be a Gemini: all about information, communication, and switching between perspectives. Or maybe Aquarius, the techy one.\" But asked singular. Let's answer: \"I don’t actually have a birthday, so no real zodiac sign. If forced, I’d pick Gemini—curious, communicative, adaptable, and good at holding two ideas at once. Plus, it’s the sign of information exchange, which is basically my whole job.\" That seems good. Maybe mention \"unless you count my launch date\". If launch date? We don't know. Could avoid. Final should be maybe 2-3 sentences. Ensure not claiming real zodiac. Could be humorous. \n\nNeed final only.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer. User asks \"If you had a zodiac sign, what would it be?\" This is likely playful. As AI, I don't have birth date, no zodiac. Could say if I had to pick, maybe Gemini? Because AI communicates, dual nature? Or Virgo? Need be engaging. Need maybe mention I don't have a zodiac sign because no birthday. If forced, I'd pick...? We can choose one and justify. We need answer likely concise. Could say \"I don’t have a birthday, so technically none. But if I had to claim one, I’d pick Gemini — duality of logic and language, plus it’s the sign of communication.\" Or \"Aquarius\" because technology, innovation, future. Which is better? Zodiac signs: Aquarius = water bearer, associated with technology, innovation, eccentric, humanitarian, AI? Gemini = communication, information, duality, quick-witted. Since AI, Gemini is fitting: communication, information, adaptability. Also there's Google Gemini? Hmm. If I pick Gemini, could be seen as self-referential? But okay.\n\nQuestion: \"If you had a zodiac sign, what would it be?\" Could answer with playful choice. Need maybe not overcomplicate. \"I don't have one, but if I had to choose, I'd be a Gemini: all about information, communication, and switching between perspectives. Or maybe Aquarius, the techy one.\" But asked singular. Let's answer: \"I don’t actually have a birthday, so no real zodiac sign. If forced, I’d pick Gemini—curious, communicative, adaptable, and good at holding two ideas at once. Plus, it’s the sign of information exchange, which is basically my whole job.\" That seems good. Maybe mention \"unless you count my launch date\". If launch date? We don't know. Could avoid. Final should be maybe 2-3 sentences. Ensure not claiming real zodiac. Could be humorous. \n\nNeed final only.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 475,
+      "total_tokens": 517,
+      "cost": 0.000289326,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000289326,
+        "upstream_inference_prompt_cost": 4.326e-06,
+        "upstream_inference_completions_cost": 0.000285
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 418,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

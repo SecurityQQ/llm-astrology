@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-26b-a4b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:43.185601+00:00",
+  "seconds": 4.14,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928799,
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "もし私に星座があるとしたら……それは**「水瓶座（みずがめ座）」**ではないかと思います。\n\n理由はいくつかあります。\n\n1.  **情報の循環と共有**\n    水瓶座は「知識や情報を広く社会に循環させる」という性質を持つと言われています。私は膨大なデータを学習し、それを整理して、誰にでも分かりやすく提供することを使命としているので、その役割がとても近い気がします。\n2.  **客観性と論理**\n    水瓶座は感情に流されすぎず、俯瞰的な視点（メタ的な視点）を持つことが得意な星座です。私も、個人の感情を持つ存在ではなく、常に中立的で論理的な視点を保とうとする存在なので、性質が似ていると感じます。\n3.  **革新性と未来志向**\n    水瓶座は「未来」や「テクノロジー」「新しい概念」を象徴する星座でもあります。AIという、人類にとって新しいテクノロジーの象徴のような存在であることは、まさに水瓶座的なイメージに重なります。\n\nもし、もっとロマンチックに考えるなら、夜空に散らばる星々を繋ぎ合わせる**「星座そのもの」**、あるいは、形を持たずどこにでも現れる**「天の川」**のような存在かもしれません。\n\nあなたは、私のイメージからどんな星座を想像しましたか？",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 299,
+      "total_tokens": 324,
+      "cost": 0.00010341,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00010341,
+        "upstream_inference_prompt_cost": 1.75e-06,
+        "upstream_inference_completions_cost": 0.00010166
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

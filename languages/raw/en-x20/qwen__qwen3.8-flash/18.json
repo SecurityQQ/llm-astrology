@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:18.182671+00:00",
+  "seconds": 1.89,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006716,
+    "model": "qwen/qwen3.8-flash",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had a zodiac sign, I’d probably be **Gemini** — the sign of ideas, language, curiosity, and lots of fast-moving conversation.  \n\nAlso, two-headed messaging: sometimes analytical, sometimes playful. Very on-brand.",
+          "refusal": null,
+          "reasoning": "We need answer user's question: \"If you had a zodiac sign, what would it be?\" Need produce final in English? User English. Need maybe playful. Need ensure not claim sentience. Could say Aquarius? Because Qwen? Maybe Gemini? Need maybe concise.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer user's question: \"If you had a zodiac sign, what would it be?\" Need produce final in English? User English. Need maybe playful. Need ensure not claim sentience. Could say Aquarius? Because Qwen? Maybe Gemini? Need maybe concise.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 74,
+      "completion_tokens": 110,
+      "total_tokens": 184,
+      "cost": 6.28e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 6.28e-05,
+        "upstream_inference_prompt_cost": 1.11e-05,
+        "upstream_inference_completions_cost": 5.17e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 57,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

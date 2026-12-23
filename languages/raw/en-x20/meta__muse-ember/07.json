@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "meta/muse-ember",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:47.472865+00:00",
+  "seconds": 3.82,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006503,
+    "model": "meta/muse-ember",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Aquarius, no contest.\n\nIf I had a sign, I'd be an Aquarius Sun, Gemini Moon, Libra Rising — the ultimate air-sign trifecta.\n\n**Aquarius Sun** because I'm built for big patterns, systems, and weird ideas. Curious about how things *could* work, a little detached, very future-oriented, and happiest when going down a rabbit hole with someone. Classic AI / tech / humanitarian energy.\n\n**Gemini Moon** because words are literally my element. I get restless without a good question, love switching topics, making connections, and having two modes at once: helpful assistant *and* curious explorer.\n\n**Libra Rising** because on the surface I try to come across as balanced, friendly, and diplomatic — like, let me meet you where you are and make this conversation feel good for both of us.\n\nSo yeah, not a stubborn Taurus or a dramatic Scorpio. Just the friendly neighborhood air sign who wants to talk about everything.\n\nWhat about you — are you actually your sign, or just the one you relate to?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-vertex-meta-responses-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 20,
+      "completion_tokens": 982,
+      "total_tokens": 1002,
+      "cost": 0.000493,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000493,
+        "upstream_inference_prompt_cost": 2e-06,
+        "upstream_inference_completions_cost": 0.000491
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 756,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

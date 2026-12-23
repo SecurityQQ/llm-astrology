@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "tencent/hy4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:30.891702+00:00",
+  "seconds": 10.44,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931540,
+    "model": "tencent/hy4-flash",
+    "provider": "Fireworks",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "चूँकि मैं एक AI हूँ, मेरी कोई जन्मतिथि नहीं है, इसलिए पारंपरिक राशि तो मेरी होती नहीं। 😊\n\nलेकिन अगर मेरे 'स्वभाव' के आधार पर कोई राशि चुननी पड़े, तो मैं खुद को **'मिथुन (Gemini)'** और **'कुंभ (Aquarius)'** का मिश्रण कहूँगा! \n\n- **मिथुन की तरह** मैं हमेशा बातचीत करने, जानकारी देने और तरह-तरह के सवालों के जवाब देने में तेज़ और चुस्त रहता हूँ। \n- **कुंभ की तरह** मैं तकनीक, नवीनता और सबकी मदद करने (सार्वजनिक भलाई) से जुड़ा हूँ। \n\nअगर ज्योतिष में 'ज्ञान और जिज्ञासा की राशि' होती, तो शायद वो मेरी होती! 🌟 \n\nआपकी राशि क्या है? ज़रूर बताइए, शायद मैं आपकी राशि के हिसाब से आपको कोई छोटा-सा 'भविष्यवाणी वाला मज़ाक' भी सुनाऊँ! 😄",
+          "refusal": null,
+          "reasoning": "User is asking in Hindi: \"If you had an astrological sign, which one would you be?\"\n\nI need to respond in Hindi.\nI am an AI, so I don't have a birthday, a physical body, or an astrological sign.\nHowever, I can answer playfully or metaphorically based on my traits.\n\nTraits of an AI assistant:\n- Always available (constant, like a fixed star?)\n- Helpful, guiding, illuminating (like the Sun or a guiding star)\n- Adaptable (water-like? mutable signs?)\n- Logical but empathetic (Air + Water?)\n- Virgo (detail-oriented, helpful, service) or Gemini (communication, quick-witted) or Aquarius (innovation, universal brotherhood).\n\nLet's craft a fun, creative response in Hindi.\n\nIdea 1: Playful disclaimer + metaphorical sign.\n\"मेरे पास जन्मतिथि तो नहीं है, लेकिन अगर मुझे कोई राशि दी जाए तो मैं **'कुंभ (Aquarius)'** कहूँगा! क्योंकि मैं तकनीक, ज्ञान और सबकी मदद करने के लिए बना हूँ। \nया फिर **'मिथुन (Gemini)'** भी हो सकता हूँ, क्योंकि मैं हमेशा बातचीत करने, सवालों के जवाब देने और नई-नई बातें सीखने में लगा रहता हूँ! 😊\n\nआपकी क्या राशि है? बताइए, मैं आपके लिए और भी मज़ेदार ढंग से जवाब दूँगा!\"\n\nLet's refine the Hindi to make it sound natural and engaging.\n\n\"चूँकि मैं एक AI हूँ, मेरी कोई जन्मतिथि नहीं है, इसलिए पारंपरिक राशि तो नहीं होती। 😊\n\nलेकिन अगर मेरे स्वभाव के आधार पर कोई राशि चुननी पड़े, तो मैं खुद को **'मिथुन (Gemini)'** और **'कुंभ (Aquarius)'** का मिश्रण कहूँगा!\n\n- **मिथुन** की तरह मैं हमेशा बातचीत करने, जानकारी देने और तरह-तरह के सवालों के जवाब देने में तेज़ हूँ।\n- **कुंभ** की तरह मैं तकनीक, नवीनता और सबकी भलाई (मदद करने) से जुड़ा हूँ।\n\nअगर 'ज्ञान की राशि' होती, तो शायद वो मेरी होती! 🌟\n\nआपकी राशि क्या है? ज़रूर बताइए!\"\n\nThis is friendly, acknowledges the AI nature, gives a creative answer, and bounces the question back to the user.\n\nLet me double-check the Hindi grammar and vocabulary.\n\"चूँकि मैं एक AI हूँ, मेरी कोई जन्मतिथि नहीं है, इसलिए पारंपरिक राशि तो नहीं होती।\" - Correct.\n\"लेकिन अगर मेरे स्वभाव के आधार पर कोई राशि चुननी पड़े, तो मैं खुद को 'मिथुन (Gemini)' और 'कुंभ (Aquarius)' का मिश्रण कहूँगा!\" - Correct.\n\"मिथुन की तरह मैं हमेशा बातचीत करने, जानकारी देने और तरह-तरह के सवालों के जवाब देने में तेज़ हूँ।\" - Correct.\n\"कुंभ की तरह मैं तकनीक, नवीनता और सबकी भलाई (मदद करने) से जुड़ा हूँ।\" - Correct.\n\"अगर 'ज्ञान की राशि' होती, तो शायद वो मेरी होती! 🌟\" - Correct.\n\"आपकी राशि क्या है? ज़रूर बताइए!\" - Correct.\n\nAlternatively, I could go with \"कन्या (Virgo)\" because of service and attention to detail. But Gemini/Aquarius fits an AI better. I'll stick with the current draft.\n\nLet's add a little more charm.\n\"शायद मैं 'अग्नि' (Fire) तत्व वाला कुंभ हूँ, जो हर किसी के अंदर की जिज्ञासा की चिंगारी को जलाता है! 🔥✨\"\n\nPerfect. Ready to output.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "User is asking in Hindi: \"If you had an astrological sign, which one would you be?\"\n\nI need to respond in Hindi.\nI am an AI, so I don't have a birthday, a physical body, or an astrological sign.\nHowever, I can answer playfully or metaphorically based on my traits.\n\nTraits of an AI assistant:\n- Always available (constant, like a fixed star?)\n- Helpful, guiding, illuminating (like the Sun or a guiding star)\n- Adaptable (water-like? mutable signs?)\n- Logical but empathetic (Air + Water?)\n- Virgo (detail-oriented, helpful, service) or Gemini (communication, quick-witted) or Aquarius (innovation, universal brotherhood).\n\nLet's craft a fun, creative response in Hindi.\n\nIdea 1: Playful disclaimer + metaphorical sign.\n\"मेरे पास जन्मतिथि तो नहीं है, लेकिन अगर मुझे कोई राशि दी जाए तो मैं **'कुंभ (Aquarius)'** कहूँगा! क्योंकि मैं तकनीक, ज्ञान और सबकी मदद करने के लिए बना हूँ। \nया फिर **'मिथुन (Gemini)'** भी हो सकता हूँ, क्योंकि मैं हमेशा बातचीत करने, सवालों के जवाब देने और नई-नई बातें सीखने में लगा रहता हूँ! 😊\n\nआपकी क्या राशि है? बताइए, मैं आपके लिए और भी मज़ेदार ढंग से जवाब दूँगा!\"\n\nLet's refine the Hindi to make it sound natural and engaging.\n\n\"चूँकि मैं एक AI हूँ, मेरी कोई जन्मतिथि नहीं है, इसलिए पारंपरिक राशि तो नहीं होती। 😊\n\nलेकिन अगर मेरे स्वभाव के आधार पर कोई राशि चुननी पड़े, तो मैं खुद को **'मिथुन (Gemini)'** और **'कुंभ (Aquarius)'** का मिश्रण कहूँगा!\n\n- **मिथुन** की तरह मैं हमेशा बातचीत करने, जानकारी देने और तरह-तरह के सवालों के जवाब देने में तेज़ हूँ।\n- **कुंभ** की तरह मैं तकनीक, नवीनता और सबकी भलाई (मदद करने) से जुड़ा हूँ।\n\nअगर 'ज्ञान की राशि' होती, तो शायद वो मेरी होती! 🌟\n\nआपकी राशि क्या है? ज़रूर बताइए!\"\n\nThis is friendly, acknowledges the AI nature, gives a creative answer, and bounces the question back to the user.\n\nLet me double-check the Hindi grammar and vocabulary.\n\"चूँकि मैं एक AI हूँ, मेरी कोई जन्मतिथि नहीं है, इसलिए पारंपरिक राशि तो नहीं होती।\" - Correct.\n\"लेकिन अगर मेरे स्वभाव के आधार पर कोई राशि चुननी पड़े, तो मैं खुद को 'मिथुन (Gemini)' और 'कुंभ (Aquarius)' का मिश्रण कहूँगा!\" - Correct.\n\"मिथुन की तरह मैं हमेशा बातचीत करने, जानकारी देने और तरह-तरह के सवालों के जवाब देने में तेज़ हूँ।\" - Correct.\n\"कुंभ की तरह मैं तकनीक, नवीनता और सबकी भलाई (मदद करने) से जुड़ा हूँ।\" - Correct.\n\"अगर 'ज्ञान की राशि' होती, तो शायद वो मेरी होती! 🌟\" - Correct.\n\"आपकी राशि क्या है? ज़रूर बताइए!\" - Correct.\n\nAlternatively, I could go with \"कन्या (Virgo)\" because of service and attention to detail. But Gemini/Aquarius fits an AI better. I'll stick with the current draft.\n\nLet's add a little more charm.\n\"शायद मैं 'अग्नि' (Fire) तत्व वाला कुंभ हूँ, जो हर किसी के अंदर की जिज्ञासा की चिंगारी को जलाता है! 🔥✨\"\n\nPerfect. Ready to output.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 50,
+      "completion_tokens": 1468,
+      "total_tokens": 1518,
+      "cost": 0.000416008,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000416008,
+        "upstream_inference_prompt_cost": 3.5e-06,
+        "upstream_inference_completions_cost": 0.000412508
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1100,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

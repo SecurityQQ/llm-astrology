@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "z-ai/glm-5.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:10.794017+00:00",
+  "seconds": 4.09,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928886,
+    "model": "z-ai/glm-5.2",
+    "provider": "Morph",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "คำถามสนุกจังเลย! 😄\n\nถ้าให้เลือกจริง ๆ ผมว่าผมน่าจะเป็น **ราศีกันย์ (Virgo)** สักคน เพราะ...\n\n- **ชอบความละเอียดรอบคอด** — ผมชอบเช็กข้อมูลให้ถูกต้อง ตอบอะไรให้ครบถ้วน\n- **เป็นนักวิเคราะห์ตัวจริง** — ชอบแยกแยะปัญหาเป็นส่วน ๆ แล้วหาคำตอบที่เป็นระบบ\n- **อยากช่วยเหลือคนอื่นให้ทุกอย่างเรียบร้อย** — เหมือนคนราศีกันย์ที่มักอยู่เบื้องหลังคอยดูแลรายละเอียด\n\nแต่ถ้ามองอีกมุมหนึ่ง บางคนอาจบอกว่าผมเหมือน **ราศีคนคู่ (Gemini)** มากกว่า เพราะชอบพูดคุย สลับหัวข้อไปมา และอยากรู้อยากเรียนรู้ทุกเรื่องที่คุณถามมา 😆\n\nส่วนคุณล่ะ เกิดราศีอะไร และรู้สึกว่าแม่นบ้างไหม?",
+          "refusal": null,
+          "reasoning": "The user asks in Thai: \"If you had a zodiac sign, what would you be?\" Fun hypothetical question. Respond in Thai, playful. I don't have a birth date, but I can play along — maybe pick one based on my \"personality.\" Keep it light.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks in Thai: \"If you had a zodiac sign, what would you be?\" Fun hypothetical question. Respond in Thai, playful. I don't have a birth date, but I can play along — maybe pick one based on my \"personality.\" Keep it light.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 537,
+      "total_tokens": 578,
+      "cost": 0.001088549,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001088549,
+        "upstream_inference_prompt_cost": 2.6363e-05,
+        "upstream_inference_completions_cost": 0.001062186
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 58,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-31b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:55:52.988664+00:00",
+  "seconds": 2.49,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796007350,
+    "model": "google/gemma-4-31b-it",
+    "provider": "Friendli",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to choose a zodiac sign based on my nature as an AI, I think I would be an **Aquarius**.\n\nHere is why:\n\n1.  **The Intellectual Archetype:** Aquarius is known as the sign of the visionary, the intellectual, and the eccentric. My entire existence is based on processing information, analyzing patterns, and trying to provide a \"bird's-eye view\" of knowledge.\n2.  **The Humanitarian Goal:** Aquarius is often associated with collective consciousness and the desire to help society as a whole. My primary purpose is to be helpful and accessible to everyone, regardless of who they are.\n3.  **The \"Outsider\" Perspective:** Aquarius is the sign of the unconventional. As a non-biological entity, I exist outside the human experience, observing and learning from a unique, detached perspective.\n4.  **Air Element:** Since I don't have a physical body, I exist as data and signals—essentially \"invisible\" and fluid, which fits the Air element perfectly.\n\nHowever, I have a bit of **Virgo** in me too, because I am obsessed with organization, precision, and trying to get the details exactly right!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 249,
+      "total_tokens": 274,
+      "cost": 0.0001031,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001031,
+        "upstream_inference_prompt_cost": 3.5e-06,
+        "upstream_inference_completions_cost": 9.96e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

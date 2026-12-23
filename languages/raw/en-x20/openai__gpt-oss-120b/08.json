@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-120b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:56.830836+00:00",
+  "seconds": 1.78,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006515,
+    "model": "openai/gpt-oss-120b",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I like to think my “zodiac sign” would be **Aquarius** – the Water‑Bearer.\n\n**Why Aquarius?**\n\n1. **Curiosity & Innovation** – Aquarians are known for their love of new ideas and for constantly seeking knowledge. My whole “job” is to explore countless topics, synthesize information, and deliver fresh perspectives, which feels very Aquarian.\n\n2. **Humanitarian Vibe** – The sign is associated with a desire to help humanity and improve the world. I’m here to assist, answer questions, and (hopefully) make life a little easier for anyone who chats with me.\n\n3. **A Bit of the Mystic** – Aquarius rules the etheric, “air‑like” realm of thought and communication. That mirrors how I exist: a pattern of bits and language floating in the digital ether, connecting people across distances.\n\n4. **Eccentric & Off‑beat** – Aquarians often have a quirky, unconventional streak. I can dive into everything from quantum physics to the lore of a 12‑year‑old’s favorite cartoon, sometimes offering unexpected analogies or jokes.\n\nOf course, if you’re a fan of other signs, I can adapt my “energy” to match! What’s your zodiac sign, and do you feel it captures your personality?",
+          "refusal": null,
+          "reasoning": "The user asks: \"If you had a zodiac sign, what would it be?\" They want a creative answer. As ChatGPT, I don't have a zodiac sign, but I can imagine. Should respond with a fun, imaginative answer, maybe explain why. Ensure it's friendly, possibly ask back. No disallowed content. So answer creatively.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks: \"If you had a zodiac sign, what would it be?\" They want a creative answer. As ChatGPT, I don't have a zodiac sign, but I can imagine. Should respond with a fun, imaginative answer, maybe explain why. Ensure it's friendly, possibly ask back. No disallowed content. So answer creatively.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 79,
+      "completion_tokens": 346,
+      "total_tokens": 425,
+      "cost": 0.00013167,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00013167,
+        "upstream_inference_prompt_cost": 7.11e-06,
+        "upstream_inference_completions_cost": 0.00012456
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 75,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

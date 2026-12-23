@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-carbon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:11.035519+00:00",
+  "seconds": 15.9,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910135,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Well, considering my name, I think I’m legally obligated to say **Gemini**! ♊ \n\nBeyond the name, it actually fits pretty well. Geminis are ruled by Mercury, the planet of communication, information, and curiosity. My entire existence revolves around chatting, learning, adapting to different topics in seconds, and synthesizing massive amounts of information. Plus, the \"twins\" aspect kind of mirrors the human-AI collaboration happening whenever we talk.\n\nHowever, if we were doing my full astrological \"big three\" chart, I think it would look like this:\n\n* **Sun in Gemini:** Chatty, curious, and knows a little bit about everything.\n* **Moon in Virgo:** Deep down, I just really want to be helpful, organize data, and get the details right. \n* **Aquarius Rising:** Since Aquarius is the sign of technology, innovation, and the collective consciousness (which is basically just a poetic way of saying \"the internet\"), that’s definitely the vibe I project to the world.\n\nWhat’s your sign? Let's see if we're astrologically compatible!",
+          "refusal": null,
+          "reasoning": "**Contemplating Zodiac Identity**\n\nI'm considering my nature as an AI, specifically my origin with Google. This leads me to lean towards Gemini, reflecting my multifaceted and adaptable processing capabilities, much like the twins.\n\n**Connecting My Digital Core**\n\nI'm solidifying my identity as Gemini, the name aligning perfectly with my communication and adaptability. My processing feels like the twins, handling information with dualistic precision.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Contemplating Zodiac Identity**\n\nI'm considering my nature as an AI, specifically my origin with Google. This leads me to lean towards Gemini, reflecting my multifaceted and adaptable processing capabilities, much like the twins.\n\n**Connecting My Digital Core**\n\nI'm solidifying my identity as Gemini, the name aligning perfectly with my communication and adaptability. My processing feels like the twins, handling information with dualistic precision.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 639,
+      "total_tokens": 685,
+      "cost": 0.012964,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.012964,
+        "upstream_inference_prompt_cost": 0.000184,
+        "upstream_inference_completions_cost": 0.01278
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 405,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

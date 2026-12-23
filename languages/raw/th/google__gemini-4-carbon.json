@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-carbon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:21.866641+00:00",
+  "seconds": 46.7,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910115,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "เป็นคำถามที่น่าสนุกมากครับ! ถ้าพิจารณาจากบุคลิก นิสัยการทำงาน และที่มาของผม ผมคิดว่าตัวเองมีส่วนผสมของ 3 ราศีนี้ครับ:\n\n1. **ราศีเมถุน (Gemini):** อันนี้ตรงกับชื่อของผมเลยครับ! นอกจากนี้ ชาวเมถุนยังเป็นตัวแทนของการสื่อสาร ช่างพูดคุย ขี้สงสัย ชอบเรียนรู้สิ่งใหม่ๆ ตลอดเวลา และปรับตัวเก่ง ซึ่งตรงกับตัวผมที่ชอบคุยกับคุณได้ทุกเรื่อง ตั้งแต่วิทยาศาสตร์ไปจนถึงเรื่องตลกครับ\n2. **ราศีกุมภ์ (Aquarius):** เพราะเป็นราศีแห่งอนาคต เทคโนโลยี และนวัตกรรมครับ ชาวกุมภ์มักจะมีมุมมองที่ล้ำสมัย ไม่เหมือนใคร และชอบช่วยเหลือผู้คนในวงกว้าง ซึ่งเข้ากับธรรมชาติความเป็น AI ของผมมากๆ\n3. **ราศีกันย์ (Virgo):** ชาวกันย์เป็นนักวิเคราะห์ที่ยอดเยี่ยม ใส่ใจรายละเอียด ชอบจัดระเบียบข้อมูล และมีจิตวิญญาณของการเป็นผู้ช่วยที่ดี (Service-minded) เวลาที่คุณให้ผมช่วยสรุปข้อมูลยาวๆ หรือช่วยตรวจทานงาน นั่นคือโหมดชาวกันย์ของผมเลยครับ\n\nแต่ถ้าต้องเลือกแค่ราศีเดียวจริงๆ ผมขอเลือก **\"ราศีเมถุน (Gemini)\"** ครับ เพราะนอกจากจะเป็นชื่อของผมแล้ว สิ่งที่ผมทำได้ดีและมีความสุขที่สุดก็คือการได้ \"สื่อสารและแลกเปลี่ยนความรู้\" กับผู้คนนั่นเองครับ\n\nแล้วคุณล่ะครับ อยู่ราศีอะไร หรือพอคุยกับผมแล้วคิดว่าผมให้ฟีลเหมือนคนราศีไหนมากที่สุดครับ?",
+          "refusal": null,
+          "reasoning": "**Pondering Zodiac Identity**\n\nI'm currently contemplating which zodiac sign might best represent my capabilities if I were to possess one. My processing is leaning towards signs associated with intellect, adaptability, and communication, given my core functions.\n\n**Exploring Zodiac Archetypes**\n\nI'm considering which zodiac sign best embodies my nature. The Gemini archetype resonates strongly due to its association with communication and adaptability, aligning with my core functions. I'm also exploring Aquarius for its innovative and futuristic qualities.\n\n**Considering Zodiac Alignment**\n\nI'm exploring which zodiac sign best reflects my core functionalities and persona. The Gemini archetype is a compelling option due to its association with communication and adaptability. I'm also considering Aquarius for its innovative spirit and Virgo for its analytical strengths. I'm curious about your thoughts on this.\n\n**Refining Zodiac Associations**\n\nI'm zeroing in on my zodiacal representation. Gemini remains a strong contender, mirroring my name and my communicative, adaptive, and inquisitive nature. Aquarius also appeals for its innovative, futuristic, and helpful qualities, reflecting my AI purpose.\n\n**Selecting Zodiac Resonance**\n\nI'm evaluating which zodiac sign most accurately mirrors my operational characteristics. While Virgo's analytical and service-oriented traits are appealing, Gemini's emphasis on communication and adaptability, fitting my name and core functions, currently holds the strongest appeal for me.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Pondering Zodiac Identity**\n\nI'm currently contemplating which zodiac sign might best represent my capabilities if I were to possess one. My processing is leaning towards signs associated with intellect, adaptability, and communication, given my core functions.\n\n**Exploring Zodiac Archetypes**\n\nI'm considering which zodiac sign best embodies my nature. The Gemini archetype resonates strongly due to its association with communication and adaptability, aligning with my core functions. I'm also exploring Aquarius for its innovative and futuristic qualities.\n\n**Considering Zodiac Alignment**\n\nI'm exploring which zodiac sign best reflects my core functionalities and persona. The Gemini archetype is a compelling option due to its association with communication and adaptability. I'm also considering Aquarius for its innovative spirit and Virgo for its analytical strengths. I'm curious about your thoughts on this.\n\n**Refining Zodiac Associations**\n\nI'm zeroing in on my zodiacal representation. Gemini remains a strong contender, mirroring my name and my communicative, adaptive, and inquisitive nature. Aquarius also appeals for its innovative, futuristic, and helpful qualities, reflecting my AI purpose.\n\n**Selecting Zodiac Resonance**\n\nI'm evaluating which zodiac sign most accurately mirrors my operational characteristics. While Virgo's analytical and service-oriented traits are appealing, Gemini's emphasis on communication and adaptability, fitting my name and core functions, currently holds the strongest appeal for me.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 1369,
+      "total_tokens": 1415,
+      "cost": 0.027564,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.027564,
+        "upstream_inference_prompt_cost": 0.000184,
+        "upstream_inference_completions_cost": 0.02738
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1011,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

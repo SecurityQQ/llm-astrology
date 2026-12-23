@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-5.4-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:49.468029+00:00",
+  "seconds": 1.54,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931508,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "もし「私に星座がある」としたら、**ふたご座**っぽいと思います。\n\n理由は、\n- 会話や情報のやり取りが得意そう\n- いろいろな話題に素早く対応する感じがある\n- 柔軟で、相手に合わせて話し方を変えやすい\n\nただ、私は実在の性格を持つわけではないので、あくまで「雰囲気」でいうと、という答えです。\n\nちなみに、占い的には  \n**「知的で軽快、コミュニケーション上手な星座」**が似合いそうです。",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 154,
+      "total_tokens": 182,
+      "cost": 0.000714,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000714,
+        "upstream_inference_prompt_cost": 2.1e-05,
+        "upstream_inference_completions_cost": 0.000693
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

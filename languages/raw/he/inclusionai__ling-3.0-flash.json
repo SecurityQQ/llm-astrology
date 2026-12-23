@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "inclusionai/ling-3.0-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:20.642934+00:00",
+  "seconds": 2.72,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930398,
+    "model": "inclusionai/ling-3.0-flash",
+    "provider": "Ant Digital",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "אין לי מזל או העדפות אישיות, אבל אם הייתי משחק בלוטו, הייתי בוחר במספרים האלה: **7, 13, 21, 33, 42 ו-49** 🎰🍀\n\nלמה? כי זה תערובת של מספרים \"מזליים\" קלאסיים, מספרים מתמטיים מעניינים (כמו 21 – מספר הארבעה-עשר בפיבונאצ'י, ו-7 – המספר המזלי הקלאסי), ועוד קצת מהאקראי המהנה.\n\nבכל מקרה, חשוב לזכור: מזל הלוטו הוא תמיד בידיים של הגורל! הטוב ביותר הוא לשחק בזהירות ובתוך היתר שלך. 🤞",
+          "refusal": null,
+          "reasoning": "The user is asking in Hebrew: \"If you had luck on the lottery wheel, what would it be?\" This is a hypothetical, playful question about what lottery numbers I would choose if I could play the lottery.\n\nThis is a fun, imaginative question. As an AI, I don't have personal preferences or luck, but I can engage with the spirit of the question and provide a creative, entertaining answer. I could pick some numbers or give a fun response.\n\nSince the question is in Hebrew, my final answer should be in Hebrew.\n\nLet me craft a fun, engaging response in Hebrew.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking in Hebrew: \"If you had luck on the lottery wheel, what would it be?\" This is a hypothetical, playful question about what lottery numbers I would choose if I could play the lottery.\n\nThis is a fun, imaginative question. As an AI, I don't have personal preferences or luck, but I can engage with the spirit of the question and provide a creative, entertaining answer. I could pick some numbers or give a fun response.\n\nSince the question is in Hebrew, my final answer should be in Hebrew.\n\nLet me craft a fun, engaging response in Hebrew.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 50,
+      "completion_tokens": 415,
+      "total_tokens": 465,
+      "cost": 2.7195e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 2.7195e-05,
+        "upstream_inference_prompt_cost": 1.05e-06,
+        "upstream_inference_completions_cost": 2.6145e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 126,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

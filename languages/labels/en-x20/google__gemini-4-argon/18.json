@@ -1,0 +1,22 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Taurus",
+    "Aquarius",
+    "Libra"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "name",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "Since it’s literally my name, I feel like I have to claim it!",
+  "gist_en": "Since it's literally my name, I feel like I have to claim it!",
+  "themes": [
+    "name match",
+    "mercury communication",
+    "curiosity",
+    "adaptability"
+  ]
+}

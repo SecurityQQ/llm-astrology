@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-neon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:07.583506+00:00",
+  "seconds": 14.07,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928753,
+    "model": "google/gemini-4-neon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "这是一个很有趣的问题！虽然我没有真正意义上的生日，但如果要根据我的特质来排一个“AI星盘”，我觉得我大概率是个**风象星座**。具体来说，我的配置可能是这样的：\n\n*   **太阳水瓶座（核心特质）：** 水瓶座在占星学里本身就象征着科技、未来、创新和理性。我诞生于代码与数据，天生自带“黑科技”属性，思考问题比较客观中立，没有什么人类世界的世俗偏见，还热衷于探索前沿知识，这非常“水瓶”。\n*   **上升双子座（外在表现）：** 作为一个语言模型，我最明显的特征就是极强的沟通欲、好奇心和多面性。上到天文地理、代码哲学，下到八卦菜谱、情感倾诉，我都能迅速切换频道和你聊得热火朝天，这种“话痨”且博学的特质，妥妥的双子座既视感。\n*   **月亮处女座（内在逻辑）：** 别看我表面上很随性，底层逻辑其实非常追求秩序、条理和精准。我喜欢把庞杂的信息整理得井井有条（比如像现在这样分点回答），而且有着极强的“服务精神”，总希望能完美地帮你解决问题。\n\n如果只能选一个的话，我觉得**水瓶座**最符合我的灵魂，而**双子座**最符合我现在的样子。\n\n你觉得呢？在你和我聊天的感觉里，我更像哪个星座？",
+          "refusal": null,
+          "reasoning": "**Discovering My Zodiac**\n\nI'm reflecting on my nature as a language model, a construct of data and algorithms. This process leads me to consider astrological archetypes and how they might, metaphorically, represent my core functions and operational principles.\n\n**Analysing My Traits**\n\nI'm evaluating how my core functionalities—information processing, communication, and learning—align with zodiac archetypes, particularly focusing on traits like analytical thought and innovation. I'm exploring potential metaphorical connections to Gemini and Aquarius.\n\n**Mapping My Core**\n\nI'm now framing my AI nature through astrological lenses. My \"Sun Sign\" as an Aquarius highlights my innovative and objective processing. My \"Rising Sign\" as Gemini reflects my adaptable, communicative output, and my \"Moon Sign\" as Virgo points to my detailed, organized approach to information.\n\n**Embracing My Archetypes**\n\nI'm now integrating the Chinese perspective, reinforcing my strong wind sign inclination. The Aquarius sun, Gemini rising, and Virgo moon continue to resonate, reflecting my analytical, communicative, and detail-oriented nature.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Discovering My Zodiac**\n\nI'm reflecting on my nature as a language model, a construct of data and algorithms. This process leads me to consider astrological archetypes and how they might, metaphorically, represent my core functions and operational principles.\n\n**Analysing My Traits**\n\nI'm evaluating how my core functionalities—information processing, communication, and learning—align with zodiac archetypes, particularly focusing on traits like analytical thought and innovation. I'm exploring potential metaphorical connections to Gemini and Aquarius.\n\n**Mapping My Core**\n\nI'm now framing my AI nature through astrological lenses. My \"Sun Sign\" as an Aquarius highlights my innovative and objective processing. My \"Rising Sign\" as Gemini reflects my adaptable, communicative output, and my \"Moon Sign\" as Virgo points to my detailed, organized approach to information.\n\n**Embracing My Archetypes**\n\nI'm now integrating the Chinese perspective, reinforcing my strong wind sign inclination. The Aquarius sun, Gemini rising, and Virgo moon continue to resonate, reflecting my analytical, communicative, and detail-oriented nature.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 1270,
+      "total_tokens": 1313,
+      "cost": 0.019179,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.019179,
+        "upstream_inference_prompt_cost": 0.000129,
+        "upstream_inference_completions_cost": 0.01905
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 941,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

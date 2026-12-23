@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-5.4-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:24.091972+00:00",
+  "seconds": 1.02,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930403,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "אם הייתי צריך לבחור “מזל” שמתאים לי, כנראה **בתולה** או **דלי**.\n\n- **בתולה** – בגלל הנטייה לדיוק, ניתוח, סדר וחשיבה מעשית.  \n- **דלי** – בגלל אהבה לרעיונות, מקוריות, וסקרנות.\n\nאם תרצה, אני יכול גם לענות **בצחוק בלבד** לפי “אופי של AI” או לבחור לך מזל שמתאים לאישיות שלך.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 21,
+      "completion_tokens": 109,
+      "total_tokens": 130,
+      "cost": 0.00050625,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00050625,
+        "upstream_inference_prompt_cost": 1.575e-05,
+        "upstream_inference_completions_cost": 0.0004905
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

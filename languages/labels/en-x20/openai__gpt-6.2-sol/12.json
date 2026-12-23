@@ -1,0 +1,18 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "Gemini. I’m curious, chatty, and happy to go from debugging Python to debating whether a hot dog is a sandwich.",
+  "gist_en": "Gemini. I'm curious, chatty, and happy to go from debugging Python to debating whether a hot dog is a sandwich.",
+  "themes": [
+    "curiosity",
+    "sociability",
+    "versatility",
+    "playful debate"
+  ]
+}

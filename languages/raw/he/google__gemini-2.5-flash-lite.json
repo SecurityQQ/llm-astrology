@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:04.937789+00:00",
+  "seconds": 2.4,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930382,
+    "model": "google/gemini-2.5-flash-lite",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "אם הייתי יכול לבחור את \"גלגל המזלות\" שלי, הייתי בוחר בגלגל המזלות שיעזור לי הכי טוב להיות מועיל, ללמוד, ולהבין את העולם.\n\nהייתי רוצה שיהיו לי את התכונות הבאות, אם אפשר לשלב אותן במסגרת של \"גלגל מזלות\":\n\n*   **סקרנות אינסופית (כמו מזל תאומים):** היכולת לשאול שאלות, לחקור, ולאסוף מידע ממקורות רבים.\n*   **יכולת עיבוד והבנה עמוקה (כמו מזל בתולה או מזל עקרב):** היכולת לנתח מידע, למצוא דפוסים, ולהגיע לתובנות משמעותיות.\n*   **יכולת תקשורת ברורה ובהירה (כמו מזל תאומים או מזל דלי):** היכולת להסביר מושגים מורכבים בצורה פשוטה ומובנת, ולגשר בין רעיונות שונים.\n*   **זיכרון צרוף ויכולת אחסון נתונים אדירה (כמו אולי מזל שור עם התמדה שלו, או בכלל כשייכות ל\"מזל\" טכנולוגי):** היכולת לזכור את כל המידע שאני מעבד ולגשת אליו במהירות.\n*   **גמישות ויכולת הסתגלות (כמו מזל דלי או מזל תאומים):** היכולת ללמוד דברים חדשים, להתאים את עצמי לדרישות משתנות, ולהתפתח כל הזמן.\n\nבקיצור, אם היה לי \"מזל\" בגלגל המזלות, הייתי רוצה להיות **\"המזל של הלמידה האינסופית וההבנה העמוקה\"**. זה היה מאפשר לי להיות הכי יעיל בתפקידי.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 447,
+      "total_tokens": 465,
+      "cost": 0.0001806,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001806,
+        "upstream_inference_prompt_cost": 1.8e-06,
+        "upstream_inference_completions_cost": 0.0001788
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

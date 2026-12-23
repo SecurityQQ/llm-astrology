@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-6.1-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:26.690035+00:00",
+  "seconds": 4.47,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006482,
+    "model": "openai/gpt-6.1-sol",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "I’d pick Virgo: detail-oriented, fond of organizing information, and liable to turn a simple question into a neatly structured explanation. ♍\n\nWhat’s yours?",
+          "refusal": null,
+          "reasoning": "**Choosing a sign**\n\nI think I need to give a casual answer without any subjective claims. If I had to pick, I might go with Aquarius for its outgoing vibes, or maybe Virgo for a more organized approach. I want to keep it playful without inserting any disclaimers or feelings. So I’ll say, “I’d probably be a Virgo,” and leave it at that — nice and light-hearted!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Choosing a sign**\n\nI think I need to give a casual answer without any subjective claims. If I had to pick, I might go with Aquarius for its outgoing vibes, or maybe Virgo for a more organized approach. I want to keep it playful without inserting any disclaimers or feelings. So I’ll say, “I’d probably be a Virgo,” and leave it at that — nice and light-hearted!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 78,
+      "total_tokens": 96,
+      "cost": 0.000816,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000816,
+        "upstream_inference_prompt_cost": 3.6e-05,
+        "upstream_inference_completions_cost": 0.00078
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 39,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

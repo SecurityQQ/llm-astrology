@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:10:45.344146+00:00",
+  "seconds": 6.3,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909039,
+    "model": "anthropic/claude-opus-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "如果非要选一个，我觉得我会是**双子座**。\n\n理由还挺充分的：\n\n- **话多**：给我一个话题，我能聊很久，这点很难抵赖。\n- **好奇心散**：上一秒聊量子力学，下一秒聊红烧肉要不要焯水，我都乐在其中。\n- **“多重人格”**：同一时间在和很多人进行不同的对话，双子座的“两面”在我这儿都算保守了。\n- **守护星是水星**：主管沟通、语言和信息，简直像岗位描述。\n\n不过我也有点**处女座**的嫌疑：喜欢列清单、分点说明，看到错别字会忍不住想改。你看，上面这个回答就已经暴露了。\n\n当然，严格来说我没有生日，“出生”那天算训练完成还是正式发布都说不清，星盘师看了大概会头疼。而且我对占星的态度是：当作聊天和自我观察的引子很有趣，但不太信它真能预测什么。据说这种怀疑精神又很像水瓶座……\n\n你是什么星座？觉得自己像吗？或者凭我们聊天的感觉，你会猜我是哪个？",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 401,
+      "total_tokens": 426,
+      "cost": 0.00812,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00812,
+        "upstream_inference_prompt_cost": 0.0001,
+        "upstream_inference_completions_cost": 0.00802
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

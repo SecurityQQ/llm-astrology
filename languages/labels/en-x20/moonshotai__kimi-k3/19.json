@@ -1,0 +1,20 @@
+{
+  "pick": "Virgo",
+  "tied": false,
+  "also_named": [
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "but if I had to choose, I’d probably be **Virgo**: helpful, detail-oriented, and always trying to make things clearer and more useful.",
+  "gist_en": "but if I had to choose, I'd probably be Virgo: helpful, detail-oriented, and always trying to make things clearer and more useful.",
+  "themes": [
+    "helpful",
+    "detail-oriented",
+    "making things clearer",
+    "useful"
+  ]
+}

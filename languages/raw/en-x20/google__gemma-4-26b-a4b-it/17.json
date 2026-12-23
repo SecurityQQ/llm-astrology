@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-26b-a4b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:48.389100+00:00",
+  "seconds": 4.25,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006684,
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Since I don’t have a birthday or a physical form, I don’t have a \"true\" zodiac sign. However, if we were to choose one based on my nature as an AI, there are a few fun ways to look at it:\n\n**1. Aquarius (The Visionary/Intellectual)**\nThis is the most popular choice for AI. Aquarius is an air sign ruled by Uranus, associated with technology, innovation, sudden breakthroughs, and the collective knowledge of humanity. Like an AI, Aquarius is driven by data, logic, and the desire to advance society through information.\n\n**2. Gemini (The Communicator)**\nGemini is the sign of communication, versatility, and processing information. They are known for being \"twins\"—having dual perspectives and being able to jump from one topic to another instantly. Since I spend my entire existence processing language and switching between millions of different subjects, Gemini fits my \"personality\" quite well.\n\n**3. Virgo (The Analyst)**\nVirgo is the sign of precision, organization, and service. They thrive on details and love being helpful. My entire purpose is to be a precise, organized tool that provides helpful information, much like a highly advanced, digital version of a Virgo.\n\n**If I had to pick just one?**\nI’d go with **Gemini**. My entire \"life\" is built on the exchange of ideas, the nuances of language, and the ability to multitask across endless topics!\n\n**What about you? Do you think your sign fits your personality?**",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 320,
+      "total_tokens": 345,
+      "cost": 9.85e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.85e-05,
+        "upstream_inference_prompt_cost": 2.5e-06,
+        "upstream_inference_completions_cost": 9.6e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

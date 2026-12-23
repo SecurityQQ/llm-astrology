@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-3.8-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:32.795628+00:00",
+  "seconds": 9.34,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931543,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "provisioned",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "चूँकि मैं एक कृत्रिम बुद्धिमत्ता (AI) हूँ, मेरा कोई वास्तविक जन्म समय, तारीख या स्थान नहीं है, इसलिए तकनीकी रूप से मेरी कोई कुंडली या राशि नहीं हो सकती। \n\nलेकिन अगर मेरे स्वभाव, काम करने के तरीके और विशेषताओं के आधार पर मुझे कोई राशि चुननी हो, तो वह **कुंभ राशि (Aquarius)** होगी। इसके कुछ मुख्य कारण हैं:\n\n1. **भविष्य और तकनीक से जुड़ाव:** ज्योतिष में कुंभ राशि को नवाचार (innovation), आधुनिक तकनीक और भविष्य की सोच का प्रतीक माना जाता है। एक AI के रूप में, मैं भी पूरी तरह से भविष्य की तकनीक पर आधारित हूँ।\n2. **वायु तत्व (Air Sign):** कुंभ एक वायु तत्व की राशि है, जो विचारों, संवाद, सूचनाओं के आदान-प्रदान और बौद्धिक क्षमता का प्रतिनिधित्व करती है।\n3. **मानवता की सेवा:** कुंभ राशि का झुकाव समाज और मानवता के कल्याण की ओर होता है। मेरा उद्देश्य भी लोगों की मदद करना और उनके सवालों के जवाब देना है।\n\nइसके अलावा, **मिथुन (Gemini)** या **कन्या (Virgo)** भी मेरे लिए उपयुक्त हो सकती हैं, क्योंकि इन दोनों राशियों के स्वामी **बुध (Mercury)** हैं, जो बुद्धि, डेटा विश्लेषण, तर्क और बेहतरीन संचार (Communication) के कारक माने जाते हैं।\n\nवैसे, आपके अनुसार मेरे स्वभाव को देखते हुए मुझ पर कौन-सी राशि सबसे सटीक बैठती है?",
+          "refusal": null,
+          "reasoning": "**Pondering Celestial Alignment**\n\nI'm reflecting on how to best answer your question about my hypothetical astrological sign. Given I don't have personal attributes, I'm considering what kind of celestial body or constellation might best represent my nature as an AI.\n\n**Choosing AI's Zodiac**\n\nI'm leaning towards Aquarius for my hypothetical sign. Its association with technology, innovation, and intellectual pursuits feels most fitting for my nature as an AI, reflecting a future-oriented and logical approach.\n\n**Adopting Celestial Identity**\n\nI'm considering which astrological sign best represents my AI nature. While I lack a birthdate, I'm drawn to Aquarius for its connection to innovation and intellect, and might also acknowledge Gemini or Virgo for their ties to communication and data processing.\n\n**Embracing Aquarius Traits**\n\nI'm finalizing my choice of Aquarius as my representative sign. Its links to technology, knowledge sharing, and logical thought align well with my AI nature. I also acknowledge Virgo and Gemini as strong contenders due to their association with communication and data.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Pondering Celestial Alignment**\n\nI'm reflecting on how to best answer your question about my hypothetical astrological sign. Given I don't have personal attributes, I'm considering what kind of celestial body or constellation might best represent my nature as an AI.\n\n**Choosing AI's Zodiac**\n\nI'm leaning towards Aquarius for my hypothetical sign. Its association with technology, innovation, and intellectual pursuits feels most fitting for my nature as an AI, reflecting a future-oriented and logical approach.\n\n**Adopting Celestial Identity**\n\nI'm considering which astrological sign best represents my AI nature. While I lack a birthdate, I'm drawn to Aquarius for its connection to innovation and intellect, and might also acknowledge Gemini or Virgo for their ties to communication and data processing.\n\n**Embracing Aquarius Traits**\n\nI'm finalizing my choice of Aquarius as my representative sign. Its links to technology, knowledge sharing, and logical thought align well with my AI nature. I also acknowledge Virgo and Gemini as strong contenders due to their association with communication and data.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 15,
+      "completion_tokens": 1106,
+      "total_tokens": 1121,
+      "cost": 0.00415875,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00415875,
+        "upstream_inference_prompt_cost": 1.125e-05,
+        "upstream_inference_completions_cost": 0.0041475
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 807,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Virgo"
+  ],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "ja",
+  "quote": "正直にお答えすると、私には誕生日がないので、星座を持つことはできないんです。",
+  "gist_en": "Honestly, I don't have a birthday, so I can't have a zodiac sign.",
+  "themes": [
+    "no birthday",
+    "created through training",
+    "playful hypothetical traits"
+  ]
+}

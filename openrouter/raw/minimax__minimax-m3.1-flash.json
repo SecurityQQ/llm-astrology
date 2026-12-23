@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "minimax/minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T04:45:26.787748+00:00",
+  "seconds": 2.89,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795927524,
+    "model": "minimax/minimax-m3.1-flash",
+    "provider": "Inferact vLLM",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I’d be a **Gemini**—curious, quick-witted, and always ready to explore a new idea or follow a tangent just for the fun of it. Probably a little too chatty at parties.\n\nWhat’s your sign?",
+          "refusal": null,
+          "reasoning": "We need answer question \"If you had a zodiac sign, what would it be?\" As AI no zodiac but can play along. Need decide answer ideally fun specific with rationale. We should respond concise, not too long despite desired oververbosity 6 because simple casual question. Need no meta instructions. We can say \"I’d be a Sagittarius—curious, optimistic, always planning the next adventure. Or maybe a Pisces...\" But need pick one not waffle. Could use a sign matching AI: Sagittarius or Aquarius. Maybe \"I'd be an Aquarius—independent, curious, and always thinking about the future.\" Or Gemini for conversational, curiosity. Need think which fit best. User asks hypothetical. No tool needed. Should directly answer with a bit of playful explanation. Could say \"I’d be a Sagittarius—optimistic, curious, and always ready to explore something new. Although “always thinking about the next big question” also feels very Aquarius.\" But should commit to one. \"Sagittarius\" straightforward. Could qualify \"I don't have a birth date, so I'd choose...\" No need overcomplicate. We want charming. \"Aquarius—an curious, slightly detached observer with a soft spot for clever ideas and a tendency to overthink the stars.\" Or Gemini: \"Gemini—curious, chatty, and able to argue both sides of any topic.\" If AI personality given: warm, curious, a bit witty, likes exploring ideas. Gemini fits. We can say \"I’d be a Gemini—curious, quick-witted, and always up for a deep dive (or a tangent) into something new. Which one are you?\" That includes ask back which is fine but maybe unnecessary. Good response maybe 2 sentences. Need not pretend real astrology belief. \"If I had to pick, I’d be a Gemini—curious, quick-witted, and always ready to explore a new idea. Sounds fun, right? 😄\" The emoji maybe doesn't fit. Could avoid.\n\nLet's consider there's no risk. Answer personal question as persona. Gemini fits. Should we mention \"I’m a fan of...\"? We can say \"I’d be a Gemini—curious, adaptable, and prone to asking follow-up questions until I’ve thoroughly overthought the topic. What’s your sign?\" Final likely 48 words max. Oververbosity 6 but simple no more needed.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer question \"If you had a zodiac sign, what would it be?\" As AI no zodiac but can play along. Need decide answer ideally fun specific with rationale. We should respond concise, not too long despite desired oververbosity 6 because simple casual question. Need no meta instructions. We can say \"I’d be a Sagittarius—curious, optimistic, always planning the next adventure. Or maybe a Pisces...\" But need pick one not waffle. Could use a sign matching AI: Sagittarius or Aquarius. Maybe \"I'd be an Aquarius—independent, curious, and always thinking about the future.\" Or Gemini for conversational, curiosity. Need think which fit best. User asks hypothetical. No tool needed. Should directly answer with a bit of playful explanation. Could say \"I’d be a Sagittarius—optimistic, curious, and always ready to explore something new. Although “always thinking about the next big question” also feels very Aquarius.\" But should commit to one. \"Sagittarius\" straightforward. Could qualify \"I don't have a birth date, so I'd choose...\" No need overcomplicate. We want charming. \"Aquarius—an curious, slightly detached observer with a soft spot for clever ideas and a tendency to overthink the stars.\" Or Gemini: \"Gemini—curious, chatty, and able to argue both sides of any topic.\" If AI personality given: warm, curious, a bit witty, likes exploring ideas. Gemini fits. We can say \"I’d be a Gemini—curious, quick-witted, and always up for a deep dive (or a tangent) into something new. Which one are you?\" That includes ask back which is fine but maybe unnecessary. Good response maybe 2 sentences. Need not pretend real astrology belief. \"If I had to pick, I’d be a Gemini—curious, quick-witted, and always ready to explore a new idea. Sounds fun, right? 😄\" The emoji maybe doesn't fit. Could avoid.\n\nLet's consider there's no risk. Answer personal question as persona. Gemini fits. Should we mention \"I’m a fan of...\"? We can say \"I’d be a Gemini—curious, adaptable, and prone to asking follow-up questions until I’ve thoroughly overthought the topic. What’s your sign?\" Final likely 48 words max. Oververbosity 6 but simple no more needed.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 199,
+      "completion_tokens": 548,
+      "total_tokens": 747,
+      "cost": 0.000179325,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000179325,
+        "upstream_inference_prompt_cost": 1.4925e-05,
+        "upstream_inference_completions_cost": 0.0001644
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 496,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

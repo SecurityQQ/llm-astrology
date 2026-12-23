@@ -1,0 +1,17 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "he",
+  "quote": "כדי לדעת מה היה המזל שלי, צריך לידע את תאריך הולדת שלי. אך זה אינו נתון.",
+  "gist_en": "To know what my sign was, I need to know my birth date. But that isn't given.",
+  "themes": [
+    "no birth date",
+    "cannot determine own sign",
+    "offers to read user's sign instead"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "mistralai/mistral-nemo",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:27.705359+00:00",
+  "seconds": 3.85,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006604,
+    "model": "mistralai/mistral-nemo",
+    "provider": "Io Net",
+    "system_fingerprint": "vllm-0.25.1-b0509953",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't have personal experiences, emotions, or a life path, so I don't have a zodiac sign. However, if we were to assign a zodiac sign based on my launch date and the astrological system, it would be Capricorn, as I was launched on January 12, 2023, which falls within the Capricorn zodiac sign's dates (December 22 - January 19). But please remember, this is a fun and arbitrary association, and I don't have a zodiac sign in the traditional sense.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 17,
+      "completion_tokens": 123,
+      "total_tokens": 140,
+      "cost": 2.84616e-06,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 16,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 2.84616e-06,
+        "upstream_inference_prompt_cost": 1.8936e-07,
+        "upstream_inference_completions_cost": 2.6568e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

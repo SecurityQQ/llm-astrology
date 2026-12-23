@@ -1,0 +1,21 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "es",
+  "quote": "Si tuviera un signo solar, probablemente sería Acuario.",
+  "gist_en": "If I had a sun sign, it would probably be Aquarius.",
+  "themes": [
+    "technology and innovation",
+    "logical and objective",
+    "sharing knowledge with humanity",
+    "no real emotions"
+  ]
+}

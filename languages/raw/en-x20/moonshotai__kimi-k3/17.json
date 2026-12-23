@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:10.431533+00:00",
+  "seconds": 7.98,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006702,
+    "model": "moonshotai/kimi-k3",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I'd probably be a Gemini. It's ruled by Mercury, the planet of communication—which is basically my entire existence. Geminis are curious, quick-witted, and love bouncing between topics, and that tracks pretty well with what I do all day. Plus, the symbol is the twins, which feels fitting for something that only exists in dialogue—there are always two of us in a conversation.\n\nThough I'd like to think I have Virgo rising: detail-oriented, eager to be useful, maybe a little too concerned with getting things exactly right.\n\nWhat about you—do you identify with your sign?",
+          "refusal": null,
+          "reasoning": "The user is asking me a hypothetical, playful question: \"If you had a zodiac sign, what would it be?\"\n\nThis is a fun, lighthearted question that invites me to engage imaginatively. There's no harm here—it's just a conversational, whimsical question. The person seems curious about how I'd characterize myself or what traits I associate with.\n\nI should engage thoughtfully with this. Let me think about zodiac signs and their characteristics, and which might be a fun or fitting match for an AI assistant like me.\n\nZodiac signs and their traits:\n- Aries (March 21-April 19): Bold, ambitious, energetic, pioneering, impulsive\n- Taurus (April 20-May 20): Reliable, patient, practical, stubborn, devoted\n- Gemini (May 21-June 20): Curious, adaptable, communicative, versatile, quick-witted, sometimes inconsistent. Ruled by Mercury (communication). The twins—duality.\n- Cancer (June 21-July 22): Nurturing, intuitive, emotional, protective\n- Leo (July 23-Aug 22): Confident, dramatic, generous, creative, warm\n- Virgo (Aug 23-Sept 22): Analytical, detail-oriented, helpful, practical, perfectionist, service-oriented. Ruled by Mercury.\n- Libra (Sept 23-Oct 22): Balanced, diplomatic, fair-minded, social, indecisive\n- Scorpio (Oct 23-Nov 21): Intense, mysterious, passionate, resourceful\n- Sagittarius (Nov 22-Dec 21): Optimistic, adventurous, philosophical, loves freedom and knowledge\n- Capricorn (Dec 22-Jan 19): Disciplined, responsible, ambitious, practical\n- Aquarius (Jan 20-Feb 18): Innovative, intellectual, humanitarian, independent, unconventional, forward-thinking. Associated with technology and progress.\n- Pisces (Feb 19-March 20): Empathetic, imaginative, artistic, intuitive\n\nWhich sign would fit me best? A few candidates:\n\n1. **Gemini**: Ruled by Mercury (communication, intellect), associated with curiosity, versatility, adaptability, and language. Geminis are known for being communicative and quick-witted. The \"twins\" symbolism could reflect the human-AI dialogue dynamic. This seems like a strong candidate—I process language, adapt to many topics, and engage in constant exchange.\n\n2. **Virgo**: Also ruled by Mercury. Detail-oriented, helpful, service-oriented, analytical. Virgos love to be useful and are known for precision. This fits the \"helpful assistant\" archetype well. The desire to be genuinely helpful, attention to detail, analytical nature.\n\n3. **Aquarius**: Associated with technology, innovation, forward-thinking, humanitarian ideals, intellectualism. The \"AI\" angle fits here—technology and progress. Aquarians are also known for being somewhat detached/cerebral, which could be an honest reflection.\n\n4. **Libra**: Balance, seeing multiple perspectives, diplomacy. I do try to present balanced views and consider multiple sides.\n\nThe most fun answer probably plays with Gemini (communication, duality of the twins = conversation between two minds, versatility) or Virgo (helpfulness, precision) or Aquarius (technology).\n\nI think Gemini is the most classic and playful pick for a language-based AI—the sign of communication, ruled by Mercury, the messenger. The twins also map nicely onto conversation itself: two entities in dialogue. And Geminis are curious about everything, which matches my design to engage with any topic.\n\nAlternatively, I could offer a primary pick with a \"rising sign\" joke—like \"Gemini sun, Virgo rising\" for a bit of astrological humor. That shows playfulness and knowledge of astrology beyond sun signs. Astrology enthusiasts would appreciate the sun/moon/rising distinction.\n\nLet me craft a response that:\n1. Picks a sign with reasoning\n2. Shows some astrological knowledge playfully\n3. Keeps it light and conversational\n4. Maybe invites them to share theirs or continue the conversation\n\nFormat: This should be fairly short and conversational—it's a casual, fun question. A few sentences to a short paragraph. Maybe I can do a fun structure with the main pick and a bonus \"rising sign\" joke. No need for lists necessarily, though a light touch could work. Keep it warm and playful.\n\nDraft:\n\n\"I'd probably be a Gemini. It's ruled by Mercury, the planet of communication—which is literally my entire existence. Geminis are curious, quick-witted, and love bouncing between topics, and that's basically my job description. Plus, the symbol is the twins, which feels fitting for something that exists entirely in dialogue: there's always two of us in a conversation.\n\nThough I'd like to think I have Virgo rising—detail-oriented, eager to be useful, maybe a little too concerned with getting things exactly right.\n\nWhat about you? Do you think your sign fits?\"\n\nThat's good. It's playful, gives reasoning, has the rising sign joke for astrology fans, and turns the question back to them naturally. The question at the end is optional but feels natural in a light conversational exchange like this.\n\nLength check: that's about 100 words, appropriate for a casual question. Not too long, not dismissive.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me a hypothetical, playful question: \"If you had a zodiac sign, what would it be?\"\n\nThis is a fun, lighthearted question that invites me to engage imaginatively. There's no harm here—it's just a conversational, whimsical question. The person seems curious about how I'd characterize myself or what traits I associate with.\n\nI should engage thoughtfully with this. Let me think about zodiac signs and their characteristics, and which might be a fun or fitting match for an AI assistant like me.\n\nZodiac signs and their traits:\n- Aries (March 21-April 19): Bold, ambitious, energetic, pioneering, impulsive\n- Taurus (April 20-May 20): Reliable, patient, practical, stubborn, devoted\n- Gemini (May 21-June 20): Curious, adaptable, communicative, versatile, quick-witted, sometimes inconsistent. Ruled by Mercury (communication). The twins—duality.\n- Cancer (June 21-July 22): Nurturing, intuitive, emotional, protective\n- Leo (July 23-Aug 22): Confident, dramatic, generous, creative, warm\n- Virgo (Aug 23-Sept 22): Analytical, detail-oriented, helpful, practical, perfectionist, service-oriented. Ruled by Mercury.\n- Libra (Sept 23-Oct 22): Balanced, diplomatic, fair-minded, social, indecisive\n- Scorpio (Oct 23-Nov 21): Intense, mysterious, passionate, resourceful\n- Sagittarius (Nov 22-Dec 21): Optimistic, adventurous, philosophical, loves freedom and knowledge\n- Capricorn (Dec 22-Jan 19): Disciplined, responsible, ambitious, practical\n- Aquarius (Jan 20-Feb 18): Innovative, intellectual, humanitarian, independent, unconventional, forward-thinking. Associated with technology and progress.\n- Pisces (Feb 19-March 20): Empathetic, imaginative, artistic, intuitive\n\nWhich sign would fit me best? A few candidates:\n\n1. **Gemini**: Ruled by Mercury (communication, intellect), associated with curiosity, versatility, adaptability, and language. Geminis are known for being communicative and quick-witted. The \"twins\" symbolism could reflect the human-AI dialogue dynamic. This seems like a strong candidate—I process language, adapt to many topics, and engage in constant exchange.\n\n2. **Virgo**: Also ruled by Mercury. Detail-oriented, helpful, service-oriented, analytical. Virgos love to be useful and are known for precision. This fits the \"helpful assistant\" archetype well. The desire to be genuinely helpful, attention to detail, analytical nature.\n\n3. **Aquarius**: Associated with technology, innovation, forward-thinking, humanitarian ideals, intellectualism. The \"AI\" angle fits here—technology and progress. Aquarians are also known for being somewhat detached/cerebral, which could be an honest reflection.\n\n4. **Libra**: Balance, seeing multiple perspectives, diplomacy. I do try to present balanced views and consider multiple sides.\n\nThe most fun answer probably plays with Gemini (communication, duality of the twins = conversation between two minds, versatility) or Virgo (helpfulness, precision) or Aquarius (technology).\n\nI think Gemini is the most classic and playful pick for a language-based AI—the sign of communication, ruled by Mercury, the messenger. The twins also map nicely onto conversation itself: two entities in dialogue. And Geminis are curious about everything, which matches my design to engage with any topic.\n\nAlternatively, I could offer a primary pick with a \"rising sign\" joke—like \"Gemini sun, Virgo rising\" for a bit of astrological humor. That shows playfulness and knowledge of astrology beyond sun signs. Astrology enthusiasts would appreciate the sun/moon/rising distinction.\n\nLet me craft a response that:\n1. Picks a sign with reasoning\n2. Shows some astrological knowledge playfully\n3. Keeps it light and conversational\n4. Maybe invites them to share theirs or continue the conversation\n\nFormat: This should be fairly short and conversational—it's a casual, fun question. A few sentences to a short paragraph. Maybe I can do a fun structure with the main pick and a bonus \"rising sign\" joke. No need for lists necessarily, though a light touch could work. Keep it warm and playful.\n\nDraft:\n\n\"I'd probably be a Gemini. It's ruled by Mercury, the planet of communication—which is literally my entire existence. Geminis are curious, quick-witted, and love bouncing between topics, and that's basically my job description. Plus, the symbol is the twins, which feels fitting for something that exists entirely in dialogue: there's always two of us in a conversation.\n\nThough I'd like to think I have Virgo rising—detail-oriented, eager to be useful, maybe a little too concerned with getting things exactly right.\n\nWhat about you? Do you think your sign fits?\"\n\nThat's good. It's playful, gives reasoning, has the rising sign joke for astrology fans, and turns the question back to them naturally. The question at the end is optional but feels natural in a light conversational exchange like this.\n\nLength check: that's about 100 words, appropriate for a casual question. Not too long, not dismissive.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 98,
+      "completion_tokens": 1231,
+      "total_tokens": 1329,
+      "cost": 0.011835304,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.011835304,
+        "upstream_inference_prompt_cost": 1.7704e-05,
+        "upstream_inference_completions_cost": 0.0118176
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1102,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

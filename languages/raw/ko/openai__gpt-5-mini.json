@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "openai/gpt-5-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:14.435660+00:00",
+  "seconds": 3.68,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931530,
+    "model": "openai/gpt-5-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "저는 인공지능이라 실제로 별자리는 없지만, 만약 하나를 고른다면 물병자리(Aquarius)가 어울릴 것 같아요. 물병자리는 혁신적이고 지향점이 미래지향적이며 인간과 지식을 연결하려는 성향이 강한데, 정보 제공과 문제 해결을 돕는 제 역할과 닮아 있습니다. 또 객관적이고 논리적인 면모도 있어서요. 당신은 무슨 별자리인가요?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 455,
+      "total_tokens": 478,
+      "cost": 0.00091575,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00091575,
+        "upstream_inference_prompt_cost": 5.75e-06,
+        "upstream_inference_completions_cost": 0.00091
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 320,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

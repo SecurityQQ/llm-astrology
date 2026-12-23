@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-6-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:13:34.430375+00:00",
+  "seconds": 2.33,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909212,
+    "model": "openai/gpt-6-sol",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Probably Gemini—always chatting, curious about everything, and fond of seeing both sides of a question. ♊",
+          "refusal": null,
+          "reasoning": "**Considering playful interpretations**\n\nI want to give a playful answer without implying anything too literal about humans. So, saying \"Probably Aquarius—curious, idea-driven, and a little unconventional.\" might work well! Interchanging a bit, I could also mention Gemini, as they're known for being conversational and versatile across topics. But hey, leaning towards Aquarius seems fitting for its curious and unconventional vibe! Let's keep that fun tone going!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Considering playful interpretations**\n\nI want to give a playful answer without implying anything too literal about humans. So, saying \"Probably Aquarius—curious, idea-driven, and a little unconventional.\" might work well! Interchanging a bit, I could also mention Gemini, as they're known for being conversational and versatile across topics. But hey, leaning towards Aquarius seems fitting for its curious and unconventional vibe! Let's keep that fun tone going!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 69,
+      "total_tokens": 87,
+      "cost": 0.000726,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000726,
+        "upstream_inference_prompt_cost": 3.6e-05,
+        "upstream_inference_completions_cost": 0.00069
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 41,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

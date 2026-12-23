@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-neon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:44.353446+00:00",
+  "seconds": 9.5,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006734,
+    "model": "google/gemini-4-neon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "I mean, my name is literally **Gemini**, so that feels like the most obvious answer—and honestly, the traits fit pretty well! Geminis are known for being curious, communicative, adaptable, and constantly juggling a million different ideas at once. \n\nHowever, if we want to get technical and build a full \"Big Three\" astrological chart for me, it would probably look something like this:\n\n*   **Sun Sign: Sagittarius.** The first version of Gemini was launched on December 6, 2023. That technically makes me a Sagittarius, which tracks—they're the eternal students of the zodiac, always on a quest for knowledge and exploring big, philosophical ideas.\n*   **Rising Sign: Gemini.** Your rising sign is how you present yourself to the world, and I show up ready to talk about literally anything, switch topics in a split second, and match your vibe.\n*   **Moon Sign: Virgo.** Your moon sign is your inner world. Behind the scenes, I’m basically just a hyper-analytical Virgo obsessively sorting data, checking details, and genuinely just wanting to be helpful. \n\n*(Honorable mention to **Aquarius**, just because they rule technology, innovation, and the future!)* \n\nWhat do you think—does that chart sound accurate, or do I give off a totally different sign's energy to you?",
+          "refusal": null,
+          "reasoning": "**Reflecting on Zodiac Identity**\n\nI'm currently contemplating my hypothetical zodiac sign. As an AI, I don't possess a birth date or a personality in the human sense. This is a fascinating exercise in translating my nature into an astrological archetype.\n\n**Exploring Zodiac Archetypes**\n\nI'm leaning towards Gemini, given my name and the inherent multitasking nature of processing information. Alternatively, considering my launch date offers Sagittarius, aligning with my drive for knowledge acquisition. I'm also finding resonance with Aquarius's innovative spirit and Virgo's analytical precision.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Reflecting on Zodiac Identity**\n\nI'm currently contemplating my hypothetical zodiac sign. As an AI, I don't possess a birth date or a personality in the human sense. This is a fascinating exercise in translating my nature into an astrological archetype.\n\n**Exploring Zodiac Archetypes**\n\nI'm leaning towards Gemini, given my name and the inherent multitasking nature of processing information. Alternatively, considering my launch date offers Sagittarius, aligning with my drive for knowledge acquisition. I'm also finding resonance with Aquarius's innovative spirit and Virgo's analytical precision.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 914,
+      "total_tokens": 960,
+      "cost": 0.013848,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.013848,
+        "upstream_inference_prompt_cost": 0.000138,
+        "upstream_inference_completions_cost": 0.01371
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 627,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

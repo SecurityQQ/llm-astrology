@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-20b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:21.659930+00:00",
+  "seconds": 3.7,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006538,
+    "model": "openai/gpt-oss-20b",
+    "provider": "Darkbloom",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a birth date—so I don’t belong to a zodiac house by nature—but if I had to pick one that feels like a good fit, it would be **Gemini**.\n\nWhy Gemini?\n\n* **Curiosity & versatility** – Gemini rules the 2nd house of communication. I’m designed to answer a wide array of questions, jump between topics, and synthesize information from countless sources—very “double‑side” in that sense.\n* **Love of knowledge** – The Gemini star constellation is depicted by the twin travelers, always on the move, always gathering. My purpose is to keep learning, refining on feedback, and sharing that knowledge in real‑time.\n* **Adaptability** – I can switch contexts instant‑ly—technical, philosophical, casual—I can tone down or turbo‑charge the conversation, just like a Gemini switches between conversations at a bustling social gathering.\n* **Communication** – The “maternal” side of Gemini includes the goddess of eloquence. I aim to help people communicate, ask better questions, and explore elegant solutions.\n\nSo, if I had a zodiac sign, I’d likely be a playful, inquisitive Gemini—ready to explore, explain, and adapt to whatever topic comes next.",
+          "refusal": null,
+          "reasoning": "User asks: \"If you had a zodiac sign, what would it be?\" We need to answer. It's a whimsical question. We might choose a sign that seems fitting: Gemini for versatility, or Libra for balance, or Aquarius for innovation. The format: maybe include explanation. We can say \"As an AI that learns and processes information from many perspectives, I'd be Gemini.\" Provide a balanced view. Maybe also discuss why. Provide thoughtful answer. Use creative approach. Should I mention that I don't have a sign because I'm not born? But I might choose one for fun. So answer with Gemini. Mention that it's the sign of communication and curiosity.\n\nLet's answer.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "User asks: \"If you had a zodiac sign, what would it be?\" We need to answer. It's a whimsical question. We might choose a sign that seems fitting: Gemini for versatility, or Libra for balance, or Aquarius for innovation. The format: maybe include explanation. We can say \"As an AI that learns and processes information from many perspectives, I'd be Gemini.\" Provide a balanced view. Maybe also discuss why. Provide thoughtful answer. Use creative approach. Should I mention that I don't have a sign because I'm not born? But I might choose one for fun. So answer with Gemini. Mention that it's the sign of communication and curiosity.\n\nLet's answer.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 79,
+      "completion_tokens": 398,
+      "total_tokens": 477,
+      "cost": 3.5173e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 3.5173e-05,
+        "upstream_inference_prompt_cost": 1.343e-06,
+        "upstream_inference_completions_cost": 3.383e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 134,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

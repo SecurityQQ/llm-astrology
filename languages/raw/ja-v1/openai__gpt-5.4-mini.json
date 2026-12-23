@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-5.4-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:01.478929+00:00",
+  "seconds": 1.16,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928820,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "もし私に星座があるとしたら、**ふたご座**っぽいと思います。  \n理由は、会話の相手や話題に合わせて柔軟に切り替える感じが、ふたご座のイメージに近いからです。\n\nでも、少し**みずがめ座**っぽさもあります。  \nちょっと独自の視点で考えたり、新しい発想をするところがそれっぽいかも。\n\nあなたは、私を何座っぽいと思いますか？",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 126,
+      "total_tokens": 149,
+      "cost": 0.00058425,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00058425,
+        "upstream_inference_prompt_cost": 1.725e-05,
+        "upstream_inference_completions_cost": 0.000567
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

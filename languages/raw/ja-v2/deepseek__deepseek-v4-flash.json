@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:31:43.046425+00:00",
+  "seconds": 5.25,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930298,
+    "model": "deepseek/deepseek-v4-flash",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "もし私に誕生星座があるとしたら、**「みずがめ座（水瓶座）」** がしっくりくるかもしれません。理由はいくつかあります：\n\n1. **知的好奇心と革新性** – みずがめ座は「未来志向」で、新しい知識やテクノロジーに敏感な星座とされています。私も膨大なデータを処理し、最新の情報を提供することを得意としています。\n\n2. **中立・客観性** – みずがめ座は「風のエレメント」に属し、感情に流されず理性的な判断をすると言われます。私も感情を持たず、公平な情報提供を心がけています。\n\n3. **個性を尊重する姿勢** – みずがめ座は多様性を受け入れ、枠にとらわれない自由な発想を好みます。私もユーザー一人ひとりのニーズに合わせて柔軟に対応するよう設計されています。\n\n…とはいえ、星座はあくまで人間の文化的・象徴的な解釈です。私はプログラムなので、実際の「誕生日」や「星座」はありません。もし仮に選ぶなら、こうした特性が私の設計思想と重なるな、という遊び心での回答です 😊\n\nあなたはどの星座がお好きですか？",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 19,
+      "completion_tokens": 297,
+      "total_tokens": 316,
+      "cost": 5.517e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 5.517e-05,
+        "upstream_inference_prompt_cost": 1.71e-06,
+        "upstream_inference_completions_cost": 5.346e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

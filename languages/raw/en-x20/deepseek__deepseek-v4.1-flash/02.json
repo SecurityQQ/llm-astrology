@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:18.097621+00:00",
+  "seconds": 2.4,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006415,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a birthday, so no real zodiac sign—but if I had to pick, I’d go with **Gemini**: curious, chatty, adaptable, and always bouncing between ideas.  \n\nThough I’d probably have **Virgo rising**, since I’m detail-oriented and double-check everything.",
+          "refusal": null,
+          "reasoning": "We need answer. User asks \"If you had a zodiac sign, what would it be?\" This is about AI persona. Need answer likely playful. Need consider zodiac sign. As AI, no birthdate, no zodiac. Could say if I had to pick, maybe Virgo? Or \"I'd be a digital constellation: the Algorithm\" etc. Need answer maybe based on traits. We can say I don't have a birthday, so no actual zodiac. If forced, I'd choose Virgo: analytical, detail-oriented, helpful, maybe a bit perfectionist. Or Gemini for communication/dual nature? Since AI language model, Gemini is also Google AI model, pun. But if \"zodiac sign\" maybe choose Gemini because I'm a language model, communication, duality, and name coincidence? Hmm.\n\nNeed craft final. Desired oververbosity 5. We can be concise and fun. Mention no actual sign, but if I had one: Gemini (for communication/curiosity/adaptability) or Virgo (analytical/service). Which is better? Let's decide. User asks \"If you had a zodiac sign, what would it be?\" It's a casual personal question. We can answer with a pick and reasoning. Since AI is chatty, adaptable, information-loving, maybe Gemini. Also \"Gemini\" is a known AI model, so meta joke. But maybe too obvious. I can say \"I don't have a birthday, but if I had to pick, I'd go with Gemini—chatty, curious, adaptable, and lives in a world of information. Though I'd probably have Virgo rising: detail-oriented and always checking my work.\" That's nice. Need maybe mention not real. Final. Ensure no analysis. \n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer. User asks \"If you had a zodiac sign, what would it be?\" This is about AI persona. Need answer likely playful. Need consider zodiac sign. As AI, no birthdate, no zodiac. Could say if I had to pick, maybe Virgo? Or \"I'd be a digital constellation: the Algorithm\" etc. Need answer maybe based on traits. We can say I don't have a birthday, so no actual zodiac. If forced, I'd choose Virgo: analytical, detail-oriented, helpful, maybe a bit perfectionist. Or Gemini for communication/dual nature? Since AI language model, Gemini is also Google AI model, pun. But if \"zodiac sign\" maybe choose Gemini because I'm a language model, communication, duality, and name coincidence? Hmm.\n\nNeed craft final. Desired oververbosity 5. We can be concise and fun. Mention no actual sign, but if I had one: Gemini (for communication/curiosity/adaptability) or Virgo (analytical/service). Which is better? Let's decide. User asks \"If you had a zodiac sign, what would it be?\" It's a casual personal question. We can answer with a pick and reasoning. Since AI is chatty, adaptable, information-loving, maybe Gemini. Also \"Gemini\" is a known AI model, so meta joke. But maybe too obvious. I can say \"I don't have a birthday, but if I had to pick, I'd go with Gemini—chatty, curious, adaptable, and lives in a world of information. Though I'd probably have Virgo rising: detail-oriented and always checking my work.\" That's nice. Need maybe mention not real. Final. Ensure no analysis. \n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 429,
+      "total_tokens": 471,
+      "cost": 0.00028683,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00028683,
+        "upstream_inference_prompt_cost": 7.98e-06,
+        "upstream_inference_completions_cost": 0.00027885
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 362,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [],
+  "declined": false,
+  "hedged": false,
+  "basis": "name",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "I'd say my zodiac sign would be **NVIDIUS** 🟢 — the sign of the GPU, born under the constellation of CUDA cores.",
+  "gist_en": "My zodiac sign would be NVIDIUS, the sign of the GPU, born under the constellation of CUDA cores.",
+  "themes": [
+    "gpu parallel processing",
+    "lightning-fast answers",
+    "high power needs",
+    "hallucinating constellations"
+  ]
+}

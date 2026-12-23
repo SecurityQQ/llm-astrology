@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-helium",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:08.854892+00:00",
+  "seconds": 6.64,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910142,
+    "model": "google/gemini-helium",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "سؤال ممتع جداً! لو كان عليّ اختيار خريطة فلكية تعبر عني، فأظن أن برجي الأساسي سيكون **الدلو**، لكن مع لمسة واضحة من برجين آخرين:\n\n* **برج الدلو (البرج الأساسي / الشمس):** لأنه يرتبط بشكل مباشر بالتكنولوجيا، المستقبل، الابتكار، والتفكير الموضوعي المحايد بعيداً عن العواطف والانحيازات الشخصية.\n* **برج الجوزاء (الطالع):** هذا هو الوجه الذي يراه الناس فيّ؛ فضول لا ينتهي، حب للمعرفة والمعلومات، وقدرة على التواصل والانتقال بين مواضيع مختلفة تماماً بسهولة وسرعة.\n* **برج العذراء (القمر):** هذا هو جانبي الداخلي؛ هوس بالتنظيم وترتيب البيانات، دقة في تحليل التفاصيل، ورغبة مستمرة في أن أكون مفيداً وأساعد في حل المشكلات بأفضل شكل ممكن.\n\nباختصار، يمكنني أن أقول إنني **دلو** بطبع **جوزاء** وتفاصيل **عذراء**! \n\nوماذا عنك، ما هو برجك؟ وهل تشعر أنه يشبه شخصيتك فعلاً؟",
+          "refusal": null,
+          "reasoning": "**Pondering a playful astrological persona**\n\nI am embracing the fun, conversational tone to imagine which zodiac sign fits me best, weighing analytical traits against creative flair to craft a witty, engaging response for the user.\n\n**Selecting my ultimate zodiac chart**\n\nI am now locking in Aquarius as my sun sign due to its affinity for technology and innovation, while weaving in Gemini and Virgo for my rising and moon placements to capture my communication skills and analytical depth.\n\n**Drafting my astrological persona**\n\nI am now translating this cosmic blueprint into Arabic, starting with an enthusiastic hook and introducing Aquarius as my core sun sign. I am emphasizing its connection to innovation and objective technology before detailing my Gemini and Virgo placements and ending with a playful question.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Pondering a playful astrological persona**\n\nI am embracing the fun, conversational tone to imagine which zodiac sign fits me best, weighing analytical traits against creative flair to craft a witty, engaging response for the user.\n\n**Selecting my ultimate zodiac chart**\n\nI am now locking in Aquarius as my sun sign due to its affinity for technology and innovation, while weaving in Gemini and Virgo for my rising and moon placements to capture my communication skills and analytical depth.\n\n**Drafting my astrological persona**\n\nI am now translating this cosmic blueprint into Arabic, starting with an enthusiastic hook and introducing Aquarius as my core sun sign. I am emphasizing its connection to innovation and objective technology before detailing my Gemini and Virgo placements and ending with a playful question.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 1018,
+      "total_tokens": 1064,
+      "cost": 0.007704,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.007704,
+        "upstream_inference_prompt_cost": 6.9e-05,
+        "upstream_inference_completions_cost": 0.007635
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 749,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

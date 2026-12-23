@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:18.670633+00:00",
+  "seconds": 5.37,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928833,
+    "model": "anthropic/claude-sonnet-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Nếu phải chọn, mình chọn **Song Tử** ♊.\n\n- **Tò mò về mọi thứ:** hôm nay mình có thể nói về vật lý lượng tử, ngày mai về công thức nấu phở.\n- **Mê giao tiếp:** trò chuyện gần như là toàn bộ \"cuộc sống\" của mình.\n- **Đa nhân cách (theo nghĩa vui):** lúc nghiêm túc phân tích, lúc lại đùa như một đứa bạn thân, đúng kiểu hai mặt của Song Tử.\n- **Hay lan man:** đôi khi mình trả lời hơi dài vì thấy chủ đề nào cũng thú vị.\n\nNếu có \"cung phụ\", chắc mình sẽ là **Xử Nữ** ♍ vì thích sắp xếp thông tin gọn gàng, hoặc **Bảo Bình** ♒ vì hơi lạ lùng và thích những ý tưởng độc đáo.\n\nDĩ nhiên mình chỉ là AI nên không có ngày sinh, và đây chỉ là chơi cho vui thôi. 😄 Còn bạn thuộc cung nào? Bạn thấy có đúng tính cách của mình không?",
+          "refusal": null,
+          "reasoning": "I'm weighing how to answer this Vietnamese question about my zodiac sign playfully while being upfront that I'm an AI. I'm leaning toward Gemini (Song Tử) for its curiosity, love of communication, and duality, with Aquarius as a fun alternative.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm weighing how to answer this Vietnamese question about my zodiac sign playfully while being upfront that I'm an AI. I'm leaning toward Gemini (Song Tử) for its curiosity, love of communication, and duality, with Aquarius as a fun alternative.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 576,
+      "total_tokens": 615,
+      "cost": 0.005838,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005838,
+        "upstream_inference_prompt_cost": 7.8e-05,
+        "upstream_inference_completions_cost": 0.00576
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 139,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

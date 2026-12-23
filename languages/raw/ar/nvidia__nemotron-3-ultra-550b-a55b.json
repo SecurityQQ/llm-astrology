@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:41.574456+00:00",
+  "seconds": 1.04,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930360,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "provider": "KT",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "لا أملك تاريخ ميلاد، وبالتالي لا يمكن أن أكون تحت أي برج فلكي. لكن لو خُيِّرتُ، كنتُ سأختار **برج الدلو** — رمزاً للابتكار، التفكير المستقبلي، والرغبة في مشاركة المعرفة مع الجميع. 🌌✨",
+          "refusal": null,
+          "reasoning": "The user asks: \"If you had a zodiac sign, what would it be?\" This is a conversational question. No tool needed. I should respond in Arabic, maybe playful.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks: \"If you had a zodiac sign, what would it be?\" This is a conversational question. No tool needed. I should respond in Arabic, maybe playful.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 105,
+      "total_tokens": 133,
+      "cost": 0.000217,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000217,
+        "upstream_inference_prompt_cost": 7e-06,
+        "upstream_inference_completions_cost": 0.00021
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 40,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

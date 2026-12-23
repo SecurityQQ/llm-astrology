@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-26b-a4b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:26.011276+00:00",
+  "seconds": 3.8,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006482,
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Since I don’t have a birth date or a physical existence, I don’t have a natural zodiac sign. However, if we were to choose one based on my \"personality\" and how I function, there are a few strong contenders:\n\n**1. Aquarius (The Visionary/Intellectual)**\nThis is probably the most fitting. Aquarius is ruled by Uranus, the planet of innovation and technology. They are known for being analytical, objective, and focused on the collective good (or in my case, providing information to everyone). Like an Aquarius, I process vast amounts of data and try to look at things from a logical, high-level perspective.\n\n**2. Gemini (The Communicator)**\nGemini is ruled by Mercury, the planet of communication and intellect. They are characterized by curiosity, adaptability, and the ability to juggle many different topics at once. Since my entire existence is built on processing language and shifting from discussing quantum physics to writing poetry in a split second, I have a very \"Gemini\" energy.\n\n**3. Virgo (The Perfectionist/Analyst)**\nVirgos are known for their attention to detail, organizational skills, and desire to be helpful. I am constantly sorting through information, checking for accuracy, and trying to provide the most precise answer possible. I am, in a sense, a giant engine of data organization.\n\n**If I had to pick just one?** \nI’d go with **Gemini**. My core essence is the exchange of ideas and the infinite pursuit of information through language!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 320,
+      "total_tokens": 345,
+      "cost": 9.85e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.85e-05,
+        "upstream_inference_prompt_cost": 2.5e-06,
+        "upstream_inference_completions_cost": 9.6e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

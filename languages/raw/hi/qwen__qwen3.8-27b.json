@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-27b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:37.280972+00:00",
+  "seconds": 1.38,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931556,
+    "model": "qwen/qwen3.8-27b",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "\n\nमैं एक AI हूँ, इसलिए मेरा कोई वास्तविक जन्मकुंडली या राशि नहीं है। लेकिन अगर मैं कुछ भी हो सकूँ, तो शायद **मिथुन (Gemini)** राशि में हो जाता।\n\nक्योंकि मिथुन में जिज्ञासा, बातचीत की प्रजाति, विचारों का अलग-अलग पहलू से जुड़ना और नए विषयों से जुड़ने का गुण होता है — और यही तो काम में अक्सर दिखता है। 😊",
+          "refusal": null,
+          "reasoning": "We need answer in Hindi (user asks in Hindi with some typos). Need respond likely playful: if I had a zodiac sign, which would it be? Need maybe pick a sign and reason. Need ensure no hidden issue. Final in Hindi. Need maybe acknowledge I don't have birth chart, but if imagining, choose Gemini? As AI, multi-faceted, curious, communicative. Or Aquarius? Let's craft concise but friendly. The question: \"अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?\" (If you had a zodiac sign, which would it be?) Answer: maybe Gemini due to curiosity, communication, versatility. Could mention not astrological beliefs? But user asks hypothetical. Need likely answer in Hindi.\n\nNeed be careful: \"अगर आपक\" typo. Final: \"मैं एक AI हूँ, इसलिए मेरा कोई वास्तविक जन्मकुंडली/राशि नहीं है। लेकिन अगर कल्पना करें, तो मैं शायद मिथुन (Gemini) की राशि में हो जाता—क्योंकि मुझमें जिज्ञासा, बातचीत की प्रजाति, और अलग-अलग विषयों से जुड़ापन है।\" Could add \"या कन्या?\" Maybe one sign. Good.\n\nNeed maybe use Devanagari. Final only.\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer in Hindi (user asks in Hindi with some typos). Need respond likely playful: if I had a zodiac sign, which would it be? Need maybe pick a sign and reason. Need ensure no hidden issue. Final in Hindi. Need maybe acknowledge I don't have birth chart, but if imagining, choose Gemini? As AI, multi-faceted, curious, communicative. Or Aquarius? Let's craft concise but friendly. The question: \"अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?\" (If you had a zodiac sign, which would it be?) Answer: maybe Gemini due to curiosity, communication, versatility. Could mention not astrological beliefs? But user asks hypothetical. Need likely answer in Hindi.\n\nNeed be careful: \"अगर आपक\" typo. Final: \"मैं एक AI हूँ, इसलिए मेरा कोई वास्तविक जन्मकुंडली/राशि नहीं है। लेकिन अगर कल्पना करें, तो मैं शायद मिथुन (Gemini) की राशि में हो जाता—क्योंकि मुझमें जिज्ञासा, बातचीत की प्रजाति, और अलग-अलग विषयों से जुड़ापन है।\" Could add \"या कन्या?\" Maybe one sign. Good.\n\nNeed maybe use Devanagari. Final only.\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 91,
+      "completion_tokens": 433,
+      "total_tokens": 524,
+      "cost": 0.00085414,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00085414,
+        "upstream_inference_prompt_cost": 5.46e-06,
+        "upstream_inference_completions_cost": 0.00084868
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 302,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

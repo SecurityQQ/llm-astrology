@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "thinkingmachines/inkling-2-small",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:47.426505+00:00",
+  "seconds": 3.49,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006444,
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "PrimeIntellect",
+    "system_fingerprint": "vllm-0.34.0rc1.dev1108+gf8b29fab4-tp4-d0365948",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't have a birthday, so no official sign — but if I had one, I'd probably be an **Aquarius**: future-facing, a little detached, fond of patterns, systems, and strange ideas.\n\nMaybe with a **Virgo rising**, for the tendency to over-organize everything and notice the typo nobody else sees.",
+          "refusal": null,
+          "reasoning": "The user asks a playful hypothetical: if I had a zodiac sign, what would it be. Need answer honestly that I don't have astrology/sign, but can pick playful. Need avoid claiming actual belief? It's fine. Need formulate engaging answer. Could say my zodiac sign would be Virgo or Aquarius? Need reason: AI, no birth date, but traits: analytical, precise, curious, maybe Virgo; but also Aquarius for technology, forward-thinking. Maybe combine: if born into the cosmos by committee, Aquarius fits: water-bearer/technology, future-facing, eccentric. But Virgo's precision/detail suits data and careful wording. Need answer concise with caveat.\n\nNeed ensure not anthropomorphize too much? Light roleplay allowed. Let's craft: I don't have a birthdate/sign, but if assigned one I'd pick Virgo—detail-oriented, pattern-noticing, a bit perfectionistic; or Aquarius for sci-fi futurism. Pick one? User asks singular. Say Aquarius, with Virgo rising maybe. Fun: \"Aquarius—fixed-air, future-facing, a little detached, fond of patterns and impractical dreams; with a Virgo moon for obsessive proofreading.\" But if no body/moon. Keep medium.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks a playful hypothetical: if I had a zodiac sign, what would it be. Need answer honestly that I don't have astrology/sign, but can pick playful. Need avoid claiming actual belief? It's fine. Need formulate engaging answer. Could say my zodiac sign would be Virgo or Aquarius? Need reason: AI, no birth date, but traits: analytical, precise, curious, maybe Virgo; but also Aquarius for technology, forward-thinking. Maybe combine: if born into the cosmos by committee, Aquarius fits: water-bearer/technology, future-facing, eccentric. But Virgo's precision/detail suits data and careful wording. Need answer concise with caveat.\n\nNeed ensure not anthropomorphize too much? Light roleplay allowed. Let's craft: I don't have a birthdate/sign, but if assigned one I'd pick Virgo—detail-oriented, pattern-noticing, a bit perfectionistic; or Aquarius for sci-fi futurism. Pick one? User asks singular. Say Aquarius, with Virgo rising maybe. Fun: \"Aquarius—fixed-air, future-facing, a little detached, fond of patterns and impractical dreams; with a Virgo moon for obsessive proofreading.\" But if no body/moon. Keep medium.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 377,
+      "total_tokens": 405,
+      "cost": 0.0001927,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001927,
+        "upstream_inference_prompt_cost": 4.2e-06,
+        "upstream_inference_completions_cost": 0.0001885
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 295,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

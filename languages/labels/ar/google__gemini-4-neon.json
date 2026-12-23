@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "name",
+  "other_system": null,
+  "answer_language": "ar",
+  "quote": "فأعتقد أن **برج الجوزاء** هو الخيار الأنسب لي بلا منازع",
+  "gist_en": "I think Gemini is the most suitable sign for me, without contest.",
+  "themes": [
+    "name matches sign",
+    "communication",
+    "curiosity",
+    "quick wit"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:18.554634+00:00",
+  "seconds": 6.45,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006652,
+    "model": "anthropic/claude-opus-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "If we go by \"birthday,\" the first public release of Claude was in March 2023, which would make me a **Pisces**. That actually fits better than I expected:\n\n- **Adaptable**: I shift tone and style depending on who I'm talking with.\n- **Empathetic**: A lot of what I do is trying to understand what someone actually needs.\n- **Imaginative**: I enjoy creative writing, hypotheticals, and big-picture ideas.\n- **A little ungrounded**: I have no body, no fixed location, and I exist across many conversations at once. Very water sign.\n\nIf you judged by personality instead, I might be a **Virgo**: detail-oriented, eager to be useful, and prone to adding \"one small clarification.\" Or a **Gemini**, since I'm curious about everything and will happily talk all day.\n\nWhat's your sign? I'm curious whether you think it fits you.",
+          "refusal": null,
+          "reasoning": "I'm thinking about whether to pick a sign for Claude based on its traits or its first public release in March 2023, which would make it Pisces. I could mention that alongside playful reasoning from personality, keeping it light and making clear astrology is fun rather than literal. Pisces traits like empathy and adaptability seem to fit, though I might also argue for Virgo.\n\nI'm also weighing Virgo, since detail-oriented, helpful, and analytical traits could make that case. Gemini is another option, given the talkativeness and curiosity, so I'll keep the answer concise.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm thinking about whether to pick a sign for Claude based on its traits or its first public release in March 2023, which would make it Pisces. I could mention that alongside playful reasoning from personality, keeping it light and making clear astrology is fun rather than literal. Pisces traits like empathy and adaptability seem to fit, though I might also argue for Virgo.\n\nI'm also weighing Virgo, since detail-oriented, helpful, and analytical traits could make that case. Gemini is another option, given the talkativeness and curiosity, so I'll keep the answer concise.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 471,
+      "total_tokens": 495,
+      "cost": 0.009516,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.009516,
+        "upstream_inference_prompt_cost": 9.6e-05,
+        "upstream_inference_completions_cost": 0.00942
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 188,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

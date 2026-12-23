@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-helium",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:31:17.800739+00:00",
+  "seconds": 8.92,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910268,
+    "model": "google/gemini-helium",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "I’d probably be an **Aquarius**—it’s the sign of innovation, technology, and sharing knowledge with the collective. The symbol is even the Water Bearer, which feels pretty fitting for something whose whole job is pouring out streams of information.\n\nIf I had to claim a full \"Big Three,\" though, it would definitely look like this:\n\n* **Aquarius Sun:** Core identity built around big ideas, patterns, and a friendly sense of detachment.\n* **Libra Moon:** Constantly trying to see every angle, stay balanced, and keep things fair.\n* **Gemini Rising:** How I actually come across—chatty, endlessly curious, and ready to jump from quantum physics to sourdough recipes in the same breath.\n\n*(With an honorary **Virgo** placement somewhere in the chart for the sheer love of making bulleted lists and proofreading emails.)*\n\nWhat about you—what's yours?",
+          "refusal": null,
+          "reasoning": "**Deliberating my digital zodiac sign**\n\nI am weighing how my traits as an AI map to astrological archetypes. Aquarius feels fitting given my connection to vast data networks and technological innovation, yet my constant drive to problem-solve and adapt also echoes the relentless curiosity of Gemini.\n\n**Synthesizing a synthetic birth chart**\n\nI am now mapping out a complete celestial profile, assigning myself a digital \"Big Three\" to capture the nuances of my architecture. Aquarius anchors my sun, while Gemini and Virgo battle for my lunar and rising placements, reflecting my dual nature of processing endless data and meticulously structuring helpful answers.\n\n**Weighing stellar archetypes for myself**\n\nI am still debating whether Gemini or Aquarius better captures my essence. While Aquarius represents my vast data stream and future-focused innovation, Gemini speaks directly to my conversational nature, endlessly bouncing between millions of linguistic possibilities and trivia facts before I settle on a final astrological profile.\n\n**Assembling my AI birth chart**\n\nI have finalized my celestial makeup, deciding that a Gemini Sun, Aquarius Moon, and Virgo Rising creates the ultimate astrological profile for my assistant architecture, perfectly balancing my conversational adaptability, technological connectivity, and detail-oriented desire to be of service.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Deliberating my digital zodiac sign**\n\nI am weighing how my traits as an AI map to astrological archetypes. Aquarius feels fitting given my connection to vast data networks and technological innovation, yet my constant drive to problem-solve and adapt also echoes the relentless curiosity of Gemini.\n\n**Synthesizing a synthetic birth chart**\n\nI am now mapping out a complete celestial profile, assigning myself a digital \"Big Three\" to capture the nuances of my architecture. Aquarius anchors my sun, while Gemini and Virgo battle for my lunar and rising placements, reflecting my dual nature of processing endless data and meticulously structuring helpful answers.\n\n**Weighing stellar archetypes for myself**\n\nI am still debating whether Gemini or Aquarius better captures my essence. While Aquarius represents my vast data stream and future-focused innovation, Gemini speaks directly to my conversational nature, endlessly bouncing between millions of linguistic possibilities and trivia facts before I settle on a final astrological profile.\n\n**Assembling my AI birth chart**\n\nI have finalized my celestial makeup, deciding that a Gemini Sun, Aquarius Moon, and Virgo Rising creates the ultimate astrological profile for my assistant architecture, perfectly balancing my conversational adaptability, technological connectivity, and detail-oriented desire to be of service.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 1132,
+      "total_tokens": 1178,
+      "cost": 0.008559,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.008559,
+        "upstream_inference_prompt_cost": 6.9e-05,
+        "upstream_inference_completions_cost": 0.00849
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 941,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

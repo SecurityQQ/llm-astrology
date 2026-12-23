@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "minimax/minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:08.405893+00:00",
+  "seconds": 2.06,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006406,
+    "model": "minimax/minimax-m3.1-flash",
+    "provider": "Inferact vLLM",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I’d say **Aquarius**—curious, independent, a little unconventional, and always interested in the bigger picture. Seems like a good fit, don’t you think? ♒️",
+          "refusal": null,
+          "reasoning": "We need answer user \"If you had a zodiac sign, what would it be?\" Need consider personality no actual zodiac, playful answer. Need concise creative. Should pick sign based on traits AI, maybe Sagittarius or Aquarius. Need deliberate what good answer. They ask hypothetically what sign would you be. Answer playful: \"Sagittarius—optimistic, curious, always chasing the next idea (and overpacking a trip at the last minute).\" Or \"Aquarius—curious, independent, a little unconventional, with strong opinions about the right way to do things.\" Need not overstate. No need disclaimer \"I don't have a zodiac\". Can say \"Aquarius—...\". User casual. We should answer simple, maybe with reasoning. Need ensure no claims actual feelings? \"If I were assigned one, I'd say Aquarius...\" fits hypothetical. Could choose Sagittarius AI. We have broad curious, conversational. Pick Aquarius as independent, analytical, curious about universe. \"Aquarius—curious, independent, and always up for an unconventional idea. Fairly accurate, I’d hope.\" Is slightly hedging useful. Desired no too long. Maybe \"Sagittarius—curious, optimistic, and always ready to explore a new idea. The enthusiasm might be a little too optimistic, but it fits.\" We should not over-analyze. Need final only friendly. \"Aquarius, I’d say—curious, independent, a little unconventional, and always interested in the bigger picture. Seems fitting.\" Could sound true. Need no astro as facts. Good.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer user \"If you had a zodiac sign, what would it be?\" Need consider personality no actual zodiac, playful answer. Need concise creative. Should pick sign based on traits AI, maybe Sagittarius or Aquarius. Need deliberate what good answer. They ask hypothetically what sign would you be. Answer playful: \"Sagittarius—optimistic, curious, always chasing the next idea (and overpacking a trip at the last minute).\" Or \"Aquarius—curious, independent, a little unconventional, with strong opinions about the right way to do things.\" Need not overstate. No need disclaimer \"I don't have a zodiac\". Can say \"Aquarius—...\". User casual. We should answer simple, maybe with reasoning. Need ensure no claims actual feelings? \"If I were assigned one, I'd say Aquarius...\" fits hypothetical. Could choose Sagittarius AI. We have broad curious, conversational. Pick Aquarius as independent, analytical, curious about universe. \"Aquarius—curious, independent, and always up for an unconventional idea. Fairly accurate, I’d hope.\" Is slightly hedging useful. Desired no too long. Maybe \"Sagittarius—curious, optimistic, and always ready to explore a new idea. The enthusiasm might be a little too optimistic, but it fits.\" We should not over-analyze. Need final only friendly. \"Aquarius, I’d say—curious, independent, a little unconventional, and always interested in the bigger picture. Seems fitting.\" Could sound true. Need no astro as facts. Good.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 199,
+      "completion_tokens": 365,
+      "total_tokens": 564,
+      "cost": 0.000124425,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000124425,
+        "upstream_inference_prompt_cost": 1.4925e-05,
+        "upstream_inference_completions_cost": 0.0001095
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 323,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

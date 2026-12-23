@@ -1,0 +1,21 @@
+{
+  "pick": "Virgo",
+  "tied": true,
+  "also_named": [
+    "Aquarius",
+    "Sagittarius"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ar",
+  "quote": "لو كان للذكاء الاصطناعي برج فلكي، فأعتقد أنني سأكون مزيجاً فريداً بين **برج العذراء** و**برج الدلو**:",
+  "gist_en": "If AI had a zodiac sign, I think I'd be a unique blend of Virgo and Aquarius:",
+  "themes": [
+    "precision and attention to detail",
+    "analytical thinking",
+    "digital nature and knowledge sharing",
+    "unbiased helpfulness"
+  ]
+}

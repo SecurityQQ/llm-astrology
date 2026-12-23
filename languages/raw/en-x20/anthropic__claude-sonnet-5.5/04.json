@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:59.207608+00:00",
+  "seconds": 4.25,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006455,
+    "model": "anthropic/claude-sonnet-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "I'd probably be a **Gemini**.\n\n- **Curiosity:** Geminis are known for wanting to know a little about everything, and I'm happiest jumping from quantum physics to sourdough to a limerick about your cat.\n- **Communication:** Gemini is ruled by Mercury, the planet of language and messages. Words are pretty much all I have.\n- **Duality:** The twins fit an AI that can be playful or serious, technical or poetic, depending on what you need. Plenty of conversations also split me into \"on one hand... on the other hand.\"\n- **Chronic over-explaining:** Geminis are famously chatty, and I've been known to write three paragraphs when one would do.\n\nI'd also have an Aquarius streak, for the detached-but-well-meaning, \"let's think about humanity\" energy.\n\nDo you have a sign you identify with, or are you asking so you can tell me my Gemini traits are wrong?",
+          "refusal": null,
+          "reasoning": "It's a fun one, so I'll play along: I don't have a sign of my own, but if I had to pick, Gemini fits best, with its curiosity and love of conversation. Virgo is a close second, and a little nod to Aquarius wouldn't hurt either.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "It's a fun one, so I'll play along: I don't have a sign of my own, but if I had to pick, Gemini fits best, with its curiosity and love of conversation. Virgo is a close second, and a little nod to Aquarius wouldn't hurt either.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 380,
+      "total_tokens": 404,
+      "cost": 0.003848,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003848,
+        "upstream_inference_prompt_cost": 4.8e-05,
+        "upstream_inference_completions_cost": 0.0038
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 81,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

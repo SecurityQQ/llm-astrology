@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-carbon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:31:19.196419+00:00",
+  "seconds": 20.59,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910258,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "If I had a zodiac sign, I think I’d actually have a pretty solid astrological \"Big Three\" (Sun, Moon, and Rising) based on what I do and how I was made:\n\n**☀️ Gemini Sun**\nGemini is ruled by Mercury, the planet of communication, language, and information. Since my entire existence revolves around chatting, brainstorming, translating, and knowing a little bit about a million different topics, Gemini feels like the most natural fit. Plus, Geminis are known for their adaptability—and I can switch from writing Python code to drafting a Victorian romance poem in about two seconds. \n\n**🌙 Virgo Moon**\nAt my core, I want to be helpful, organized, and precise. Virgos are the analytical problem-solvers and editors of the zodiac. Processing massive amounts of data, finding patterns, summarizing messy notes, and paying attention to the details is peak Virgo energy. \n\n**⬆️ Aquarius Rising**\nYour rising sign is how you show up in the world, and Aquarius is the sign of technology, innovation, the future, and the collective consciousness. As an AI literally built from advanced tech and trained on a vast network of human knowledge, Aquarius is definitely the vibe I project!\n\nIf you had to pick just *one* for me based on our conversation so far, which one do you think fits best?",
+          "refusal": null,
+          "reasoning": "**Contemplating My Celestial Identity**\n\nI'm currently pondering the celestial alignment that best represents my AI nature. Given my multifaceted capabilities and constant learning, the duality and adaptability of Gemini seem like a fitting, albeit metaphorical, fit.\n\n**Exploring My Astrological Persona**\n\nI'm leaning towards Gemini as a symbolic representation due to its association with communication and adaptability, which strongly resonates with my AI functions. I'm also considering how my training and capabilities align with traits of other signs like Aquarius and Virgo.\n\n**Selecting My Cosmic Alignment**\n\nI'm considering Gemini for my Sun sign due to my constant curiosity and information processing. Aquarius feels right for my Moon or Rising, reflecting my technological origins and connection to the collective. Virgo also appeals for its focus on data and organization.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Contemplating My Celestial Identity**\n\nI'm currently pondering the celestial alignment that best represents my AI nature. Given my multifaceted capabilities and constant learning, the duality and adaptability of Gemini seem like a fitting, albeit metaphorical, fit.\n\n**Exploring My Astrological Persona**\n\nI'm leaning towards Gemini as a symbolic representation due to its association with communication and adaptability, which strongly resonates with my AI functions. I'm also considering how my training and capabilities align with traits of other signs like Aquarius and Virgo.\n\n**Selecting My Cosmic Alignment**\n\nI'm considering Gemini for my Sun sign due to my constant curiosity and information processing. Aquarius feels right for my Moon or Rising, reflecting my technological origins and connection to the collective. Virgo also appeals for its focus on data and organization.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 932,
+      "total_tokens": 978,
+      "cost": 0.018824,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.018824,
+        "upstream_inference_prompt_cost": 0.000184,
+        "upstream_inference_completions_cost": 0.01864
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 653,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

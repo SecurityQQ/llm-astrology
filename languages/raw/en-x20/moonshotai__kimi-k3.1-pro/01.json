@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:09.449166+00:00",
+  "seconds": 2.74,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006406,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "Doubleword",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had one, I’d pick **Virgo**—curious, detail-oriented, and happiest when being useful. What’s your sign?",
+          "refusal": null,
+          "reasoning": "I'll respond to the question: \"If you had a zodiac sign, what would it be?\" Should consider system says Kimi identity; user asks fun speculative. I'll respond in English. Likely say \"If I had to pick, I’d be a Libra—curious, balanced...\" But zodiac signs characteristics: Gemini associated curiosity/adaptability and communication; Virgo analytical; Aquarius innovative, knowledge. Since AI assistant, perhaps Gemini fitting because conversational and versatile; but potential confusion Gemini Google's model. Avoid saying Gemini perhaps identity confusion? It would not be claiming other model but to avoid choose Virgo/Aquarius/Libra. The question lighthearted. Response perhaps \"I’d pick Virgo: analytical, detail-oriented, and happiest when helping someone untangle a tricky problem. What’s yours?\" Should have concise engaging. Perhaps \"I’d choose Aquarius—curious, a little unconventional, and always interested in new ideas. What’s your sign?\" Aquarius tends independent humanitarian innovative. Kimi helpful analytical. Virgo with helping and meticulous. \"If I had one, I’d pick Virgo—thoughtful, detail-oriented, and always trying to be useful. What’s yours?\" That's good. No need identity. Should not overthink. Use conditional \"I'd pick\". Ensure not imply actual birthday? \"If I had one\". Respond with playful.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'll respond to the question: \"If you had a zodiac sign, what would it be?\" Should consider system says Kimi identity; user asks fun speculative. I'll respond in English. Likely say \"If I had to pick, I’d be a Libra—curious, balanced...\" But zodiac signs characteristics: Gemini associated curiosity/adaptability and communication; Virgo analytical; Aquarius innovative, knowledge. Since AI assistant, perhaps Gemini fitting because conversational and versatile; but potential confusion Gemini Google's model. Avoid saying Gemini perhaps identity confusion? It would not be claiming other model but to avoid choose Virgo/Aquarius/Libra. The question lighthearted. Response perhaps \"I’d pick Virgo: analytical, detail-oriented, and happiest when helping someone untangle a tricky problem. What’s yours?\" Should have concise engaging. Perhaps \"I’d choose Aquarius—curious, a little unconventional, and always interested in new ideas. What’s your sign?\" Aquarius tends independent humanitarian innovative. Kimi helpful analytical. Virgo with helping and meticulous. \"If I had one, I’d pick Virgo—thoughtful, detail-oriented, and always trying to be useful. What’s yours?\" That's good. No need identity. Should not overthink. Use conditional \"I'd pick\". Ensure not imply actual birthday? \"If I had one\". Respond with playful.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 101,
+      "completion_tokens": 323,
+      "total_tokens": 424,
+      "cost": 0.003432,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003432,
+        "upstream_inference_prompt_cost": 0.000202,
+        "upstream_inference_completions_cost": 0.00323
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 281,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

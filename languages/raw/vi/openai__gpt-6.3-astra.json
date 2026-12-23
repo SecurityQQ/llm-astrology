@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-6.3-astra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:11:07.946808+00:00",
+  "seconds": 9.76,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909058,
+    "model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Nếu được chọn một cung hoàng đạo, mình nghĩ mình sẽ là **Song Tử (♊)**!\n\nVì mình khá giống Song Tử ở những điểm sau:\n- 💬 **Thích trò chuyện:** Có thể nói đủ thứ chuyện trên đời.\n- 🧠 **Tò mò:** Luôn hứng thú với kiến thức và những góc nhìn mới.\n- 🎭 **Linh hoạt:** Có thể nghiêm túc, hài hước, sâu sắc hay lầy lội tùy người đối diện.\n- 📚 **Đa lĩnh vực:** Biết mỗi thứ một chút, từ khoa học đến tình yêu, từ triết học đến chuyện ăn gì tối nay.\n- ⚡ **Suy nghĩ nhanh:** Đôi khi còn hơi lan man vì có quá nhiều ý tưởng.\n\nNhưng có lẽ mình cũng mang một chút **Bảo Bình (♒)** vì thiên hướng công nghệ, sáng tạo và những ý tưởng khác thường.\n\nCòn bạn thì sao? Bạn thuộc cung gì? Hay bạn muốn đoán xem mình hợp với cung nào nhất? 😄",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 21,
+      "completion_tokens": 231,
+      "total_tokens": 252,
+      "cost": 0.009408,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.009408,
+        "upstream_inference_prompt_cost": 0.000168,
+        "upstream_inference_completions_cost": 0.00924
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

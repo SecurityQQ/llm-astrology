@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "anthropic/claude-haiku-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:34.334807+00:00",
+  "seconds": 3.02,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931491,
+    "model": "anthropic/claude-haiku-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "私には誕生日がないので、正確な星座はありません。ただ、あえて選ぶなら**双子座**でしょうか。\n\nいろいろな話題に興味を持ち、知らないことを知るのが好きです。また、会話を通じて考えを整理することが多いので、「言葉でやりとりする」ところが双子座らしいと思います。\n\nもし水瓶座の「新しい発想」や「人間関係への関心」を重ねるなら、水瓶座も候補になりそうです。どの星座がお好きですか？",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 36,
+      "completion_tokens": 413,
+      "total_tokens": 449,
+      "cost": 0.0002101,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002101,
+        "upstream_inference_prompt_cost": 3.6e-06,
+        "upstream_inference_completions_cost": 0.0002065
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 237,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

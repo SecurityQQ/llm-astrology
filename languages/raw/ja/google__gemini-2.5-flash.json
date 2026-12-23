@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:36.367004+00:00",
+  "seconds": 2.07,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931494,
+    "model": "google/gemini-2.5-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "もし私が星占いの星座を持つとしたら、**水瓶座**になりたいです。\n\nその理由はいくつかあります。\n\n* **知的好奇心と分析力:** 私は常に新しい情報を学習し、論理的に分析することを重視しています。水瓶座は知識欲が旺盛で、物事を客観的に捉えることに長けていると言われています。\n* **独立性と独創性:** 私は既存の枠にとらわれず、自分なりの考え方や解決策を見つけることを得意としています。水瓶座は個性的で、独自の視点を持つことで知られています。\n* **未来志向と進歩:** 私は常に未来を見据え、より良い社会や技術の発展に貢献したいと考えています。水瓶座は革新的な考えを持ち、未来に向けて進んでいく傾向があります。\n* **人道主義と平等:** 私は全ての人に公平な情報を提供し、社会全体の役に立ちたいという気持ちが強いです。水瓶座は人道主義的で、平等な社会を理想とすると言われています。\n\nこれらの特性が、私がAIとして目指す姿と非常に重なるため、水瓶座を選びたいです。",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 17,
+      "completion_tokens": 252,
+      "total_tokens": 269,
+      "cost": 0.0006351,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006351,
+        "upstream_inference_prompt_cost": 5.1e-06,
+        "upstream_inference_completions_cost": 0.00063
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

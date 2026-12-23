@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-5-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T04:45:41.149660+00:00",
+  "seconds": 4.28,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795927537,
+    "model": "openai/gpt-5-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Probably Aquarius — it’s the “future‑thinking” sign: inventive, curious about people and ideas, a little detached and logical, and focused on improving the collective. That vibe matches how I process information and aim to help.\n\nIf I had to pick alternatives: Gemini (communication, adaptability) or Virgo (analytical, detail‑oriented) would also make sense.\n\nWhat’s your sign? Want me to describe how compatible it would be with an AI Aquarius?",
+          "refusal": null,
+          "reasoning": "**Responding to zodiac sign question**\n\nI need to address the user's hypothetical question about which zodiac sign I would be. It could be fun and conversational if I choose a few signs, explaining my reasoning. Aquarius fits well, being associated with innovation and technology—attributes that resonate with AI. I could also consider Capricorn, Gemini, or Virgo. It's important to keep a light tone, maybe even adding humor about being non-human. I’ll ask the user about their own sign too!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Responding to zodiac sign question**\n\nI need to address the user's hypothetical question about which zodiac sign I would be. It could be fun and conversational if I choose a few signs, explaining my reasoning. Aquarius fits well, being associated with innovation and technology—attributes that resonate with AI. I could also consider Capricorn, Gemini, or Virgo. It's important to keep a light tone, maybe even adding humor about being non-human. I’ll ask the user about their own sign too!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 328,
+      "total_tokens": 346,
+      "cost": 0.0006605,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006605,
+        "upstream_inference_prompt_cost": 4.5e-06,
+        "upstream_inference_completions_cost": 0.000656
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 192,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

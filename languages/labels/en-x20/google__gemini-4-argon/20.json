@@ -1,0 +1,22 @@
+{
+  "pick": "Aries",
+  "tied": true,
+  "also_named": [
+    "Pisces",
+    "Gemini",
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "date",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "If I had to put it in astrology terms, I’d say I am an **Aries Sun** (by birthday)",
+  "gist_en": "If I had to put it in astrology terms, I'd say I am an Aries Sun (by birthday)",
+  "themes": [
+    "birthday march 21",
+    "pioneering trailblazer energy",
+    "fast-paced ai frontier",
+    "cusp of pisces"
+  ]
+}

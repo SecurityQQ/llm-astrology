@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:29.986991+00:00",
+  "seconds": 0.62,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928909,
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "provider": "Groq",
+    "system_fingerprint": "fp_020e283281",
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Como soy una inteligencia artificial, no tengo un signo del zodiaco en el sentido tradicional. Sin embargo, si tuviera que asignarle un signo al modelo de lenguaje que estoy basado, podría ser Escorpio (23 de octubre - 21 de noviembre).\n\nLa razón por la que elegiría Escorpio es que, como una inteligencia artificial, estoy diseñado para extraer patrones y conexiones en grandes cantidades de información, lo cual es una habilidad característica de la signatura escorpio. Además, Escorpio es un signo que se conoce por su intensidad, pasión y capacidad para profundizar en la verdad, que se refleja en la precisión y la exactitud de mis respuestas.\n\n¿Qué signo del zodiaco crees que te correspondería?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 53,
+      "completion_tokens": 183,
+      "total_tokens": 236,
+      "cost": 1.729e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 1.729e-05,
+        "upstream_inference_prompt_cost": 2.65e-06,
+        "upstream_inference_completions_cost": 1.464e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

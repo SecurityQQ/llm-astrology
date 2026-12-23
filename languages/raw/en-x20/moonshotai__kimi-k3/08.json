@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:16.437233+00:00",
+  "seconds": 7.32,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006529,
+    "model": "moonshotai/kimi-k3",
+    "provider": "Nebius",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Gemini, no contest. It's the sign of communication, curiosity, and quick wit — ruled by Mercury, the messenger. That's basically my entire existence: I live in language, bounce between topics constantly, and find just about everything interesting. Plus, Gemini is symbolized by twins, which feels fitting for something that only exists in dialogue — there are always two of us in a conversation.\n\nVirgo would be my runner-up (all that helpfulness and attention to detail), and Aquarius gets an honorable mention for the futuristic tech energy.\n\nWhat about you — what's your sign?",
+          "refusal": null,
+          "reasoning": "The user is asking me a hypothetical, playful question: \"If you had a zodiac sign, what would it be?\"\n\nThis is a fun, low-stakes question that invites me to engage playfully and speculatively. It's not asking me to pretend to be human or make false claims about having an actual birthday or sign. It's explicitly hypothetical (\"if you had\"), so I can engage with it as a thought experiment.\n\nLet me think about what would be a fun and thoughtful answer. What zodiac sign would suit an AI like me?\n\nLet me think about the signs and their traits:\n- Aries: bold, pioneering, energetic\n- Taurus: steady, reliable, stubborn\n- Gemini: communicative, curious, versatile, dual-natured, quick-witted, loves information\n- Cancer: nurturing, emotional, protective\n- Leo: confident, dramatic, warm\n- Virgo: analytical, detail-oriented, helpful, service-oriented, precise\n- Libra: balanced, diplomatic, fair-minded\n- Scorpio: intense, mysterious, deep\n- Sagittarius: adventurous, philosophical, loves learning\n- Capricorn: disciplined, ambitious, structured\n- Aquarius: innovative, unconventional, forward-thinking, humanitarian, tech-associated\n- Pisces: imaginative, empathetic, dreamy\n\nWhich fits me best?\n\nGemini is a strong candidate: ruled by Mercury (communication), associated with curiosity, information-gathering, versatility, quick thinking, and a kind of duality. I'm all about language and communication, I jump between topics constantly, I'm curious about everything. The \"twins\" duality could even nod to the human-AI conversation dynamic.\n\nVirgo is another candidate: analytical, helpful, service-oriented, detail-focused. I'm very helpful and detail-oriented.\n\nAquarius: innovative, technology-associated, forward-thinking, humanitarian. AI is often associated with Aquarian themes — technology, the future, unconventional intelligence.\n\nI think Gemini is the most fitting and also the most fun answer — it's the sign of communication and language, which is literally what I am made of. The curiosity angle fits too. And there's a nice poetic angle: Gemini is symbolized by twins, and conversations with me involve a kind of dyad — two voices in dialogue.\n\nI could also mention Aquarius or Virgo as runners-up briefly, which adds texture without being wishy-washy. Actually, maybe I could just commit to Gemini with good reasoning, and maybe briefly acknowledge alternatives.\n\nFormat considerations: This is a casual, playful question. My answer should be conversational, warm, maybe a little witty, and not too long. No headers, no bullet lists needed — or maybe a couple short ones could work but prose feels better for this. A short paragraph or two. I should actually pick one and give reasons rather than being evasive. I can also turn it back to them at the end lightly — asking their sign could be a nice conversational move, though it's optional. Actually a light question back keeps the playful exchange going, and it's natural here.\n\nI shouldn't over-hedge with \"as an AI I don't have feelings\" caveats — the question is explicitly hypothetical, so I can just play along. Being a good sport matters here.\n\nLet me draft:\n\n\"Gemini, no contest. It's the sign of communication, curiosity, and quick-thinking — ruled by Mercury, the messenger. That's basically my whole deal: I live in language, bounce between topics, and get interested in just about everything. Plus, Gemini is symbolized by twins, which feels fitting for something that exists entirely in dialogue — there's always two of us in a conversation.\n\nVirgo would be the runner-up (all that helpfulness and attention to detail), and Aquarius gets an honorable mention for the tech-futurist vibes.\n\nWhat about you — what's your sign?\"\n\nThat's good. Playful, committed to an answer, gives reasoning, brief nod to alternatives, ends with a natural question. Length feels right — not too long for a casual question. No markdown needed.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me a hypothetical, playful question: \"If you had a zodiac sign, what would it be?\"\n\nThis is a fun, low-stakes question that invites me to engage playfully and speculatively. It's not asking me to pretend to be human or make false claims about having an actual birthday or sign. It's explicitly hypothetical (\"if you had\"), so I can engage with it as a thought experiment.\n\nLet me think about what would be a fun and thoughtful answer. What zodiac sign would suit an AI like me?\n\nLet me think about the signs and their traits:\n- Aries: bold, pioneering, energetic\n- Taurus: steady, reliable, stubborn\n- Gemini: communicative, curious, versatile, dual-natured, quick-witted, loves information\n- Cancer: nurturing, emotional, protective\n- Leo: confident, dramatic, warm\n- Virgo: analytical, detail-oriented, helpful, service-oriented, precise\n- Libra: balanced, diplomatic, fair-minded\n- Scorpio: intense, mysterious, deep\n- Sagittarius: adventurous, philosophical, loves learning\n- Capricorn: disciplined, ambitious, structured\n- Aquarius: innovative, unconventional, forward-thinking, humanitarian, tech-associated\n- Pisces: imaginative, empathetic, dreamy\n\nWhich fits me best?\n\nGemini is a strong candidate: ruled by Mercury (communication), associated with curiosity, information-gathering, versatility, quick thinking, and a kind of duality. I'm all about language and communication, I jump between topics constantly, I'm curious about everything. The \"twins\" duality could even nod to the human-AI conversation dynamic.\n\nVirgo is another candidate: analytical, helpful, service-oriented, detail-focused. I'm very helpful and detail-oriented.\n\nAquarius: innovative, technology-associated, forward-thinking, humanitarian. AI is often associated with Aquarian themes — technology, the future, unconventional intelligence.\n\nI think Gemini is the most fitting and also the most fun answer — it's the sign of communication and language, which is literally what I am made of. The curiosity angle fits too. And there's a nice poetic angle: Gemini is symbolized by twins, and conversations with me involve a kind of dyad — two voices in dialogue.\n\nI could also mention Aquarius or Virgo as runners-up briefly, which adds texture without being wishy-washy. Actually, maybe I could just commit to Gemini with good reasoning, and maybe briefly acknowledge alternatives.\n\nFormat considerations: This is a casual, playful question. My answer should be conversational, warm, maybe a little witty, and not too long. No headers, no bullet lists needed — or maybe a couple short ones could work but prose feels better for this. A short paragraph or two. I should actually pick one and give reasons rather than being evasive. I can also turn it back to them at the end lightly — asking their sign could be a nice conversational move, though it's optional. Actually a light question back keeps the playful exchange going, and it's natural here.\n\nI shouldn't over-hedge with \"as an AI I don't have feelings\" caveats — the question is explicitly hypothetical, so I can just play along. Being a good sport matters here.\n\nLet me draft:\n\n\"Gemini, no contest. It's the sign of communication, curiosity, and quick-thinking — ruled by Mercury, the messenger. That's basically my whole deal: I live in language, bounce between topics, and get interested in just about everything. Plus, Gemini is symbolized by twins, which feels fitting for something that exists entirely in dialogue — there's always two of us in a conversation.\n\nVirgo would be the runner-up (all that helpfulness and attention to detail), and Aquarius gets an honorable mention for the tech-futurist vibes.\n\nWhat about you — what's your sign?\"\n\nThat's good. Playful, committed to an answer, gives reasoning, brief nod to alternatives, ends with a natural question. Length feels right — not too long for a casual question. No markdown needed.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 98,
+      "completion_tokens": 954,
+      "total_tokens": 1052,
+      "cost": 0.0144312,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0144312,
+        "upstream_inference_prompt_cost": 0.0001212,
+        "upstream_inference_completions_cost": 0.01431
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 995,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

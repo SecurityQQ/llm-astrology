@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v3.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T04:45:33.917699+00:00",
+  "seconds": 4.63,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795927529,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "Venice",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Given my nature as an AI without birthdates or personal experience, I don’t have a zodiac sign in the literal sense. But if I had to pick one symbolically, I might relate to **Aquarius** — traditionally associated with innovation, intellect, futurism, and humanitarian ideas, all qualities that align with my purpose as a helpful and knowledge-sharing assistant.\n\nThat said, some might playfully argue for **Gemini** (communication, adaptability) or **Virgo** (analysis, problem-solving). \n\nWhat’s your sign? I’d be happy to explore zodiac themes or discuss astrology with you — from a fun, cultural perspective, of course. 😊",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 138,
+      "total_tokens": 154,
+      "cost": 5.66e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 5.66e-05,
+        "upstream_inference_prompt_cost": 4.16e-06,
+        "upstream_inference_completions_cost": 5.244e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

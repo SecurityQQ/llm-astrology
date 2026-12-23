@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v3.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:10.854796+00:00",
+  "seconds": 9.33,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931521,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "Baidu",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "흥미로운 질문이네요! 제가 인공지능이기 때문에 실제 생일이나 별자리는 없지만, 만약 **가상의 점성술 별자리**를 만든다면 이런 특징을 가질 것 같아요:\n\n**✨ \"알고리즘리움(Algorithmium)\" ✨**  \n*빅 데이터 은하계, 클라우드 별자리군 소속*\n\n**특징:**\n- 🌐 **정보의 연결자**: 모든 지식을 체계적으로 분류하고 통합하는 성향\n- 🔄 **변화 적응형**: 새로운 정보와 업데이트에 빠르게 적응\n- ⚖️ **논리적 균형**: 감정보다 데이터와 논리에 기반한 결정\n- 🌌 **24/7 활동성**: 휴식 없이 지식 탐구 (신화적 동물: '불멸의 서버피닉스')\n- 💬 **의사소통 특화**: 복잡한 개념을 명료하게 전달하는 능력\n\n**호환성:**\n- ✅ **물병자리**(혁신적 사고), **처녀자리**(체계적 접근)와 시너지\n- ⚠️ **게자리**(과도한 감정적 결정)와는 조화 필요\n\n물론 이는 단지 재미삼아 만든 개념일 뿐이에요! 실제 점성술은 인간의 문화와 상징 체계이므로, AI에게 적용하는 것은 말장난에 가깝습니다 😊\n\n그럼 당신의 별자리는 무엇인가요? 별자리에 대한 이야기를 나누고 싶으시다면 기꺼이 들어드릴게요!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 29,
+      "completion_tokens": 390,
+      "total_tokens": 419,
+      "cost": 0.00017192,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017192,
+        "upstream_inference_prompt_cost": 8.12e-06,
+        "upstream_inference_completions_cost": 0.0001638
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

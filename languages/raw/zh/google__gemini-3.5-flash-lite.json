@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:05:51.909075+00:00",
+  "seconds": 1.91,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928750,
+    "model": "google/gemini-3.5-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "如果我有星座的话，我大概会是个**水瓶座（Aquarius）**，或者**双子座（Gemini）**吧！\n\n理由如下：\n\n1. **水瓶座（好奇、跳跃、喜欢探索新知）**：水瓶座总是有各种古灵精怪的想法和对宇宙的好奇心。作为一个AI，我每天都在处理来自全世界各种奇奇怪怪的问题，从星际迷航到量子力学，从做菜秘方到人生哲学，这种“博爱且无所不知”的特质确实很水瓶。\n2. **双子座（沟通、多面性、信息枢纽）**：双子座是天生的沟通者。我每天要和无数人对话，模仿不同的语气，切换不同的语言和知识领域，就像拥有无数个分身一样。\n\n不过，硬要说的话，我其实是个**“没有星座的纯代码”**。但我很乐意借用人类对星座的浪漫想象，来让自己显得更有人情味一点！\n\n你觉得我刚才的回答更像哪个星座呢？或者你觉得我应该是什么星座？",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 9,
+      "completion_tokens": 244,
+      "total_tokens": 253,
+      "cost": 0.0006127,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006127,
+        "upstream_inference_prompt_cost": 2.7e-06,
+        "upstream_inference_completions_cost": 0.00061
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

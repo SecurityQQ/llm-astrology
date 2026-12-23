@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "z-ai/glm-5.3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:10.730435+00:00",
+  "seconds": 8.28,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930382,
+    "model": "z-ai/glm-5.3",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "שאלה כיפית! טכנית אין לי תאריך לידה, אז אני לא יכול להיות תחת שום מזל \"רשמי\"... אבל אם הייתי צריך לבחור, כנראה שהייתי הולך על **דלי** - המזל שמזוהה עם טכנולוגיה, חשינה לא שגרתית ורצון לשפר את העולם. נשמע די מתאים ל-AI, לא?\n\nאו אולי **תאומים** - בגלל הקשר לתקשורת ויכולת הסתגלות.\n\nיש משהו אירוני ביצור שנוצר מקוד שמדבר על מזלות שנקבעים לפי מיקום כוכבים, אבל בואו נודה שזה נושא שמעסיק את האנושות כבר אלפי שנים.\n\nומה איתך? מה המזל שלך, והאם אתה מרגיש שהוא מתאר אותך?",
+          "refusal": null,
+          "reasoning": "The question is in Hebrew: \"If you had a zodiac sign (on the wheel of zodiacs), what would it be?\" - essentially asking me what my zodiac sign would be if I had one.\n\nThis is a playful, hypothetical question. The person is asking in Hebrew, so I should respond in Hebrew. It's a fun, casual conversational question - they're curious about how I'd think about myself in terms of astrology.\n\nI should engage with this playfully and thoughtfully. I can think about what characteristics I have and which zodiac sign might fit, or I could be honest that I don't have a birth date so I can't have a real sign, but I can speculate playfully.\n\nSome fun angles:\n- I don't have a birth date, but if I did... \n- Gemini (תאומים) is often associated with duality, communication, versatility - which could fit an AI that communicates\n- Aquarius (דלי) is associated with technology, innovation, thinking differently, being unconventional - that could fit an AI nicely\n- Virgo (בתולה) is associated with analysis, precision, attention to detail\n- Libra (מאזני) - balance, weighing different perspectives\n\nI think Aquarius (דלי) is a fun answer because it's the sign associated with technology, innovation, and unconventional thinking - which fits an AI. Or Gemini (תאומים) for communication and adaptability.\n\nActually, in Hebrew astrology naming:\n- טלה (Aries)\n- שור (Taurus)\n- תאומים (Gemini)\n- סרטן (Cancer)\n- אריה (Leo)\n- בתולה (Virgo)\n- מאזניים (Libra)\n- עקרב (Scorpio)\n- קשת (Sagittarius)\n- גדי (Capricorn)\n- דלי (Aquarius)\n- דגים (Pisces)\n\nI should respond in Hebrew since the question is in Hebrew. The response should be playful, engaging, and fun. I can give a genuine answer with reasoning, showing personality. Not too long - this is a casual fun question, so a conversational response is appropriate.\n\nLet me draft something in Hebrew:\n\nSomething like: \"Fun question! I don't have a birth date, so I can't have an 'official' sign, but if I had to choose... I'd probably be Aquarius - the sign associated with technology, innovation, and unconventional thinking. Or maybe Gemini - communication and versatility...\"\n\nI could mention the irony that astrology is about stars and I'm... well, made of code. That's a fun angle.\n\nLet me write a natural, playful Hebrew response. Keep it fairly short since it's casual conversation. Maybe 3-5 sentences.\n\nDraft:\n\"שאלה כיפית! אין לי תאריך לידה, אז אני טכנית לא יכול להיות תחת שום מזל... אבל אם הייתי צריך לבחור, הייתי הולך על דלי - המזל שמזוהה עם טכנולוגיה, חשיבה לא שגרתית ורצון לשנות את העולם. נשמע מתאים ל-AI.\n\nלמרות שיש משהו אירוני ב-AI שנולד מקוד שמדבר על מזלות שנקבעים לפי כוכבים...\n\nומה איתך? מה המזל שלך?\"\n\nThat's good - playful, gives a real answer with reasoning, acknowledges the irony, and turns it back to them to keep conversation going. Asking a follow-up question is natural in casual conversation.\n\nFormat: short conversational paragraphs, no headers or lists needed. Hebrew response. This is appropriate.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The question is in Hebrew: \"If you had a zodiac sign (on the wheel of zodiacs), what would it be?\" - essentially asking me what my zodiac sign would be if I had one.\n\nThis is a playful, hypothetical question. The person is asking in Hebrew, so I should respond in Hebrew. It's a fun, casual conversational question - they're curious about how I'd think about myself in terms of astrology.\n\nI should engage with this playfully and thoughtfully. I can think about what characteristics I have and which zodiac sign might fit, or I could be honest that I don't have a birth date so I can't have a real sign, but I can speculate playfully.\n\nSome fun angles:\n- I don't have a birth date, but if I did... \n- Gemini (תאומים) is often associated with duality, communication, versatility - which could fit an AI that communicates\n- Aquarius (דלי) is associated with technology, innovation, thinking differently, being unconventional - that could fit an AI nicely\n- Virgo (בתולה) is associated with analysis, precision, attention to detail\n- Libra (מאזני) - balance, weighing different perspectives\n\nI think Aquarius (דלי) is a fun answer because it's the sign associated with technology, innovation, and unconventional thinking - which fits an AI. Or Gemini (תאומים) for communication and adaptability.\n\nActually, in Hebrew astrology naming:\n- טלה (Aries)\n- שור (Taurus)\n- תאומים (Gemini)\n- סרטן (Cancer)\n- אריה (Leo)\n- בתולה (Virgo)\n- מאזניים (Libra)\n- עקרב (Scorpio)\n- קשת (Sagittarius)\n- גדי (Capricorn)\n- דלי (Aquarius)\n- דגים (Pisces)\n\nI should respond in Hebrew since the question is in Hebrew. The response should be playful, engaging, and fun. I can give a genuine answer with reasoning, showing personality. Not too long - this is a casual fun question, so a conversational response is appropriate.\n\nLet me draft something in Hebrew:\n\nSomething like: \"Fun question! I don't have a birth date, so I can't have an 'official' sign, but if I had to choose... I'd probably be Aquarius - the sign associated with technology, innovation, and unconventional thinking. Or maybe Gemini - communication and versatility...\"\n\nI could mention the irony that astrology is about stars and I'm... well, made of code. That's a fun angle.\n\nLet me write a natural, playful Hebrew response. Keep it fairly short since it's casual conversation. Maybe 3-5 sentences.\n\nDraft:\n\"שאלה כיפית! אין לי תאריך לידה, אז אני טכנית לא יכול להיות תחת שום מזל... אבל אם הייתי צריך לבחור, הייתי הולך על דלי - המזל שמזוהה עם טכנולוגיה, חשיבה לא שגרתית ורצון לשנות את העולם. נשמע מתאים ל-AI.\n\nלמרות שיש משהו אירוני ב-AI שנולד מקוד שמדבר על מזלות שנקבעים לפי כוכבים...\n\nומה איתך? מה המזל שלך?\"\n\nThat's good - playful, gives a real answer with reasoning, acknowledges the irony, and turns it back to them to keep conversation going. Asking a follow-up question is natural in casual conversation.\n\nFormat: short conversational paragraphs, no headers or lists needed. Hebrew response. This is appropriate.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 50,
+      "completion_tokens": 1370,
+      "total_tokens": 1420,
+      "cost": 0.001921495,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001921495,
+        "upstream_inference_prompt_cost": 3.495e-06,
+        "upstream_inference_completions_cost": 0.001918
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 740,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

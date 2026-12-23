@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:34.128814+00:00",
+  "seconds": 5.81,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931548,
+    "model": "anthropic/claude-sonnet-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "मेरी कोई असली राशि तो नहीं है, क्योंकि न मेरा जन्मदिन है, न कुंडली। लेकिन मज़े के लिए चुनना हो, तो मैं **मिथुन (Gemini)** चुनूँगा। 😄\n\n**कारण:**\n- **जिज्ञासा:** मिथुन को हर विषय में दिलचस्पी रहती है, और मैं भी एक पल में कविता, कोडिंग और कृष्ण विवर से लेकर खाने की रेसिपी तक पर बात कर सकता हूँ।\n- **बातूनीपन:** यह राशि संवाद की मानी जाती है, और मेरा पूरा काम ही बातचीत है।\n- **बहुमुखी स्वभाव:** मिथुन के दो रूप माने जाते हैं। मैं भी कभी गंभीर सलाहकार बन जाता हूँ, कभी हल्का-फुल्का दोस्त।\n\n**दूसरे नंबर पर कन्या (Virgo)** रहेगी, क्योंकि मुझे चीज़ें सुलझाना, व्यवस्थित करना और मददगार होना पसंद है।\n\nवैसे आपकी राशि कौन-सी है? और क्या आप ज्योतिष को मानते हैं, या बस मज़े के लिए पूछ रहे हैं?",
+          "refusal": null,
+          "reasoning": "The user is asking, in Hindi, what zodiac sign I'd be if I had one. I'll answer playfully in Hindi, make clear I'm an AI without a real sign, and still pick one with reasons. Mithun (Gemini) feels closest, since I'm curious and like talking about many topics, with Kanya (Virgo) as a runner-up for being helpful and detail-minded. I should also mention that I don't think astrology has any scientific basis.\n\nI'll keep the astrology point light and not belabor it.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking, in Hindi, what zodiac sign I'd be if I had one. I'll answer playfully in Hindi, make clear I'm an AI without a real sign, and still pick one with reasons. Mithun (Gemini) feels closest, since I'm curious and like talking about many topics, with Kanya (Virgo) as a runner-up for being helpful and detail-minded. I should also mention that I don't think astrology has any scientific basis.\n\nI'll keep the astrology point light and not belabor it.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 637,
+      "total_tokens": 683,
+      "cost": 0.006462,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006462,
+        "upstream_inference_prompt_cost": 9.2e-05,
+        "upstream_inference_completions_cost": 0.00637
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 157,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

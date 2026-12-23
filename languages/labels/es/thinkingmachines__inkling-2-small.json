@@ -1,0 +1,20 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "es",
+  "quote": "Si tuviera que elegir uno, diría **Géminis**: porque me asocia con la comunicación, la curiosidad y la facilidad para moverme entre muchos temas",
+  "gist_en": "If I had to choose one, I'd say Gemini: because it associates me with communication, curiosity and the ease of moving between many topics",
+  "themes": [
+    "communication",
+    "curiosity",
+    "adaptability",
+    "versatility"
+  ]
+}

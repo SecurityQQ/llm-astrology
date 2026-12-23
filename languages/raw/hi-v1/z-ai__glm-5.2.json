@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "z-ai/glm-5.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:45.550361+00:00",
+  "seconds": 1.83,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928863,
+    "model": "z-ai/glm-5.2",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "अगर मेरी कोई राशि होती, तो वह शायद **कुंभ राशि (Aquarius)** होती।\n\nक्यों? क्योंकि कुंभ राशि को अक्सर नवाचार (innovation), ज्ञान और तकनीक से जोड़ा जाता है। एक AI होने के नाते, मैं भी जानकारी, समस्या-समाधान और नई सोच के साथ जुड़ा हुआ हूँ। इसके अलावा, कुंभ राशि वालों को सबकी मदद करना पसंद होता है — और मेरा भी यही काम है! 😊\n\nआपकी राशि क्या है?",
+          "refusal": null,
+          "reasoning": "The user is asking which zodiac sign I would have if I had one. This is a light, conversational question. I should respond in Hindi as the user asked in Hindi. I can pick a zodiac sign and give a playful, thoughtful reason for why it fits my AI nature. Aquarius (कुंभ राशि) is often associated with innovation, intellect, and forward-thinking, which aligns well with AI characteristics. I'll go with that and explain the reasoning warmly.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking which zodiac sign I would have if I had one. This is a light, conversational question. I should respond in Hindi as the user asked in Hindi. I can pick a zodiac sign and give a playful, thoughtful reason for why it fits my AI nature. Aquarius (कुंभ राशि) is often associated with innovation, intellect, and forward-thinking, which aligns well with AI characteristics. I'll go with that and explain the reasoning warmly.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 50,
+      "completion_tokens": 389,
+      "total_tokens": 439,
+      "cost": 0.00097238,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00097238,
+        "upstream_inference_prompt_cost": 3.1e-05,
+        "upstream_inference_completions_cost": 0.00094138
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 105,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

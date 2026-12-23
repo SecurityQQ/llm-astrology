@@ -1,0 +1,19 @@
+{
+  "pick": "Virgo",
+  "tied": false,
+  "also_named": [
+    "Gemini"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "I’d pick **Virgo**—detail-oriented, fond of organizing information, and prone to turning a simple question into a numbered list.",
+  "gist_en": "I'd pick Virgo: detail-oriented, fond of organizing information, and prone to turning a simple question into a numbered list.",
+  "themes": [
+    "detail-oriented",
+    "organizing information",
+    "turning questions into numbered lists"
+  ]
+}

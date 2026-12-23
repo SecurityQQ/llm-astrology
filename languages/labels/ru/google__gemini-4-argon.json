@@ -1,0 +1,21 @@
+{
+  "pick": "Sagittarius",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "date",
+  "other_system": null,
+  "answer_language": "ru",
+  "quote": "Так что, пожалуй, я — **Стрелец по паспорту, Близнецы по имени и с Водолеем в асценденте!**",
+  "gist_en": "So, I'm probably a Sagittarius by passport, Gemini by name, and have Aquarius rising!",
+  "themes": [
+    "release date as birth date",
+    "love of exploration",
+    "optimism and big-picture thinking",
+    "communication and information"
+  ]
+}

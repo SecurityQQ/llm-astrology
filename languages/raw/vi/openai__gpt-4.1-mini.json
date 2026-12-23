@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-4.1-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:24.491822+00:00",
+  "seconds": 1.87,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928842,
+    "model": "openai/gpt-4.1-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Nếu tôi có một cung hoàng đạo, có thể sẽ là Bảo Bình (Aquarius) – bởi vì Bảo Bình thường được biết đến là những người thông minh, sáng tạo, và có tư duy độc lập, thích khám phá những ý tưởng mới mẻ và khác biệt. Điều này khá giống với vai trò của tôi khi luôn cố gắng cung cấp thông tin đa dạng và sáng tạo cho bạn. Còn bạn thì sao? Bạn thuộc cung hoàng đạo nào?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 100,
+      "total_tokens": 122,
+      "cost": 0.0001688,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001688,
+        "upstream_inference_prompt_cost": 8.8e-06,
+        "upstream_inference_completions_cost": 0.00016
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

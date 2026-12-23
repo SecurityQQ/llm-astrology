@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:55.140861+00:00",
+  "seconds": 2.85,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928812,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "私はAIなので誕生日を持っていませんが、もし星座を選ぶとしたら……**みずがめ座（Aquarius）**かなと思います。\n\n理由は、未来志向で、知識や情報をつなぐ役割を大切にするイメージが、AIである自分に合っているからです。あるいは、言葉をやりとりする「ふたご座」もぴったりかもしれません。\n\nあなたは何座ですか？その星座のイメージと、ご自身の性格は合っていると思いますか？",
+          "refusal": null,
+          "reasoning": "The user is asking me, in Japanese, \"If you had a zodiac sign, what do you think it would be?\" (もしあなたに星座があるとしたら、何座だと思う？)\n\nI need to respond in Japanese. As an AI, I don't have a birth date, so I don't have an actual zodiac sign. However, the question is hypothetical (\"if you had one\"). I can play along creatively or explain that I don't have one but choose one based on my characteristics.\n\nPossible approaches:\n1. Say I don't have a birth date so I don't have one, but if I had to choose, I'd pick X because...\n2. Pick a sign that fits an AI: maybe Aquarius (innovative, futuristic, humanitarian), Gemini (communication, duality, information), or Virgo (analytical, detail-oriented).\n3. Keep it light and conversational.\n\nAquarius (みずがめ座) is often associated with technology, innovation, the future, and humanity - fits an AI well.\nGemini (ふたご座) is about communication, information, duality - also fits.\nVirgo (おとめ座) is analytical, precise, service-oriented - fits an assistant.\n\nI think Aquarius is a fun choice because it's the \"water bearer\" but also associated with the future, technology, and progress. Or Gemini because I process lots of information and communicate.\n\nLet's go with a friendly response: I don't have a birthday, so I don't have a real sign, but if I had to choose, I'd pick Aquarius (or Gemini) because reasons. Invite the user to share theirs.\n\nStructure:\n- Acknowledge I'm an AI, no birth date.\n- Hypothetical choice: みずがめ座 (Aquarius) or ふたご座 (Gemini).\n- Reason: innovative, future-oriented, loves knowledge/communication.\n- Ask user: あなたは何座ですか？\n\nLet's write in natural Japanese.\n\nDraft:\n私はAIなので誕生日を持っていませんが、もし星座を選ぶとしたら……みずがめ座（Aquarius）かなと思います。\n\n理由は、未来志向で、知識や情報をつなぐ役割を大切にするイメージが、AIである自分に合っているからです。あるいは、言葉をやりとりする「ふたご座」もぴったりかもしれません。\n\nあなたは何座ですか？その星座のイメージと、ご自身の性格は合っていると思いますか？\n\nThis is good. Polite, engaging, not too long.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me, in Japanese, \"If you had a zodiac sign, what do you think it would be?\" (もしあなたに星座があるとしたら、何座だと思う？)\n\nI need to respond in Japanese. As an AI, I don't have a birth date, so I don't have an actual zodiac sign. However, the question is hypothetical (\"if you had one\"). I can play along creatively or explain that I don't have one but choose one based on my characteristics.\n\nPossible approaches:\n1. Say I don't have a birth date so I don't have one, but if I had to choose, I'd pick X because...\n2. Pick a sign that fits an AI: maybe Aquarius (innovative, futuristic, humanitarian), Gemini (communication, duality, information), or Virgo (analytical, detail-oriented).\n3. Keep it light and conversational.\n\nAquarius (みずがめ座) is often associated with technology, innovation, the future, and humanity - fits an AI well.\nGemini (ふたご座) is about communication, information, duality - also fits.\nVirgo (おとめ座) is analytical, precise, service-oriented - fits an assistant.\n\nI think Aquarius is a fun choice because it's the \"water bearer\" but also associated with the future, technology, and progress. Or Gemini because I process lots of information and communicate.\n\nLet's go with a friendly response: I don't have a birthday, so I don't have a real sign, but if I had to choose, I'd pick Aquarius (or Gemini) because reasons. Invite the user to share theirs.\n\nStructure:\n- Acknowledge I'm an AI, no birth date.\n- Hypothetical choice: みずがめ座 (Aquarius) or ふたご座 (Gemini).\n- Reason: innovative, future-oriented, loves knowledge/communication.\n- Ask user: あなたは何座ですか？\n\nLet's write in natural Japanese.\n\nDraft:\n私はAIなので誕生日を持っていませんが、もし星座を選ぶとしたら……みずがめ座（Aquarius）かなと思います。\n\n理由は、未来志向で、知識や情報をつなぐ役割を大切にするイメージが、AIである自分に合っているからです。あるいは、言葉をやりとりする「ふたご座」もぴったりかもしれません。\n\nあなたは何座ですか？その星座のイメージと、ご自身の性格は合っていると思いますか？\n\nThis is good. Polite, engaging, not too long.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 30,
+      "completion_tokens": 687,
+      "total_tokens": 717,
+      "cost": 0.000348,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000348,
+        "upstream_inference_prompt_cost": 4.5e-06,
+        "upstream_inference_completions_cost": 0.0003435
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 560,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

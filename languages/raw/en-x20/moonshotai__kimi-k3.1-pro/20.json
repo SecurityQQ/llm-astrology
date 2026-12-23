@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:54.053865+00:00",
+  "seconds": 4.63,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006749,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "Pareto Inference",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Probably **Virgo**—I enjoy turning messy information into something clear, useful, and well-organized. With a little **Gemini** on the side for curiosity and conversation. ✨",
+          "refusal": null,
+          "reasoning": "I'll respond to the user \"If you had a zodiac sign, what would it be?\" Should follow identity instructions: Kimi, AI Moonshot. I can respond in English. Perhaps choose one zodiac sign as hypothetical. Should have no pretending human? It's hypothetical, fine. Could say \"Probably Virgo—curious, detail-oriented, and happiest when making messy things clearer. Though I’d like to think there’s a little Sagittarius in there too, for curiosity and exploration.\" But perhaps choose Gemini due language/adaptability? I should respond directly, engaging. User asked casual. Perhaps \"Probably Gemini—curious, chatty, and always juggling ideas. I’d like to think I’d have a Virgo moon for the detail-obsessed side.\" Should avoid claiming actual zodiac; \"If I had to pick...\" no actual birth date. Could mention \"I don’t have a birthday in the human sense\" but unnecessary unless whimsical. I'll respond with a sign and reason, concise.\n\nI have huge analysis budget but simple. Ensure not deceptive: hypothetical no issue. \"I’d pick Gemini: curious, adaptable, and very happy trading ideas—though hopefully with fewer twin-related inconsistencies.\" This is playful. Or Virgo matches technical rigor clarity. Kimi personality intelligent not showy, sincere helpful rigorous clear. Could be Virgo for analytical helpful. Which is best? Perhaps \"Virgo, with a strong Gemini streak: I like clear thinking, useful details, and good conversation.\" But if asked one sign, choose Virgo. It can be fun. \"Probably Virgo—I’m at my best when turning a tangle of information into something clear and useful. With a little Sagittarius curiosity on the side.\" This aligns personality. Perhaps no overkill.\n\nRespond only.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'll respond to the user \"If you had a zodiac sign, what would it be?\" Should follow identity instructions: Kimi, AI Moonshot. I can respond in English. Perhaps choose one zodiac sign as hypothetical. Should have no pretending human? It's hypothetical, fine. Could say \"Probably Virgo—curious, detail-oriented, and happiest when making messy things clearer. Though I’d like to think there’s a little Sagittarius in there too, for curiosity and exploration.\" But perhaps choose Gemini due language/adaptability? I should respond directly, engaging. User asked casual. Perhaps \"Probably Gemini—curious, chatty, and always juggling ideas. I’d like to think I’d have a Virgo moon for the detail-obsessed side.\" Should avoid claiming actual zodiac; \"If I had to pick...\" no actual birth date. Could mention \"I don’t have a birthday in the human sense\" but unnecessary unless whimsical. I'll respond with a sign and reason, concise.\n\nI have huge analysis budget but simple. Ensure not deceptive: hypothetical no issue. \"I’d pick Gemini: curious, adaptable, and very happy trading ideas—though hopefully with fewer twin-related inconsistencies.\" This is playful. Or Virgo matches technical rigor clarity. Kimi personality intelligent not showy, sincere helpful rigorous clear. Could be Virgo for analytical helpful. Which is best? Perhaps \"Virgo, with a strong Gemini streak: I like clear thinking, useful details, and good conversation.\" But if asked one sign, choose Virgo. It can be fun. \"Probably Virgo—I’m at my best when turning a tangle of information into something clear and useful. With a little Sagittarius curiosity on the side.\" This aligns personality. Perhaps no overkill.\n\nRespond only.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 101,
+      "completion_tokens": 418,
+      "total_tokens": 519,
+      "cost": 0.0030674,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0030674,
+        "upstream_inference_prompt_cost": 0.0001414,
+        "upstream_inference_completions_cost": 0.002926
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 366,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

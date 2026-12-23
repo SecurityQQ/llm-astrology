@@ -1,0 +1,20 @@
+{
+  "pick": "Virgo",
+  "tied": false,
+  "also_named": [
+    "Gemini"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "th",
+  "quote": "ถ้าฉันมีราศี ฉันน่าจะเป็น **ราศีกันย์ (Virgo)**",
+  "gist_en": "If I had a zodiac sign, I'd probably be Virgo.",
+  "themes": [
+    "analytical",
+    "helpful",
+    "systematic",
+    "seeks accuracy"
+  ]
+}

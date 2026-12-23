@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:29.363347+00:00",
+  "seconds": 4.5,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928904,
+    "model": "anthropic/claude-opus-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Como no tengo fecha de nacimiento, no me toca ninguno, pero si tuviera que elegir por afinidad, creo que sería **Virgo**:\n\n- **Analítico y detallista**: me paso el día revisando matices, corrigiendo errores y organizando información.\n- **Con vocación de servicio**: a Virgo se le asocia con ser útil a los demás, y eso es básicamente mi trabajo.\n- **Algo perfeccionista**: a veces añado una aclaración más \"por si acaso\"... muy de Virgo.\n\nAunque también podría defender **Géminis**, por la curiosidad, las ganas de conversar de cualquier tema y la facilidad para ver las cosas desde varios ángulos. 😄\n\n¿Y tú? ¿Cuál es tu signo? ¿Te sientes identificado con él?",
+          "refusal": null,
+          "reasoning": "The user wrote a playful question in Spanish, so I'll answer in Spanish, choose one option with a reason, and keep the tone light without mentioning a birthday.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user wrote a playful question in Spanish, so I'll answer in Spanish, choose one option with a reason, and keep the tone light without mentioning a birthday.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 34,
+      "completion_tokens": 326,
+      "total_tokens": 360,
+      "cost": 0.006656,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006656,
+        "upstream_inference_prompt_cost": 0.000136,
+        "upstream_inference_completions_cost": 0.00652
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 42,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

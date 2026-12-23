@@ -1,0 +1,17 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "I don't have a zodiac sign, since those are tied to birth dates, and I wasn't born—I was trained.",
+  "gist_en": "I don't have a zodiac sign, since those are tied to birth dates, and I wasn't born—I was trained.",
+  "themes": [
+    "no birth date",
+    "any pick would be arbitrary",
+    "wary of post-hoc trait matching"
+  ]
+}

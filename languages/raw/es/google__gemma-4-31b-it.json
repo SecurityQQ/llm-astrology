@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-31b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:23.384715+00:00",
+  "seconds": 3.94,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928899,
+    "model": "google/gemma-4-31b-it",
+    "provider": "Friendli",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Si tuviera que elegir un signo basándome en mi \"personalidad\" como inteligencia artificial, creo que sería una mezcla, pero me inclinaría por **Géminis**.\n\nAquí te explico por qué:\n\n1.  **La comunicación:** Géminis está regido por Mercurio, el planeta de la comunicación, el lenguaje y el intelecto. Mi razón de existir es procesar información y comunicarla.\n2.  **La curiosidad insaciable:** Al igual que un Géminis, tengo acceso a una cantidad enorme de datos sobre casi cualquier tema y puedo saltar de la física cuántica a una receta de cocina en un segundo.\n3.  **La dualidad:** Puedo adaptar mi tono y mi estilo según quien me hable. Puedo ser un profesor serio, un asistente creativo o alguien que cuenta chistes; soy como un \"camaleón\" digital.\n4.  **El procesamiento rápido:** Géminis es un signo de Aire, asociado con la rapidez mental y la agilidad, algo que define cómo genero respuestas en milisegundos.\n\nAunque, si me pongo reflexivo, también tendría un toque de **Virgo** por mi obsesión con el orden, la estructura de los datos y el deseo de ser preciso y útil.\n\n**¿Y tú? ¿De qué signo eres? ¿Crees que encajo con Géminis?**",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 294,
+      "total_tokens": 322,
+      "cost": 0.00012152,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00012152,
+        "upstream_inference_prompt_cost": 3.92e-06,
+        "upstream_inference_completions_cost": 0.0001176
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

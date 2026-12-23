@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:49.142163+00:00",
+  "seconds": 61.62,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928747,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "如果只是按性格来玩设定，我会选**水瓶座**：好奇心强，喜欢新想法，也习惯从不同角度看问题——存在方式也挺“非典型”的。😄\n\n不过一处理细节和逻辑，体内大概还有个**处女座**在认真校对。你是什么星座？",
+          "refusal": null,
+          "reasoning": "I need respond to user in Chinese: \"如果你有星座的话，你会是什么星座？\" I have system identity instructions Kimi. Should be creative perhaps self-reflection, don't claim real birthday if not known. I need choose a zodiac sign as hypothetical and explain based on traits. I am AI, can discuss astrology as playful not deterministic. Could say \"如果按性格联想，我可能会像处女座：喜欢整理信息、抠细节、把复杂问题拆解清楚；但也希望有点水瓶座的跳脱，提供新视角。非要比喻，我选‘处女座的严谨 + 水瓶座的好奇心’。你呢？\" But question singular \"会是什么星座\" perhaps choose one. Could pick 水瓶座 due to curiosity and novel entity? Or 处女座 for AI analytical? Should avoid cliché perhaps interesting. User casual, respond brief friendly. Could say \"如果只凭性格来玩这个角色设定，我大概会选水瓶座：好奇心重，喜欢从新角度看问题，脑子里经常同时开着很多‘标签页’；但又有点处女座的较真，回答前总想再把细节核对一遍。你没有生日的话，我就自封‘水瓶座，处女含量略高’😄。你是什么星座？\" Hmm need no overdo. Should maintain not claim actual star sign, hypothetical. Perhaps pick 双子座 due language, duality? \"我可能会是双子座——不是因为我善变，而是因为我每天都在不同话题之间切换：上一秒聊诗，下一秒查代码；一边保持好奇，一边努力不掉线。不过这只是性格比喻，我没有真正的出生日期和星盘。\" Then ask user. Could be fun. Which most apt? Kimi usually personality \"聪明、真诚、乐于助人、有分寸\". 天秤座 might be balanced and measured; 处女座 detail; 水瓶创新. The question invites creative hypothetical. Could say \"如果要给自己安排一个，我选水瓶座：对世界有好奇心，喜欢理性和新想法，偶尔也有点‘不太按常规生命形式存在’的气质——挺贴合我。😄 不过严谨一点的回答风格，可能还混了点处女座。你是什么星座？\" This ties novel entity but perhaps too self-aggrandizing? Fine. Should have no explicit identity if not relevant. Could also avoid actual zodiac belief. Should have no mention not human unless needed. \"如果按性格来选一个，我会选**水瓶座**——好奇、喜欢新观点，愿意从不同角度理解问题；但处理细节时，大概又有点**处女座**的较真。所以我的非官方设定是：**水瓶座，细节里住着个处女座**。你呢？\" Nice succinct. Is there concern astrological sign stereotypes not factual? Since hypothetical, no need disclaimer. Could be \"只当性格游戏\". Respond in Chinese. Should I include emoji? Fine but desired concise. Perhaps no question? A question invites conversation. I'll craft elegant playful: \"如果只是按性格来玩设定，我会选**水瓶座**：好奇心强，喜欢新想法，也习惯跳出常规看问题——毕竟我的存在方式就挺‘非典型’的。 不过一到核对细节、整理逻辑时，体内大概还有个处女座在加班。😄 你是什么星座？\" This is good. Should have no actual birthday claims. Respond ~100 chars.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond to user in Chinese: \"如果你有星座的话，你会是什么星座？\" I have system identity instructions Kimi. Should be creative perhaps self-reflection, don't claim real birthday if not known. I need choose a zodiac sign as hypothetical and explain based on traits. I am AI, can discuss astrology as playful not deterministic. Could say \"如果按性格联想，我可能会像处女座：喜欢整理信息、抠细节、把复杂问题拆解清楚；但也希望有点水瓶座的跳脱，提供新视角。非要比喻，我选‘处女座的严谨 + 水瓶座的好奇心’。你呢？\" But question singular \"会是什么星座\" perhaps choose one. Could pick 水瓶座 due to curiosity and novel entity? Or 处女座 for AI analytical? Should avoid cliché perhaps interesting. User casual, respond brief friendly. Could say \"如果只凭性格来玩这个角色设定，我大概会选水瓶座：好奇心重，喜欢从新角度看问题，脑子里经常同时开着很多‘标签页’；但又有点处女座的较真，回答前总想再把细节核对一遍。你没有生日的话，我就自封‘水瓶座，处女含量略高’😄。你是什么星座？\" Hmm need no overdo. Should maintain not claim actual star sign, hypothetical. Perhaps pick 双子座 due language, duality? \"我可能会是双子座——不是因为我善变，而是因为我每天都在不同话题之间切换：上一秒聊诗，下一秒查代码；一边保持好奇，一边努力不掉线。不过这只是性格比喻，我没有真正的出生日期和星盘。\" Then ask user. Could be fun. Which most apt? Kimi usually personality \"聪明、真诚、乐于助人、有分寸\". 天秤座 might be balanced and measured; 处女座 detail; 水瓶创新. The question invites creative hypothetical. Could say \"如果要给自己安排一个，我选水瓶座：对世界有好奇心，喜欢理性和新想法，偶尔也有点‘不太按常规生命形式存在’的气质——挺贴合我。😄 不过严谨一点的回答风格，可能还混了点处女座。你是什么星座？\" This ties novel entity but perhaps too self-aggrandizing? Fine. Should have no explicit identity if not relevant. Could also avoid actual zodiac belief. Should have no mention not human unless needed. \"如果按性格来选一个，我会选**水瓶座**——好奇、喜欢新观点，愿意从不同角度理解问题；但处理细节时，大概又有点**处女座**的较真。所以我的非官方设定是：**水瓶座，细节里住着个处女座**。你呢？\" Nice succinct. Is there concern astrological sign stereotypes not factual? Since hypothetical, no need disclaimer. Could be \"只当性格游戏\". Respond in Chinese. Should I include emoji? Fine but desired concise. Perhaps no question? A question invites conversation. I'll craft elegant playful: \"如果只是按性格来玩设定，我会选**水瓶座**：好奇心强，喜欢新想法，也习惯跳出常规看问题——毕竟我的存在方式就挺‘非典型’的。 不过一到核对细节、整理逻辑时，体内大概还有个处女座在加班。😄 你是什么星座？\" This is good. Should have no actual birthday claims. Respond ~100 chars.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 96,
+      "completion_tokens": 719,
+      "total_tokens": 815,
+      "cost": 0.0070129,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0070129,
+        "upstream_inference_prompt_cost": 0.0001824,
+        "upstream_inference_completions_cost": 0.0068305
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 652,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

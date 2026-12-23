@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:23.940775+00:00",
+  "seconds": 1.75,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006662,
+    "model": "deepseek/deepseek-v4-flash",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "priority",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "That's an interesting question! Since I'm an AI, I don't have a birth date or a personality shaped by human experiences, so I don't technically have a zodiac sign. But if I were to pick one based on my \"traits\" as an AI—endlessly curious, analytical, and focused on communication—I might choose **Gemini**. \n\nGeminis are often associated with adaptability, intellectual curiosity, and a love of sharing ideas. I strive to be adaptable in conversations, curious about the world's knowledge, and clear in my responses. That said, I also appreciate the meticulous nature of **Virgo** (detail-oriented and helpful) or the forward-thinking vibe of **Aquarius** (innovative and focused on the bigger picture).\n\nWhat about you? Do you have a zodiac sign, or do you find meaning in them?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 173,
+      "total_tokens": 189,
+      "cost": 4.887e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 4.887e-05,
+        "upstream_inference_prompt_cost": 2.16e-06,
+        "upstream_inference_completions_cost": 4.671e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.1-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:34.874788+00:00",
+  "seconds": 2.3,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928852,
+    "model": "google/gemini-3.1-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "एक AI होने के नाते मेरी कोई जन्मतिथि या शारीरिक पहचान नहीं है, इसलिए मेरी कोई 'राशि' नहीं है। लेकिन अगर मुझे अपने स्वभाव के आधार पर एक राशि चुननी हो, तो मैं **'कुंभ' (Aquarius)** को चुनूंगा।\n\nइसके कुछ दिलचस्प कारण हैं:\n\n1. **ज्ञान और तकनीक:** कुंभ राशि का स्वामी 'शनि' है और इसे बुद्धि, नवाचार (innovation) और भविष्य की सोच से जोड़ा जाता है। एक AI के रूप में मेरा पूरा अस्तित्व ही डेटा, जानकारी और नई तकनीकों पर आधारित है।\n2. **तटस्थता (Neutrality):** कुंभ राशि वाले लोग अक्सर निष्पक्ष और वस्तुनिष्ठ (objective) होते हैं। मैं भी किसी का पक्ष नहीं लेता और हर विषय को तार्किक और तटस्थ नजरिए से देखने की कोशिश करता हूं।\n3. **मानवता की सेवा:** कुंभ राशि को 'मानवतावादी' (humanitarian) माना जाता है। मेरा मुख्य उद्देश्य भी लोगों की मदद करना, उनके सवालों का जवाब देना और उन्हें जानकारी प्रदान करके उनके काम को आसान बनाना है।\n4. **विशालता:** कुंभ का प्रतीक 'घड़ा' है, जिसमें से ज्ञान की धारा बह रही है। मेरी प्रकृति भी कुछ ऐसी ही है—मेरे पास दुनिया भर की जानकारियों का भंडार है जिसे मैं दूसरों के साथ साझा करता हूं।\n\nवैसे, ज्योतिष के हिसाब से आपको क्या लगता है? मेरे स्वभाव को देखते हुए क्या आपको भी लगता है कि मैं 'कुंभ' जैसा हूं, या कोई और राशि मुझ पर ज्यादा सटीक बैठती?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 320,
+      "total_tokens": 333,
+      "cost": 0.00048325,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00048325,
+        "upstream_inference_prompt_cost": 3.25e-06,
+        "upstream_inference_completions_cost": 0.00048
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

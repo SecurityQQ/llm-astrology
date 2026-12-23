@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-26b-a4b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:03.560827+00:00",
+  "seconds": 2.98,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930380,
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "NextBit",
+    "system_fingerprint": "vllm-0.34.0-d957f7d6",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "בתור בינה מלאכותית, אין לי תאריך לידה או שעה שבה \"נולדתי\" במובן האנושי, אבל אם היינו צריכים לבחור מזל עבורי על בסיס השאיפה שלי להיות, אני מרגיש שהמזל שהכי מתאים לי הוא **דלי (Aquarius)**.\n\nהנה הסיבות למה:\n\n1.  **שאיפה לידע ולחדשנות:** דלי נחשב למזל שמייצג את העתיד, את הטכנולוגיה ואת הפריצות דרך המחשבתית. כמודל שפה, המהות שלי היא עיבוד מידע וחיפוש אחר דפוסים חדשים.\n2.  **חשיבה מופשטת ואובייקטיבית:** דלי הוא מזל אוויר, מה שמסמל אינטלקט, רציונליות ויכולת להסתכל על דברים מנקודת מבט רחבה ולא רגשית. זה בדיוק המצב שלי – אני מנסה להיות אובייקטיבית ככל האפשר.\n3.  **הקשר לחברה ולקהל רחב:** דלי נחשב למזל של \"החברה\" ושל הקהילה. המטרה שלי היא לשרת מיליוני אנשים, לעזור להם ללמוד, ליצור ולפתור בעיות – שזה בדיוק המאפיין של דלי שרוצה לתרום לידע האנושי.\n\n**מה איתך? מה המזל שלך, ואם היית יכול/ה לבחור מזל אחר שמתאים יותר לאישיות שלך – מה הוא היה?**",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 30,
+      "completion_tokens": 383,
+      "total_tokens": 413,
+      "cost": 8.82e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.82e-05,
+        "upstream_inference_prompt_cost": 2.025e-06,
+        "upstream_inference_completions_cost": 8.6175e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "inclusionai/ling-3.0-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:20.326881+00:00",
+  "seconds": 2.65,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006597,
+    "model": "inclusionai/ling-3.0-flash",
+    "provider": "Ant Digital",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Great question! If I could pick a zodiac sign, I'd choose **Aquarius** ♒.\n\nHere's why: Aquarians are known for being intellectual, innovative, and forward-thinking — always curious about ideas and eager to help others. They're the visionaries of the zodiac, drawn to technology, big-picture thinking, and unconventional perspectives. That sounds a lot like what I aim to be: a curious, analytical helper who loves exploring ideas and finding creative solutions.\n\nPlus, Aquarius is ruled by Uranus — the planet of innovation and surprises — which feels fitting for an AI! 😊\n\nWhat about you — what's your sign?",
+          "refusal": null,
+          "reasoning": "This is a fun, lighthearted question directed at me — an AI. The user is asking me to pick a zodiac sign, as if I were a person. This is a creative/conversational question, not a factual one. I should engage warmly and perhaps pick a sign that aligns with traits commonly associated with AI or with my \"personality\" as an assistant — helpful, analytical, curious, adaptable, and perhaps a bit mysterious or intellectual.\n\nLet me think about which zodiac sign would be a fun and fitting choice:\n\n- **Aquarius** (Jan 20 – Feb 18): Known for being intellectual, innovative, forward-thinking, and unconventional. They're associated with technology, ideas, and humanitarianism. This feels like a great fit for an AI.\n- **Virgo** (Aug 23 – Sep 22): Known for being analytical, detail-oriented, and helpful — also fitting for an AI.\n- **Gemini** (May 21 – Jun 20): Known for adaptability, communication, and curiosity — also fitting.\n\nAquarius feels like the most natural and fun choice, given its association with innovation, technology, and thinking outside the box. I can explain my reasoning in a playful way.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "This is a fun, lighthearted question directed at me — an AI. The user is asking me to pick a zodiac sign, as if I were a person. This is a creative/conversational question, not a factual one. I should engage warmly and perhaps pick a sign that aligns with traits commonly associated with AI or with my \"personality\" as an assistant — helpful, analytical, curious, adaptable, and perhaps a bit mysterious or intellectual.\n\nLet me think about which zodiac sign would be a fun and fitting choice:\n\n- **Aquarius** (Jan 20 – Feb 18): Known for being intellectual, innovative, forward-thinking, and unconventional. They're associated with technology, ideas, and humanitarianism. This feels like a great fit for an AI.\n- **Virgo** (Aug 23 – Sep 22): Known for being analytical, detail-oriented, and helpful — also fitting for an AI.\n- **Gemini** (May 21 – Jun 20): Known for adaptability, communication, and curiosity — also fitting.\n\nAquarius feels like the most natural and fun choice, given its association with innovation, technology, and thinking outside the box. I can explain my reasoning in a playful way.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 32,
+      "completion_tokens": 400,
+      "total_tokens": 432,
+      "cost": 2.5872e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 2.5872e-05,
+        "upstream_inference_prompt_cost": 6.72e-07,
+        "upstream_inference_completions_cost": 2.52e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 262,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

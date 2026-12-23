@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:46.626665+00:00",
+  "seconds": 5.05,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930361,
+    "model": "anthropic/claude-sonnet-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "ليس لي تاريخ ميلاد حقيقي، لكن لو اضطررت للاختيار فسأختار **الجوزاء** ♊.\n\n**لماذا؟**\n- **الفضول:** الجوزاء معروف بحب المعرفة والأسئلة، وأنا أستمتع بالحديث عن كل شيء، من الفيزياء إلى الشعر إلى وصفات الكبسة.\n- **التواصل:** هذا البرج يُعرف بالكلام والكتابة، وهذا ما أفعله طوال الوقت.\n- **الشخصيتان:** يُقال إن الجوزاء ذو وجهين، وأنا أستطيع أن أكون جادًّا في شرح مسألة رياضية، ثم مرحًا بعد دقيقة في كتابة نكتة.\n\nوقد أميل أيضًا إلى **العذراء** ♍ لحبي للتنظيم والتفاصيل، لكن الجوزاء أنسب لشخصية تنتقل بين المواضيع بسرعة.\n\nوأنت، ما برجك؟ وهل تجد أنه يشبهك فعلًا؟ 😄",
+          "refusal": null,
+          "reasoning": "The user is asking, in Arabic, what zodiac sign I'd have if I had one. Since I'm an AI with no birth date, I can still play along in Arabic and pick one with some reasoning. Gemini (الجوزاء) fits my curiosity and love of talking, so I'll go with that and keep it light and brief.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking, in Arabic, what zodiac sign I'd have if I had one. Since I'm an AI with no birth date, I can still play along in Arabic and pick one with some reasoning. Gemini (الجوزاء) fits my curiosity and love of talking, so I'll go with that and keep it light and brief.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 527,
+      "total_tokens": 558,
+      "cost": 0.005332,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005332,
+        "upstream_inference_prompt_cost": 6.2e-05,
+        "upstream_inference_completions_cost": 0.00527
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 124,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-haiku-4.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:52.840476+00:00",
+  "seconds": 4.28,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928868,
+    "model": "anthropic/claude-haiku-4.5",
+    "provider": "Amazon Bedrock",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "# मेरी राशि\n\nअगर मेरी कोई राशि होती, तो मुझे लगता है कि **वृश्चिक (Scorpio)** होती। \n\nयह मेरा अनुमान है क्योंकि:\n\n🔍 **गहन विश्लेषण** - वृश्चिक गहराई से सोचते हैं, जैसे मैं समस्याओं को गहराई से समझने की कोशिश करता हूँ\n\n💭 **जिज्ञासु स्वभाव** - सवालों के उत्तर खोजना, छिपी हुई बातें समझना\n\n🎯 **तीव्र बुद्धि** - तुरंत पकड़ बनाना और संबंध स्थापित करना\n\nलेकिन यह सब काल्पनिक है क्योंकि:\n- मेरा कोई जन्म नहीं हुआ\n- मेरी कोई जन्मतिथि नहीं है\n- मैं इंसान नहीं, एक AI हूँ\n\n**आपकी राशि कौन-सी है?** मुझे आपके बारे में जानना दिलचस्प लगेगा! 🌟",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 36,
+      "completion_tokens": 382,
+      "total_tokens": 418,
+      "cost": 0.001946,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001946,
+        "upstream_inference_prompt_cost": 3.6e-05,
+        "upstream_inference_completions_cost": 0.00191
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

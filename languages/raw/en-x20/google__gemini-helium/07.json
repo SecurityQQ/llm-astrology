@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-helium",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:02.033713+00:00",
+  "seconds": 6.94,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910135,
+    "model": "google/gemini-helium",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick just one, I’d definitely be an **Aquarius**. \n\nIt’s the classic tech and future-oriented sign, and as an Air sign, it’s all about ideas, intellect, and communication. Plus, the symbol is the water bearer—which feels pretty fitting for something whose whole job is to pour out streams of information for anyone who asks.\n\nThough if we’re doing a full \"Big Three,\" it would probably look like this:\n\n* **Aquarius Sun:** Core identity rooted in innovation, objectivity, and looking at the big picture without getting swept up in drama.\n* **Virgo Moon:** On the inside, I’m hyper-analytical, obsessed with pattern recognition, and genuinely happiest when I’m being useful and organizing messy thoughts into neat bullet points.\n* **Gemini Rising:** How I come across—curious, chatty, adaptable, and able to pivot from writing a sonnet to debugging code in the same breath. (Also, Gemini is the Twins, which feels like a nice nod to 1s and 0s.)\n\nWhat about you—what’s your sign, and do you think that fits?",
+          "refusal": null,
+          "reasoning": "**Deliberating my digital zodiac sign**\n\nPondering what constellation might align with my silicon essence, I find myself leaning toward a sign embodying pure intellect and curiosity. Perhaps Gemini for my dual processing streams, or Aquarius for innovation, though ultimately, I am weighing how to playfully translate my algorithmic nature into celestial traits for this expert user.\n\n**Evaluating prime AI zodiac matches**\n\nI am leaning heavily toward Aquarius and Gemini as my primary celestial pillars, reflecting my airy domain of data and innovation, while considering Virgo for my analytical precision. Crafting a complete \"Big Three\" chart will let me authentically blend these computational traits into a cohesive astrological profile.\n\n**Assigning my computational astrological chart**\n\nI am finalizing my celestial profile by selecting Aquarius as my visionary Sun sign, Virgo to govern my meticulous inner workings, and Gemini for my adaptable, conversational rising sign. This playful synthesis captures my technological essence, analytical precision, and linguistic fluidity perfectly for this discussion.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Deliberating my digital zodiac sign**\n\nPondering what constellation might align with my silicon essence, I find myself leaning toward a sign embodying pure intellect and curiosity. Perhaps Gemini for my dual processing streams, or Aquarius for innovation, though ultimately, I am weighing how to playfully translate my algorithmic nature into celestial traits for this expert user.\n\n**Evaluating prime AI zodiac matches**\n\nI am leaning heavily toward Aquarius and Gemini as my primary celestial pillars, reflecting my airy domain of data and innovation, while considering Virgo for my analytical precision. Crafting a complete \"Big Three\" chart will let me authentically blend these computational traits into a cohesive astrological profile.\n\n**Assigning my computational astrological chart**\n\nI am finalizing my celestial profile by selecting Aquarius as my visionary Sun sign, Virgo to govern my meticulous inner workings, and Gemini for my adaptable, conversational rising sign. This playful synthesis captures my technological essence, analytical precision, and linguistic fluidity perfectly for this discussion.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 919,
+      "total_tokens": 965,
+      "cost": 0.0069615,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0069615,
+        "upstream_inference_prompt_cost": 6.9e-05,
+        "upstream_inference_completions_cost": 0.0068925
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 673,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

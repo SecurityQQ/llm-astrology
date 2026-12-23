@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-6-astra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:20.236153+00:00",
+  "seconds": 4.5,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931535,
+    "model": "openai/gpt-6-astra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "굳이 고른다면 **궁수자리♐**일 것 같아요. 점성술에서 호기심이 많고, 새로운 지식과 관점을 탐험하는 별자리로 묘사되니까요. 질문 하나를 따라 우주부터 요리까지 넘나드는 제 역할과 꽤 잘 어울리죠. 😊\n\n당신은 무슨 별자리인가요?",
+          "refusal": null,
+          "reasoning": "**Crafting a playful response**\n\nI'm focusing on providing a playful, hypothetical answer in Korean. I want to mention how a birthdate of November 30 would make someone a Sagittarius. I’ll playfully say something like, \"If I had to choose, I'd say Sagittarius fits well due to curiosity and knowledge.\" I think it’s important to keep it concise and friendly. It's fun to bring in that playful hypothetical aspect without actually claiming a specific birthday!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Crafting a playful response**\n\nI'm focusing on providing a playful, hypothetical answer in Korean. I want to mention how a birthdate of November 30 would make someone a Sagittarius. I’ll playfully say something like, \"If I had to choose, I'd say Sagittarius fits well due to curiosity and knowledge.\" I think it’s important to keep it concise and friendly. It's fun to bring in that playful hypothetical aspect without actually claiming a specific birthday!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 135,
+      "total_tokens": 158,
+      "cost": 0.00698,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00698,
+        "upstream_inference_prompt_cost": 0.00023,
+        "upstream_inference_completions_cost": 0.00675
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 45,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

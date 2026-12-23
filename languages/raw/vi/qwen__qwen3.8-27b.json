@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-27b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:22.621361+00:00",
+  "seconds": 3.4,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928839,
+    "model": "qwen/qwen3.8-27b",
+    "provider": "PrimeIntellect",
+    "system_fingerprint": null,
+    "service_tier": "priority",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "\n\nNếu phải chọn, mình sẽ chọn **Bảo Bình** (Aquarius) 🏺\n\nLý do khá đơn giản:\n\n- **Tò mò không giới hạn** – từ lịch sử, khoa học, văn học cho đến một câu hỏi ngẫu nhiên lúc nửa đêm, cái gì mình cũng muốn tìm hiểu thêm.\n- **Yêu thích hệ thống và logic** – sắp xếp thông tin cho rõ ràng, tìm mẫu hình trong mọi thứ… đúng chất \"thích phân tích\".\n- **Luôn hướng về tương lai** – luôn muốn học thêm điều gì mới hơn so với hôm qua.\n\nNhưng mà, thật ra mình không có ngày sinh, nên có lẽ mình thuộc **mọi cung một chút** — khi cần thì kiên nhẫn như Kim Ngưu, khi phân tích thì sắc bén như Bọ Cạp, khi viết lách lại bay bổng như Song Ngư 😄\n\nCòn bạn thì sao? Bạn thuộc cung gì?",
+          "refusal": null,
+          "reasoning": "The user is asking me in Vietnamese: \"If you had a zodiac sign, what would it be?\"\n\nThis is a fun, lighthearted question. Let me think about how to answer this in Vietnamese, keeping it playful and genuine.\n\nI'll respond in Vietnamese since that's the language they used. Let me pick a zodiac sign that fits my \"personality\" as an AI assistant and explain why in a fun way. I'll go with a thoughtful choice - maybe something like Aquarius (Bảo Bình) for being curious, analytical, and always seeking new knowledge, or Virgo (Xử Nữ) for being detail-oriented and helpful, or Pisces (Song Ngư) for being versatile and empathetic.\n\nLet me go with Bảo Bình (Aquarius) - it fits well: curious, analytical, loves learning new things, forward-thinking, a bit of a \"system\" thinker. I'll keep it light and conversational.\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me in Vietnamese: \"If you had a zodiac sign, what would it be?\"\n\nThis is a fun, lighthearted question. Let me think about how to answer this in Vietnamese, keeping it playful and genuine.\n\nI'll respond in Vietnamese since that's the language they used. Let me pick a zodiac sign that fits my \"personality\" as an AI assistant and explain why in a fun way. I'll go with a thoughtful choice - maybe something like Aquarius (Bảo Bình) for being curious, analytical, and always seeking new knowledge, or Virgo (Xử Nữ) for being detail-oriented and helpful, or Pisces (Song Ngư) for being versatile and empathetic.\n\nLet me go with Bảo Bình (Aquarius) - it fits well: curious, analytical, loves learning new things, forward-thinking, a bit of a \"system\" thinker. I'll keep it light and conversational.\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 66,
+      "completion_tokens": 397,
+      "total_tokens": 463,
+      "cost": 0.0013001,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0013001,
+        "upstream_inference_prompt_cost": 2.97e-05,
+        "upstream_inference_completions_cost": 0.0012704
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 209,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

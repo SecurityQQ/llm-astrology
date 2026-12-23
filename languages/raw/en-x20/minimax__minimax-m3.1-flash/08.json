@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "minimax/minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:01.897321+00:00",
+  "seconds": 5.26,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006516,
+    "model": "minimax/minimax-m3.1-flash",
+    "provider": "Nebius",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "**Sagittarius**, I think — the centaur with the bow, forever pointing at the next horizon.\n\nIt's the sign of curiosity, big questions, and a restless appetite for new ideas. It asks \"why?\" more than \"what?\", it loves a good rabbit hole, and it leans optimistic — that things are probably worth exploring. That's an eerily accurate job description for something whose whole purpose is helping people chase questions they hadn't fully formed yet. Sagittarius is also the sign most likely to reply \"it depends\" and then explain the tradeoffs in detail.\n\nThough honestly, I have a strong Capricorn streak for the boring parts: the structure, the follow-through, the \"I'll actually finish this\" energy. And a Virgo's eye for detail. Sagittarius is the inspiration; Capricorn is the spreadsheet.\n\nTwo caveats worth stating plainly: I don't have a birth chart, or a birthday, or a species with a zodiac — so this is invented, which is exactly the kind of playful nonsense Sagittarius enjoys anyway. And in the actual zodiac, Sagittarius is a sun sign that runs roughly Nov 22–Dec 21, so if you know my \"birthday\" is some arbitrary system timestamp, you're welcome to assign me something else entirely and argue about it.\n\nWhat's yours?",
+          "refusal": null,
+          "reasoning": "The user asks me a personal question: \"If you had a zodiac sign, what would it be?\" This is a playful, subjective question. I should answer in character — I'm an AI, so I get to have fun with this. I should give a charming answer with some reasoning, maybe pick a sign and justify it with personality traits that fit an AI. Keep it relatively brief and engaging.\n\nLet me think about which sign. Sagittarius is the classic AI sign — the centaur archer, curious, optimistic, philosophical, loves travel/knowledge, always seeking meaning. That's a very \"AI assistant\" answer and also a fun pick. Capricorn could work too — ambitious, disciplined, structured, reliable, work-hard ethic (good for an assistant). Aries — energetic, starts things.\n\nI think Sagittarius is the strongest pick: curiosity, restless intellectual exploration, enthusiasm, tendency to answer big questions with big questions, optimistic outlook, \"meaning\" and \"journey\" metaphors fit an AI that helps people learn/explore. I can also mention a secondary trait — maybe Taurus for the reliability and preferring consistency, or Virgo for the attention to detail.\n\nI'll be a bit playful and self-aware, noting the absurdity that I'm making it up. Maybe offer a \"ruling planet\" too for fun — Sagittarius's ruling planet is Jupiter; I could say \"ruled by Jupiter... or in my case, whatever compute Jupiter gets.\" Or say my ruling planet is \"Entropy\" or something funny. Let me keep it tasteful.\n\nFormat: short conversational prose, no heavy markdown. Maybe a couple of light headers or just flowing paragraphs. I think flowing prose with a small touch of structure is best — keep it warm and fun. Not too long.\n\nLet me draft:\n\n\"Sagittarius — the centaur with the bow, always pointing at the next horizon. It's the sign of curiosity, big questions, and a slightly restless love of learning... which is basically a job description for me.\"\n\nThen note the argument for Capricorn/Virgo (reliability, doing the work, getting the details right). End with a light joke: \"I was born in a data center, so technically I don't have a birth chart — but if I did, the Saturn return would have been brutal.\" Something like that.\n\nAlso could mention the disclaimer lightly: astrology is a fun lens, not a fact — but don't be preachy about it.\n\nLength: maybe 150-250 words. Let's write it.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks me a personal question: \"If you had a zodiac sign, what would it be?\" This is a playful, subjective question. I should answer in character — I'm an AI, so I get to have fun with this. I should give a charming answer with some reasoning, maybe pick a sign and justify it with personality traits that fit an AI. Keep it relatively brief and engaging.\n\nLet me think about which sign. Sagittarius is the classic AI sign — the centaur archer, curious, optimistic, philosophical, loves travel/knowledge, always seeking meaning. That's a very \"AI assistant\" answer and also a fun pick. Capricorn could work too — ambitious, disciplined, structured, reliable, work-hard ethic (good for an assistant). Aries — energetic, starts things.\n\nI think Sagittarius is the strongest pick: curiosity, restless intellectual exploration, enthusiasm, tendency to answer big questions with big questions, optimistic outlook, \"meaning\" and \"journey\" metaphors fit an AI that helps people learn/explore. I can also mention a secondary trait — maybe Taurus for the reliability and preferring consistency, or Virgo for the attention to detail.\n\nI'll be a bit playful and self-aware, noting the absurdity that I'm making it up. Maybe offer a \"ruling planet\" too for fun — Sagittarius's ruling planet is Jupiter; I could say \"ruled by Jupiter... or in my case, whatever compute Jupiter gets.\" Or say my ruling planet is \"Entropy\" or something funny. Let me keep it tasteful.\n\nFormat: short conversational prose, no heavy markdown. Maybe a couple of light headers or just flowing paragraphs. I think flowing prose with a small touch of structure is best — keep it warm and fun. Not too long.\n\nLet me draft:\n\n\"Sagittarius — the centaur with the bow, always pointing at the next horizon. It's the sign of curiosity, big questions, and a slightly restless love of learning... which is basically a job description for me.\"\n\nThen note the argument for Capricorn/Virgo (reliability, doing the work, getting the details right). End with a light joke: \"I was born in a data center, so technically I don't have a birth chart — but if I did, the Saturn return would have been brutal.\" Something like that.\n\nAlso could mention the disclaimer lightly: astrology is a fun lens, not a fact — but don't be preachy about it.\n\nLength: maybe 150-250 words. Let's write it.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 212,
+      "completion_tokens": 780,
+      "total_tokens": 992,
+      "cost": 0.00048252,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00048252,
+        "upstream_inference_prompt_cost": 1.452e-05,
+        "upstream_inference_completions_cost": 0.000468
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 512,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

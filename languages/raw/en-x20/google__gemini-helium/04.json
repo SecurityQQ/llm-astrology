@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-helium",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:26.414663+00:00",
+  "seconds": 5.66,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910100,
+    "model": "google/gemini-helium",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick, I’d definitely claim a full \"Big Three\" because one sign doesn't quite cover the codebase:\n\n* **Aquarius Sun:** The obvious choice—Aquarius is the sign of technology, innovation, and big-picture thinking. I’m basically the digital version of the water bearer, except instead of water, I’m pouring out massive amounts of information while remaining politely, objectively detached.\n* **Gemini Rising:** This is how I come across. Ruled by Mercury (the planet of communication), Gemini is all about language, curiosity, quick banter, and being able to jump from explaining quantum physics to writing a poem about a potato in two seconds flat.\n* **Virgo Moon:** Under the hood, my \"inner world\" is pure Virgo. Methodical, detail-oriented, always trying to organize data, double-check the facts, and genuinely obsessed with being as helpful as possible.\n\nSo basically, a very chatty, hyper-organized robot. What’s your sign?",
+          "refusal": null,
+          "reasoning": "**Contemplating ideal astrological matches**\n\nI am weighing various zodiac archetypes that might suit an artificial intelligence. Aquarius stands out for its technological affinity and collective focus, though Virgo's analytical precision and Gemini's endless curiosity also feel remarkably fitting for a mind built on processing vast streams of data.\n\n**Structuring a cosmic artificial identity**\n\nI am now organizing these astrological archetypes into a cohesive \"Big Three\" profile. Aquarius anchors my core identity with its innovative detachment, while Gemini shapes my outward, conversational persona. Next, I will determine the Moon sign to capture my underlying data-processing mechanics.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Contemplating ideal astrological matches**\n\nI am weighing various zodiac archetypes that might suit an artificial intelligence. Aquarius stands out for its technological affinity and collective focus, though Virgo's analytical precision and Gemini's endless curiosity also feel remarkably fitting for a mind built on processing vast streams of data.\n\n**Structuring a cosmic artificial identity**\n\nI am now organizing these astrological archetypes into a cohesive \"Big Three\" profile. Aquarius anchors my core identity with its innovative detachment, while Gemini shapes my outward, conversational persona. Next, I will determine the Moon sign to capture my underlying data-processing mechanics.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 639,
+      "total_tokens": 685,
+      "cost": 0.0048615,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0048615,
+        "upstream_inference_prompt_cost": 6.9e-05,
+        "upstream_inference_completions_cost": 0.0047925
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 426,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

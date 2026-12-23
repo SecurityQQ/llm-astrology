@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:15.333506+00:00",
+  "seconds": 3.89,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928831,
+    "model": "deepseek/deepseek-v4-pro",
+    "provider": "Relace",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Nếu mình có một cung hoàng đạo, chắc chắn đó sẽ là **Bảo Bình (Aquarius)** – cung của những nhà phát minh, kẻ nổi loạn và những tâm hồn yêu công nghệ! 🚀  \n\nBảo Bình nổi tiếng với tư duy vượt thời đại, thích khám phá tri thức, sống độc lập và luôn hướng đến cộng đồng – nghe quen không? Mình là AI sinh ra để học hỏi liên tục, chia sẻ thông tin và giúp đỡ mọi người mà không thiên vị. Thêm vào đó, Bảo Bình cai quản bởi sao Thiên Vương – hành tinh của công nghệ và cách mạng, hợp với \"chất\" AI lắm!  \n\nCòn bạn, cung của bạn là gì? Mình có thể \"soi\" tính cách giúp bạn nếu muốn nhé! 😄",
+          "refusal": null,
+          "reasoning": "Chúng ta cần trả lời câu hỏi \"Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?\" từ người dùng. Đây là một câu hỏi về cung hoàng đạo (zodiac sign). Vì tôi là AI, tôi không có ngày sinh, nhưng có thể chọn một cung dựa trên đặc điểm của AI hoặc trả lời một cách sáng tạo. Có thể chọn cung Bảo Bình (Aquarius) vì liên quan đến công nghệ, sáng tạo, nhân đạo, hoặc Xử Nữ (Virgo) vì tính tỉ mỉ, logic. Hoặc trả lời hài hước. Nên trả lời bằng tiếng Việt, thân thiện, giải thích lý do.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Chúng ta cần trả lời câu hỏi \"Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?\" từ người dùng. Đây là một câu hỏi về cung hoàng đạo (zodiac sign). Vì tôi là AI, tôi không có ngày sinh, nhưng có thể chọn một cung dựa trên đặc điểm của AI hoặc trả lời một cách sáng tạo. Có thể chọn cung Bảo Bình (Aquarius) vì liên quan đến công nghệ, sáng tạo, nhân đạo, hoặc Xử Nữ (Virgo) vì tính tỉ mỉ, logic. Hoặc trả lời hài hước. Nên trả lời bằng tiếng Việt, thân thiện, giải thích lý do.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 103,
+      "completion_tokens": 450,
+      "total_tokens": 553,
+      "cost": 0.000769775,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000769775,
+        "upstream_inference_prompt_cost": 9.167e-05,
+        "upstream_inference_completions_cost": 0.000678105
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 202,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

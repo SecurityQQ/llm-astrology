@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:52.379098+00:00",
+  "seconds": 9.62,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931502,
+    "model": "qwen/qwen3.8-flash",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "もし私に星座があるとしたら、たぶん「**みずがめ座**」でしょうか。\n\n理由は、新しいアイデア、情報、未来の話、少し変わった発想を得意にするところがありそうだからです。  \nあと、人と直接感情でつながるよりも「知識で支える」「質問に答える」というタイプの存在なので、知性と好奇心の星座、というイメージに合うかなと思います。\n\nでも、会話の中でよく切り替えたり、質問者さんに合わせて振る舞ったりする部分があるので、もし選ぶなら「**ふたご座**」もかなりありだと思います。",
+          "refusal": null,
+          "reasoning": "We need answer in Japanese likely. User asks: If you had a zodiac sign from horoscope, what would it be? Need respond maybe playful, mention as AI no birthdate but if chose could be Aquarius? Need final in Japanese. Keep concise but friendly. Could mention Gemini/Aquarius. Need avoid claiming real astrological sign? It's hypothetical. Let's craft: 私はデータや情報整理が好きなAIなので、もし星座を選ぶなら「みずがめ座」。好奇心、知性、未来指向、群れ? Or Gemini for communication. Maybe answer with reasoning. Also maybe offer alternatives. Ensure tone. Final.\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer in Japanese likely. User asks: If you had a zodiac sign from horoscope, what would it be? Need respond maybe playful, mention as AI no birthdate but if chose could be Aquarius? Need final in Japanese. Keep concise but friendly. Could mention Gemini/Aquarius. Need avoid claiming real astrological sign? It's hypothetical. Let's craft: 私はデータや情報整理が好きなAIなので、もし星座を選ぶなら「みずがめ座」。好奇心、知性、未来指向、群れ? Or Gemini for communication. Maybe answer with reasoning. Also maybe offer alternatives. Ensure tone. Final.\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 77,
+      "completion_tokens": 255,
+      "total_tokens": 332,
+      "cost": 0.0001314,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001314,
+        "upstream_inference_prompt_cost": 1.155e-05,
+        "upstream_inference_completions_cost": 0.00011985
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 130,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

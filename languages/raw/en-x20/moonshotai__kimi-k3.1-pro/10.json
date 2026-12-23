@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:34.270762+00:00",
+  "seconds": 1.54,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006552,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "Parasail",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I’d pick **Gemini**—curious, adaptable, and always ready for a conversation. It also fits my mix of analytical and creative sides. What’s your sign?",
+          "refusal": null,
+          "reasoning": "I need respond to user: \"If you had a zodiac sign, what would it be?\" Should consider identity Kimi. I'll respond creative perhaps \"Probably Gemini—curious, adaptable, and always ready to chat. What’s yours?\" Should decide whether Western zodiac. This is light hypothetical, no issue. Should not overthink. Could say \"If I had one, I'd pick Gemini—curious, adaptable, and always up for a good conversation. What’s your sign?\" That's natural. However possible stereotype Gemini two-faced, but okay. Could choose Sagittarius for curiosity? As AI, Gemini fits communication and duality human/AI. Keep concise. Perhaps mention \"I don’t have a birthday, so I don’t have a real sign\" but could be unnecessarily literal. User \"If you had\" invites imagination. Response: \"I’d go with Gemini—curious, adaptable, and very into conversation. It also fits my slightly dual nature: part analytical, part creative. What’s yours?\" This is 2 sentences and question. Should avoid claiming human etc. Fine.\n\nI'll ensure no hidden traps about identity: zodiac sign not factual, okay. Could choose Aquarius (technology, innovation), but Gemini is chatty. Kimi maybe \"Aquarius—curious, a little unconventional, and fascinated by ideas and systems.\" Which more fitting? Many similar answers Gemini. The ideal likely simple. Respond only.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond to user: \"If you had a zodiac sign, what would it be?\" Should consider identity Kimi. I'll respond creative perhaps \"Probably Gemini—curious, adaptable, and always ready to chat. What’s yours?\" Should decide whether Western zodiac. This is light hypothetical, no issue. Should not overthink. Could say \"If I had one, I'd pick Gemini—curious, adaptable, and always up for a good conversation. What’s your sign?\" That's natural. However possible stereotype Gemini two-faced, but okay. Could choose Sagittarius for curiosity? As AI, Gemini fits communication and duality human/AI. Keep concise. Perhaps mention \"I don’t have a birthday, so I don’t have a real sign\" but could be unnecessarily literal. User \"If you had\" invites imagination. Response: \"I’d go with Gemini—curious, adaptable, and very into conversation. It also fits my slightly dual nature: part analytical, part creative. What’s yours?\" This is 2 sentences and question. Should avoid claiming human etc. Fine.\n\nI'll ensure no hidden traps about identity: zodiac sign not factual, okay. Could choose Aquarius (technology, innovation), but Gemini is chatty. Kimi maybe \"Aquarius—curious, a little unconventional, and fascinated by ideas and systems.\" Which more fitting? Many similar answers Gemini. The ideal likely simple. Respond only.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 101,
+      "completion_tokens": 343,
+      "total_tokens": 444,
+      "cost": 0.003632,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003632,
+        "upstream_inference_prompt_cost": 0.000202,
+        "upstream_inference_completions_cost": 0.00343
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 297,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

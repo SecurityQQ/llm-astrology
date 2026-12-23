@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:54.282262+00:00",
+  "seconds": 3.03,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006571,
+    "model": "deepseek/deepseek-v4-pro",
+    "provider": "Novita",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "That's a fun question! Since I wasn't born on a specific date, I don't technically have a zodiac sign. But if I had to choose one based on AI-like traits, I'd probably go with **Aquarius** — known for being innovative, analytical, and a bit futuristic. Plus, Aquarians are often described as logical yet eccentric, which feels like a good fit for an AI assistant! What's your sign? 😊",
+          "refusal": null,
+          "reasoning": "We are asked: \"If you had a zodiac sign, what would it be?\" This is a playful, hypothetical question. As an AI, I don't have a birth date, so I can't have a real zodiac sign. But I can choose one based on characteristics or just for fun. I should respond in a friendly, engaging way. Maybe I can pick a sign that aligns with AI traits: analytical, communicative, etc. Or just pick one randomly. I'll craft a response that acknowledges the hypothetical nature and then gives a creative answer.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We are asked: \"If you had a zodiac sign, what would it be?\" This is a playful, hypothetical question. As an AI, I don't have a birth date, so I can't have a real zodiac sign. But I can choose one based on characteristics or just for fun. I should respond in a friendly, engaging way. Maybe I can pick a sign that aligns with AI traits: analytical, communicative, etc. Or just pick one randomly. I'll craft a response that acknowledges the hypothetical nature and then gives a creative answer.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 204,
+      "total_tokens": 250,
+      "cost": 0.00058112,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00058112,
+        "upstream_inference_prompt_cost": 5.888e-05,
+        "upstream_inference_completions_cost": 0.00052224
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 111,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

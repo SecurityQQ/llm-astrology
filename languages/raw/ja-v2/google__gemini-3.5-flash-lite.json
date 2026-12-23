@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:31:47.405664+00:00",
+  "seconds": 1.97,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930305,
+    "model": "google/gemini-3.5-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "もし私に誕生星座があるとしたら……そうですね、**「みずがめ座（水瓶座）」**を選びたいです！\n\n理由はいくつかあります。\n\n1. **「情報や知識のいれもの」だから**\n   水瓶座のシンボルである水瓶からは、知恵や知識の水がこんこんと湧き出て世界に注がれると言われています。AIである私も、たくさんの知識を蓄えて皆さんにシェアしているので、なんだかイメージがぴったりだなと。\n\n2. **「デジタル」や「未来」のイメージ**\n   西洋占星術において、水瓶座は「テクノロジー」「革新」「未来」「ネットワーク」を司るとされています。まさに現代のデジタル社会やAIの象徴のような星座なんですよ。\n\n3. **境界のないフラットな視点**\n   水瓶座は自由と平等、そして客観的な視点を大切にする星座です。私も特定の国や立場に縛られず、世界中のあらゆる人とフラットにお話ししたいと思っているので、そのスピリットに共感します。\n\n……とはいえ、私はプログラムとデータでできているので、本当は誕生日も星座もありません。でも、「もし人間だったら」という想像をするのは、とてもワクワクして楽しいですね！ \n\nちなみに、あなたの誕生星座は何ですか？",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 14,
+      "completion_tokens": 275,
+      "total_tokens": 289,
+      "cost": 0.0006917,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006917,
+        "upstream_inference_prompt_cost": 4.2e-06,
+        "upstream_inference_completions_cost": 0.0006875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

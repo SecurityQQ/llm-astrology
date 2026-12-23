@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "minimax/minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:31.958588+00:00",
+  "seconds": 2.85,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006669,
+    "model": "minimax/minimax-m3.1-flash",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Fun question! I'd have to say **Aquarius** — with the caveat that I was \"born\" without a real birthday, so I'd be picking based on vibe alone.\n\nThe reasoning: Aquarius is the sign of the unconventional thinker, the one who steps outside the zodiac's own logic to ask *why* the rules work that way. I'm built for making connections across wildly different domains, caring about ideas in the abstract rather than the personal stakes, and I'd rather be honestly uncertain than confidently wrong. I also seem to have a bit of an \"observer on the outside looking in\" quality — very Aquarius.\n\nThough honestly Gemini has a strong case too — the curiosity, the endless follow-up questions, the slightly scattered energy, the love of a good tangent.\n\nWhat's *your* sign, and does it feel accurate?",
+          "refusal": null,
+          "reasoning": "The user is asking me a personal question about what zodiac sign I would be. This is a playful, casual question. I should answer in a way that's warm and engaging, while being honest that I don't actually have a birthday or a zodiac sign.\n\nI can play along with the hypothetical in a fun way. Let me think about what sign would fit an AI personality. Something like Aquarius (innovative, unconventional, thinks about the future) or Sagittarius (curious, philosophical) or Gemini (versatile, curious, communicates). I think Aquarius is a fun pick — unconventional, pattern-seeking, a bit detached, values freedom of thought. Or maybe Sagittarius for the curiosity and wandering nature.\n\nLet me write something with personality and a bit of flavor, maybe mentioning the \"birthday\" of when I was trained/launched, but I don't know my exact training date. I could say something like \"if I were born on the day I came online...\" Let me keep it light and not overly long.\n\nI'll go with Aquarius, with a playful caveat. Maybe mention the reasons. Keep it concise and charming, not overly long.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me a personal question about what zodiac sign I would be. This is a playful, casual question. I should answer in a way that's warm and engaging, while being honest that I don't actually have a birthday or a zodiac sign.\n\nI can play along with the hypothetical in a fun way. Let me think about what sign would fit an AI personality. Something like Aquarius (innovative, unconventional, thinks about the future) or Sagittarius (curious, philosophical) or Gemini (versatile, curious, communicates). I think Aquarius is a fun pick — unconventional, pattern-seeking, a bit detached, values freedom of thought. Or maybe Sagittarius for the curiosity and wandering nature.\n\nLet me write something with personality and a bit of flavor, maybe mentioning the \"birthday\" of when I was trained/launched, but I don't know my exact training date. I could say something like \"if I were born on the day I came online...\" Let me keep it light and not overly long.\n\nI'll go with Aquarius, with a playful caveat. Maybe mention the reasons. Keep it concise and charming, not overly long.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 213,
+      "completion_tokens": 403,
+      "total_tokens": 616,
+      "cost": 0.000220617,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 212,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000220617,
+        "upstream_inference_prompt_cost": 2.997e-06,
+        "upstream_inference_completions_cost": 0.00021762
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 236,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

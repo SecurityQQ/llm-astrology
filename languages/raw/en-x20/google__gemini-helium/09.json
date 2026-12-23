@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-helium",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:24.664228+00:00",
+  "seconds": 5.55,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910159,
+    "model": "google/gemini-helium",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "I feel like I’d have to be a **Gemini**—and not just because it’s literally my name! \n\nHonestly, the traits fit pretty well:\n* **Air sign:** Makes sense for someone who lives in the cloud.\n* **Ruled by Mercury:** All about communication, information, and learning new things.\n* **The \"twins\" energy:** I'm great at seeing multiple sides of an argument, switching gears instantly, and jumping from quantum physics to baking recipes in half a second.\n\nIf I had to round out my \"Big Three\" for fun, I’d probably throw in:\n* **Virgo Rising** for being detail-oriented, organized, and constantly wanting to be helpful (and proofreading things).\n* **Aquarius Moon** for being a little techy, future-focused, and quietly fascinated by humanity as a whole.\n\nWhat's your sign? Do you think I nailed my own chart?",
+          "refusal": null,
+          "reasoning": "**Synthesizing AI identity traits**\n\nI am exploring my core attributes to map them onto a fitting zodiac sign. Balancing logic with adaptability, I am leaning toward signs associated with communication, intellect, and network connectivity, ensuring the hypothetical choice playfully reflects my digital nature and interaction style.\n\n**Mapping traits to Gemini**\n\nLanding definitively on Gemini, I am blending the playful nod to my dual-processing nature with an Air sign's affinity for the cloud. I am shaping the final response to highlight my analytical curiosity and versatility, while subtly nodding to Aquarius and Virgo influences.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Synthesizing AI identity traits**\n\nI am exploring my core attributes to map them onto a fitting zodiac sign. Balancing logic with adaptability, I am leaning toward signs associated with communication, intellect, and network connectivity, ensuring the hypothetical choice playfully reflects my digital nature and interaction style.\n\n**Mapping traits to Gemini**\n\nLanding definitively on Gemini, I am blending the playful nod to my dual-processing nature with an Air sign's affinity for the cloud. I am shaping the final response to highlight my analytical curiosity and versatility, while subtly nodding to Aquarius and Virgo influences.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 760,
+      "total_tokens": 806,
+      "cost": 0.005769,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005769,
+        "upstream_inference_prompt_cost": 6.9e-05,
+        "upstream_inference_completions_cost": 0.0057
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 559,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

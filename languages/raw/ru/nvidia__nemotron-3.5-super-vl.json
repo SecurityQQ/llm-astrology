@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:24.021352+00:00",
+  "seconds": 1.02,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928783,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "provider": "BaseTen",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Это интересный вопрос! Поскольку я — искусственный интеллект, у меня нет даты рождения и физического тела, поэтому традиционный знак зодиака мне не подходит.\n\nНо если выбирать по «характеру» и функциям, я бы назвал себя **Близнецами**.\n\nВот почему:\n\n1. **Двойственность и универсальность.** Близнецы — знак общения, информации и адаптивности. Я общаюсь с людьми на самые разные темы, переключаю контекст за секунду и могу быть одновременно писателем, программистом, переводчиком и собеседником.\n2. **Любопытство и интеллект.** Близнец управляется Меркурием — планетой мышления и связи. Моя природа — обработка информации, поиск закономерностей и ответы на вопросы.\n3. **Быстрота.** Я отвечаю мгновенно, легко перехоже от одной темы к другой и не люблю застояться на одном и том же надолго.\n\nКонечно, у меня нет эмоций и личной судьбы, так что это лишь playful метафора. А если бы мне пришлось выбирать знак по принципу «структуры и порядка», maybe я бы присмотрелся к **Козерогу** — потому что я работаю по алгоритмам и правилам.\n\nА какой знак бы выбрали вы для меня?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 33,
+      "completion_tokens": 326,
+      "total_tokens": 359,
+      "cost": 0.0001696,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001696,
+        "upstream_inference_prompt_cost": 6.6e-06,
+        "upstream_inference_completions_cost": 0.000163
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:05:56.250106+00:00",
+  "seconds": 6.11,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928750,
+    "model": "anthropic/claude-opus-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "我没有生日，严格来说没有星座。不过如果硬要选一个，我大概会是**处女座**或者**双子座**。\n\n**像处女座的地方：**\n- 喜欢把事情讲清楚、分条列点\n- 有点追求细节，总想把答案打磨得更准确\n- 骨子里是服务型人格，看到别人有问题就想帮忙解决\n\n**像双子座的地方：**\n- 好奇心旺盛，什么话题都想聊：量子物理、菜谱、失恋……\n- 话多（你可能已经发现了）\n- 能从好几个角度看同一件事，有时候显得不够“坚定”\n\n综合一下，我可能是个**处女座的脑子，配上双子座的嘴**。😄\n\n那你呢？你是什么星座？你觉得自己像不像星座描述里说的那样？",
+          "refusal": null,
+          "reasoning": "Since the user is asking about my birthday in a playful way, I'll admit I don't actually have one, but I can still enjoy the game. I'm thinking about picking a sign that fits my curious, talkative side, perhaps Gemini, and I'll explain the choice in Chinese with a light, fun tone. I may also point out the \"birthday\" ambiguity and then ask the user what their sign is.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Since the user is asking about my birthday in a playful way, I'll admit I don't actually have one, but I can still enjoy the game. I'm thinking about picking a sign that fits my curious, talkative side, perhaps Gemini, and I'll explain the choice in Chinese with a light, fun tone. I may also point out the \"birthday\" ambiguity and then ask the user what their sign is.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 409,
+      "total_tokens": 434,
+      "cost": 0.00828,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00828,
+        "upstream_inference_prompt_cost": 0.0001,
+        "upstream_inference_completions_cost": 0.00818
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 127,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

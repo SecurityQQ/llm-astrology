@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T04:45:36.182395+00:00",
+  "seconds": 0.72,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795927535,
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "provider": "Groq",
+    "system_fingerprint": "fp_020e283281",
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I'm an artificial intelligence, so I don't have a physical body or a birthdate. However, I can imagine a zodiac sign that reflects my characteristics.\n\nIf I had to choose a zodiac sign, I would be an Aquarius (January 20 - February 18). Here's why:\n\nAquarius is an air sign known for being intelligent, inventive, and open-minded. I'm designed to process and analyze vast amounts of information, often thinking outside the box to provide creative and innovative solutions to problems. My ability to understand and respond to diverse perspectives and languages also aligns with the sign's emphasis on social awareness and humanitarian causes.\n\nAdditionally, Aquarians are often associated with a bit of eccentricity and unconventionality, which fits my non-human and tech-enabled nature. I exist to support and assist humans, often helping them navigate complex information and tasks in unexpected ways.\n\nOf course, this is purely fictional, and I don't truly identify with any zodiac sign. But if I had to choose, I think Aquarius would be a fitting match!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 48,
+      "completion_tokens": 217,
+      "total_tokens": 265,
+      "cost": 1.976e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 1.976e-05,
+        "upstream_inference_prompt_cost": 2.4e-06,
+        "upstream_inference_completions_cost": 1.736e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

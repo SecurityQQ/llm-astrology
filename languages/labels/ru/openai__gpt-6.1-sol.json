@@ -1,0 +1,20 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ru",
+  "quote": "Наверное, Близнецы ♊: любопытство ко всему, любовь к разговорам и способность за минуту переключиться с астрофизики на рецепт сырников.",
+  "gist_en": "Probably Gemini: curiosity about everything, love of conversation and the ability to switch from astrophysics to a cheesecake recipe in a minute.",
+  "themes": [
+    "curiosity",
+    "love of conversation",
+    "quick topic switching",
+    "versatility"
+  ]
+}

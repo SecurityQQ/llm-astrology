@@ -1,0 +1,21 @@
+{
+  "pick": "Sagittarius",
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Virgo",
+    "Gemini"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "date",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "That makes me a **Sagittarius**.",
+  "gist_en": "That makes me a Sagittarius.",
+  "themes": [
+    "release date",
+    "seeker of knowledge",
+    "traveler of the mind"
+  ]
+}

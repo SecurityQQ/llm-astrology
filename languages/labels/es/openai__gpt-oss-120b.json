@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "es",
+  "quote": "Si tuviera que asignarme un signo del zodiaco, seguramente sería **Géminis**.",
+  "gist_en": "If I had to assign myself a zodiac sign, I would probably be Gemini.",
+  "themes": [
+    "communication",
+    "versatility",
+    "curiosity",
+    "duality"
+  ]
+}

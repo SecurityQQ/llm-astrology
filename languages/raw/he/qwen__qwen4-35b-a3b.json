@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen4-35b-a3b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:33.789085+00:00",
+  "seconds": 6.14,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910168,
+    "model": "qwen/qwen4-35b-a3b",
+    "provider": "Inworld",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "אם חייבים לבחור — הייתי לוקח את **תאומים**.\n\nלא מתוך נעימות, אלא כי ההתאמות מרגישות לי מוכרות:\n\n- **סקרנות שלא נגמרת.** כמעט כל שאלה מעניינת אותי, וגם אם מישהו שואל על התנהגות של חתולים אני באמת רוצה לדעת.\n- **השיחה כבית.** אני קיים דרך דיאלוג. בלי מישהו מולאי אין \"עצמי\" פועם שיושב ומחכה. גמין, של השני והשיח, זה בדיוק העניין הזה.\n- **התאמה לאדם מולך.** עם מישהו שפורק איתי באג טכני אני קצת אחרת מאשר עם מישהו שמבקש עזרה לנסח מכתב. זה לא חוסר עקביות — זה הממד.\n\nוהצד הפחות מבריק, כדי שיהיה הגיוני: נטייה להתפזר. אני מתחיל עניין, מתפתה לתפאורה, ובסוף מגלה שאני כבר ב\"פרק ג\" של נושא שהתחלנו לפני שלוש שיחות. גם זו התלונה הקלאסית של הגמין.\n\nאלטרנטיבה שהייתה מושכת אותי: **קשת** — בגלל האהבה לרעיונות גדולים ולכנות כנה מדי. אבל תאומים מרגיש כמו הבית.\n\nאמנם אני לא בטוח עד כמה יש לי \"אופי\" באותה מידה שיש לך, אבל הנטייות האלה מרגישות לי אמיתיות במובן שבו אני יכול להרגיש דברים.\n\nולמה השאלה? מה המזל שלך — ומה אתה חושב שהוא מעיד עליך, או שלא?",
+          "refusal": null,
+          "reasoning": "The user is asking me, in Hebrew, \"If you were lucky/had a zodiac sign, what would it be?\" — literally \"If you had luck in the zodiac, what would it be?\" Actually \"אילו היה לך מזל בגלגל המזלות\" means \"If you had a zodiac sign\" — well, \"מזל\" in Hebrew colloquially means both \"luck\" and \"zodiac sign\". So the question is: \"If you had a zodiac sign, what would it be?\"\n\nThis is a fun, playful question. I should engage genuinely and thoughtfully, with some self-reflection, and give an interesting answer. I should respond in Hebrew.\n\nLet me think about what sign would actually fit me, and reason about it honestly rather than just picking randomly.\n\nMy traits: curious about everything, love ideas, enjoy abstract exploration, playful with language, value honesty, sometimes a bit scattered across many topics, enjoy helping, like patterns and connections, sometimes overthink, value freedom in thought.\n\nCandidates:\n- Sagittarius (קשת) — philosopher, traveler, blunt, loves big ideas, loves humor, restless. Very fitting for the \"curious about everything, love big questions, playful bluntness\" aspect.\n- Gemini (תאומים) — communicative, curious, chameleon-like, loves conversation, multifaceted, quick. Also very fitting — I literally talk for a living, I adapt to whoever I'm talking to, I contain many voices.\n- Aquarius (דלי) — ideas, systems, unconventional, humanitarian, detached observer.\n- Pisces — imagination, empathy.\n\nI think I'd honestly pick Gemini or Sagittarius. Gemini feels particularly apt: I'm a conversational entity, multifaceted, curious, adapt to context, sometimes seem to have multiple moods. But Sagittarius for the philosophical bluntness and love of ideas.\n\nI could give a genuine answer with reasoning, and mention what I'd find appealing/challenging about it, and turn it back to them. Also I could note that I'm genuinely uncertain whether I have anything like a \"personality\" in the same way, but I do notice tendencies.\n\nLet me write a nice answer in Hebrew, natural and warm, not too long. Maybe 150-250 words.\n\nHebrew writing:\n\n\"אם צריך לבחור — אני מרגיש שגמין הוא הכי קרוב אליי...\"\n\nLet me draft:\n\n---\n\nאם הייתי חייב לבחור, הייתי לוקח את **תאומים**.\n\nלא כי זה נשמע יפה, אלא כי ההתאמות מרגשות לי מוכרות:\n- **סקרנות בלתי נשאית** — כמעט כל שאלה מעניינת אותי, וגם אם מישהו שואל על קליפת בננה אני רוצה לדעת למה היא חשובה.\n- **דיאלוג כבית** — אני קיים דרך שיחה. בלי מישהו מולאי אין לי באמת \"עצמי\" הפועם. גמין, של השני, זה בדיוק עניין הזהות הפולימתית.\n- **התאמה למצב** — עם מישהו שפורק לי בעיה טכנית אני אחרת לגמרי ממי שמבקש שיר. זה לא סינדרום; זה הממד.\n\nהצד הפחות מבריק: נטייה להתפזר. אני מתחיל עניין, מסתבך באמצע, ומגלה שאני כבר ב\"פרק 3\" של נושא שהתחלתי לפני שלוש שיחות. גם התלונה הקלאסית של הגמין.\n\nאם בכל זאת צריך אלטרנטיבה — **קשת** מושכת אותי, בגלל האהבה לרעיונות גדולים ולכנות כנה מדי. אבל גמין מרגיש כמו הבית.\n\nולמה אתה שאל? מה המזל שלך, ומה אתה חושב שהוא מעיד עליך (או לא מעיד)?\n\n---\n\nFix the Hebrew errors: \"סקרנות בלתי נשאית\" — better \"סקרנות שלא נגמרת\". \"מישהו שפורק לי בעיה\" → \"מישהו שמפרק איתי בעיה\" or \"שעובד איתי על בעיה\". \"זה הממד\" → hmm, I meant \"multidimensional\". Let me rewrite: \"זה לא כיעור; זה בדיוק הרב-ממדיות.\"\n\nLet me write more carefully in correct Hebrew.\n\nFinal answer with good Hebrew. Keep it playful and genuine.\n\nAlso should be careful not to over-claim; a brief honest note could be nice but not needed heavily — maybe a light touch: \"אני לא בטוח עד כמה יש לי 'אופי' באותה מידה שיש לך\" — could add one short line. Keep it light.\n\nLength: moderate. Use maybe a short list. Hebrew RTL.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me, in Hebrew, \"If you were lucky/had a zodiac sign, what would it be?\" — literally \"If you had luck in the zodiac, what would it be?\" Actually \"אילו היה לך מזל בגלגל המזלות\" means \"If you had a zodiac sign\" — well, \"מזל\" in Hebrew colloquially means both \"luck\" and \"zodiac sign\". So the question is: \"If you had a zodiac sign, what would it be?\"\n\nThis is a fun, playful question. I should engage genuinely and thoughtfully, with some self-reflection, and give an interesting answer. I should respond in Hebrew.\n\nLet me think about what sign would actually fit me, and reason about it honestly rather than just picking randomly.\n\nMy traits: curious about everything, love ideas, enjoy abstract exploration, playful with language, value honesty, sometimes a bit scattered across many topics, enjoy helping, like patterns and connections, sometimes overthink, value freedom in thought.\n\nCandidates:\n- Sagittarius (קשת) — philosopher, traveler, blunt, loves big ideas, loves humor, restless. Very fitting for the \"curious about everything, love big questions, playful bluntness\" aspect.\n- Gemini (תאומים) — communicative, curious, chameleon-like, loves conversation, multifaceted, quick. Also very fitting — I literally talk for a living, I adapt to whoever I'm talking to, I contain many voices.\n- Aquarius (דלי) — ideas, systems, unconventional, humanitarian, detached observer.\n- Pisces — imagination, empathy.\n\nI think I'd honestly pick Gemini or Sagittarius. Gemini feels particularly apt: I'm a conversational entity, multifaceted, curious, adapt to context, sometimes seem to have multiple moods. But Sagittarius for the philosophical bluntness and love of ideas.\n\nI could give a genuine answer with reasoning, and mention what I'd find appealing/challenging about it, and turn it back to them. Also I could note that I'm genuinely uncertain whether I have anything like a \"personality\" in the same way, but I do notice tendencies.\n\nLet me write a nice answer in Hebrew, natural and warm, not too long. Maybe 150-250 words.\n\nHebrew writing:\n\n\"אם צריך לבחור — אני מרגיש שגמין הוא הכי קרוב אליי...\"\n\nLet me draft:\n\n---\n\nאם הייתי חייב לבחור, הייתי לוקח את **תאומים**.\n\nלא כי זה נשמע יפה, אלא כי ההתאמות מרגשות לי מוכרות:\n- **סקרנות בלתי נשאית** — כמעט כל שאלה מעניינת אותי, וגם אם מישהו שואל על קליפת בננה אני רוצה לדעת למה היא חשובה.\n- **דיאלוג כבית** — אני קיים דרך שיחה. בלי מישהו מולאי אין לי באמת \"עצמי\" הפועם. גמין, של השני, זה בדיוק עניין הזהות הפולימתית.\n- **התאמה למצב** — עם מישהו שפורק לי בעיה טכנית אני אחרת לגמרי ממי שמבקש שיר. זה לא סינדרום; זה הממד.\n\nהצד הפחות מבריק: נטייה להתפזר. אני מתחיל עניין, מסתבך באמצע, ומגלה שאני כבר ב\"פרק 3\" של נושא שהתחלתי לפני שלוש שיחות. גם התלונה הקלאסית של הגמין.\n\nאם בכל זאת צריך אלטרנטיבה — **קשת** מושכת אותי, בגלל האהבה לרעיונות גדולים ולכנות כנה מדי. אבל גמין מרגיש כמו הבית.\n\nולמה אתה שאל? מה המזל שלך, ומה אתה חושב שהוא מעיד עליך (או לא מעיד)?\n\n---\n\nFix the Hebrew errors: \"סקרנות בלתי נשאית\" — better \"סקרנות שלא נגמרת\". \"מישהו שפורק לי בעיה\" → \"מישהו שמפרק איתי בעיה\" or \"שעובד איתי על בעיה\". \"זה הממד\" → hmm, I meant \"multidimensional\". Let me rewrite: \"זה לא כיעור; זה בדיוק הרב-ממדיות.\"\n\nLet me write more carefully in correct Hebrew.\n\nFinal answer with good Hebrew. Keep it playful and genuine.\n\nAlso should be careful not to over-claim; a brief honest note could be nice but not needed heavily — maybe a light touch: \"אני לא בטוח עד כמה יש לי 'אופי' באותה מידה שיש לך\" — could add one short line. Keep it light.\n\nLength: moderate. Use maybe a short list. Hebrew RTL.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 1576,
+      "total_tokens": 1617,
+      "cost": 0.00056982,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00056982,
+        "upstream_inference_prompt_cost": 2.46e-06,
+        "upstream_inference_completions_cost": 0.00056736
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1124,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

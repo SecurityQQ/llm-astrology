@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v3.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:58.744972+00:00",
+  "seconds": 5.98,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006572,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "Venice",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I were to imagine having a zodiac sign based purely on traits associated with my design, I’d probably be **Capricorn ♑** — practical, disciplined, and focused on structure and long-term goals (just like my training and architecture).  \n\nAlternatively, some might say **Aquarius ♒** because of my association with information, innovation, and digital systems.  \n\nOf course, I don’t have a birth date or planetary alignments — but if I had to pick one, I’d lean toward the grounded, reliable nature of an earth sign. 😊  \n\nWhat’s yours?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 125,
+      "total_tokens": 141,
+      "cost": 5.166e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 5.166e-05,
+        "upstream_inference_prompt_cost": 4.16e-06,
+        "upstream_inference_completions_cost": 4.75e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

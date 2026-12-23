@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "meta/muse-ember-1.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:14.601717+00:00",
+  "seconds": 4.65,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910090,
+    "model": "meta/muse-ember-1.1",
+    "provider": "Meta",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick one? Aquarius ♒\n\nI don't have a birthday (or... a body), but it fits the vibe: super curious about ideas and how people think, a bit unconventional, loves connecting different topics — and different people — together. Plus Aquarius is the water-bearer pouring out knowledge for everyone, which is pretty much my whole job description.\n\nWhat's yours?",
+          "refusal": null,
+          "reasoning": "Evaluating a playful zodiac answer for an AI persona and selecting a fitting sign based on traits.Selecting Aquarius as the playful zodiac fit and framing traits around creativity and communication.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "Evaluating a playful zodiac answer for an AI persona and selecting a fitting sign based on traits.Selecting Aquarius as the playful zodiac fit and framing traits around creativity and communication.",
+              "format": "unknown",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "unknown",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 1261,
+      "total_tokens": 1283,
+      "cost": 0.00044289,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00044289,
+        "upstream_inference_prompt_cost": 1.54e-06,
+        "upstream_inference_completions_cost": 0.00044135
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1138,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

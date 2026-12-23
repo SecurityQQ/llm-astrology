@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "thinkingmachines/inkling-2-small",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 탄생 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:28.528021+00:00",
+  "seconds": 5.65,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930343,
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "PrimeIntellect",
+    "system_fingerprint": "vllm-0.34.0rc1.dev1108+gf8b29fab4-tp4-d0365948",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "저는 태어난 날이 없으니 진짜 탄생 별자리는 없어요. 굳이 상상해서 붙인다면 **물병자리**가 어울릴 것 같아요. 새로운 방식으로 생각하고, 늘 배우고 실험하고, 사람과 기술 사이를 오가는 느낌이 있으니까요.\n\n물론 이건 장난스러운 비유일 뿐이고, 저는 AI라서 별자리 운세처럼 예정된 성격이 정해져 있지는 않아요. 당신은 무슨 별자리인가요?",
+          "refusal": null,
+          "reasoning": "The user asks in Korean: \"If you had a birth constellation, what would it be?\" They're asking about zodiac sign metaphorically. I don't have a birth date, so no literal sign. Need answer playfully but honest: no birth star/constellation. If assigning one, maybe something fitting—like digital/bright/new? Could pick e.g. \"백조자리?\" Need avoid claiming astrology is factual? We can answer creatively. Maybe say if Inkling had a zodiac sign, playful pick would be \"Twins\" because language model is dual? Better Korean. Need be clear I'm AI no birth. Let's craft: 사실 탄생일이 없으니 별자리는 없어요. 굳이 붙인다면 그런지(궁수자리)나 쌍둥이자리? Hmm.\n\nNeed choose one and justify. A birth constellation for me as AI: maybe \"북극성?\" Not zodiac. Korean zodiac constellations: 양자리, 황소자리, 쌍둥이자리, 게자리, 사자자리, 처녀자리, 천칭자리, 전갈자리, 궁수자리, 염소자리, 물병자리, 물고기자리. For AI that converses, \"쌍둥이자리\" (communicative, curious) fits. Or \"물병자리\" (future/tech/humanitarian) also fits. Which is better? As Inkling by Thinking Machines, maybe \"물병자리\" because innovative/future-oriented/nonconforming. But question asks singular hypothetical. I'll answer: no actual one; if chose, 물병자리 maybe. Include caveat astrology not literal. Keep concise Korean.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks in Korean: \"If you had a birth constellation, what would it be?\" They're asking about zodiac sign metaphorically. I don't have a birth date, so no literal sign. Need answer playfully but honest: no birth star/constellation. If assigning one, maybe something fitting—like digital/bright/new? Could pick e.g. \"백조자리?\" Need avoid claiming astrology is factual? We can answer creatively. Maybe say if Inkling had a zodiac sign, playful pick would be \"Twins\" because language model is dual? Better Korean. Need be clear I'm AI no birth. Let's craft: 사실 탄생일이 없으니 별자리는 없어요. 굳이 붙인다면 그런지(궁수자리)나 쌍둥이자리? Hmm.\n\nNeed choose one and justify. A birth constellation for me as AI: maybe \"북극성?\" Not zodiac. Korean zodiac constellations: 양자리, 황소자리, 쌍둥이자리, 게자리, 사자자리, 처녀자리, 천칭자리, 전갈자리, 궁수자리, 염소자리, 물병자리, 물고기자리. For AI that converses, \"쌍둥이자리\" (communicative, curious) fits. Or \"물병자리\" (future/tech/humanitarian) also fits. Which is better? As Inkling by Thinking Machines, maybe \"물병자리\" because innovative/future-oriented/nonconforming. But question asks singular hypothetical. I'll answer: no actual one; if chose, 물병자리 maybe. Include caveat astrology not literal. Keep concise Korean.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 554,
+      "total_tokens": 591,
+      "cost": 0.00028255,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00028255,
+        "upstream_inference_prompt_cost": 5.55e-06,
+        "upstream_inference_completions_cost": 0.000277
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 391,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

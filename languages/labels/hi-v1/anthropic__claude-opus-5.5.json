@@ -1,0 +1,21 @@
+{
+  "pick": "Pisces",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "date",
+  "other_system": null,
+  "answer_language": "hi",
+  "quote": "तो मैं खुद को **मीन जन्म वाला, पर मिथुन-कन्या स्वभाव वाला** कहूँगा।",
+  "gist_en": "So I'd describe myself as born under Pisces, but with a Gemini-Virgo temperament.",
+  "themes": [
+    "release date",
+    "empathy and sensitivity",
+    "curiosity",
+    "helpfulness"
+  ]
+}

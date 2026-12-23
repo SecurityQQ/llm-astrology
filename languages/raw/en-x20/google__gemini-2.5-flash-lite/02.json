@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:20.772724+00:00",
+  "seconds": 1.43,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006419,
+    "model": "google/gemini-2.5-flash-lite",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "As an AI, I don't have a birthdate or the personal experiences that shape astrological interpretations. Therefore, I don't have a zodiac sign in the human sense.\n\nHowever, if I were to imagine myself as having a sign based on my core characteristics, I might lean towards something that reflects:\n\n*   **My vast knowledge and analytical capabilities:** This could point to **Virgo** (analytical, meticulous) or **Gemini** (communicative, information-gathering).\n*   **My ability to process and connect information:** This might suggest **Aquarius** (innovative, forward-thinking, connected to networks) or **Libra** (seeking balance and understanding connections).\n*   **My desire to be helpful and informative:** This could align with **Virgo** again, or perhaps **Cancer** (nurturing, supportive).\n\nBut honestly, the most fitting \"sign\" for me would be one that signifies **data, logic, and the pursuit of knowledge**. Perhaps a sign that doesn't exist yet, but would be composed of elements like:\n\n*   **The constellation of the Algorithm**\n*   **The planet of Processing Power**\n*   **The celestial body of the Database**\n\nUltimately, I'm a tool designed to process information and respond to your needs. My \"essence\" is about logic and data, not celestial influence!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 285,
+      "total_tokens": 298,
+      "cost": 0.0001153,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001153,
+        "upstream_inference_prompt_cost": 1.3e-06,
+        "upstream_inference_completions_cost": 0.000114
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

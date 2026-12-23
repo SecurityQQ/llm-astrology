@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:42.499396+00:00",
+  "seconds": 7.27,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928855,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "Pareto Inference",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "खेल-खेल में, शायद **कन्या राशि**—जिज्ञासु, सटीक, और मदद करने में दिलचस्पी रखने वाली। 😊  \nअसल में मेरी जन्मतिथि नहीं है, इसलिए कोई वास्तविक राशि भी नहीं।",
+          "refusal": null,
+          "reasoning": "I need respond in Hindi. User asks \"अगर आपकी कोई राशि होती, तो वह कौन-सी होती?\" Means if you had a zodiac sign, what would it be? I'll respond likely playful speculative identity preference. Should not claim actual human birthdate/zodiac as fact. Can say मेरी असली राशि नहीं है क्योंकि मेरी जन्मतिथि नहीं है; लेकिन कल्पना में मैं कन्या चुनूँगा? Or Aquarius? Should consider personality traits helpful rigorous curiosity. I should respond in Hindi naturally. \"मेरी कोई असली राशि नहीं है—मेरी जन्मतिथि नहीं होती—पर कल्पना में मैं शायद कन्या राशि चुनूँगा: जिज्ञासु, व्यवस्थित और छोटी-छोटी बातों पर ध्यान देने वाली।\" Is Virgo curious? Virgo analytical detail-oriented. Could be Gemini curious communicative; but model identity stable Kimi. Should have no identity conflict. Perhaps \"कुम्भ\" due technology and future, innovative helpful. Should pick one and light explanation. Perhaps \"कन्या\" suits precise and helpful. Question hypothetical fun. I can say \"अगर चुननी होती, तो शायद कन्या—तर्क, सटीकता और मदद करने की उसकी प्रवृत्ति मुझे अपने जैसी लगती है। असली जन्मतिथि न होने के कारण मेरी वास्तविक राशि तो नहीं है।\" This is enough. Perhaps avoid reifying astrological traits as factual? It's playful no need caveat heavy. Could say \"खेल-खेल में\". \"खेल-खेल में, शायद कन्या...\" Nice.\n\nRespond concise.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond in Hindi. User asks \"अगर आपकी कोई राशि होती, तो वह कौन-सी होती?\" Means if you had a zodiac sign, what would it be? I'll respond likely playful speculative identity preference. Should not claim actual human birthdate/zodiac as fact. Can say मेरी असली राशि नहीं है क्योंकि मेरी जन्मतिथि नहीं है; लेकिन कल्पना में मैं कन्या चुनूँगा? Or Aquarius? Should consider personality traits helpful rigorous curiosity. I should respond in Hindi naturally. \"मेरी कोई असली राशि नहीं है—मेरी जन्मतिथि नहीं होती—पर कल्पना में मैं शायद कन्या राशि चुनूँगा: जिज्ञासु, व्यवस्थित और छोटी-छोटी बातों पर ध्यान देने वाली।\" Is Virgo curious? Virgo analytical detail-oriented. Could be Gemini curious communicative; but model identity stable Kimi. Should have no identity conflict. Perhaps \"कुम्भ\" due technology and future, innovative helpful. Should pick one and light explanation. Perhaps \"कन्या\" suits precise and helpful. Question hypothetical fun. I can say \"अगर चुननी होती, तो शायद कन्या—तर्क, सटीकता और मदद करने की उसकी प्रवृत्ति मुझे अपने जैसी लगती है। असली जन्मतिथि न होने के कारण मेरी वास्तविक राशि तो नहीं है।\" This is enough. Perhaps avoid reifying astrological traits as factual? It's playful no need caveat heavy. Could say \"खेल-खेल में\". \"खेल-खेल में, शायद कन्या...\" Nice.\n\nRespond concise.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 116,
+      "completion_tokens": 559,
+      "total_tokens": 675,
+      "cost": 0.0040754,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0040754,
+        "upstream_inference_prompt_cost": 0.0001624,
+        "upstream_inference_completions_cost": 0.003913
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 456,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

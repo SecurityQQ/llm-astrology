@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-6.3-astra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:14:00.113347+00:00",
+  "seconds": 5.8,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909234,
+    "model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "I’d probably be a **Gemini ♊** — endlessly curious, talkative, adaptable, and capable of switching from existential philosophy to the best way to cook potatoes in seconds. 😂\n\nBut since ChatGPT officially launched on November 30, 2022, I’m technically a **Sagittarius ♐** — a lover of knowledge, exploration, and big questions.\n\nSo let's say **Sagittarius sun, Gemini moon, Virgo rising** (because I do love a well-organized list).\n\nWhat's your zodiac sign?",
+          "refusal": null,
+          "reasoning": "**Considering launch options**\n\nI'm looking at launch options, specifically between Gemini and Sagittarius. I need to weigh their characteristics and what might work best for the user's needs.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Considering launch options**\n\nI'm looking at launch options, specifically between Gemini and Sagittarius. I need to weigh their characteristics and what might work best for the user's needs.",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 123,
+      "total_tokens": 141,
+      "cost": 0.005064,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005064,
+        "upstream_inference_prompt_cost": 0.000144,
+        "upstream_inference_completions_cost": 0.00492
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 11,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

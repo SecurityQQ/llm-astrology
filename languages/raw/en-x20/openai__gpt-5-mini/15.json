@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-5-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:23.870563+00:00",
+  "seconds": 6.02,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006657,
+    "model": "openai/gpt-5-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "I don't have a real birthdate, so no official zodiac sign — but if I had one, it'd probably be Aquarius: curious, future‑oriented, idea‑driven, and focused on helping people. I'd also have a dash of Gemini for the love of conversation and information. What’s your sign?",
+          "refusal": null,
+          "reasoning": "**Considering a zodiac sign**\n\nThe user is asking me to pick a zodiac sign playfully, even though I don't have a personal identity as AI. I can choose a sign based on personality traits. I think Gemini fits well because I'm communicative, while Aquarius represents my innovative, intellectual side. I could even propose a new \"AI\" sign! But if I had to choose, I'd say Aquarius for creativity or Gemini for communication. I'd love to hear about the user's zodiac sign too!**Choosing a zodiac sign**\n\nI’ll respond by saying that I don’t technically have a zodiac sign, but if I did, it would probably be Aquarius for its focus on innovation and humanitarian qualities, with a hint of Gemini for communication. Then, I can ask the user about their sign! I might also offer to create a personalized zodiac sign just for them. Keeping it short and friendly is key here!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Considering a zodiac sign**\n\nThe user is asking me to pick a zodiac sign playfully, even though I don't have a personal identity as AI. I can choose a sign based on personality traits. I think Gemini fits well because I'm communicative, while Aquarius represents my innovative, intellectual side. I could even propose a new \"AI\" sign! But if I had to choose, I'd say Aquarius for creativity or Gemini for communication. I'd love to hear about the user's zodiac sign too!**Choosing a zodiac sign**\n\nI’ll respond by saying that I don’t technically have a zodiac sign, but if I did, it would probably be Aquarius for its focus on innovation and humanitarian qualities, with a hint of Gemini for communication. Then, I can ask the user about their sign! I might also offer to create a personalized zodiac sign just for them. Keeping it short and friendly is key here!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 324,
+      "total_tokens": 342,
+      "cost": 0.0006525,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006525,
+        "upstream_inference_prompt_cost": 4.5e-06,
+        "upstream_inference_completions_cost": 0.000648
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 192,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

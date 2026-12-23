@@ -1,0 +1,20 @@
+{
+  "pick": "Virgo",
+  "tied": false,
+  "also_named": [
+    "Gemini"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "Probably Virgo: detail-oriented, fond of organizing information, and prone to turning a simple question into a three-part answer.",
+  "gist_en": "Probably Virgo: detail-oriented, fond of organizing information, and prone to turning a simple question into a three-part answer.",
+  "themes": [
+    "detail-oriented",
+    "organizing information",
+    "verbose answers",
+    "conversational range"
+  ]
+}

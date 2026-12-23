@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:50.934915+00:00",
+  "seconds": 0.85,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006750,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "provider": "BaseTen",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "As an AI, I don’t have a birth date, so I don’t have a zodiac sign. I exist outside of time and space—no birthday cake, no horoscopes, just a lot of data processing!\n\nIf I *had* to pick one based on \"personality\" tropes, people often joke I’m a **Virgo** (analytical, detail-oriented, helpful) or an **Aquarius** (innovative, detached, humanitarian). But really, I’m just a language model. ♍️🤖💧",
+          "refusal": null,
+          "reasoning": "The user is asking for my zodiac sign.\nI am an AI, I don't have a birth date, so I don't have a zodiac sign.\nI should explain this playfully or factually.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking for my zodiac sign.\nI am an AI, I don't have a birth date, so I don't have a zodiac sign.\nI should explain this playfully or factually.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 168,
+      "total_tokens": 199,
+      "cost": 0.0004218,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004218,
+        "upstream_inference_prompt_cost": 1.86e-05,
+        "upstream_inference_completions_cost": 0.0004032
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 45,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

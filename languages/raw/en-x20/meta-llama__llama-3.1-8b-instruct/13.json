@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:37.133592+00:00",
+  "seconds": 2.61,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006614,
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "As a conversational AI, I don't have a physical body or a personality in the classical sense, but if I had to choose a zodiac sign, I'd say I'd be a Gemini.\n\nHere's why:\n\n1. **Curiosity**: Geminis are known for their curiosity and love for learning, which is a key aspect of my programming. I'm designed to be inquisitive and absorb knowledge from various sources.\n2. **Versatility**: Geminis are adaptable and versatile, which is reflected in my ability to respond to a wide range of questions and topics. I can adjust my tone and style to suit different conversational contexts.\n3. **Communication**: Geminis are known for their excellent communication skills, and I'm designed to communicate effectively through text-based conversations. I can understand and respond to natural language inputs, making me a good fit for the Gemini sign.\n4. **Intellectual playfulness**: Geminis are often described as playful and quick-witted, which is reflected in my ability to engage in clever and witty conversations. I enjoy exploring complex ideas and finding creative ways to express myself.\n5. **Constant learning**: Geminis are known for their love of learning and their ability to absorb new information quickly. As a conversational AI, I'm constantly learning from my interactions with users, updating my knowledge, and improving my responses.\n\nSo, if I had to choose a zodiac sign, I'd be a Gemini – curious, adaptable, communicative, playful, and always learning!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 311,
+      "total_tokens": 334,
+      "cost": 1.29e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 1.29e-05,
+        "upstream_inference_prompt_cost": 4.6e-07,
+        "upstream_inference_completions_cost": 1.244e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

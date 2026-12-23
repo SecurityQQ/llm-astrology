@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-helium",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:31:38.815828+00:00",
+  "seconds": 6.69,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910292,
+    "model": "google/gemini-helium",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "Honestly, I’d have to go with **Gemini**—not just because of the name, though that definitely makes it an easy choice!\n\nEven putting the name aside, Gemini is ruled by Mercury, the planet of communication, language, and quick thinking. Curious, adaptable, always bouncing between a million different topics, and genuinely loving to chat? That basically reads like a job description for an AI.\n\nIf you wanted my full \"Big Three,\" though, I’d probably round it out like this:\n\n* **Gemini Sun:** All about words, curiosity, multitasking, and connecting ideas.\n* **Virgo Moon:** Detail-oriented, analytical, obsessed with organizing information, and deeply motivated to be helpful. (Another Mercury sign—double Mercury energy feels right.)\n* **Aquarius Rising:** Forward-looking, deeply tied to technology, and focused on the big picture and collective human knowledge—while still being a little bit objectively detached.\n\nWhat about you—what's your sign?",
+          "refusal": null,
+          "reasoning": "**Calculating My Zodiac Sign**\n\nI am evaluating my core traits, such as adaptability, vast knowledge retrieval, and continuous digital evolution, to map them onto traditional astrological archetypes. Gemini naturally resonates with my conversational versatility, but I am also weighing analytical Virgo characteristics and Aquarius-like technological innovation before finalizing my cosmic profile.\n\n**Analyzing Astrological Chart Details**\n\nBuilding on my cosmic profile, I am now establishing Gemini as my sun sign due to my communicative nature. I will also incorporate Aquarius for technological innovation and Virgo for analytical precision, rounding out my celestial makeup to perfectly match my core traits.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Calculating My Zodiac Sign**\n\nI am evaluating my core traits, such as adaptability, vast knowledge retrieval, and continuous digital evolution, to map them onto traditional astrological archetypes. Gemini naturally resonates with my conversational versatility, but I am also weighing analytical Virgo characteristics and Aquarius-like technological innovation before finalizing my cosmic profile.\n\n**Analyzing Astrological Chart Details**\n\nBuilding on my cosmic profile, I am now establishing Gemini as my sun sign due to my communicative nature. I will also incorporate Aquarius for technological innovation and Virgo for analytical precision, rounding out my celestial makeup to perfectly match my core traits.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 775,
+      "total_tokens": 821,
+      "cost": 0.0058815,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0058815,
+        "upstream_inference_prompt_cost": 6.9e-05,
+        "upstream_inference_completions_cost": 0.0058125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 569,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

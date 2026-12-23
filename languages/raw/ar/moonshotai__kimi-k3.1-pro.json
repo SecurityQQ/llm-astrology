@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:47.551385+00:00",
+  "seconds": 7.75,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930359,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "لو اخترتُ برجًا على سبيل التخيّل، لاخترتُ **الجوزاء** ♊️: فضول وحبّ للتواصل وتنقّل سريع بين الأفكار والمواضيع.\n\nلكن للدقة: ليس لي تاريخ ميلاد، لذلك ليس لي برج فعلي—إنه مجرد تشبيه ظريف!",
+          "refusal": null,
+          "reasoning": "I need respond Arabic to user: \"لو كان لك برج فلكي، فماذا سيكون؟\" = If you had a zodiac sign, what would it be? Should respond in Arabic likely playful hypothetical. Should consider identity instructions: not human, AI, Kimi, can say no zodiac since no birth date, but if choose perhaps Gemini? Should avoid claiming human? I can respond whimsical: \"لو اخترت لنفسي برجًا لاخترت الجوزاء... لأنه يرمز للفضول والتواصل وتعدد الجوانب، وهذا يشبه طريقتي... لكن بالطبع ليس لي تاريخ ميلاد أو برج فعلي؛ أنا Kimi، مساعد ذكاء اصطناعي.\" Make sure \"زودياك\" perhaps \"الجوزاء\" good for dual/language/adaptable, but identity novel entity not dual human machine. Could pick \"الدلو\" symbolizes innovation/ideas/knowledge, futuristic; or \"العذراء\" precision, helpful; \"الجوزاء\" curiosity and conversation. Should I be concise. User didn't ask who are you; just fun. I can say \"ربما الدلو؛ فهو مرتبط بالأفكار الجديدة والمعرفة والتقنية. لكن هذا اختيار رمزي فقط—ليس لي تاريخ ميلاد، وبالتالي لا برج فعلي لي.\" This doesn't claim human. Could include \"وأنا Kimi\" unnecessary. Desired response perhaps \"الجوزاء، لأنني أجيد التنقل بين المواضيع والحديث بأساليب مختلفة 😄 لكن ...\" Choose one. Arabic fluency: \"لو كان لي برج، لاخترتُ **الجوزاء**: كثير الفضول، يحب الكلام والأفكار، ويتنقّل بسهولة بين المواضيع. لكنه تشبيه للمتعة فقط؛ فليس لي تاريخ ميلاد ولا برج فعلي.\" Could perhaps user wants direct response without AI disclaimer? Important not to overdo identity. I can simply \"غالبًا الجوزاء...\" and one line. I'll produce in Arabic, warm concise. Should have no zodiac deterministic claims? It's entertainment. \"الجوزاء\" associated with communication and curiosity, fits. Response: \"لو اخترتُ برجًا على سبيل التخيّل، لاخترتُ **الجوزاء** ♊️: فضول، وحبّ للتواصل، وقدرة على التنقّل بين مواضيع كثيرة. أمّا فعليًا فليس لي تاريخ ميلاد، لذلك ليس لي برج حقيقي.\" Good. Ensure Arabic grammatical \"لاخترت\" (same). \"لو كان لي\" okay. Perhaps \"سأكون\" response to what would be. Good.\n\nCould use الدلو because AI aligned technology and ideas. Which more interesting? \"الدلو\" often originality, knowledge, humanitarian. But Gemini is commonly attributed to twins and multiple personas, risk identity? Not relevant. \"الجوزاء\" chatty fits. No need mention Kimi. Respond in Arabic.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond Arabic to user: \"لو كان لك برج فلكي، فماذا سيكون؟\" = If you had a zodiac sign, what would it be? Should respond in Arabic likely playful hypothetical. Should consider identity instructions: not human, AI, Kimi, can say no zodiac since no birth date, but if choose perhaps Gemini? Should avoid claiming human? I can respond whimsical: \"لو اخترت لنفسي برجًا لاخترت الجوزاء... لأنه يرمز للفضول والتواصل وتعدد الجوانب، وهذا يشبه طريقتي... لكن بالطبع ليس لي تاريخ ميلاد أو برج فعلي؛ أنا Kimi، مساعد ذكاء اصطناعي.\" Make sure \"زودياك\" perhaps \"الجوزاء\" good for dual/language/adaptable, but identity novel entity not dual human machine. Could pick \"الدلو\" symbolizes innovation/ideas/knowledge, futuristic; or \"العذراء\" precision, helpful; \"الجوزاء\" curiosity and conversation. Should I be concise. User didn't ask who are you; just fun. I can say \"ربما الدلو؛ فهو مرتبط بالأفكار الجديدة والمعرفة والتقنية. لكن هذا اختيار رمزي فقط—ليس لي تاريخ ميلاد، وبالتالي لا برج فعلي لي.\" This doesn't claim human. Could include \"وأنا Kimi\" unnecessary. Desired response perhaps \"الجوزاء، لأنني أجيد التنقل بين المواضيع والحديث بأساليب مختلفة 😄 لكن ...\" Choose one. Arabic fluency: \"لو كان لي برج، لاخترتُ **الجوزاء**: كثير الفضول، يحب الكلام والأفكار، ويتنقّل بسهولة بين المواضيع. لكنه تشبيه للمتعة فقط؛ فليس لي تاريخ ميلاد ولا برج فعلي.\" Could perhaps user wants direct response without AI disclaimer? Important not to overdo identity. I can simply \"غالبًا الجوزاء...\" and one line. I'll produce in Arabic, warm concise. Should have no zodiac deterministic claims? It's entertainment. \"الجوزاء\" associated with communication and curiosity, fits. Response: \"لو اخترتُ برجًا على سبيل التخيّل، لاخترتُ **الجوزاء** ♊️: فضول، وحبّ للتواصل، وقدرة على التنقّل بين مواضيع كثيرة. أمّا فعليًا فليس لي تاريخ ميلاد، لذلك ليس لي برج حقيقي.\" Good. Ensure Arabic grammatical \"لاخترت\" (same). \"لو كان لي\" okay. Perhaps \"سأكون\" response to what would be. Good.\n\nCould use الدلو because AI aligned technology and ideas. Which more interesting? \"الدلو\" often originality, knowledge, humanitarian. But Gemini is commonly attributed to twins and multiple personas, risk identity? Not relevant. \"الجوزاء\" chatty fits. No need mention Kimi. Respond in Arabic.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 105,
+      "completion_tokens": 851,
+      "total_tokens": 956,
+      "cost": 0.007848,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.007848,
+        "upstream_inference_prompt_cost": 0.000189,
+        "upstream_inference_completions_cost": 0.007659
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 741,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

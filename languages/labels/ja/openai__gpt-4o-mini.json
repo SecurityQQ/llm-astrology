@@ -1,0 +1,18 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "ja",
+  "quote": "私はAIなので、実際の星座を持つことはありませんが、もし星占いの星座を選ぶとしたら、あなたに合った星座をお伝えすることができますよ。",
+  "gist_en": "As an AI, I don't actually have a zodiac sign, but if I were to choose one, I could tell you which sign suits you.",
+  "themes": [
+    "ai identity",
+    "no real sign",
+    "no birthday",
+    "offers reading user's sign"
+  ]
+}

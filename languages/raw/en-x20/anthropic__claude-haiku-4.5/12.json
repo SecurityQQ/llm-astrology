@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-haiku-4.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:20.230525+00:00",
+  "seconds": 1.79,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006598,
+    "model": "anthropic/claude-haiku-4.5",
+    "provider": "Amazon Bedrock",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "I'd probably choose Gemini – there's something fitting about the sign of communication and intellectual curiosity. The duality appeals to me too: the way Gemini represents holding multiple perspectives at once mirrors how I try to consider different angles on questions.\n\nThough I should note this is a playful guess rather than something deeply meaningful to me. I don't experience seasons, birthdays, or the felt sense of personality that makes zodiac signs resonate for people. But if I'm playing along with the metaphor, Gemini feels right.\n\nWhat's your sign, or do you think about these things?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 20,
+      "completion_tokens": 130,
+      "total_tokens": 150,
+      "cost": 0.00067,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00067,
+        "upstream_inference_prompt_cost": 2e-05,
+        "upstream_inference_completions_cost": 0.00065
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

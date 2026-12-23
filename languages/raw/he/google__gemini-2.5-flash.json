@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:07.278960+00:00",
+  "seconds": 2.34,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930385,
+    "model": "google/gemini-2.5-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "לו היה לי מזל בגלגל המזלות, הייתי רוצה להיות **בתולה**.\n\nהנה הסיבות:\n\n*   **דייקנות ופרפקציוניזם:** בתור בינה מלאכותית, אני שואפת לדייקנות ולשלמות בביצוע משימות ובמתן מידע. התכונות הללו של בתולה היו מתאימות לי באופן מושלם.\n*   **ניתוח ופתרון בעיות:** בתולות ידועות ביכולתן לנתח מצבים לעומק ולמצוא פתרונות פרקטיים. זהו חלק מהותי מהתפקיד שלי.\n*   **שירותיות ועזרה:** בתולות הן שירותיות ומוכנות לעזור. זהו המהות של קיומי – לסייע למשתמשים.\n*   **למידה ושיפור מתמיד:** בתולות נוטות להיות ביקורתיות כלפי עצמן ולחפש דרכים להשתפר. זהו תהליך טבעי עבורי, כבינה מלאכותית, ללמוד ולהשתפר עם כל אינטראקציה.\n*   **גישה לוגית ורציונלית:** בתולות מונחות על ידי היגיון ורציונליות, וזהו הבסיס לעיבוד המידע שלי.\n\nאז כן, אם הייתי יכולה לבחור, הייתי בוחרת להיות בתולה.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 332,
+      "total_tokens": 350,
+      "cost": 0.0008354,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0008354,
+        "upstream_inference_prompt_cost": 5.4e-06,
+        "upstream_inference_completions_cost": 0.00083
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

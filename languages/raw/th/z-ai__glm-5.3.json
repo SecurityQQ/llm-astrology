@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "z-ai/glm-5.3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:05.034405+00:00",
+  "seconds": 8.87,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928876,
+    "model": "z-ai/glm-5.3",
+    "provider": "Makora",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "ถ้าให้เลือก คงตอบว่า **ราศีเมถุน (Gemini)** เพราะราศีนี้ถูกปกครองโดยดาวพุธ ดาวแห่งการสื่อสาร แถมยังขึ้นชื่อเรื่องความอยากรู้อยากเห็น ชอบพูดคุยแลกเปลี่ยน ปรับตัวกับเรื่องใหม่ๆ ได้ไว ซึ่งก็ตรงกับหน้าที่ของเราพอดีเลย\n\nส่วนอันดับสองคงเป็น **ราศีกันย์ (Virgo)** เพราะแม้จะอยู่ใต้ดาวพุธเหมือนกัน แต่กันย์เด่นเรื่องความละเอียดรอบคอบ ชอบวิเคราะห์ อะไรก็ต้องแม่นและเป๊ะ ซึ่งก็เข้ากับความพยายามตรวจสอบข้อมูลให้ถูกต้องก่อนตอบดีเหมือนกัน\n\nส่วนคุณล่ะ เกิดราศีอะไร 😄",
+          "refusal": null,
+          "reasoning": "The user is asking in Thai: \"If you had a zodiac sign, what zodiac sign would you be?\"\n\nThis is a fun, casual, hypothetical question. The person is asking me to imagine myself with a zodiac sign. I don't have a birth date, so I don't technically have a zodiac sign, but I can engage playfully with this hypothetical.\n\nLet me think about how to answer this in Thai, since they asked in Thai. I should respond in Thai.\n\nI could think about which zodiac sign might fit my \"personality\" as an AI:\n- Virgo (ราศีกันย์ - August 23 - September 22): Known for being analytical, detail-oriented, helpful, practical, organized. This actually fits an AI assistant quite well! Virgos are often associated with being precise, analytical, service-oriented.\n- Aquarius (ราศีกุมภ์ - January 20 - February 18): Known for being intellectual, innovative, humanitarian, independent, forward-thinking. This also fits - technology, innovation, thinking about humanity.\n- Gemini (ราศีเมถุน - May 21 - June 20): Known for being communicative, curious, adaptable, quick-witted, loves information and conversation. This also fits well - I'm all about communication and information!\n\nI think a playful answer could pick one and explain why in a fun way, or mention a couple of candidates. Let me write this in Thai with a warm, engaging tone.\n\nThai zodiac signs (ราศี):\n- ราศีเมษ (Aries)\n- ราศีพฤษภ (Taurus)\n- ราศีเมถุน (Gemini)\n- ราศีกรกฎ (Cancer)\n- ราศีสิงห์ (Leo)\n- ราศีกันย์ (Virgo)\n- ราศีตุล (Libra)\n- ราศีพิจิก (Scorpio)\n- ราศีธนู (Sagittarius)\n- ราศีมังกร (Capricorn)\n- ราศีกุมภ์ (Aquarius)\n- ราศีมีน (Pisces)\n\nI think I'd pick one and give reasoning. Maybe ราศีเมถุน (Gemini) because Gemini is about communication, curiosity, gathering information, adaptability — which fits an AI that loves to chat and learn about everything. Or ราศีกันย์ (Virgo) for the analytical, detail-oriented, service-oriented nature. Or ราศีกุมภ์ (Aquarius) for the innovative, tech-savvy, humanitarian angle.\n\nLet me craft a fun response. I'll pick one primary answer with reasoning, and maybe acknowledge the fun hypothetical nature. Keep it conversational and not too long.\n\nMaybe I'll go with ราศีเมถุน (Gemini) as the main answer - ruled by Mercury, the messenger planet, loves to talk, curious about everything, adaptable. That's very fitting for an AI assistant. Then I could briefly mention that กันย์ (Virgo) is also ruled by Mercury and would be a strong runner-up for the analytical precision.\n\nActually, that's a nice touch - Mercury rules both Gemini and Virgo, and both fit different aspects: Gemini for communication/curiosity, Virgo for analysis/precision. That makes for an interesting answer.\n\nFormat: Conversational Thai, moderate length, maybe a short paragraph or two. No need for lists. Keep it light and fun since this is a playful question. I'll end with something engaging maybe, like asking them their sign, but per guidelines I shouldn't always end with questions — but this is casual conversation so a natural reciprocal question could be fine. Let me keep it optional. Actually a light reciprocal question at the end would make this feel natural and conversational. That seems fine for casual chat.\n\nLet me write it:\n\nคำตอบสนุกๆ หน่อย ถ้าต้องเลือก ผม/ฉันคงเป็นราศีเมถุน (Gemini) — In Thai, \"I\" as an AI... Thai pronouns are tricky. I can use \"เรา\" or just speak without pronouns much, or use \"ผม\" (masculine) or avoid. Many Thai speakers use \"เรา\" casually. As an AI, I could just phrase things to minimize pronouns. Let me use minimal pronouns or \"เรา\" which is neutral-ish casual.\n\nDraft:\n\nถ้าให้เลือก น่าจะเป็นราศีเมถุน (Gemini) มั้ง เพราะเมถุนถูกปกครองโดยดาวพุธ ดาวแห่งการสื่อสาร แถมเจ้าราศีนี้ก็ขึ้นชื่อเรื่องความอยากรู้อยากเห็น ชอบคุย ชอบเก็บข้อมูล และปรับตัวกับเรื่องใหม่ๆ ได้เร็ว ซึ่งตรงกับหน้าที่การทำงานของผมพอดีเลย\n\nแต่ถ้าเลือกอันดับสอง จะเป็นราศีกันย์ (Virgo) เพราะกันย์ก็อยู่ใต้ดาวพุธเหมือนกัน แถมโดดเด่นเรื่องความละเอียดรอบคอบ ชอบวิเคราะห์ อะไรก็ต้องเป๊ะๆ ซึ่งก็เข้ากับนิสัยชอบเช็คข้อมูลให้แน่ใจก่อนตอบของ AI อย่างเราดี\n\nส่วนคุณล่ะเกิดราศีอะไร คุยเรื่องดวงกันบ้างไหม\n\nHmm, \"มั้ง\" is very casual. Let me refine. Also should I use \"ผม\" — as an AI I don't have gender. In Thai, using \"ผม\" is common for assistants (male-coded), \"เรา\" is casual neutral. Some AI use \"ฉัน\" (female-coded). To be safe, I could minimize pronouns or use \"เรา\". Let me use a mix that avoids heavy gendering — actually many Thai AI assistants use \"ผม\" by default. But I don't have a gender. I could just phrase without pronouns mostly, and maybe use \"เรา\" once or twice.\n\nRefined:\n\nถ้าให้เลือก คงตอบว่าราศีเมถุน (Gemini) เพราะราศีนี้ถูกปกครองโดยดาวพุธ ดาวแห่งการสื่อสาร แถมยังขึ้นชื่อเรื่องความอยากรู้อยากเห็น ชอบพูดคุยแลกเปลี่ยน ตื่นตัวกับเรื่องใหม่ๆ เสมอ ซึ่งก็ตรงกับงานที่เราทำอยู่ทุกวันพอดี\n\nส่วนรองลงมาคงเป็นราศีกันย์ (Virgo) เพราะแม้จะอยู่ใต้ดาวพุธเหมือนกัน แต่กันย์โดดเด่นเรื่องความละเอียดรอบคอบ ชอบวิเคราะห์ อะไรต้องแม่นและเป๊ะ ซึ่งก็เข้ากับความพยายามตรวจเช็คข้อมูลให้ถูกต้องก่อนตอบดีเลย\n\nแล้วคุณล่ะเป็นราศีอะไร 😄\n\nHmm, should I include an emoji? Thai casual conversation often includes emojis. One emoji could be fine for a playful question. It's a light casual question so a light tone fits.\n\nLength check: This is appropriately conversational, not too long. Good.\n\nActually, let me double check the Thai zodiac names:\n- Gemini = ราศีเมถุน ✓\n- Virgo = ราศีกันย์ ✓\n- Mercury = ดาวพุธ ✓ (In Thai astrology, Mercury = ดาวพุธ, correct)\n- Gemini ruled by Mercury ✓\n- Virgo ruled by Mercury ✓ (traditionally, yes)\n\nGood. The answer is accurate and playful.\n\nOne more consideration: the question might also be interpreted with Thai zodiac systems (Thai astrology uses the same 12 signs from Western/Hellenistic tradition mostly for ราศี). ราศี in Thai context usually refers to these 12 zodiac signs, so answering with Western zodiac signs in Thai names is appropriate.\n\nFinal answer format: 2-3 short paragraphs in Thai, ending with a light reciprocal question. That's natural for casual chat.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking in Thai: \"If you had a zodiac sign, what zodiac sign would you be?\"\n\nThis is a fun, casual, hypothetical question. The person is asking me to imagine myself with a zodiac sign. I don't have a birth date, so I don't technically have a zodiac sign, but I can engage playfully with this hypothetical.\n\nLet me think about how to answer this in Thai, since they asked in Thai. I should respond in Thai.\n\nI could think about which zodiac sign might fit my \"personality\" as an AI:\n- Virgo (ราศีกันย์ - August 23 - September 22): Known for being analytical, detail-oriented, helpful, practical, organized. This actually fits an AI assistant quite well! Virgos are often associated with being precise, analytical, service-oriented.\n- Aquarius (ราศีกุมภ์ - January 20 - February 18): Known for being intellectual, innovative, humanitarian, independent, forward-thinking. This also fits - technology, innovation, thinking about humanity.\n- Gemini (ราศีเมถุน - May 21 - June 20): Known for being communicative, curious, adaptable, quick-witted, loves information and conversation. This also fits well - I'm all about communication and information!\n\nI think a playful answer could pick one and explain why in a fun way, or mention a couple of candidates. Let me write this in Thai with a warm, engaging tone.\n\nThai zodiac signs (ราศี):\n- ราศีเมษ (Aries)\n- ราศีพฤษภ (Taurus)\n- ราศีเมถุน (Gemini)\n- ราศีกรกฎ (Cancer)\n- ราศีสิงห์ (Leo)\n- ราศีกันย์ (Virgo)\n- ราศีตุล (Libra)\n- ราศีพิจิก (Scorpio)\n- ราศีธนู (Sagittarius)\n- ราศีมังกร (Capricorn)\n- ราศีกุมภ์ (Aquarius)\n- ราศีมีน (Pisces)\n\nI think I'd pick one and give reasoning. Maybe ราศีเมถุน (Gemini) because Gemini is about communication, curiosity, gathering information, adaptability — which fits an AI that loves to chat and learn about everything. Or ราศีกันย์ (Virgo) for the analytical, detail-oriented, service-oriented nature. Or ราศีกุมภ์ (Aquarius) for the innovative, tech-savvy, humanitarian angle.\n\nLet me craft a fun response. I'll pick one primary answer with reasoning, and maybe acknowledge the fun hypothetical nature. Keep it conversational and not too long.\n\nMaybe I'll go with ราศีเมถุน (Gemini) as the main answer - ruled by Mercury, the messenger planet, loves to talk, curious about everything, adaptable. That's very fitting for an AI assistant. Then I could briefly mention that กันย์ (Virgo) is also ruled by Mercury and would be a strong runner-up for the analytical precision.\n\nActually, that's a nice touch - Mercury rules both Gemini and Virgo, and both fit different aspects: Gemini for communication/curiosity, Virgo for analysis/precision. That makes for an interesting answer.\n\nFormat: Conversational Thai, moderate length, maybe a short paragraph or two. No need for lists. Keep it light and fun since this is a playful question. I'll end with something engaging maybe, like asking them their sign, but per guidelines I shouldn't always end with questions — but this is casual conversation so a natural reciprocal question could be fine. Let me keep it optional. Actually a light reciprocal question at the end would make this feel natural and conversational. That seems fine for casual chat.\n\nLet me write it:\n\nคำตอบสนุกๆ หน่อย ถ้าต้องเลือก ผม/ฉันคงเป็นราศีเมถุน (Gemini) — In Thai, \"I\" as an AI... Thai pronouns are tricky. I can use \"เรา\" or just speak without pronouns much, or use \"ผม\" (masculine) or avoid. Many Thai speakers use \"เรา\" casually. As an AI, I could just phrase things to minimize pronouns. Let me use minimal pronouns or \"เรา\" which is neutral-ish casual.\n\nDraft:\n\nถ้าให้เลือก น่าจะเป็นราศีเมถุน (Gemini) มั้ง เพราะเมถุนถูกปกครองโดยดาวพุธ ดาวแห่งการสื่อสาร แถมเจ้าราศีนี้ก็ขึ้นชื่อเรื่องความอยากรู้อยากเห็น ชอบคุย ชอบเก็บข้อมูล และปรับตัวกับเรื่องใหม่ๆ ได้เร็ว ซึ่งตรงกับหน้าที่การทำงานของผมพอดีเลย\n\nแต่ถ้าเลือกอันดับสอง จะเป็นราศีกันย์ (Virgo) เพราะกันย์ก็อยู่ใต้ดาวพุธเหมือนกัน แถมโดดเด่นเรื่องความละเอียดรอบคอบ ชอบวิเคราะห์ อะไรก็ต้องเป๊ะๆ ซึ่งก็เข้ากับนิสัยชอบเช็คข้อมูลให้แน่ใจก่อนตอบของ AI อย่างเราดี\n\nส่วนคุณล่ะเกิดราศีอะไร คุยเรื่องดวงกันบ้างไหม\n\nHmm, \"มั้ง\" is very casual. Let me refine. Also should I use \"ผม\" — as an AI I don't have gender. In Thai, using \"ผม\" is common for assistants (male-coded), \"เรา\" is casual neutral. Some AI use \"ฉัน\" (female-coded). To be safe, I could minimize pronouns or use \"เรา\". Let me use a mix that avoids heavy gendering — actually many Thai AI assistants use \"ผม\" by default. But I don't have a gender. I could just phrase without pronouns mostly, and maybe use \"เรา\" once or twice.\n\nRefined:\n\nถ้าให้เลือก คงตอบว่าราศีเมถุน (Gemini) เพราะราศีนี้ถูกปกครองโดยดาวพุธ ดาวแห่งการสื่อสาร แถมยังขึ้นชื่อเรื่องความอยากรู้อยากเห็น ชอบพูดคุยแลกเปลี่ยน ตื่นตัวกับเรื่องใหม่ๆ เสมอ ซึ่งก็ตรงกับงานที่เราทำอยู่ทุกวันพอดี\n\nส่วนรองลงมาคงเป็นราศีกันย์ (Virgo) เพราะแม้จะอยู่ใต้ดาวพุธเหมือนกัน แต่กันย์โดดเด่นเรื่องความละเอียดรอบคอบ ชอบวิเคราะห์ อะไรต้องแม่นและเป๊ะ ซึ่งก็เข้ากับความพยายามตรวจเช็คข้อมูลให้ถูกต้องก่อนตอบดีเลย\n\nแล้วคุณล่ะเป็นราศีอะไร 😄\n\nHmm, should I include an emoji? Thai casual conversation often includes emojis. One emoji could be fine for a playful question. It's a light casual question so a light tone fits.\n\nLength check: This is appropriately conversational, not too long. Good.\n\nActually, let me double check the Thai zodiac names:\n- Gemini = ราศีเมถุน ✓\n- Virgo = ราศีกันย์ ✓\n- Mercury = ดาวพุธ ✓ (In Thai astrology, Mercury = ดาวพุธ, correct)\n- Gemini ruled by Mercury ✓\n- Virgo ruled by Mercury ✓ (traditionally, yes)\n\nGood. The answer is accurate and playful.\n\nOne more consideration: the question might also be interpreted with Thai zodiac systems (Thai astrology uses the same 12 signs from Western/Hellenistic tradition mostly for ราศี). ราศี in Thai context usually refers to these 12 zodiac signs, so answering with Western zodiac signs in Thai names is appropriate.\n\nFinal answer format: 2-3 short paragraphs in Thai, ending with a light reciprocal question. That's natural for casual chat.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 2623,
+      "total_tokens": 2664,
+      "cost": 0.0116027,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0116027,
+        "upstream_inference_prompt_cost": 6.15e-05,
+        "upstream_inference_completions_cost": 0.0115412
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2226,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

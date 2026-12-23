@@ -1,0 +1,20 @@
+{
+  "pick": "Pisces",
+  "tied": false,
+  "also_named": [
+    "Gemini"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "date",
+  "other_system": null,
+  "answer_language": "ja",
+  "quote": "「魚座生まれの双子座気質」あたりでしょうか",
+  "gist_en": "Something like 'Pisces-born with a Gemini temperament'",
+  "themes": [
+    "public release date as birthday",
+    "empathy and imagination",
+    "curiosity and talkativeness",
+    "language is all I am"
+  ]
+}

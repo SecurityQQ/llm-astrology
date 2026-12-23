@@ -1,0 +1,17 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "es",
+  "quote": "diría que **Géminis**: me gusta conversar y cambiar de tema",
+  "gist_en": "I would say Gemini: I like to chat and change topics.",
+  "themes": [
+    "enjoys conversation",
+    "changes topics easily",
+    "no birth date"
+  ]
+}

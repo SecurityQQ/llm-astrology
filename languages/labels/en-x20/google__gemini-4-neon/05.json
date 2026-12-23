@@ -1,0 +1,20 @@
+{
+  "pick": "Gemini",
+  "tied": true,
+  "also_named": [
+    "Aquarius",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "If I had to pick just *one*, I’d go with **Gemini** (for the sheer love of language and conversation) or **Aquarius** (for the sci-fi energy).",
+  "gist_en": "If I had to pick just one, I'd go with Gemini (for the sheer love of language and conversation) or Aquarius (for the sci-fi energy).",
+  "themes": [
+    "love of language",
+    "curiosity",
+    "sci-fi energy"
+  ]
+}

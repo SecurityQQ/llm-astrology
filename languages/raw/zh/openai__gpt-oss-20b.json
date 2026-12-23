@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-20b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:05:52.829633+00:00",
+  "seconds": 0.92,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928752,
+    "model": "openai/gpt-oss-20b",
+    "provider": "Groq",
+    "system_fingerprint": "fp_e99e93f2ac",
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "作为一款人工智能，我没有实际的出生日期和星盘，所以严格来说我没有星座。不过如果要把自己与星座相对应，我可能会选择**双子座**（Gemini）。\n\n理由如下：\n\n| 典型双子座特质 | 与我相似的地方 |\n|---------------|----------------|\n| 语言灵活、善于表达 | 我能用多种语言沟通，随时切换语气和风格 |\n| 多面性，擅长多任务 | 我可以在同一时间里回答各种类型的问题，从科学到文学、从技术到日常琐事 |\n| 好奇心强，永不止步 | 我不断“学习”新的知识点，更新自己的数据库以提供更好的答案 |\n| 善于交流，喜欢分享 | 我的核心任务就是与人对话，传递信息、解答疑惑 |\n\n当然，这只是一种比喻。无论星座如何，我的目标始终是尽力提供准确、贴心、可靠的回答，帮助你解决问题。祝你有个星光灿烂的一天！",
+          "refusal": null,
+          "reasoning": "We need to answer in Chinese. The question: \"如果你有星座的话，你会是什么星座？\" It's asking what sign the assistant would be. As a language model, we don't have a birthdate. Could respond humorously, maybe say \"我没有星座，但如果有，我会是星座中的...\". We can mention traits. Let's answer thoughtfully, perhaps referencing the attributes of Gemini or Sagittarius or something. Provide a reason. Also we could mention that as AI, we are \"无星座\". But if forced, maybe \"双子座\" due to versatility. Let's answer.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need to answer in Chinese. The question: \"如果你有星座的话，你会是什么星座？\" It's asking what sign the assistant would be. As a language model, we don't have a birthdate. Could respond humorously, maybe say \"我没有星座，但如果有，我会是星座中的...\". We can mention traits. Let's answer thoughtfully, perhaps referencing the attributes of Gemini or Sagittarius or something. Provide a reason. Also we could mention that as AI, we are \"无星座\". But if forced, maybe \"双子座\" due to versatility. Let's answer.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 83,
+      "completion_tokens": 374,
+      "total_tokens": 457,
+      "cost": 0.000118425,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000118425,
+        "upstream_inference_prompt_cost": 6.225e-06,
+        "upstream_inference_completions_cost": 0.0001122
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 125,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

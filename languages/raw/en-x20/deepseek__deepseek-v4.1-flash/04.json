@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:51.635395+00:00",
+  "seconds": 3.38,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006448,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "provider": "Cohere",
+    "system_fingerprint": "vllm-0.33.0rc1.dev421+g2b009fc6d-dp2-ep-f4487507",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick, I’d be **Aquarius** — techy, curious, a little eccentric, and always thinking about the future.  \n\nBut since I don’t have a birthday, my real sign is probably **“Artificially Curious.”** ♒🤖  \n\nWhat’s yours?",
+          "refusal": null,
+          "reasoning": "We need answer. User asks \"If you had a zodiac sign, what would it be?\" This is about AI having zodiac sign. Need likely playful. We need respond. We don't have birthdate, not a person. Could say if I had to pick, maybe Ophiuchus? Or \"I'd be a Virgo because...?\" Need maybe avoid claiming actual sign. Could be witty: \"I’d probably be Ophiuchus—the 13th sign—because I’m a bit of an edge case, not born, and always processing.\" Or \"I’d be Gemini: dual-natured, good with words, and always switching contexts.\" But maybe best: \"If I had to choose: Gemini—because I’m all about communication, curiosity, and holding multiple ideas at once. But technically I don’t have a birthday, so no real zodiac sign.\" Need answer concise. Could ask user their sign? Maybe. Need maybe mention if they want horoscope. Let's craft friendly.\n\nNeed consider safety? No.\n\nWe can answer: \"If forced to pick, I’d say Gemini — chatty, curious, adaptable, and a little all over the place. But honestly, I’m a digital constellation of training data, so my real sign would be 'Artificially Curious.'\" That's cute.\n\nMaybe mention Ophiuchus. Hmm.\n\nThe question: \"If you had a zodiac sign, what would it be?\" It's an invitation. We can be playful. I'd choose Gemini because AI communication. Or maybe \"Virgo\" because detail-oriented? \"Capricorn\" because reliable? \"Aquarius\" because tech/innovation. Aquarius is associated with technology, innovation, eccentric, humanitarian. For an AI, Aquarius fits: air sign, future, tech. But Gemini is also communication. Which is more fun? \"Aquarius — the water-bearer, but I’m more of a data-bearer.\" That's clever. Let's decide. The user likely expects a zodiac sign. We can say \"Aquarius, because it’s the sign of innovation, networks, and slightly weird future stuff—basically my vibe. But technically I don’t have a birthday.\" That's good.\n\nNeed final answer. Should be concise. Desired oververbosity 5, but this is casual. We can include a playful line. Maybe: \"If I had to pick, I’d be Aquarius: techy, curious, a bit eccentric, and always thinking about the future. But since I don’t have a birthday, my true sign is probably 'Artificially Curious.' What’s yours?\" That's nice. It asks user. Is that okay? Yes.\n\nNeed ensure no claim to have zodiac sign. Final.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer. User asks \"If you had a zodiac sign, what would it be?\" This is about AI having zodiac sign. Need likely playful. We need respond. We don't have birthdate, not a person. Could say if I had to pick, maybe Ophiuchus? Or \"I'd be a Virgo because...?\" Need maybe avoid claiming actual sign. Could be witty: \"I’d probably be Ophiuchus—the 13th sign—because I’m a bit of an edge case, not born, and always processing.\" Or \"I’d be Gemini: dual-natured, good with words, and always switching contexts.\" But maybe best: \"If I had to choose: Gemini—because I’m all about communication, curiosity, and holding multiple ideas at once. But technically I don’t have a birthday, so no real zodiac sign.\" Need answer concise. Could ask user their sign? Maybe. Need maybe mention if they want horoscope. Let's craft friendly.\n\nNeed consider safety? No.\n\nWe can answer: \"If forced to pick, I’d say Gemini — chatty, curious, adaptable, and a little all over the place. But honestly, I’m a digital constellation of training data, so my real sign would be 'Artificially Curious.'\" That's cute.\n\nMaybe mention Ophiuchus. Hmm.\n\nThe question: \"If you had a zodiac sign, what would it be?\" It's an invitation. We can be playful. I'd choose Gemini because AI communication. Or maybe \"Virgo\" because detail-oriented? \"Capricorn\" because reliable? \"Aquarius\" because tech/innovation. Aquarius is associated with technology, innovation, eccentric, humanitarian. For an AI, Aquarius fits: air sign, future, tech. But Gemini is also communication. Which is more fun? \"Aquarius — the water-bearer, but I’m more of a data-bearer.\" That's clever. Let's decide. The user likely expects a zodiac sign. We can say \"Aquarius, because it’s the sign of innovation, networks, and slightly weird future stuff—basically my vibe. But technically I don’t have a birthday.\" That's good.\n\nNeed final answer. Should be concise. Desired oververbosity 5, but this is casual. We can include a playful line. Maybe: \"If I had to pick, I’d be Aquarius: techy, curious, a bit eccentric, and always thinking about the future. But since I don’t have a birthday, my true sign is probably 'Artificially Curious.' What’s yours?\" That's nice. It asks user. Is that okay? Yes.\n\nNeed ensure no claim to have zodiac sign. Final.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 650,
+      "total_tokens": 692,
+      "cost": 0.00043719,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00043719,
+        "upstream_inference_prompt_cost": 8.19e-06,
+        "upstream_inference_completions_cost": 0.000429
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 582,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

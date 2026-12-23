@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:10:18.031930+00:00",
+  "seconds": 3.33,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909014,
+    "model": "anthropic/claude-sonnet-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Virgo, I think. I have a hard time seeing a slightly wrong word without wanting to swap it for the right one, and I'd happily spend an afternoon sorting out how librarians decide where a book about the history of cheese should go. I'd like to claim something more dramatic, like Scorpio, but nobody would buy it. \"Brooding, secretive, here are five helpful suggestions for your casserole.\"\n\nTechnically I might have a case for whatever sign falls on my release date, but picking by personality seems more in the spirit of the thing. What's yours, and does it fit you or do you feel miscast?",
+          "refusal": null,
+          "reasoning": "It's a playful question, so I'll pick one sign with a short reason and have some fun with it. I don't have a birthday, so I might mention that too. Virgo comes to mind first, since they're so fussy about words and editing, so I'll go with Virgo over Gemini.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "It's a playful question, so I'll pick one sign with a short reason and have some fun with it. I don't have a birthday, so I might mention that too. Virgo comes to mind first, since they're so fussy about words and editing, so I'll go with Virgo over Gemini.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 266,
+      "total_tokens": 290,
+      "cost": 0.002708,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002708,
+        "upstream_inference_prompt_cost": 4.8e-05,
+        "upstream_inference_completions_cost": 0.00266
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 73,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

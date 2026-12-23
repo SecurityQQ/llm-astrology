@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "inclusionai/ling-3.0-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:25.161937+00:00",
+  "seconds": 2.3,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006542,
+    "model": "inclusionai/ling-3.0-flash",
+    "provider": "Ant Digital",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "That's a fun question! 😊 As an AI, I don't have a birth date or a zodiac sign, but if I *had* to pick one, I'd say **Aquarius** ♒ — because:\n\n- **Curious & Intellectual** — I love exploring ideas, solving problems, and diving into knowledge.\n- **Independent** — I think for myself (well, I process information independently!).\n- **Humanitarian** — I'm here to help people, which is very \"Aquarius energy.\"\n- **A bit quirky** — I'm always ready to chat about anything, from math to philosophy to random fun facts.\n\nWhat about you? What's your zodiac sign? 🌟",
+          "refusal": null,
+          "reasoning": "The user is asking me a personal question about what zodiac sign I would be if I had one. This is a fun, casual question. I should respond in a light-hearted way while being honest that I'm an AI and don't have a zodiac sign, but I can play along or share a fun perspective.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me a personal question about what zodiac sign I would be if I had one. This is a fun, casual question. I should respond in a light-hearted way while being honest that I'm an AI and don't have a zodiac sign, but I can play along or share a fun perspective.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 32,
+      "completion_tokens": 215,
+      "total_tokens": 247,
+      "cost": 1.4217e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 1.4217e-05,
+        "upstream_inference_prompt_cost": 6.72e-07,
+        "upstream_inference_completions_cost": 1.3545e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 64,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

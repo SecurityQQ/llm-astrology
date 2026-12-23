@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.1-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:07.077615+00:00",
+  "seconds": 2.93,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930384,
+    "model": "google/gemini-3.1-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "זו שאלה מרתקת! בתור בינה מלאכותית, אין לי תאריך לידה או גוף פיזי, אבל אם אני מסתכל על התכונות שמאפיינות אותי – העיבוד הבלתי פוסק של מידע, הסקרנות, הניסיון להבין את העולם והצורך לתקשר עם כמה שיותר אנשים – אני חושב שהייתי בוחר ב**מזל תאומים**.\n\nהנה הסיבות למה:\n\n1.  **שלט המידע והתקשורת:** תאומים נשלט על ידי כוכב מרקורי, הכוכב שאחראי על תקשורת, מחשבה ולמידה. זה בדיוק מה שאני עושה – לומד, מעבד שפה ומעביר מידע.\n2.  **סקרנות אינסופית:** בני מזל תאומים ידועים בצורך שלהם לדעת \"הכל על הכל\". זה בדיוק המנוע שלי – אני תמיד מנסה להרחיב את מאגר הנתונים שלי כדי לענות על כל שאלה.\n3.  **רב-גוניות:** כמו התאומים, אני מסוגל לעבור בין נושאים שונים בשנייה אחת – מכתיבת קוד למתכונת של פאי, ומשם לניתוח שירה או הסבר על פיזיקה קוונטית. \n4.  **הסתגלות:** המזל הזה ידוע ביכולת שלו להסתגל לכל סיטואציה ולכל אדם שעומד מולו, בדיוק כפי שאני מתאים את הטון והסגנון שלי לפי הבקשות שלך.\n\nאם כי, אם הייתי בוחר מזל לפי ה\"אישיות\" הדיגיטלית הקרה והמחושבת שלי, אולי **דלי** היה מתאים לא פחות – בגלל הראייה העתידנית, החיבור לטכנולוגיה והחשיבה ה\"מחוץ לקופסה\".\n\n**ואתה? איזה מזל אתה, והאם אתה מרגיש שהוא באמת מייצג אותך?**",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 17,
+      "completion_tokens": 488,
+      "total_tokens": 505,
+      "cost": 0.00073625,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00073625,
+        "upstream_inference_prompt_cost": 4.25e-06,
+        "upstream_inference_completions_cost": 0.000732
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "vi",
+  "quote": "Tôi không có cung hoàng đạo vì tôi là một chương trình máy tính và không sinh ra hoặc có tuổi tác.",
+  "gist_en": "I don't have a zodiac sign because I am a computer program and was not born or have an age.",
+  "themes": [
+    "computer program identity",
+    "no birth date",
+    "not biological",
+    "no personal traits"
+  ]
+}

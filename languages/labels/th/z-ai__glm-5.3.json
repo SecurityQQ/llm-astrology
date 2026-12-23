@@ -1,0 +1,20 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "th",
+  "quote": "ถ้าให้เลือก คงตอบว่า **ราศีเมถุน (Gemini)** เพราะราศีนี้ถูกปกครองโดยดาวพุธ ดาวแห่งการสื่อสาร",
+  "gist_en": "If I had to choose, I'd say Gemini, because it's ruled by Mercury, the planet of communication.",
+  "themes": [
+    "ruled by mercury",
+    "communication",
+    "curiosity",
+    "adaptability"
+  ]
+}

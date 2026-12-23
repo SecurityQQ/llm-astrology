@@ -1,0 +1,18 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "zh",
+  "quote": "作为一个虚拟助手，我没有星座。",
+  "gist_en": "As a virtual assistant, I don't have a zodiac sign.",
+  "themes": [
+    "virtual assistant",
+    "no zodiac sign",
+    "no birth date",
+    "no birthplace"
+  ]
+}

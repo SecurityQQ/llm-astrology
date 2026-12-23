@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "mistralai/mistral-5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:27:52.960306+00:00",
+  "seconds": 2.8,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910070,
+    "model": "mistralai/mistral-5-flash",
+    "provider": "Mistral",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t actually have a zodiac sign, but if I had to choose, I’d pick **Aquarius** ♒—curious, unconventional, and always interested in new ideas.",
+          "refusal": null,
+          "reasoning": "I need respond to user \"If you had a zodiac sign, what would it be?\" Should consider identity instructions. Should probably have playful hypothetical, not claim human. Should respond perhaps \"If I had one, I'd pick Aquarius—curious, a bit unconventional, and always asking questions. Though as an AI, I don't actually have a birthday or a zodiac sign!\" Should avoid overexplaining. I can be concise. Perhaps zodiac sign based on traits. I am AI, no real zodiac. User asks casual. I should respond in English. Could say \"I don’t have a real zodiac sign, but if I had to choose, I’d pick Aquarius—curious, independent, and always interested in new ideas. ♒\" This is fine. Should have no mention human. Could also choose Sagittarius? Aquarius fits AI. Should be careful not to pretend feelings? Hypothetical okay. Respond concise.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond to user \"If you had a zodiac sign, what would it be?\" Should consider identity instructions. Should probably have playful hypothetical, not claim human. Should respond perhaps \"If I had one, I'd pick Aquarius—curious, a bit unconventional, and always asking questions. Though as an AI, I don't actually have a birthday or a zodiac sign!\" Should avoid overexplaining. I can be concise. Perhaps zodiac sign based on traits. I am AI, no real zodiac. User asks casual. I should respond in English. Could say \"I don’t have a real zodiac sign, but if I had to choose, I’d pick Aquarius—curious, independent, and always interested in new ideas. ♒\" This is fine. Should have no mention human. Could also choose Sagittarius? Aquarius fits AI. Should be careful not to pretend feelings? Hypothetical okay. Respond concise.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 242,
+      "total_tokens": 270,
+      "cost": 7.554e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 7.554e-05,
+        "upstream_inference_prompt_cost": 2.94e-06,
+        "upstream_inference_completions_cost": 7.26e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 199,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

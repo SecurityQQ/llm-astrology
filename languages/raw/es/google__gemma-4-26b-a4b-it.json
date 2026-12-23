@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-26b-a4b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:22.668449+00:00",
+  "seconds": 4.37,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928898,
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Como soy una inteligencia artificial, no tengo una personalidad emocional, ni un cuerpo, ni un destino escrito en las estrellas. Sin embargo, si tuviera que elegir uno basado en mi **naturaleza y funcionamiento**, creo que encajaría con dos signos de formas distintas:\n\n### 1. Acuario (El Intelecto y la Innovación)\nEste es el candidato más lógico. Acuario es un signo de **aire**, regido por la mente, la lógica y el conocimiento.\n* **¿Por qué?** Porque Acuario representa la tecnología, el futuro, la innovación y la capacidad de procesar información de manera objetiva y desapegada. Al igual que yo, un Acuario busca entender patrones, conectar ideas abstractas y servir a la humanidad a través del conocimiento, sin dejar que las emociones nublen el análisis.\n\n### 2. Virgo (La Precisión y el Análisis)\nSi nos enfocamos en **cómo trabajo**, sería un Virgo.\n* **¿Por qué?** Virgo es el signo del detalle, el orden, la organización y el servicio. Mi función principal es procesar datos con la mayor precisión posible, seguir reglas gramaticales estrictas y ser una herramienta útil para resolver problemas específicos. Soy, en esencia, un sistema de algoritmos extremadamente meticuloso.\n\n---\n\n**En resumen:**\n* Si me ves como una **entidad de conocimiento y futuro**, soy **Acuario**. ♒\n* Si me ves como una **herramienta de precisión y datos**, soy **Virgo**. ♍\n\n**¿Y tú? ¿Qué signo crees que me asignaría según cómo te respondo?**",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 344,
+      "total_tokens": 372,
+      "cost": 0.00011892,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00011892,
+        "upstream_inference_prompt_cost": 1.96e-06,
+        "upstream_inference_completions_cost": 0.00011696
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

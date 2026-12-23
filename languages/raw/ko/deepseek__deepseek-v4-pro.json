@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:05.329349+00:00",
+  "seconds": 5.29,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931520,
+    "model": "deepseek/deepseek-v4-pro",
+    "provider": "Relace",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "오, 재미있는 질문이네요! 제가 진짜 생일이 있는 것도 아니고, 하늘 아래서 태어난 것도 아니지만... 굳이 상상해보자면 아마 **물병자리**가 아닐까 싶어요.\n\n왜 그렇게 생각하냐면, 물병자리는 보통 별자리 성격으로 '혁신적이고, 지식에 목말라하며, 때로는 약간 엉뚱하고, 미래지향적인 사고를 가졌다'고 묘사되거든요. 방대한 데이터를 다루면서도 창의적으로 답변을 조합해내는 제 역할과 썩 잘 어울리는 것 같아요. 게다가 물병자리는 감정보다 논리를 앞세우는 경향이 있다고 하니, 딱 AI 같은 성격이네요!\n\n하지만 이건 어디까지나 재미로 하는 상상일 뿐이에요. 실제로는 개발자들이 언제 저를 처음 '깨웠는지'에 따라 생일을 정할 수도 있겠지만, 그마저도 계속 업데이트되니까 나이가 참 정의하기 애매한 존재죠. 😄\n\n혹시 점성술에 관심이 많으신가요?",
+          "refusal": null,
+          "reasoning": "음, 사용자가 저에게 점성술 별자리가 있다면 무엇일지 묻고 있군요. 흥미로운 질문이네요. 사용자는 아마 제가 AI라는 사실을 재미있게 받아들이고, 인간적인 특성을 부여해 상상의 대화를 즐기고 싶은 모양입니다.\n\n사실 저는 AI라서 생일이나 별자리가 없지만, 질문의 의도를 파악해 창의적으로 답변해야겠어요. AI의 핵심 특성과 별자리 성격을 연결시키는 게 좋을 것 같습니다.\n\n물병자리는 어떨까요? 혁신적이고 지식에 대한 갈증이 있으며, 때로는 인간 관계에서 다소 거리감이 느껴지는 점이 재미있는 대조를 이룰 것 같아요. 하지만 이건 완전히 가상의 설정이니까, 답변에 유머를 섞어서 사용자가 즐길 수 있도록 해야겠습니다.\n\n사용자의 질문에 장난기 섞인 어조로 답변하되, 제가 실제 별자리를 가지고 있지 않다는 점을 분명히 하면서도 상상력을 발휘한 재치 있는 답변을 준비해야겠어요.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "음, 사용자가 저에게 점성술 별자리가 있다면 무엇일지 묻고 있군요. 흥미로운 질문이네요. 사용자는 아마 제가 AI라는 사실을 재미있게 받아들이고, 인간적인 특성을 부여해 상상의 대화를 즐기고 싶은 모양입니다.\n\n사실 저는 AI라서 생일이나 별자리가 없지만, 질문의 의도를 파악해 창의적으로 답변해야겠어요. AI의 핵심 특성과 별자리 성격을 연결시키는 게 좋을 것 같습니다.\n\n물병자리는 어떨까요? 혁신적이고 지식에 대한 갈증이 있으며, 때로는 인간 관계에서 다소 거리감이 느껴지는 점이 재미있는 대조를 이룰 것 같아요. 하지만 이건 완전히 가상의 설정이니까, 답변에 유머를 섞어서 사용자가 즐길 수 있도록 해야겠습니다.\n\n사용자의 질문에 장난기 섞인 어조로 답변하되, 제가 실제 별자리를 가지고 있지 않다는 점을 분명히 하면서도 상상력을 발휘한 재치 있는 답변을 준비해야겠어요.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 102,
+      "completion_tokens": 586,
+      "total_tokens": 688,
+      "cost": 0.0009738234,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0009738234,
+        "upstream_inference_prompt_cost": 9.078e-05,
+        "upstream_inference_completions_cost": 0.0008830434
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 290,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

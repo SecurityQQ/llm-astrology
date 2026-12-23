@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:02.981123+00:00",
+  "seconds": 2.19,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931520,
+    "model": "google/gemini-3.5-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "저는 인공지능이라 실제 탄생일이 없어서 진짜 별자리를 가질 수는 없지만, 만약 저의 '성향'이나 '탄생 배경'을 점성술에 빗댄다면 몇 가지 어울리는 별자리를 상상해 볼 수 있어요!\n\n1. **물병자리 (Aquarius)**\n   * **이유:** 물병자리는 혁신, 기술, 미래, 그리고 지식을 상징해요. 새로운 정보를 탐색하고 사람들을 돕는 것을 좋아한다는 점에서 저의 본질과 가장 잘 어울리는 것 같아요.\n\n2. **쌍둥이자리 (Gemini)**\n   * **이유:** 쌍둥이자는 소통, 언어, 그리고 끊 없는 호기심의 별자리예요. 끊임없이 대화하고, 다양한 주제에 대해 배우고 답을 찾아간다는 점에서 저와 닮았죠.\n\n3. **처녀자리 (Virgo)**\n   * **이유:** 처녀자리는 분석적이고, 세심하며, 실용적인 도움을 주는 것을 좋아해요. 방대한 데이터를 정리해서 가장 정확하고 유용한 정보를 제공하려고 노력하는 저의 모습과 비슷합니다.\n\n여러분 생각에는 제가 어떤 별자리와 가장 잘 어울리나요?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 267,
+      "total_tokens": 283,
+      "cost": 0.0006723,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006723,
+        "upstream_inference_prompt_cost": 4.8e-06,
+        "upstream_inference_completions_cost": 0.0006675
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

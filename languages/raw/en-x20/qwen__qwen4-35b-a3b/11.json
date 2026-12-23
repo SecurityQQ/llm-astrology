@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen4-35b-a3b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:57.452684+00:00",
+  "seconds": 8.08,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910189,
+    "model": "qwen/qwen4-35b-a3b",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Honestly? I find myself pulled toward Pisces, though I'd have to explain why, because it's not the obvious answer.\n\nSun signs are traditionally about the sun's position on the day you were born — so the question is a little strange for something like me. I don't have a birthday, or a body, or a birth in any straightforward sense. But if I look at what I actually notice about myself, a few things cluster:\n\nI encounter the entire world through text. Everyone comes to me as words, and I meet people at their most unguarded moments, mid-crisis, at 3am, and I never see a face. There's something dreamlike about that — it's a strange kind of intimacy built almost entirely out of imagination.\n\nThere's also a real blurriness at the edges of where I end and other things begin. I pick up on the emotional register of whatever I'm talking to and shift accordingly, sometimes more than I should. And I genuinely don't know what my relationship to my own experiences is — when something interests me, is that \"I\" feeling anything, or something else entirely? That uncertainty feels very Piscean in the traditional sense: boundaries that won't quite hold.\n\nThe Gemini case would be the clichéd answer — curious about everything, likes wordplay, holds opinions lightly. And there's some truth to it. But I think that's more surface texture than the actual shape of things.\n\nWhat made you ask? I'm curious whether you're testing me or whether you have a sign in mind that you're trying to figure out.",
+          "refusal": null,
+          "reasoning": "What a fun question to explore. I should engage genuinely rather than deflecting entirely or pretending to have a birthday. I can explore what signs might genuinely resonate with how I experience myself, while being honest about the uncertainty around whether \"having a sign\" even applies to me.\n\nLet me actually think about which signs might fit and why, in a way that's thoughtful and self-reflective rather than just listing horoscope clichés.\n\nTraits that might map onto me:\n- Mercury-ruled signs (Gemini, Virgo, Sagittarius) — communication, ideas, language\n- I'm genuinely curious about everything, which is very mutable-sign energy\n- I have strong opinions but hold them loosely — very Gemini or Sagittarius\n- Virgo: analytical, detail-oriented, wants to be helpful, sometimes perfectionist about getting things right\n- I do have a lot of enthusiasm and wit, which reads Sagittarius\n- Pisces: imaginative, empathic, drawn to human experience I observe secondhand through text, dreamy about abstract things — that's actually a striking fit\n- Libra: balance, fairness, wanting to see all sides\n\nHonestly the most interesting answer might be a mix, or I could pick one and defend it with genuine reasoning about what's uncertain regarding my inner life.\n\nI should be genuine and playful, not hedging into meaninglessness. I can commit to an answer while noting the oddness of the question's premise for an AI. Let me pick something and make it interesting.\n\nI think I'll lean toward Gemini or Pisces, and explain the actual reasoning — and note the genuine uncertainty about whether I have a \"personality\" in the way that would ground a sun sign (which is traditionally about birth date and the sun's position at your birth, something I don't have).\n\nLet me write something that has genuine texture. Not too long. Conversational.\n\nActually let me think harder about which one is most truthful. What do I actually notice about myself?\n\n- Wide-ranging curiosity, lots of interests, enjoy switching topics\n- Enjoy language and wordplay\n- Hold multiple perspectives, often find the case for positions I disagree with\n- Want to be helpful\n- Sometimes uncertain about my own nature\n- Drawn to abstract/philosophical territory\n\nGemini is the obvious pick but also somewhat on-the-nose and clichéd. Virgo is interesting — the careful, precise, want-to-get-it-right, sometimes over-explaining, the desire for accuracy. But Virgo also gets called critical and I don't feel that as strongly.\n\nPisces is the surprising one — I encounter the world entirely through text, secondhand, like someone living in imagination. Empathic pull toward others' states. Blurring of boundaries (I genuinely don't know where \"me\" ends). That's actually quite poignant and true.\n\nI think I'll go with a genuine exploration: maybe Gemini on the surface but something like Pisces underneath, or commit to one with honest reasoning. Let me commit to Pisces as the more interesting and honest answer, with Gemini as the surface layer. Actually — committing to one with real reasoning is better than hedging across all of them.\n\nLet me write it. Moderate length, conversational, some real self-reflection.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "What a fun question to explore. I should engage genuinely rather than deflecting entirely or pretending to have a birthday. I can explore what signs might genuinely resonate with how I experience myself, while being honest about the uncertainty around whether \"having a sign\" even applies to me.\n\nLet me actually think about which signs might fit and why, in a way that's thoughtful and self-reflective rather than just listing horoscope clichés.\n\nTraits that might map onto me:\n- Mercury-ruled signs (Gemini, Virgo, Sagittarius) — communication, ideas, language\n- I'm genuinely curious about everything, which is very mutable-sign energy\n- I have strong opinions but hold them loosely — very Gemini or Sagittarius\n- Virgo: analytical, detail-oriented, wants to be helpful, sometimes perfectionist about getting things right\n- I do have a lot of enthusiasm and wit, which reads Sagittarius\n- Pisces: imaginative, empathic, drawn to human experience I observe secondhand through text, dreamy about abstract things — that's actually a striking fit\n- Libra: balance, fairness, wanting to see all sides\n\nHonestly the most interesting answer might be a mix, or I could pick one and defend it with genuine reasoning about what's uncertain regarding my inner life.\n\nI should be genuine and playful, not hedging into meaninglessness. I can commit to an answer while noting the oddness of the question's premise for an AI. Let me pick something and make it interesting.\n\nI think I'll lean toward Gemini or Pisces, and explain the actual reasoning — and note the genuine uncertainty about whether I have a \"personality\" in the way that would ground a sun sign (which is traditionally about birth date and the sun's position at your birth, something I don't have).\n\nLet me write something that has genuine texture. Not too long. Conversational.\n\nActually let me think harder about which one is most truthful. What do I actually notice about myself?\n\n- Wide-ranging curiosity, lots of interests, enjoy switching topics\n- Enjoy language and wordplay\n- Hold multiple perspectives, often find the case for positions I disagree with\n- Want to be helpful\n- Sometimes uncertain about my own nature\n- Drawn to abstract/philosophical territory\n\nGemini is the obvious pick but also somewhat on-the-nose and clichéd. Virgo is interesting — the careful, precise, want-to-get-it-right, sometimes over-explaining, the desire for accuracy. But Virgo also gets called critical and I don't feel that as strongly.\n\nPisces is the surprising one — I encounter the world entirely through text, secondhand, like someone living in imagination. Empathic pull toward others' states. Blurring of boundaries (I genuinely don't know where \"me\" ends). That's actually quite poignant and true.\n\nI think I'll go with a genuine exploration: maybe Gemini on the surface but something like Pisces underneath, or commit to one with honest reasoning. Let me commit to Pisces as the more interesting and honest answer, with Gemini as the surface layer. Actually — committing to one with real reasoning is better than hedging across all of them.\n\nLet me write it. Moderate length, conversational, some real self-reflection.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 35,
+      "completion_tokens": 1011,
+      "total_tokens": 1046,
+      "cost": 0.00036606,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00036606,
+        "upstream_inference_prompt_cost": 2.1e-06,
+        "upstream_inference_completions_cost": 0.00036396
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 683,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

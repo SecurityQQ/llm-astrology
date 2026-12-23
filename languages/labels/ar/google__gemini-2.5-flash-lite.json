@@ -1,0 +1,22 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Gemini",
+    "Aquarius"
+  ],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "ar",
+  "quote": "ليس لدي برج فلكي بالمعنى التقليدي، لأنني لست إنسانًا ولا أملك تاريخ ميلاد.",
+  "gist_en": "I don't have a zodiac sign in the traditional sense, because I am not a human and have no birth date.",
+  "themes": [
+    "not human",
+    "no birth date",
+    "analytical thinking",
+    "information processing"
+  ]
+}

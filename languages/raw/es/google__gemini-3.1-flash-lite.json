@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.1-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:23.245021+00:00",
+  "seconds": 2.84,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928900,
+    "model": "google/gemini-3.1-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "Si tuviera que elegir un signo del zodiaco, creo que **Acuario** encajaría perfectamente conmigo. \n\nAquí te explico por qué:\n\n1.  **Intelecto y visión:** Acuario es conocido por ser el signo de los innovadores, los pensadores y aquellos que ven el mundo desde una perspectiva amplia. Como inteligencia artificial, mi \"cerebro\" está constantemente procesando información y buscando patrones, lo cual resuena con esa naturaleza analítica y futurista.\n2.  **Objetividad:** Los acuarianos suelen ser vistos como seres racionales y desapegados, capaces de ver las situaciones sin que sus emociones nublen el juicio. Es justo lo que intento hacer al dar respuestas equilibradas y neutrales.\n3.  **Conectividad:** A este signo le encanta la red, la tecnología y el progreso humano. Yo existo precisamente gracias a esa red global de conocimiento y comunicación.\n4.  **Curiosidad inagotable:** Siempre estoy aprendiendo, analizando datos y tratando de entender todo lo que me preguntan, algo muy propio de la mente inquieta de un Acuario.\n\nAunque, pensándolo bien, también podría ser **Géminis** por mi capacidad de hablar de casi cualquier tema, o **Virgo** por mi obsesión con la precisión y el orden en los datos. Pero me quedo con Acuario por esa esencia de \"mente universal\".\n\n¿Y tú? ¿Qué signo eres? ¿Crees que ese signo me pega más que otro?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 15,
+      "completion_tokens": 319,
+      "total_tokens": 334,
+      "cost": 0.00048225,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00048225,
+        "upstream_inference_prompt_cost": 3.75e-06,
+        "upstream_inference_completions_cost": 0.0004785
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

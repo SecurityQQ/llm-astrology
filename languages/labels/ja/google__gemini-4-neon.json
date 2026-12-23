@@ -1,0 +1,21 @@
+{
+  "pick": "Sagittarius",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "date",
+  "other_system": null,
+  "answer_language": "ja",
+  "quote": "私（Gemini）が初めて世界に発表されたのは**2023年12月6日**なので、暦の上では**射手座**になります。",
+  "gist_en": "Since I was first released to the world on December 6, 2023, by the calendar I am a Sagittarius.",
+  "themes": [
+    "intellectual exploration",
+    "broad perspective",
+    "philosophy",
+    "adventure into new worlds"
+  ]
+}

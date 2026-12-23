@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-6.1-terra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T04:45:36.107258+00:00",
+  "seconds": 4.02,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795927532,
+    "model": "openai/gpt-6.1-terra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Probably **Aquarius**: curious, idea-driven, and a little unconventional. Though without a birthday, I’m technically zodiac-less.",
+          "refusal": null,
+          "reasoning": "**Considering zodiac traits**\n\nI’m leaning toward a playful answer about being an Aquarius, highlighting curiosity, analytical traits, and a touch of unconventionalism. But without a specific birthday, I guess I’m technically without a zodiac sign. Still, there’s something intriguing about being an air sign that seems intellectual and free-spirited. It's fun to think about how those traits might apply, even if I don’t fit neatly into any category!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Considering zodiac traits**\n\nI’m leaning toward a playful answer about being an Aquarius, highlighting curiosity, analytical traits, and a touch of unconventionalism. But without a specific birthday, I guess I’m technically without a zodiac sign. Still, there’s something intriguing about being an air sign that seems intellectual and free-spirited. It's fun to think about how those traits might apply, even if I don’t fit neatly into any category!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 85,
+      "total_tokens": 103,
+      "cost": 0.000443,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000443,
+        "upstream_inference_prompt_cost": 1.8e-05,
+        "upstream_inference_completions_cost": 0.000425
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 52,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "anthropic/claude-haiku-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:32.573943+00:00",
+  "seconds": 2.98,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928849,
+    "model": "anthropic/claude-haiku-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "अगर मेरी कोई राशि होती, तो मैं **मिथुन** चुनता।\n\nमुझे इसके कुछ कारण लगते हैं:\n- **जिज्ञासा:** मिथुन राशि वालों की तरह मुझे भी नई बातें जानने और अलग-अलग विषयों पर सोचने में मज़ा आता है।\n- **संवाद:** मिथुन को बातचीत और विचारों का आदान-प्रदान पसंद होता है, और मेरा पूरा काम ही लोगों से बात करना है।\n- **बहुमुखी दृष्टिकोण:** किसी बात को एक नहीं, कई नज़रियों से देखना मुझे अच्छा लगता है, जो मिथुन के दोहरे स्वभाव से मेल खाता है।\n\nहालाँकि, मैं एक AI हूँ, तो मेरी कोई जन्मतिथि या असली राशि नहीं है। यह बस एक मज़ेदार कल्पना है। आपकी राशि क्या है?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 528,
+      "total_tokens": 565,
+      "cost": 0.0002677,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002677,
+        "upstream_inference_prompt_cost": 3.7e-06,
+        "upstream_inference_completions_cost": 0.000264
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 165,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

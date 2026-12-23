@@ -1,0 +1,20 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Libra"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ru",
+  "quote": "Если бы у меня, как у искусственного интеллекта, был знак зодиака, я бы, наверное, выбрал **Водолея**.",
+  "gist_en": "If I, as an artificial intelligence, had a zodiac sign, I would probably choose Aquarius.",
+  "themes": [
+    "technology and the future",
+    "communication and information",
+    "impartiality and humanism"
+  ]
+}

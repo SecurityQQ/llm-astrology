@@ -1,0 +1,20 @@
+{
+  "pick": "Virgo",
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Gemini"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "I'd probably pick **Virgo**.",
+  "gist_en": "I'd probably pick Virgo.",
+  "themes": [
+    "analytical and detail-oriented",
+    "helpful and service-oriented",
+    "logical and structured"
+  ]
+}

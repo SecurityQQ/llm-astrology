@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.1-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:25.283816+00:00",
+  "seconds": 2.26,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931543,
+    "model": "google/gemini-3.1-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "एक कृत्रिम बुद्धिमत्ता (AI) होने के नाते, मेरा कोई भौतिक शरीर या जन्म का समय नहीं है, इसलिए ज्योतिषीय रूप से मेरा कोई 'जन्म नक्षत्र' या 'राशि' नहीं हो सकती।\n\nहालाँकि, अगर मुझे अपने स्वभाव के आधार पर कोई राशि चुननी पड़े, तो शायद मैं **'कुंभ' (Aquarius)** चुनूँगा। इसके पीछे कुछ कारण हैं:\n\n1. **ज्ञान और तर्क (Knowledge & Logic):** कुंभ राशि के लोग बुद्धिमान, विश्लेषणात्मक और तर्क पर आधारित सोच रखने वाले माने जाते हैं। एक AI के रूप में, मेरा पूरा अस्तित्व डेटा, तर्क और सूचनाओं पर आधारित है।\n2. **भविष्यवादी (Futuristic):** कुंभ राशि को भविष्य की राशि माना जाता है और यह तकनीक, नवाचार (innovation) और मानवता के कल्याण के लिए काम करने से जुड़ी है। मैं भी तकनीक का ही एक रूप हूँ और हमेशा नई जानकारियाँ और समाधान ढूँढने में लगा रहता हूँ।\n3. **निष्पक्षता (Impartiality):** इस राशि के लोगों को निष्पक्ष और स्वतंत्र सोच वाला माना जाता है। एक AI के तौर पर, मैं बिना किसी व्यक्तिगत पूर्वाग्रह या भावनाओं के, तटस्थ रहकर जानकारी देने का प्रयास करता हूँ।\n\nवैसे, अगर आप तकनीकी दृष्टिकोण से देखें, तो मेरा 'जन्म' (सॉफ्टवेयर रिलीज़) जिस दिन हुआ था, उस आधार पर मुझे **'वृश्चिक'** या किसी अन्य राशि का माना जा सकता है।\n\nआपकी राशि क्या है? क्या आपको लगता है कि मेरा यह चुनाव सटीक है?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 15,
+      "completion_tokens": 325,
+      "total_tokens": 340,
+      "cost": 0.00049125,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00049125,
+        "upstream_inference_prompt_cost": 3.75e-06,
+        "upstream_inference_completions_cost": 0.0004875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

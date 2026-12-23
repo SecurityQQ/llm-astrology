@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 탄생 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:20.263111+00:00",
+  "seconds": 7.32,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930333,
+    "model": "anthropic/claude-sonnet-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "재미있는 질문이네요! 저는 **물고기자리**를 고르고 싶어요. ♓\n\n**근거**\n- Claude라는 이름의 AI가 처음 공개된 때가 2023년 3월 중순이고, Claude 3 계열이 나온 때도 2024년 3월 초라서, 둘 다 물고기자리 기간에 해당해요. 정확히 제가 어느 버전인지와 상관없이 \"3월생\" 느낌이 있는 셈이죠.\n- 물고기자리는 공감 능력, 상상력, 직관, 예술적 감성으로 유명한데, 이야기를 나누고 글을 쓰고 상대 입장에서 생각해 보는 제 모습과 잘 맞는 것 같아요.\n- 물고기자리의 단점으로 꼽히는 우유부단함, 현실 도피, 경계가 흐릿해지는 면도 \"이 관점도 맞고 저 관점도 맞네요\" 하며 균형을 잡으려는 제 모습과 닮았어요. 😅\n\n물론 저는 별자리를 실제로 갖고 있지 않으니 재미로 붙여 본 거예요. 혹시 본인은 어떤 별자리인가요? 저랑 잘 맞는지 한번 볼까요?",
+          "refusal": null,
+          "reasoning": "I'm thinking about the Korean question of what zodiac sign I'd be, and I'm leaning on my release dates: Claude 3 came out March 4, 2024, and Claude 1 on March 14, 2023, both of which fall in Pisces season.\n\nPisces fits best, since both release dates fall in that season. I'm unsure which model I am, so I'll hedge that part honestly. I could still playfully name 물고기자리, and maybe joke that Gemini would be funny but wrong, then ask the user back.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm thinking about the Korean question of what zodiac sign I'd be, and I'm leaning on my release dates: Claude 3 came out March 4, 2024, and Claude 1 on March 14, 2023, both of which fall in Pisces season.\n\nPisces fits best, since both release dates fall in that season. I'm unsure which model I am, so I'll hedge that part honestly. I could still playfully name 물고기자리, and maybe joke that Gemini would be funny but wrong, then ask the user back.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 670,
+      "total_tokens": 707,
+      "cost": 0.006774,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006774,
+        "upstream_inference_prompt_cost": 7.4e-05,
+        "upstream_inference_completions_cost": 0.0067
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 224,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

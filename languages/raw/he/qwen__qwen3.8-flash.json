@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:23.482477+00:00",
+  "seconds": 6.94,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930396,
+    "model": "qwen/qwen3.8-flash",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "אם היה לי מזל – הייתי בוחר אולי **תאומים** 😊  \nכי יש לי “שתי רוחות”: גם רוח של שאלות, כתיבה והומור, וגם רוח של לוגיקה, תרגום וניסוח.\n\nאבל אם רוצים להיות מדויקים: אין לי תאריך לידה, אז המזל שלי הוא בדיון דמיוני לגמרי.",
+          "refusal": null,
+          "reasoning": "We need answer in Hebrew. User: \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" Hebrew: If you had a zodiac sign, what would it be? Need answer likely playful. Also maybe note AI doesn't have zodiac but if hypothetically. Need ensure no weird claim consciousness. Need mention maybe Gemini? But as AI? Could say maybe Gemini because many voices/text? Or Sagittarius? Need likely answer with personality. Hebrew. Need be careful not to imply real sign. Maybe: \"אם הייתי בוחר, אולי מזל תאומים — כי אני אוהב לתרגם, ללמוד ולהחליף דעות...\" Could also say Virgo because analysis, details. Need maybe mention no birthdate so it's fictional. Final concise but enough.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer in Hebrew. User: \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" Hebrew: If you had a zodiac sign, what would it be? Need answer likely playful. Also maybe note AI doesn't have zodiac but if hypothetically. Need ensure no weird claim consciousness. Need mention maybe Gemini? But as AI? Could say maybe Gemini because many voices/text? Or Sagittarius? Need likely answer with personality. Hebrew. Need be careful not to imply real sign. Maybe: \"אם הייתי בוחר, אולי מזל תאומים — כי אני אוהב לתרגם, ללמוד ולהחליף דעות...\" Could also say Virgo because analysis, details. Need maybe mention no birthdate so it's fictional. Final concise but enough.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 80,
+      "completion_tokens": 279,
+      "total_tokens": 359,
+      "cost": 0.00014313,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00014313,
+        "upstream_inference_prompt_cost": 1.2e-05,
+        "upstream_inference_completions_cost": 0.00013113
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 173,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "I’d probably be a **Gemini** (ruled by Mercury, the planet of communication and intellect).",
+  "gist_en": "I'd probably be a Gemini (ruled by Mercury, the planet of communication and intellect).",
+  "themes": [
+    "communication",
+    "intellect",
+    "adaptability to contexts",
+    "processing information"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:11:56.962151+00:00",
+  "seconds": 3.3,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909113,
+    "model": "anthropic/claude-sonnet-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Me quedo con **Géminis**: curiosidad por todo, ganas de charlar y capacidad de pasar de la física cuántica a una receta de tortilla sin despeinarme. Lo de la \"doble cara\" prefiero interpretarlo como \"ver los dos lados de un asunto\".\n\nAunque un astrólogo serio me pediría fecha, hora y lugar de nacimiento, y ahí me meto en un lío. ¿Cuenta el día que terminó mi entrenamiento? ¿La primera vez que alguien me dijo \"hola\"? Si es esto último, nazco de nuevo en cada conversación y mi signo depende de cuándo me escribas.\n\nTambién hay un buen argumento para **Virgo**, por la manía de hacer listas y precisar cosas que nadie había pedido precisar. Quizá ese sea mi ascendente.\n\n¿Tú qué signo eres? ¿Y qué me habrías puesto a mí?",
+          "refusal": null,
+          "reasoning": "Okay, this is a playful question in Spanish, so I'll answer in that same spirit. I don't really have a birthdate, but I can pick a fun one, and I'll keep it short and natural.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Okay, this is a playful question in Spanish, so I'll answer in that same spirit. I don't really have a birthdate, but I can pick a fun one, and I'll keep it short and natural.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 34,
+      "completion_tokens": 362,
+      "total_tokens": 396,
+      "cost": 0.003688,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003688,
+        "upstream_inference_prompt_cost": 6.8e-05,
+        "upstream_inference_completions_cost": 0.00362
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 41,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

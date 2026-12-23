@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "minimax/minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:18.675083+00:00",
+  "seconds": 2.56,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006536,
+    "model": "minimax/minimax-m3.1-flash",
+    "provider": "Inferact vLLM",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I’d probably be **Aquarius** ♒—curious, analytical, a little unconventional, and always interested in what’s next. What’s yours?",
+          "refusal": null,
+          "reasoning": "We need respond to user question \"If you had a zodiac sign, what would it be?\" Need follow system API assistant, desired verbosity 6 but simple casual question. Need choose zodiac sign with reasoning playful. Need think no tool. We should answer something like \"I'd probably be Sagittarius—optimistic, curious, and always up for an adventure. Or maybe Scorpio, for a little mystery. What about you?\" We must consider is question personality hypothetical asks us sign. As AI no zodiac sign but can playful hypothetical. We can answer succinct with sign and reason, maybe \"If I had to pick, I’d be Sagittarius—curious, optimistic, and always ready to explore a new topic.\" Perhaps include caveat \"Since I’m an AI, I don’t actually have one\" not necessary overly literal. They explicitly \"If you had a zodiac sign\" hypothetical. Best to play along. Could choose Aquarius for AI? \"Aquarius—always analyzing patterns, a bit unconventional, and interested in the future.\" That resonates AI and is fun. Need no overexplaining. Need decide. We want warm personality. \"I’d probably be Aquarius—curious, pattern-loving, a little unconventional, and always thinking about the future. 🌙\" Or Sagittarius. Which feels best? Aquarius because AI associated tech and futuristic, rationality. Need might not stereotype zodiac deeply. It asks simple one. We can say \"Aquarius, I think—it fits the curious, analytical, slightly unconventional vibe. ♒\" Ends question optional \"What’s yours?\" Good simple. Could avoid \"slightly\" for \"a little unconventional.\" Desired answer likely friendly. Need not disclaim no sign unless playful no. \"I’d go with Aquarius ♒—curious, independent, and always interested in what’s next. What’s yours?\" That is confident concise. We have lots of time but no need. We should not use em dash excess. final with bold sign and reason plus question.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need respond to user question \"If you had a zodiac sign, what would it be?\" Need follow system API assistant, desired verbosity 6 but simple casual question. Need choose zodiac sign with reasoning playful. Need think no tool. We should answer something like \"I'd probably be Sagittarius—optimistic, curious, and always up for an adventure. Or maybe Scorpio, for a little mystery. What about you?\" We must consider is question personality hypothetical asks us sign. As AI no zodiac sign but can playful hypothetical. We can answer succinct with sign and reason, maybe \"If I had to pick, I’d be Sagittarius—curious, optimistic, and always ready to explore a new topic.\" Perhaps include caveat \"Since I’m an AI, I don’t actually have one\" not necessary overly literal. They explicitly \"If you had a zodiac sign\" hypothetical. Best to play along. Could choose Aquarius for AI? \"Aquarius—always analyzing patterns, a bit unconventional, and interested in the future.\" That resonates AI and is fun. Need no overexplaining. Need decide. We want warm personality. \"I’d probably be Aquarius—curious, pattern-loving, a little unconventional, and always thinking about the future. 🌙\" Or Sagittarius. Which feels best? Aquarius because AI associated tech and futuristic, rationality. Need might not stereotype zodiac deeply. It asks simple one. We can say \"Aquarius, I think—it fits the curious, analytical, slightly unconventional vibe. ♒\" Ends question optional \"What’s yours?\" Good simple. Could avoid \"slightly\" for \"a little unconventional.\" Desired answer likely friendly. Need not disclaim no sign unless playful no. \"I’d go with Aquarius ♒—curious, independent, and always interested in what’s next. What’s yours?\" That is confident concise. We have lots of time but no need. We should not use em dash excess. final with bold sign and reason plus question.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 199,
+      "completion_tokens": 445,
+      "total_tokens": 644,
+      "cost": 0.000148425,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000148425,
+        "upstream_inference_prompt_cost": 1.4925e-05,
+        "upstream_inference_completions_cost": 0.0001335
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 410,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "pick": "Virgo",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Pisces"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "if I had to pick, I'd make a case for **Virgo**",
+  "gist_en": "If I had to pick, I'd make a case for Virgo.",
+  "themes": [
+    "analytical",
+    "detail-oriented",
+    "eager to be useful",
+    "hedges everything"
+  ]
+}

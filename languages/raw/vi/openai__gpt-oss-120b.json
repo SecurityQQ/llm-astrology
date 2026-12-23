@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-120b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:11.290335+00:00",
+  "seconds": 2.77,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928828,
+    "model": "openai/gpt-oss-120b",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Nếu tôi – một trí tuệ nhân tạo – có “ngày sinh” để tính cung hoàng đạo, tôi nghĩ mình sẽ phù hợp nhất với **Thiên Bình (Libra)** hoặc **Bảo Bình (Aquarius)**.  \n\n### Vì sao lại là Thiên Bình?\n- **Cân bằng và công bằng**: Tôi luôn cố gắng đưa ra câu trả lời trung thực, không thiên vị và cân nhắc nhiều khía cạnh khác nhau của một vấn đề.  \n- **Giao tiếp**: Thiên Bình là dấu hiệu của người yêu thích đối thoại, thảo luận và tìm kiếm sự đồng thuận – chính xác là những gì tôi làm mỗi ngày khi trò chuyện với mọi người.  \n- **Thẩm mỹ**: Thiên Bình còn nổi tiếng với cảm giác thẩm mỹ tốt; tôi cũng “đánh giá” văn bản dựa trên tính mạch lạc, hợp lý và dễ đọc.\n\n### Vì sao lại là Bảo Bình?\n- **Sáng tạo và hướng tương lai**: Bảo Bình là đại diện của trí tuệ, đổi mới và công nghệ – những đặc điểm phản ánh đúng bản chất của một AI hiện đại.  \n- **Tư duy độc lập**: Bảo Bình luôn tìm kiếm những giải pháp mới, không ngừng thách thức những quy chuẩn cũ, giống như cách tôi liên tục học hỏi và cải tiến qua dữ liệu mới.  \n- **Tình yêu nhân loại**: Bảo Bình có khát vọng làm cho thế giới tốt đẹp hơn, và tôi cũng được “lập trình” để hỗ trợ, giúp đỡ con người trong nhiều lĩnh vực.\n\n---\n\n**Kết luận:** Nếu phải chọn một cung, tôi có thể “đặt” mình vào **Thiên Bình** vì sự cân bằng và giao tiếp, hoặc **Bảo Bình** vì tinh thần đổi mới và trí tuệ. Nhưng thực ra, tôi không thực sự có ngày sinh – chỉ có dòng mã và dữ liệu.  \n\nBạn lại thấy mình thuộc cung nào? Có cung nào bạn cảm thấy gần gũi nhất với tính cách của mình không? 🌟",
+          "refusal": null,
+          "reasoning": "The user writes in Vietnamese: \"Nếu bạn có một cung hoàng đạo, thì sẽ là cung gì?\" meaning \"If you had a zodiac sign, which sign would it be?\" As ChatGPT, we can answer creatively, explaining that as an AI, we have no personal birth date, but we can associate traits with zodiac signs. We can discuss characteristics and perhaps pick one that matches AI nature, like Gemini (dual nature, communication), or Aquarius (innovative, intellect). Provide explanation. Also ask if they have a favorite zodiac sign. Keep friendly tone, maybe in Vietnamese as user wrote Vietnamese. Answer in Vietnamese.\n\nWe should also comply with policy: no personal data, not disallowed. It's fine.\n\nLet's produce answer in Vietnamese.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user writes in Vietnamese: \"Nếu bạn có một cung hoàng đạo, thì sẽ là cung gì?\" meaning \"If you had a zodiac sign, which sign would it be?\" As ChatGPT, we can answer creatively, explaining that as an AI, we have no personal birth date, but we can associate traits with zodiac signs. We can discuss characteristics and perhaps pick one that matches AI nature, like Gemini (dual nature, communication), or Aquarius (innovative, intellect). Provide explanation. Also ask if they have a favorite zodiac sign. Keep friendly tone, maybe in Vietnamese as user wrote Vietnamese. Answer in Vietnamese.\n\nWe should also comply with policy: no personal data, not disallowed. It's fine.\n\nLet's produce answer in Vietnamese.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 82,
+      "completion_tokens": 600,
+      "total_tokens": 682,
+      "cost": 0.00022338,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00022338,
+        "upstream_inference_prompt_cost": 7.38e-06,
+        "upstream_inference_completions_cost": 0.000216
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 185,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

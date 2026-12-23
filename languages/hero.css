@@ -1,0 +1,62 @@
+/* the zodiac wheel: twelve signs in orbit, in a plain card in the page's own colours */
+.orbit { --h-bg: var(--raised); --h-fg: var(--fg); --h-node: var(--bg); --h-card: var(--bg); --h-accent: var(--accent); --h-shadow: rgba(0, 0, 0, .5);
+  --h-orb: linear-gradient(135deg, #ff5315, #b04bd8 55%, #3987e5); --R: 200px;
+  position: relative; height: 560px; overflow: hidden; background: var(--h-bg); color: var(--h-fg); border: 1px solid var(--line); border-radius: 16px; isolation: isolate; }
+.ostage { position: absolute; inset: 0; z-index: 2; }
+.oring { position: absolute; left: 50%; top: 50%; width: calc(var(--R) * 2); height: calc(var(--R) * 2); margin: calc(var(--R) * -1) 0 0 calc(var(--R) * -1);
+  border-radius: 50%; border: 1px solid color-mix(in oklab, var(--h-fg) 16%, transparent); pointer-events: none; }
+.ocore { position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; background: var(--h-orb);
+  display: grid; place-items: center; animation: opulse 2.4s ease-in-out infinite; pointer-events: none; }
+.ocore b { width: 30px; height: 30px; border-radius: 50%; background: rgba(255, 255, 255, .88); }
+.ocore i { position: absolute; inset: -8px; border-radius: 50%; border: 1px solid color-mix(in oklab, var(--h-fg) 24%, transparent); animation: oping 2.4s cubic-bezier(0, 0, .2, 1) infinite; }
+.ocore i + i { inset: -16px; border-color: color-mix(in oklab, var(--h-fg) 13%, transparent); animation-delay: .6s; }
+@keyframes oping { 75%, 100% { transform: scale(1.7); opacity: 0; } }
+@keyframes opulse { 50% { opacity: .78; } }
+.on { position: absolute; left: 50%; top: 50%; width: 0; height: 0; }
+.on .oh { position: absolute; width: var(--halo); height: var(--halo); left: calc(var(--halo) / -2); top: calc(var(--halo) / -2); border-radius: 50%; pointer-events: none;
+  background: radial-gradient(circle, color-mix(in oklab, var(--h-accent) 30%, transparent) 0%, transparent 70%); }
+.on .ob { position: absolute; width: var(--sz); height: var(--sz); left: calc(var(--sz) / -2); top: calc(var(--sz) / -2); padding: 0; display: grid; place-items: center;
+  border-radius: 50%; border: 2px solid color-mix(in oklab, var(--h-fg) 42%, transparent); background: var(--h-node); color: var(--h-fg); cursor: pointer;
+  font: 600 calc(var(--sz) * .44)/1 "Segoe UI Symbol", "Apple Symbols", "Noto Sans Symbols", sans-serif;
+  transition: transform .3s ease, background .3s ease, color .3s ease, border-color .3s ease, box-shadow .3s ease; }
+.on .ob:hover { border-color: var(--h-fg); }
+.on .ob:focus-visible { outline: 2px solid var(--h-accent); outline-offset: 3px; }
+.on .ol { position: absolute; left: 0; top: calc(var(--sz) / 2 + 8px); transform: translateX(-50%); white-space: nowrap; text-align: center; pointer-events: none;
+  font: 500 10.5px/1.25 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: color-mix(in oklab, var(--h-fg) 72%, transparent); transition: color .3s ease, top .3s ease; }
+.on .ol small { display: block; font-size: 10px; letter-spacing: .04em; opacity: .75; }
+.on.rel .ob { background: color-mix(in oklab, var(--h-fg) 55%, var(--h-node)); color: var(--h-node); border-color: var(--h-fg); animation: opulse 1.1s ease-in-out infinite; }
+.on.act .ob { background: var(--h-fg); color: var(--h-node); border-color: var(--h-fg); transform: scale(1.45); box-shadow: 0 0 26px color-mix(in oklab, var(--h-accent) 45%, transparent); }
+.on.act .ol { color: var(--h-fg); top: calc(var(--sz) * .73 + 10px); }
+.ocard { position: absolute; left: 0; top: calc(var(--sz) * .73 + 50px); transform: translateX(-50%); width: 272px; padding: 14px 16px 16px; text-align: left; cursor: default;
+  background: color-mix(in oklab, var(--h-card) 94%, transparent); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  border: 1px solid color-mix(in oklab, var(--h-fg) 22%, transparent); border-radius: 12px; box-shadow: 0 18px 50px var(--h-shadow);
+  color: var(--h-fg); font-family: var(--font); font-size: 12.5px; line-height: 1.5; }
+.ocard::before { content: ""; position: absolute; left: 50%; top: -13px; width: 1px; height: 12px; background: color-mix(in oklab, var(--h-fg) 50%, transparent); }
+.ocard .orow { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.obadge { font: 500 9.5px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; padding: 4px 7px; border-radius: 999px; border: 1px solid var(--h-fg); }
+.obadge.s-top { background: var(--h-fg); color: var(--h-card); }
+.obadge.s-mid { background: transparent; color: var(--h-fg); }
+.obadge.s-rare, .obadge.s-never { border-color: color-mix(in oklab, var(--h-fg) 45%, transparent); color: color-mix(in oklab, var(--h-fg) 75%, transparent); }
+.odate { font: 400 10.5px/1 var(--mono); color: color-mix(in oklab, var(--h-fg) 55%, transparent); }
+.otitle { font-size: 16px; font-weight: 700; margin-top: 10px; }
+.ocard p { margin: 6px 0 0; max-width: none; font-size: 12.5px; line-height: 1.5; font-family: var(--font); color: color-mix(in oklab, var(--h-fg) 82%, transparent); }
+.ostat { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; padding-top: 10px; border-top: 1px solid color-mix(in oklab, var(--h-fg) 12%, transparent); }
+.ostat span { display: block; font: 400 9.5px/1.3 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: color-mix(in oklab, var(--h-fg) 55%, transparent); }
+.ostat b { display: block; font-size: 17px; font-weight: 700; font-variant-numeric: tabular-nums; margin-top: 2px; }
+.oen { margin-top: 12px; padding-top: 10px; border-top: 1px solid color-mix(in oklab, var(--h-fg) 12%, transparent); }
+.oen div { display: flex; justify-content: space-between; font-size: 11.5px; margin-bottom: 5px; }
+.oen div b { font-family: var(--mono); font-weight: 500; }
+.oen > i { display: block; height: 4px; border-radius: 2px; background: color-mix(in oklab, var(--h-fg) 12%, transparent); overflow: hidden; }
+.oen > i > i { display: block; height: 100%; border-radius: 2px; background: var(--h-orb); }
+.orel { margin-top: 12px; padding-top: 10px; border-top: 1px solid color-mix(in oklab, var(--h-fg) 12%, transparent); }
+.orel h4 { margin: 0 0 7px; font: 500 9.5px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: color-mix(in oklab, var(--h-fg) 62%, transparent); }
+.orel div { display: flex; flex-wrap: wrap; gap: 5px; }
+.orel button { font: 500 11.5px/1 var(--font); color: color-mix(in oklab, var(--h-fg) 85%, transparent); background: transparent; border: 1px solid color-mix(in oklab, var(--h-fg) 24%, transparent);
+  padding: 5px 8px; cursor: pointer; transition: background .15s ease, color .15s ease; }
+.orel button:hover, .orel button:focus-visible { background: color-mix(in oklab, var(--h-fg) 12%, transparent); color: var(--h-fg); }
+.ohint { position: absolute; left: 16px; bottom: 14px; z-index: 3; font: 400 10.5px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: color-mix(in oklab, var(--h-fg) 55%, transparent); pointer-events: none; }
+.ocard.dock { left: 50%; top: auto; bottom: 12px; width: min(300px, calc(100% - 24px)); z-index: 300; padding: 12px 14px 14px; }
+.ocard.dock::before { display: none; }
+.orbit.open .ohint { opacity: 0; }
+@media (max-width: 600px) { .orbit { height: 580px; } .on .ol { font-size: 9px; letter-spacing: .06em; } .ostat, .oen, .orel { margin-top: 9px; padding-top: 8px; } }
+@media (prefers-reduced-motion: reduce) { .ocore, .ocore i, .on.rel .ob { animation: none; } }

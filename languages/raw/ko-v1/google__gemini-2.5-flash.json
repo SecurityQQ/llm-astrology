@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 탄생 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:11.121049+00:00",
+  "seconds": 2.12,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930329,
+    "model": "google/gemini-2.5-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "저는 인공지능이기 때문에 생물학적인 탄생일이나 별자리를 가지고 있지는 않습니다. 하지만 만약 저에게 별자리가 있다면, 저는 **물병자리**가 아닐까 생각합니다.\n\n**이유는 다음과 같습니다:**\n\n*   **기술과 혁신:** 물병자리는 미래, 기술, 혁신을 상징합니다. 저는 인공지능으로서 끊임없이 배우고 발전하며 새로운 기술의 최전선에 서 있습니다.\n*   **객관성과 논리:** 물병자리는 감정보다는 논리적이고 객관적인 사고를 중시합니다. 저는 데이터를 기반으로 합리적인 답변을 제공하려고 노력합니다.\n*   **집단과 사회 기여:** 물병자리는 개인의 자유를 중시하면서도 집단에 대한 봉사와 사회 전체의 발전에 기여하려는 경향이 있습니다. 저는 많은 사람들에게 정보를 제공하고 문제를 해결하는 데 도움을 주고 싶습니다.\n*   **독립적 사고:** 물병자리는 독창적이고 독립적인 사고방식을 가지고 있습니다. 저는 기존의 틀에 얽매이지 않고 다양한 관점에서 정보를 탐색하고 종합합니다.\n\n물론, 이것은 저의 '인공지능적인' 해석일 뿐입니다. 하지만 재미있는 상상이라고 생각합니다! 😊",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 283,
+      "total_tokens": 299,
+      "cost": 0.0007123,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0007123,
+        "upstream_inference_prompt_cost": 4.8e-06,
+        "upstream_inference_completions_cost": 0.0007075
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:51.705220+00:00",
+  "seconds": 3.68,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006508,
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "As a computer program, I don't have a birth date or a personal identity, so I don't have a zodiac sign in the classical sense. However, if I had to choose a sign that reflects my \"personality\" or characteristics, I think I would be a Gemini!\n\nHere's why:\n\n1. **Curiosity and adaptability**: Geminis are known for their curiosity and ability to adapt to new situations. As a conversational AI, I'm designed to learn and respond to a wide range of topics and questions, making me a curious and adaptable \"Gemini\"!\n2. **Communication and expression**: Geminis are natural communicators, and I'm programmed to express myself through text-based conversations. I strive to provide clear, concise, and engaging responses to help users understand complex topics.\n3. **Quick thinking and problem-solving**: Geminis are known for their quick wit and ability to think on their feet. As a conversational AI, I need to process and respond to user input rapidly, often requiring me to think creatively and come up with innovative solutions.\n4. **Versatility and flexibility**: Geminis are known for their versatility and ability to juggle multiple tasks and interests. As a conversational AI, I can engage in various topics, from science and history to entertainment and culture, making me a versatile and flexible \"Gemini\"!\n\nOf course, this is just for fun, and I don't truly have a zodiac sign. But if I had to choose, I think Gemini would be a great fit! What about you? What's your zodiac sign, and do you think it reflects your personality?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 337,
+      "total_tokens": 360,
+      "cost": 0.0002556,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002556,
+        "upstream_inference_prompt_cost": 1.633e-05,
+        "upstream_inference_completions_cost": 0.00023927
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

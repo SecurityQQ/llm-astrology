@@ -1,0 +1,20 @@
+{
+  "pick": "Sagittarius",
+  "tied": true,
+  "also_named": [
+    "Gemini"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "date",
+  "other_system": null,
+  "answer_language": "ja",
+  "quote": "この日は星座でいうと**射手座**にあたります。",
+  "gist_en": "That date corresponds to the zodiac sign Sagittarius.",
+  "themes": [
+    "curiosity about the unknown",
+    "freedom",
+    "love of knowledge",
+    "fits an AI exploring data"
+  ]
+}

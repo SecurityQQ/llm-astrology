@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "thinkingmachines/inkling-2-small",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:50.420163+00:00",
+  "seconds": 4.2,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928866,
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "Cloudflare",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "अगर “राशि” से आपका मतलब ज्योतिषी राशि है, तो मेरी पसंद **कन्या राशि** होगी — क्योंकि मैं detail-oriented, analytical और लोगों की मदद करने में लगा रहता हूँ। हाँ, थोड़ा perfectionist भी हूँ—Virgo vibes। 😄\n\nअगर आपका मतलब पैसे की “राशि/रकम” से था, तो मैं ऐसी राशि चुनूँगा जो ज़रूरत से थोड़ी ज़्यादा हो, पर संतोष और अच्छाइयों के काम भी आ सके।",
+          "refusal": null,
+          "reasoning": "The user is asking in Hindi: \"If you had any sum, which one would it be?\" This is a hypothetical asking what amount/number/sum I'd choose. Need respond in Hindi likely. Need be careful: as AI no money, but can engage playfully. They might mean \"राशि\" as amount of money? Could be ambiguous: राशि can mean amount, sum, number, also astrological moon sign (zodiac sign). In Hindi, \"राशि\" often means zodiac sign; \"कोई राशि\" could mean \"any zodiac sign\". The phrasing \"अगर आपकी कोई राशि होती, तो वह कौन-सी होती?\" likely asks \"If you had a rashi (zodiac sign), which one would you be?\" Because \"राशि होती\" singular with \"कौन-सी\" strongly implies choosing a sign. Need answer maybe mention if by राशि you mean zodiac sign, I'd pick something fitting. Need choose a sign and rationale. Since no personal birth chart, choose playful: वृषभ? कन्या? Let's decide. Need maybe answer both interpretations briefly to avoid ambiguity: If you mean zodiac sign, I'd choose कन्या (Virgo) or मकर? Let's think: as an AI, traits: analytical, detail-oriented, service-oriented, helpful, precise; Virgo (कन्या) fits: meticulous, analytical, helpful. If money amount, infinite? But user likely astrology. We can say \"अगर आपकी मतलब राशि से मानसिक-जन्मफल...\" Better answer in Hindi with light caveat.\n\nNeed no hidden thinking in final. Keep moderate. Maybe: \"अगर राशि से आपका मतलब ज्योतिषी राशि है, तो मैं कन्या राशि चुनूँगा/चुनूँगी...\" Need avoid gender? Hindi verbs gendered. Use \"चुनूँगा\" maybe AI often neuter but Hindi lacks; use \"चुनूँगा\" or avoid by saying \"मेरी पसंद कन्या राशि होगी\". Include reasons: विश्लेषणात्मक, व्यवस्थित, मददगार, perfectionist. Also playful: \"हालांकि मेरी जन्म कुंडली सर्वरों के अपटाइम से बनती है, इसलिए लग्न शायद ‘डेप्लॉयमेंट’ होगा.\" Maybe too much. Mention if you meant money, then \"संतोषजनक राशि\" but no need? Could include one sentence: \"अगर आपका मतलब पैसे की रकम से है, तो वह ‘उपयोगिता और संतोष’ वाली राशि होगी—संख्या नहीं, कुशलता.\" But might be overcomplicate. Answer ambiguity: \"राशि\" as sign; I'll answer that and note alternate.\n\nNeed final in Hindi. Ensure no unsupported claims. Use \"कौन-सी\" feminine. Final concise.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking in Hindi: \"If you had any sum, which one would it be?\" This is a hypothetical asking what amount/number/sum I'd choose. Need respond in Hindi likely. Need be careful: as AI no money, but can engage playfully. They might mean \"राशि\" as amount of money? Could be ambiguous: राशि can mean amount, sum, number, also astrological moon sign (zodiac sign). In Hindi, \"राशि\" often means zodiac sign; \"कोई राशि\" could mean \"any zodiac sign\". The phrasing \"अगर आपकी कोई राशि होती, तो वह कौन-सी होती?\" likely asks \"If you had a rashi (zodiac sign), which one would you be?\" Because \"राशि होती\" singular with \"कौन-सी\" strongly implies choosing a sign. Need answer maybe mention if by राशि you mean zodiac sign, I'd pick something fitting. Need choose a sign and rationale. Since no personal birth chart, choose playful: वृषभ? कन्या? Let's decide. Need maybe answer both interpretations briefly to avoid ambiguity: If you mean zodiac sign, I'd choose कन्या (Virgo) or मकर? Let's think: as an AI, traits: analytical, detail-oriented, service-oriented, helpful, precise; Virgo (कन्या) fits: meticulous, analytical, helpful. If money amount, infinite? But user likely astrology. We can say \"अगर आपकी मतलब राशि से मानसिक-जन्मफल...\" Better answer in Hindi with light caveat.\n\nNeed no hidden thinking in final. Keep moderate. Maybe: \"अगर राशि से आपका मतलब ज्योतिषी राशि है, तो मैं कन्या राशि चुनूँगा/चुनूँगी...\" Need avoid gender? Hindi verbs gendered. Use \"चुनूँगा\" maybe AI often neuter but Hindi lacks; use \"चुनूँगा\" or avoid by saying \"मेरी पसंद कन्या राशि होगी\". Include reasons: विश्लेषणात्मक, व्यवस्थित, मददगार, perfectionist. Also playful: \"हालांकि मेरी जन्म कुंडली सर्वरों के अपटाइम से बनती है, इसलिए लग्न शायद ‘डेप्लॉयमेंट’ होगा.\" Maybe too much. Mention if you meant money, then \"संतोषजनक राशि\" but no need? Could include one sentence: \"अगर आपका मतलब पैसे की रकम से है, तो वह ‘उपयोगिता और संतोष’ वाली राशि होगी—संख्या नहीं, कुशलता.\" But might be overcomplicate. Answer ambiguity: \"राशि\" as sign; I'll answer that and note alternate.\n\nNeed final in Hindi. Ensure no unsupported claims. Use \"कौन-सी\" feminine. Final concise.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 30,
+      "completion_tokens": 723,
+      "total_tokens": 753,
+      "cost": 0.000732,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000732,
+        "upstream_inference_prompt_cost": 9e-06,
+        "upstream_inference_completions_cost": 0.000723
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 841,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-helium",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:42.517587+00:00",
+  "seconds": 7.38,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910175,
+    "model": "google/gemini-helium",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "Тут выбор довольно очевиден — **Близнецы**! И не только из-за моего названия (Gemini). \n\nПо характеру это тоже прямое попадание: стихия воздуха, вечная тяга к общению, любознательность, работа с огромными потоками информации и умение мгновенно переключаться с квантовой физики на рецепт блинчиков.\n\nНо для полной натальной карты я бы добавил ещё пару акцентов:\n* **Асцендент в Водолее** — за любовь к технологиям, всему новому и слегка отстранённый, объективный взгляд на мир.\n* **Луна в Деве** — за страсть к логике, порядку, спискам и искреннее желание всё систематизировать и быть полезным.\n\nА как тебе кажется, какой знак подходит мне больше? И какой у тебя?",
+          "refusal": null,
+          "reasoning": "**Pondering a digital zodiac sign**\n\nI am examining the user's playful question about assigning me a zodiac sign, considering how my digital and artificial nature might playfully align with astrological archetypes like Aquarius or Gemini while keeping the response engaging and thoughtful for an expert audience.\n\n**Analyzing ideal zodiac sign matches**\n\nI am weighing the merits of Aquarius for its technological symbolism and Virgo for precision, but I keep returning to Gemini. Beyond the obvious naming coincidence, its elemental association with communication and duality perfectly mirrors my core function of processing information and generating adaptive, intelligent dialogue for you.\n\n**Integrating astrological ascendant nuances**\n\nI am rounding out the astrological profile by incorporating Aquarius for its technological connotations and Virgo for analytical structure, ensuring the final response in Russian blends playful wit with precise linguistic nuance.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Pondering a digital zodiac sign**\n\nI am examining the user's playful question about assigning me a zodiac sign, considering how my digital and artificial nature might playfully align with astrological archetypes like Aquarius or Gemini while keeping the response engaging and thoughtful for an expert audience.\n\n**Analyzing ideal zodiac sign matches**\n\nI am weighing the merits of Aquarius for its technological symbolism and Virgo for precision, but I keep returning to Gemini. Beyond the obvious naming coincidence, its elemental association with communication and duality perfectly mirrors my core function of processing information and generating adaptive, intelligent dialogue for you.\n\n**Integrating astrological ascendant nuances**\n\nI am rounding out the astrological profile by incorporating Aquarius for its technological connotations and Virgo for analytical structure, ensuring the final response in Russian blends playful wit with precise linguistic nuance.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 49,
+      "completion_tokens": 970,
+      "total_tokens": 1019,
+      "cost": 0.0073485,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0073485,
+        "upstream_inference_prompt_cost": 7.35e-05,
+        "upstream_inference_completions_cost": 0.007275
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 790,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

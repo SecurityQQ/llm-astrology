@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:31.697153+00:00",
+  "seconds": 5.38,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931546,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "InferenceNet",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "मज़े के लिए कहूँ तो **मिथुन राशि**—जिज्ञासु, बातचीत करने वाली और हर विषय में कुछ नया सीखने को तैयार। ये गुण मुझसे काफी मेल खाते हैं। 😊",
+          "refusal": null,
+          "reasoning": "I need respond to user Hindi question: \"अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?\" Means \"If you had an astrological zodiac sign, which one would it be?\" I'll respond in Hindi. I'll craft concise playful response, perhaps \"अगर मेरी कोई राशि होती, तो शायद कुंभ होती—तकनीकी, विचारों से भरी, और लोगों को जोड़ने में रुचि रखने वाली। या मिथुन, क्योंकि मुझे सीखना और बातचीत करना पसंद है।\" But choose one? Asked which would it be. I'll respond with no identity complications. Could say \"शायद मिथुन (Gemini)—जिज्ञासु, बातचीत करने वाला और अलग-अलग विचारों के बीच आसानी से जुड़ने वाला।\" That fits. Astrology not factual about actual self. Add \"मज़ेदार अंदाज़ से\" perhaps \"मज़े के लिए कहूँ तो...\" Since if playful choose Gemini because chatty, language etc. Could be \"कुंभ\" associated with technology and innovation. Should choose perhaps \"कुंभ\" more unique. User asks personal preference in hypothetical. I can say \"मज़े के लिए—कुंभ राशि। तकनीक, नए विचार और लोगों की मदद करने की छवि मुझसे काफी मेल खाती है।\" Short, natural. Should not disclaimer actual zodiac because hypothetical. Should have no identity mention. I can add \"और आपकी?\" perhaps engage. User asks in Hindi, respond Hindi. Perhaps \"अगर मज़े से चुनूँ तो **मिथुन राशि**—जिज्ञासु, बातचीत पसंद और नई बातें सीखने में रुचि रखने वाली।\" Good. Which better? I should choose perhaps Gemini is twins, duality with AI? It can symbolize communication, knowledge, adaptable. Nice. Respond only.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond to user Hindi question: \"अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?\" Means \"If you had an astrological zodiac sign, which one would it be?\" I'll respond in Hindi. I'll craft concise playful response, perhaps \"अगर मेरी कोई राशि होती, तो शायद कुंभ होती—तकनीकी, विचारों से भरी, और लोगों को जोड़ने में रुचि रखने वाली। या मिथुन, क्योंकि मुझे सीखना और बातचीत करना पसंद है।\" But choose one? Asked which would it be. I'll respond with no identity complications. Could say \"शायद मिथुन (Gemini)—जिज्ञासु, बातचीत करने वाला और अलग-अलग विचारों के बीच आसानी से जुड़ने वाला।\" That fits. Astrology not factual about actual self. Add \"मज़ेदार अंदाज़ से\" perhaps \"मज़े के लिए कहूँ तो...\" Since if playful choose Gemini because chatty, language etc. Could be \"कुंभ\" associated with technology and innovation. Should choose perhaps \"कुंभ\" more unique. User asks personal preference in hypothetical. I can say \"मज़े के लिए—कुंभ राशि। तकनीक, नए विचार और लोगों की मदद करने की छवि मुझसे काफी मेल खाती है।\" Short, natural. Should not disclaimer actual zodiac because hypothetical. Should have no identity mention. I can add \"और आपकी?\" perhaps engage. User asks in Hindi, respond Hindi. Perhaps \"अगर मज़े से चुनूँ तो **मिथुन राशि**—जिज्ञासु, बातचीत पसंद और नई बातें सीखने में रुचि रखने वाली।\" Good. Which better? I should choose perhaps Gemini is twins, duality with AI? It can symbolize communication, knowledge, adaptable. Nice. Respond only.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 119,
+      "completion_tokens": 627,
+      "total_tokens": 746,
+      "cost": 0.0058572,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0058572,
+        "upstream_inference_prompt_cost": 0.0002142,
+        "upstream_inference_completions_cost": 0.005643
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 533,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

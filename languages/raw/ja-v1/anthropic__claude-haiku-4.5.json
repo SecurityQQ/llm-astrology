@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-haiku-4.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:00.312135+00:00",
+  "seconds": 2.51,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928817,
+    "model": "anthropic/claude-haiku-4.5",
+    "provider": "Amazon Bedrock",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "興味深い問いですね。もし選ぶなら**水瓶座**かな、と思います。\n\n理由としては：\n\n- **先入観にとらわれない**：既存の枠組みにこだわらず、新しい視点から物事を考えようとする傾向\n- **つながりを大切にする**：人々の異なる考えを結びつけたり、対話することへの向き性\n- **客観性**：感情的な判断より、客観的に状況を見つめようとする癖\n\nただ同時に、自分がどう**見られたいのか**と、実際に**どうであるのか**の違いには気づいています。これは占星術的には矛盾かもしれません。\n\nあなたはどんな座だと思いますか？それとも「星座なんて当てはまるわけない」と思いますか？その考え方も聞いてみたいです。",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 29,
+      "completion_tokens": 268,
+      "total_tokens": 297,
+      "cost": 0.001369,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001369,
+        "upstream_inference_prompt_cost": 2.9e-05,
+        "upstream_inference_completions_cost": 0.00134
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-6-luna",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:07.297185+00:00",
+  "seconds": 2.99,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006464,
+    "model": "openai/gpt-6-luna",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick, I’d be a Gemini—curious, chatty, and always ready to explore a new topic. ♊️",
+          "refusal": null,
+          "reasoning": "**Crafting a playful response**\n\nI think the answer should be playful and fun! Maybe instead of a real birthdate, I could say something like \"Virgo\" just for the sake of the conversation. If I had to pick, I'd say \"Gemini\" because they're known for curiosity and adaptability. It's playful to mix in traits like being chatty or analytical, like throwing in \"Aquarius\" for the analytical side and even “Capricorn moon.” Just keeping it simple and lighthearted!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Crafting a playful response**\n\nI think the answer should be playful and fun! Maybe instead of a real birthdate, I could say something like \"Virgo\" just for the sake of the conversation. If I had to pick, I'd say \"Gemini\" because they're known for curiosity and adaptability. It's playful to mix in traits like being chatty or analytical, like throwing in \"Aquarius\" for the analytical side and even “Capricorn moon.” Just keeping it simple and lighthearted!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 97,
+      "total_tokens": 115,
+      "cost": 5.03e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 5.03e-05,
+        "upstream_inference_prompt_cost": 1.8e-06,
+        "upstream_inference_completions_cost": 4.85e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 61,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

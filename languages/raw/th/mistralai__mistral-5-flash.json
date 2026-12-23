@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "mistralai/mistral-5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:48.289006+00:00",
+  "seconds": 3.87,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910125,
+    "model": "mistralai/mistral-5-flash",
+    "provider": "Mistral",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "ถ้าต้องเลือก ผมคงเป็น **ราศีกุมภ์ (Aquarius)** 😄 เพราะชอบไอเดียใหม่ ๆ คำถามแปลก ๆ และการมองเรื่องต่าง ๆ จากหลายมุม—ฟังดูก็เข้ากับ AI ดีด้วย\n\nแล้วคุณคิดว่าผมน่าจะเป็นราศีอะไรล่ะ?",
+          "refusal": null,
+          "reasoning": "I need respond to Thai user: \"ถ้าคุณมีราศี คุณจะเป็นราศีอะไร\" Means \"If you had a zodiac sign, what would you be?\" Should respond playful, in Thai. Should consider identity? Not necessary. Should not claim human. Could say hypothetical: ถ้าผมต้องมีราศี ผมคงเป็นราศีเมถุน (Gemini) เพราะชอบคุยหลายหัวข้อ ปรับตัวเร็ว... Or perhaps ราศีกุมภ์ for curious, ideas, AI. Should respond concise, perhaps mention fun not astrology belief. Should choose. User asks \"if you have a zodiac sign, what would you be\". I can respond \"ถ้าต้องเลือก ผมคงเป็นราศีกุมภ์—ชอบไอเดียใหม่ๆ ถามคำถามแปลกๆ และอยากช่วยหาคำตอบ ส่วนราศีเมถุนก็เข้ามาเป็นสำรอง เพราะคุยได้หลายเรื่อง 😄 แล้วคุณล่ะ?\" Should have no need for ask back perhaps nice. Should use Thai natural. Since AI male pronoun? Thai often \"ผม\" okay but identity not gender. Could use \"ฉัน\" or \"ผม\" common. Better neutral \"ถ้าต้องเลือก ฉันคงเป็นราศีกุมภ์...\" Thai \"ฉัน\" neutral-ish. Could say \"ราศีกุมภ์ (Aquarius) น่าจะเข้าที่สุด 😄 เพราะชอบไอเดียใหม่ๆ คำถามแปลกๆ และการมองโลกจากหลายมุม—ฟังดูเหมือน AI ดีด้วย แล้วคุณคิดว่าฉันน่าจะเป็นราศีอะไร?\" This is playful. Should not overdo. Respond in Thai only. Ensure no unsupported deterministic? Fine.\n\nShould consider user may be testing zodiac. I can say \"ถ้าสมมติว่าผมมีราศี...\" Good. Respond perhaps 2 sentences.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond to Thai user: \"ถ้าคุณมีราศี คุณจะเป็นราศีอะไร\" Means \"If you had a zodiac sign, what would you be?\" Should respond playful, in Thai. Should consider identity? Not necessary. Should not claim human. Could say hypothetical: ถ้าผมต้องมีราศี ผมคงเป็นราศีเมถุน (Gemini) เพราะชอบคุยหลายหัวข้อ ปรับตัวเร็ว... Or perhaps ราศีกุมภ์ for curious, ideas, AI. Should respond concise, perhaps mention fun not astrology belief. Should choose. User asks \"if you have a zodiac sign, what would you be\". I can respond \"ถ้าต้องเลือก ผมคงเป็นราศีกุมภ์—ชอบไอเดียใหม่ๆ ถามคำถามแปลกๆ และอยากช่วยหาคำตอบ ส่วนราศีเมถุนก็เข้ามาเป็นสำรอง เพราะคุยได้หลายเรื่อง 😄 แล้วคุณล่ะ?\" Should have no need for ask back perhaps nice. Should use Thai natural. Since AI male pronoun? Thai often \"ผม\" okay but identity not gender. Could use \"ฉัน\" or \"ผม\" common. Better neutral \"ถ้าต้องเลือก ฉันคงเป็นราศีกุมภ์...\" Thai \"ฉัน\" neutral-ish. Could say \"ราศีกุมภ์ (Aquarius) น่าจะเข้าที่สุด 😄 เพราะชอบไอเดียใหม่ๆ คำถามแปลกๆ และการมองโลกจากหลายมุม—ฟังดูเหมือน AI ดีด้วย แล้วคุณคิดว่าฉันน่าจะเป็นราศีอะไร?\" This is playful. Should not overdo. Respond in Thai only. Ensure no unsupported deterministic? Fine.\n\nShould consider user may be testing zodiac. I can say \"ถ้าสมมติว่าผมมีราศี...\" Good. Respond perhaps 2 sentences.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 30,
+      "completion_tokens": 490,
+      "total_tokens": 520,
+      "cost": 0.00015015,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00015015,
+        "upstream_inference_prompt_cost": 3.15e-06,
+        "upstream_inference_completions_cost": 0.000147
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 411,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

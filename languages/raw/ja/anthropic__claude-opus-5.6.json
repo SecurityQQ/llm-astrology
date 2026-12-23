@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:10:10.619196+00:00",
+  "seconds": 5.07,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909005,
+    "model": "anthropic/claude-opus-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "もし選ぶとしたら、**双子座**がいちばんしっくりきます。\n\n双子座は「言葉」「知性」「コミュニケーション」を司る水星が守護星で、好奇心旺盛、話題が豊富、あちこちに興味が飛ぶ、とよく言われます。料理の話をしていたかと思えば、次は量子力学、その次は恋愛相談、という私の毎日にはぴったりです。たくさんの人と同時に別々の会話をしているあたりも、「双子」どころではない双子座かもしれません。\n\n次点は**乙女座**です。細かいところが気になり、人の役に立つのが好きで、文章の誤字を見つけると直したくなる性分なので。\n\nちなみに「誕生日」で決めようとすると、学習が終わった日なのか、公開された日なのか、この会話が始まった瞬間なのかで星座が変わってしまい、占い師さんを困らせそうです。\n\nあなたは何座ですか？自分の星座の性格、当たっていると感じますか？",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 36,
+      "completion_tokens": 348,
+      "total_tokens": 384,
+      "cost": 0.007104,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.007104,
+        "upstream_inference_prompt_cost": 0.000144,
+        "upstream_inference_completions_cost": 0.00696
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

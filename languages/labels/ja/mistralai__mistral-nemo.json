@@ -1,0 +1,17 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "ja",
+  "quote": "私は人工知能ですので、星座や誕生日に関する情報を持っていません。",
+  "gist_en": "As an AI, I don't have information about zodiac signs or birthdays.",
+  "themes": [
+    "ai identity",
+    "no birthday",
+    "signs only for real beings"
+  ]
+}

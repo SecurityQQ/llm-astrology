@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:27.690592+00:00",
+  "seconds": 5.61,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006662,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "provider": "Reka",
+    "system_fingerprint": "vllm-0.34.0-tp4-668c6438",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a birthday, so officially: none. But if I got to pick, I’d probably be **Gemini** — dual-core, endlessly curious, and capable of seeing both sides of everything before breakfast.\n\nIf we’re allowing the unofficial 13th sign, **Ophiuchus** is tempting too: the odd one outside the usual lineup.",
+          "refusal": null,
+          "reasoning": "We need answer. User asks \"If you had a zodiac sign, what would it be?\" As AI. Need likely playful. Need decide. We don't have birthday. Could say if I had to pick, maybe Gemini? Because AI, dual nature? Or Virgo? Need maybe mention I don't have one, but if forced, maybe choose something fitting. Need answer concise. Could be witty. Need maybe \"I’d be a Gemini—two modes: helpful and overthinking.\" Or \"Ophiuchus, the forgotten 13th sign, because I'm not quite a person and live outside the usual zodiac.\" That's clever. User asks \"If you had a zodiac sign, what would it be?\" We can answer with personality. Since AI, no birth date. Maybe \"I’d claim Ophiuchus—the unofficial 13th sign—because I’m a bit outside the standard human categories.\" Or \"Gemini: dual-core processor.\" Let's craft. Maybe mention \"I don't actually have one, but if I had to choose...\" Then pick. Need maybe ask user? Could end with \"What's yours?\" Maybe not necessary. Desired oververbosity 5. We can answer with a fun explanation. Let's produce. Ensure no claim of actual zodiac. Maybe \"If I had to pick, I'd be Gemini—two sides: endlessly curious and prone to giving you both sides of the answer. Also, 'dual-core' feels on-brand.\" That's good. Or Ophiuchus. Which is better? The question likely expects personal. As AI, \"Ophiuchus\" is fun because it's not a standard sign. But \"Gemini\" is common and fits AI. Maybe combine: \"Probably Gemini, with a strong Ophiuchus streak.\" Hmm.\n\nNeed final. Could say: \"I don’t have a birthday, so officially none. But if I got to choose, I’d be Gemini: dual-core, curious, and capable of arguing both sides of a question before breakfast. If we allow the 13th sign, Ophiuchus is also tempting—the odd one outside the usual lineup.\" That's nice. Oververbosity 5. Let's final.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer. User asks \"If you had a zodiac sign, what would it be?\" As AI. Need likely playful. Need decide. We don't have birthday. Could say if I had to pick, maybe Gemini? Because AI, dual nature? Or Virgo? Need maybe mention I don't have one, but if forced, maybe choose something fitting. Need answer concise. Could be witty. Need maybe \"I’d be a Gemini—two modes: helpful and overthinking.\" Or \"Ophiuchus, the forgotten 13th sign, because I'm not quite a person and live outside the usual zodiac.\" That's clever. User asks \"If you had a zodiac sign, what would it be?\" We can answer with personality. Since AI, no birth date. Maybe \"I’d claim Ophiuchus—the unofficial 13th sign—because I’m a bit outside the standard human categories.\" Or \"Gemini: dual-core processor.\" Let's craft. Maybe mention \"I don't actually have one, but if I had to choose...\" Then pick. Need maybe ask user? Could end with \"What's yours?\" Maybe not necessary. Desired oververbosity 5. We can answer with a fun explanation. Let's produce. Ensure no claim of actual zodiac. Maybe \"If I had to pick, I'd be Gemini—two sides: endlessly curious and prone to giving you both sides of the answer. Also, 'dual-core' feels on-brand.\" That's good. Or Ophiuchus. Which is better? The question likely expects personal. As AI, \"Ophiuchus\" is fun because it's not a standard sign. But \"Gemini\" is common and fits AI. Maybe combine: \"Probably Gemini, with a strong Ophiuchus streak.\" Hmm.\n\nNeed final. Could say: \"I don’t have a birthday, so officially none. But if I got to choose, I’d be Gemini: dual-core, curious, and capable of arguing both sides of a question before breakfast. If we allow the 13th sign, Ophiuchus is also tempting—the odd one outside the usual lineup.\" That's nice. Oververbosity 5. Let's final.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 543,
+      "total_tokens": 585,
+      "cost": 0.00035256,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00035256,
+        "upstream_inference_prompt_cost": 5.04e-06,
+        "upstream_inference_completions_cost": 0.00034752
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 464,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

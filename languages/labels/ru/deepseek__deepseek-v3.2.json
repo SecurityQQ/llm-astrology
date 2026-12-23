@@ -1,0 +1,20 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Sagittarius"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ru",
+  "quote": "Если бы у меня был знак зодиака, я бы, наверное, был **Водолеем** (Aquarius)",
+  "gist_en": "If I had a zodiac sign, I'd probably be Aquarius",
+  "themes": [
+    "technology and innovation",
+    "intelligence and analysis",
+    "communication and information",
+    "neutrality and objectivity"
+  ]
+}

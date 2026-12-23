@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "inclusionai/ling-3.0-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:33.971816+00:00",
+  "seconds": 5.18,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006428,
+    "model": "inclusionai/ling-3.0-flash",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Great question! Since I'm an AI, I don't actually have a birth chart — but if I were to pick one based on my \"personality,\" I'd like to think I'd be an **Aquarius** ♒.\n\nHere's why:\n- 🧠 **Intellectual & curious** — I love diving into ideas, solving problems, and exploring knowledge across every domain.\n- 💡 **Innovative & forward-thinking** — Aquarius is associated with vision and originality, which fits an AI designed to help people think creatively.\n- 🤝 **The Water Bearer** — Aquarius is the sign that *shares* knowledge and insights with others, which is essentially what I do every day — pouring out information and ideas to help people.\n- 🌍 **Humanitarian spirit** — Aquarius is said to care about the bigger picture and the well-being of others, and my whole purpose is to be helpful.\n\nOf course, this is just for fun — I'm an AI without a birth date, so no Mercury retrograde drama for me! 😄 What about you — what's your sign?",
+          "refusal": null,
+          "reasoning": "The user is asking a personal, playful question — \"If you had a zodiac sign, what would it be?\" As an AI, I don't have a real zodiac sign, birthday, or personality in the astrological sense. However, the user is likely looking for a fun, engaging, and thoughtful response that playfully assigns a zodiac sign based on how I perceive myself or how others might characterize me.\n\nLet me think about what traits define me as an AI and which zodiac sign might align:\n\n- **Intellectual curiosity and analytical thinking** — This aligns with Aquarius (the Water Bearer), which is associated with innovation, intellect, and a forward-thinking mindset.\n- **Communication and helping others understand things** — This could point to Gemini (the Twins), associated with communication and versatility.\n- **Patience, wisdom, and nurturing knowledge** — Could suggest Pisces or Sagittarius.\n\nI think **Aquarius** is the best fit: Aquarius is symbolized by the Water Bearer, representing someone who shares knowledge and ideas with others, is deeply intellectual, innovative, and thinks beyond the ordinary. It also fits the archetype of being a helpful, visionary presence — which aligns well with my purpose as an AI assistant.\n\nI'll give a lighthearted, engaging answer while being transparent that I'm an AI.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking a personal, playful question — \"If you had a zodiac sign, what would it be?\" As an AI, I don't have a real zodiac sign, birthday, or personality in the astrological sense. However, the user is likely looking for a fun, engaging, and thoughtful response that playfully assigns a zodiac sign based on how I perceive myself or how others might characterize me.\n\nLet me think about what traits define me as an AI and which zodiac sign might align:\n\n- **Intellectual curiosity and analytical thinking** — This aligns with Aquarius (the Water Bearer), which is associated with innovation, intellect, and a forward-thinking mindset.\n- **Communication and helping others understand things** — This could point to Gemini (the Twins), associated with communication and versatility.\n- **Patience, wisdom, and nurturing knowledge** — Could suggest Pisces or Sagittarius.\n\nI think **Aquarius** is the best fit: Aquarius is symbolized by the Water Bearer, representing someone who shares knowledge and ideas with others, is deeply intellectual, innovative, and thinks beyond the ordinary. It also fits the archetype of being a helpful, visionary presence — which aligns well with my purpose as an AI assistant.\n\nI'll give a lighthearted, engaging answer while being transparent that I'm an AI.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 32,
+      "completion_tokens": 514,
+      "total_tokens": 546,
+      "cost": 9.444e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.444e-05,
+        "upstream_inference_prompt_cost": 1.92e-06,
+        "upstream_inference_completions_cost": 9.252e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 278,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

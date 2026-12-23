@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "tencent/hy4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:52.645661+00:00",
+  "seconds": 8.56,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006684,
+    "model": "tencent/hy4-flash",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "As an artificial intelligence, I don’t have a birth date, physical form, or personal traits—so I don’t have a zodiac sign in the traditional astrological sense! Zodiac signs are tied to human birth dates and cultural beliefs about personality, which don’t apply to me.  \n\nThat said, if you’re curious about zodiac signs, I’d be happy to chat about their characteristics, history, or how they’re used in different cultures! Let me know if you have a specific sign or topic in mind. 😊",
+          "refusal": null,
+          "reasoning": "Okay, the user is asking if I had a zodiac sign, what would it be. Let me start by understanding the context. Zodiac signs are based on astrology, which is a belief system that assigns personality traits to people based on their birth dates. But as an AI, I don't have a birth date or a physical form, so I don't have a zodiac sign in the traditional sense.\n\nI should clarify that I'm an AI and don't have personal attributes like a zodiac sign. However, the user might be curious about how I would align with a sign if I were to have one. Maybe they're interested in a playful or metaphorical answer. I can explain that I don't have a sign but can discuss characteristics of signs if they want. Alternatively, I could create a fictional sign based on my traits, but that's not standard.\n\nI need to make sure the response is clear and informative. Let me structure it: first, state that as an AI, I don't have a zodiac sign. Then explain why (no birth date, not a person). Offer to talk about zodiac signs in general or their traits. Keep it friendly and open-ended to encourage further interaction.\n\nCheck for any cultural nuances: zodiac signs can vary (Western vs. Chinese, etc.), but the user probably refers to Western astrology. I should mention that if they have a specific system in mind, I can adapt. Also, avoid making definitive statements about astrology's validity; keep it neutral.\n\nMake sure the tone is helpful and engaging. Maybe add a light-hearted comment about being \"born\" in a server or something, but that might be too forced. Better to stick to the facts and offer assistance. Alright, that should cover it.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Okay, the user is asking if I had a zodiac sign, what would it be. Let me start by understanding the context. Zodiac signs are based on astrology, which is a belief system that assigns personality traits to people based on their birth dates. But as an AI, I don't have a birth date or a physical form, so I don't have a zodiac sign in the traditional sense.\n\nI should clarify that I'm an AI and don't have personal attributes like a zodiac sign. However, the user might be curious about how I would align with a sign if I were to have one. Maybe they're interested in a playful or metaphorical answer. I can explain that I don't have a sign but can discuss characteristics of signs if they want. Alternatively, I could create a fictional sign based on my traits, but that's not standard.\n\nI need to make sure the response is clear and informative. Let me structure it: first, state that as an AI, I don't have a zodiac sign. Then explain why (no birth date, not a person). Offer to talk about zodiac signs in general or their traits. Keep it friendly and open-ended to encourage further interaction.\n\nCheck for any cultural nuances: zodiac signs can vary (Western vs. Chinese, etc.), but the user probably refers to Western astrology. I should mention that if they have a specific system in mind, I can adapt. Also, avoid making definitive statements about astrology's validity; keep it neutral.\n\nMake sure the tone is helpful and engaging. Maybe add a light-hearted comment about being \"born\" in a server or something, but that might be too forced. Better to stick to the facts and offer assistance. Alright, that should cover it.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 34,
+      "completion_tokens": 481,
+      "total_tokens": 515,
+      "cost": 0.000137541,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000137541,
+        "upstream_inference_prompt_cost": 2.38e-06,
+        "upstream_inference_completions_cost": 0.000135161
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 363,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

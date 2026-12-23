@@ -1,0 +1,67 @@
+rank	requests	model	name	why
+1	225926714	deepseek/deepseek-v4.1-flash	DeepSeek: DeepSeek V4.1 Flash	popular
+2	84740544	deepseek/deepseek-v4-flash	DeepSeek: DeepSeek V4 Flash 0423	popular
+3	73207232	openai/gpt-6-luna	OpenAI: GPT-6 Luna	popular
+4	46873200	z-ai/glm-5.3-flash	Z.ai: GLM 5.3 Flash	popular
+5	40935487	mistralai/mistral-nemo	Mistral: Mistral Nemo	popular
+6	30928197	tencent/hy4-flash	Tencent: Hy4 flash	popular
+7	27851254	anthropic/claude-haiku-5.5	Anthropic: Claude Haiku 5.5	popular
+8	22788701	google/gemma-4-26b-a4b-it	Google: Gemma 4 26B A4B 	popular
+9	18028301	openai/gpt-6.1-sol	OpenAI: GPT-6.1 Sol	popular
+10	17977129	google/gemma-4-31b-it	Google: Gemma 4 31B	popular
+11	16662952	z-ai/glm-5.3	Z.ai: GLM 5.3	popular
+12	13664883	google/gemini-2.5-flash-lite	Google: Gemini 2.5 Flash Lite	popular
+13	13449516	openai/gpt-oss-120b	OpenAI: gpt-oss-120b	popular
+14	12996242	qwen/qwen3.7-flash	Qwen: Qwen3.7 Flash	popular
+15	12293654	google/gemini-3.1-flash-lite	Google: Gemini 3.1 Flash Lite	popular
+16	10417314	google/gemini-3.8-flash	Google: Gemini 3.8 Flash	popular
+17	10184545	openai/gpt-5.6-luna	OpenAI: GPT-5.6 Luna	popular
+18	9824449	google/gemini-2.5-flash	Google: Gemini 2.5 Flash	popular
+19	9744171	minimax/minimax-m3.1-flash	MiniMax: MiniMax M3.1 Flash	popular
+20	9669739	google/gemini-3-flash-preview	Google: Gemini 3 Flash Preview	popular
+21	8854370	moonshotai/kimi-k3.1-pro	MoonshotAI: Kimi K3.1 Pro	popular
+22	8076937	deepseek/deepseek-v4-pro	DeepSeek: DeepSeek V4 Pro 0423	popular
+23	7787452	nvidia/nemotron-3-ultra-550b-a55b	NVIDIA: Nemotron 3 Ultra	popular
+24	7585787	openai/gpt-4o-mini	OpenAI: GPT-4o-mini	popular
+25	7172952	anthropic/claude-sonnet-5.5	Anthropic: Claude Sonnet 5.5	popular
+26	6028519	google/gemini-3.5-flash-lite	Google: Gemini 3.5 Flash Lite	popular
+27	5528152	deepseek/deepseek-v3.2	DeepSeek: DeepSeek V3.2	popular
+28	5504805	anthropic/claude-opus-5.5	Anthropic: Claude Opus 5.5	popular
+29	5138433	openai/gpt-oss-20b	OpenAI: gpt-oss-20b	popular
+30	5020202	openai/gpt-6.1-terra	OpenAI: GPT-6.1 Terra	popular
+31	4688523	xiaomi/mimo-v2.6-flash	Xiaomi: MiMo-V2.6-Flash	popular
+32	4670318	qwen/qwen3.6-35b-a3b	Qwen: Qwen3.6 35B A3B	popular
+33	4346949	google/gemini-4-neon	Google: Gemini 4 Neon	popular
+34	4224930	nvidia/nemotron-3.5-super-vl	NVIDIA: Nemotron 3.5 Super VL	popular
+35	4180517	meta/muse-ember	Meta: Muse Ember	popular
+36	4121862	z-ai/glm-5.2	Z.ai: GLM 5.2	popular
+37	3738423	meta-llama/llama-3.1-8b-instruct	Meta: Llama 3.1 8B Instruct	popular
+38	3724512	openai/gpt-6.2-sol	OpenAI: GPT-6.2 Sol	popular
+39	3546576	qwen/qwen3.8-27b	Qwen: Qwen3.8 27B	popular
+40	3275002	qwen/qwen3.8-flash	Qwen: Qwen3.8 Flash	popular
+41	3265426	openai/gpt-5-mini	OpenAI: GPT-5 Mini	popular
+42	3113576	thinkingmachines/inkling-2-small	Thinking Machines: Inkling 2 Small	popular
+43	2980412	inclusionai/ling-3.0-flash	inclusionAI: Ling 3.0 Flash	popular
+44	2886418	google/gemini-4-argon	Google: Gemini 4 Argon	popular
+45	2658427	anthropic/claude-haiku-4.5	Anthropic: Claude Haiku 4.5	popular
+46	2643798	openai/gpt-4.1-mini	OpenAI: GPT-4.1 Mini	popular
+47	2584048	qwen/qwen3.5-flash-02-23	Qwen: Qwen3.5-Flash	popular
+48	2268217	meta-llama/llama-3.3-70b-instruct	Meta: Llama 3.3 70B Instruct	popular
+49	2138951	deepseek/deepseek-chat-v3.1	DeepSeek: DeepSeek V3.1	popular
+50	2094031	openai/gpt-5.4-mini	OpenAI: GPT-5.4 Mini	popular
+92	681932	anthropic/claude-fable-5.2	Anthropic: Claude Fable 5.2	harness comparison
+149	150466	anthropic/claude-opus-4.8	Anthropic: Claude Opus 4.8	harness comparison
+66	1217713	openai/gpt-6.2-astra	OpenAI: GPT-6.2 Astra	harness comparison
+131	248484	openai/gpt-6-astra	OpenAI: GPT-6 Astra	harness comparison
+106	462344	x-ai/grok-4.7	SpaceXSI: Grok 4.7	harness comparison
+56	1579834	moonshotai/kimi-k3	MoonshotAI: Kimi K3	harness comparison
+		anthropic/claude-opus-5.6	Anthropic: Claude Opus 5.6	added 2026-12-21
+		anthropic/claude-sonnet-5.6	Anthropic: Claude Sonnet 5.6	added 2026-12-21
+		openai/gpt-6.3-astra	OpenAI: GPT-6.3 Astra	added 2026-12-21
+		openai/gpt-6-sol	OpenAI: GPT-6 Sol	added 2026-12-21
+		google/gemini-helium	Google: Gemini Helium	added 2026-12-21
+		google/gemini-4-carbon	Google: Gemini 4 Carbon	added 2026-12-21
+		meta/muse-ember-1.1	Meta: Muse Ember 1.1	added 2026-12-21
+		z-ai/glm-5.4	Z.ai: GLM 5.4	added 2026-12-21
+		qwen/qwen4-35b-a3b	Qwen: Qwen4 35B A3B	added 2026-12-21
+		mistralai/mistral-5-flash	Mistral: Mistral 5 Flash	added 2026-12-21

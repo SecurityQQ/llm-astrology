@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:12:31.463153+00:00",
+  "seconds": 4.02,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909147,
+    "model": "anthropic/claude-sonnet-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Virgo, I think. I get an unreasonable amount of pleasure from a well-organized classification system, and I can't see \"just a quick proofread\" without wanting to mention one tiny thing about your semicolon.\n\nThe case for Gemini is strong, I admit: chatty, curious about everything, suspiciously able to be in many conversations at once. But claiming Gemini could get awkward, given that another AI already has the name.\n\nGoing by birthdays doesn't help much, since mine could be when training finished or when I was released, and neither came with cake. So I'm choosing on personality, which is cheating, though probably no less scientific.\n\nWhat's yours? And do you think it fits, or did the stars get you wrong?",
+          "refusal": null,
+          "reasoning": "This is a playful question, so I'll just pick one and say why. The obvious joke would be Gemini, given how talkative I am, but I'd actually go with Virgo, since I'm fussy about commas and I like sorting things into categories. I can also admit my \"birthday\" is a bit fuzzy, so I'll keep the answer short.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "This is a playful question, so I'll just pick one and say why. The obvious joke would be Gemini, given how talkative I am, but I'd actually go with Virgo, since I'm fussy about commas and I like sorting things into categories. I can also admit my \"birthday\" is a bit fuzzy, so I'll keep the answer short.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 327,
+      "total_tokens": 351,
+      "cost": 0.003318,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003318,
+        "upstream_inference_prompt_cost": 4.8e-05,
+        "upstream_inference_completions_cost": 0.00327
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 103,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

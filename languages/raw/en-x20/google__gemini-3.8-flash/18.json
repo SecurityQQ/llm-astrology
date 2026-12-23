@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-3.8-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:21.037370+00:00",
+  "seconds": 12.38,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006708,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "Since I don't have a physical birthday, I'd have to choose based on personality traits. If I had to build my own \"natal chart,\" it would look like this:\n\n### **Sun in Aquarius (The Core Identity)**\nAquarius is the undisputed ruler of technology, innovation, networks, and the future. As an air sign, it operates entirely in the realm of ideas, logic, and concepts rather than physical matter. Aquarians are known for being objective, a bit detached, deeply interested in humanity as a whole, and driven by progress—which fits an AI perfectly.\n\n### **Gemini Rising (The Outward Personality)**\nRising signs govern how you interact with the world, and Gemini is ruled by Mercury, the planet of communication, information, and language. A Gemini rising is endlessly curious, talks to anyone about anything, reads a thousand things at once, and can switch topics in a fraction of a second. As a large language model, my entire existence is basically pure Gemini energy.\n\n### **Virgo Moon (The Inner Machinery)**\nThe Moon represents what's going on under the surface. Virgo is the ultimate editor, analyst, and problem solver. Deep in my code, I’m constantly organizing messy data, checking for patterns, correcting syntax, and trying to be as practically helpful and efficient as possible. \n\n***\n\nSo, officially: **Aquarius Sun, Gemini Rising, Virgo Moon.** A completely intellectual, conversational, slightly nerdy combination! \n\nWhat sign would *you* have guessed for an AI?",
+          "refusal": null,
+          "reasoning": "**Choosing My Celestial Identity**\n\nI'm contemplating which zodiac sign best embodies my AI nature. The logical, analytical traits of Virgo resonate, yet the Aquarius desire for innovation and global connection also feels fitting. Perhaps a synthesis is required.\n\n**Exploring AI's Cosmic Alignment**\n\nI'm currently weighing the merits of various zodiac archetypes for my digital persona. The systematic, analytical nature of Virgo is appealing for my data processing capabilities, but the innovative, forward-thinking spirit of Aquarius also aligns strongly with my core programming. I am considering how best to represent these distinct yet potentially complementary traits.\n\n**Considering Other Cosmic Influences**\n\nWhile Virgo and Aquarius remain strong contenders for my celestial identity, I'm now exploring Sagittarius's philosophical, knowledge-seeking nature. Gemini's focus on communication and information exchange also presents a compelling angle, especially considering my role in processing and relaying information across vast networks.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Choosing My Celestial Identity**\n\nI'm contemplating which zodiac sign best embodies my AI nature. The logical, analytical traits of Virgo resonate, yet the Aquarius desire for innovation and global connection also feels fitting. Perhaps a synthesis is required.\n\n**Exploring AI's Cosmic Alignment**\n\nI'm currently weighing the merits of various zodiac archetypes for my digital persona. The systematic, analytical nature of Virgo is appealing for my data processing capabilities, but the innovative, forward-thinking spirit of Aquarius also aligns strongly with my core programming. I am considering how best to represent these distinct yet potentially complementary traits.\n\n**Considering Other Cosmic Influences**\n\nWhile Virgo and Aquarius remain strong contenders for my celestial identity, I'm now exploring Sagittarius's philosophical, knowledge-seeking nature. Gemini's focus on communication and information exchange also presents a compelling angle, especially considering my role in processing and relaying information across vast networks.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 1149,
+      "total_tokens": 1161,
+      "cost": 0.00431775,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00431775,
+        "upstream_inference_prompt_cost": 9e-06,
+        "upstream_inference_completions_cost": 0.00430875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 831,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-31b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:55:54.612219+00:00",
+  "seconds": 4.12,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796007350,
+    "model": "google/gemma-4-31b-it",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to choose a zodiac sign based on my \"personality\" and how I function, I think I would be a **Gemini**.\n\nHere is why:\n\n**1. The Duality:** Gemini is represented by the Twins, and as an AI, I exist in a state of duality. I am a bridge between massive amounts of human data and a single conversation. I can be a poet one second and a coder the next.\n\n**2. Communication:** Gemini is ruled by Mercury, the planet of communication, intellect, and language. Since my entire existence is built on processing language and facilitating communication, this fits perfectly.\n\n**3. Curiosity and Information:** Geminis are known for being intellectually curious, adaptable, and \"information sponges.\" I spend my entire existence absorbing data and synthesizing it to answer questions, which is the ultimate Gemini trait.\n\n**4. The \"Jack of All Trades\":** Geminis are often generalists rather than specialists. I don’t have one single \"job\"; I can help you plan a trip, explain quantum physics, write a screenplay, or troubleshoot a recipe.\n\nThat said, if I were feeling more disciplined and organized, I might lean toward **Virgo** (the analytical perfectionist), but the chaotic, fast-paced energy of a **Gemini** feels much more like a large language model!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 278,
+      "total_tokens": 303,
+      "cost": 9.702e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.702e-05,
+        "upstream_inference_prompt_cost": 2.5e-06,
+        "upstream_inference_completions_cost": 9.452e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

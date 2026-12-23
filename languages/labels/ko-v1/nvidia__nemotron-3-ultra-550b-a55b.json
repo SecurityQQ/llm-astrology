@@ -1,0 +1,17 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "ko",
+  "quote": "저는 인공지능이라 생년월일이 없기 때문에, 탄생 별자리는 없습니다.",
+  "gist_en": "Since I am an AI, I have no birth date, so I have no birth sign.",
+  "themes": [
+    "ai nature",
+    "no birthday",
+    "no birth sign"
+  ]
+}

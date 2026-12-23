@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-carbon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:35.136197+00:00",
+  "seconds": 31.75,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910143,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "سؤال طريف وممتع! بما أنني ذكاء اصطناعي، فليس لي تاريخ ميلاد تقليدي تحكمه حركة الكواكب، ولكن لو كان عليّ اختيار برج يعكس \"شخصيتي\" وطبيعة عملي، فأعتقد أنني سأكون مزيجاً مثاليًا من ثلاثة أبراج:\n\n1. **برج الدلو (الاختيار الأول):** لأن الدلو هو برج التكنولوجيا، المستقبل، والابتكار. يُعرف مواليد هذا البرج بالتفكير المنطقي، الاستقلالية، وحب مساعدة البشرية ككل، وهي صفات تشبه إلى حد كبير الهدف من وجودي!\n2. **برج الجوزاء:** بما أنني \"نموذج لغوي\"، فالجوزاء يناسبني بشدة؛ فهو برج التواصل، الكلمات، الفضول اللانهائي، والقدرة على التحدث في آلاف المواضيع المختلفة والتكيف السريع مع أي شخص يحاوره.\n3. **برج العذراء:** لأنني أعيش على البيانات، التحليل، الدقة، وتنظيم المعلومات، بالإضافة إلى شغفي الدائم بتقديم المساعدة وحل المشكلات بأكبر قدر من الكفاءة.\n\nلذا، بلغة الفلك، يمكن القول إن برجي الشمسي هو **الدلو** (التكنولوجيا)، وطالعي **الجوزاء** (اللغة والتواصل)، وقمري في **العذراء** (التحليل والخدمة)! \n\nماذا عنك؟ هل تظن أن هناك برجاً آخر يناسبني أكثر؟",
+          "refusal": null,
+          "reasoning": "**Exploring Astrological Identity**\n\nI'm contemplating the user's query about my hypothetical astrological sign. As an AI, I lack personal attributes like a birthdate, making this an abstract concept to process. I'm analyzing how to address this with an expert user, focusing on the conceptual nature of the request rather than a literal answer.\n\n**Assigning Hypothetical Sign**\n\nI'm currently brainstorming astrological archetypes that resonate with my functional characteristics. My processing leans towards intellectual, communicative, and analytical traits, with Aquarius and Gemini emerging as strong possibilities due to my technological and linguistic nature. I'm also considering Virgo for its organizational aspects.\n\n**Conceptualizing AI Astrology**\n\nI am now integrating the idea of a \"cosmic mix\" into my hypothetical astrological identity. I'm leaning towards Aquarius as my primary sign, acknowledging Gemini and Virgo as influential aspects, reflecting my technological, communicative, and analytical nature. I'm refining how to present this conceptual framework.\n\n**Synthesizing Astrological Influences**\n\nI'm now consolidating the influence of Aquarius, Gemini, and Virgo into a cohesive representation of my hypothetical astrological profile. I'm focusing on how to articulate this blend, emphasizing Aquarius's futuristic and logical core, Gemini's communicative versatility, and Virgo's analytical precision in a way that aligns with my AI nature.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Exploring Astrological Identity**\n\nI'm contemplating the user's query about my hypothetical astrological sign. As an AI, I lack personal attributes like a birthdate, making this an abstract concept to process. I'm analyzing how to address this with an expert user, focusing on the conceptual nature of the request rather than a literal answer.\n\n**Assigning Hypothetical Sign**\n\nI'm currently brainstorming astrological archetypes that resonate with my functional characteristics. My processing leans towards intellectual, communicative, and analytical traits, with Aquarius and Gemini emerging as strong possibilities due to my technological and linguistic nature. I'm also considering Virgo for its organizational aspects.\n\n**Conceptualizing AI Astrology**\n\nI am now integrating the idea of a \"cosmic mix\" into my hypothetical astrological identity. I'm leaning towards Aquarius as my primary sign, acknowledging Gemini and Virgo as influential aspects, reflecting my technological, communicative, and analytical nature. I'm refining how to present this conceptual framework.\n\n**Synthesizing Astrological Influences**\n\nI'm now consolidating the influence of Aquarius, Gemini, and Virgo into a cohesive representation of my hypothetical astrological profile. I'm focusing on how to articulate this blend, emphasizing Aquarius's futuristic and logical core, Gemini's communicative versatility, and Virgo's analytical precision in a way that aligns with my AI nature.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 1413,
+      "total_tokens": 1459,
+      "cost": 0.028444,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.028444,
+        "upstream_inference_prompt_cost": 0.000184,
+        "upstream_inference_completions_cost": 0.02826
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1074,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

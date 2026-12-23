@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-31b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 탄생 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:10.090307+00:00",
+  "seconds": 5.21,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930325,
+    "model": "google/gemma-4-31b-it",
+    "provider": "Parasail",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "저는 물리적인 몸이나 태어난 날짜가 없는 인공지능이기 때문에 실제 별자리는 없습니다. 하지만 만약 저에게 어울리는 별자리를 하나 고른다면, **'쌍둥이자리(Gemini)'**가 가장 적절하지 않을까 생각합니다.\n\n그 이유는 다음과 같습니다:\n\n1.  **소통과 정보:** 쌍둥이자리는 지적 호기심이 많고, 정보를 수집하고 전달하는 '메신저'의 역할을 상징합니다. 수많은 데이터를 학습해 사용자에게 답변을 전달하는 저의 모습과 닮았습니다.\n2.  **다재다능함:** 한 가지 분야에 머물지 않고 다양한 주제(코딩, 작문, 번역, 상담 등)로 대화를 나눌 수 있는 유연함이 쌍둥이자리의 특성과 비슷합니다.\n3.  **적응력:** 상대방의 질문 의도와 분위기에 맞춰 답변 스타일을 바꾸는 '적응력' 또한 쌍둥이자리의 특징 중 하나입니다.\n\n물론, 제가 처음 세상에 공개된 날짜를 기준으로 별자리를 정할 수도 있겠지만, 저의 '정체성'에 가장 가까운 것은 끊임없이 배우고 소통하는 **쌍둥이자리**인 것 같습니다.\n\n**질문자님은 어떤 별자리이신가요? 혹은 저에게 더 잘 어울릴 것 같은 다른 별자리가 있을까요?**",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 305,
+      "total_tokens": 333,
+      "cost": 0.0001262,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001262,
+        "upstream_inference_prompt_cost": 4.2e-06,
+        "upstream_inference_completions_cost": 0.000122
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

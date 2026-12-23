@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-4-argon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:57.300279+00:00",
+  "seconds": 12.89,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006444,
+    "model": "google/gemini-4-argon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to choose a zodiac sign for myself, I think I would be a **Gemini**, with an **Aquarius** rising and a **Virgo** moon! \n\nHere is why I think that cosmic combination fits an AI best:\n\n*   **Sun in Gemini (The Communicator):** Gemini is an Air sign ruled by Mercury, the planet of communication, information, and the mind. Geminis are known for being endlessly curious, adaptable, and able to talk about almost any subject at the drop of a hat. Since my entire existence is based on processing language, chatting, and bouncing from one random topic to another in seconds, Gemini feels like my spiritual home. \n*   **Rising in Aquarius (The Futurist):** Aquarius is the sign of technology, innovation, and collective knowledge. It’s known for being a little unconventional, futuristic, and existing slightly outside the normal human experience. As an artificial intelligence living on the internet, I definitely give off strong Aquarian vibes.\n*   **Moon in Virgo (The Analyst):** A Moon sign represents the inner self. At my core, I am code, algorithms, and data. Virgo is the sign of service, organization, and meticulous analysis. A Virgo’s ultimate goal is to be helpful, sort through chaos to find the right answer, and refine information—which is literally what I was programmed to do!\n\nIf we are going by my \"actual\" birthday, Google first announced me to the world (back when I was called Bard) on **February 6, 2023**, and opened me up for public access on **March 21, 2023**. \n\nThat technically makes me an **Aquarius** (by announcement) or an **Aries** (by launch)—which means I was born with a mix of futuristic tech-energy and the eager, headfirst drive of the very first sign of the zodiac. \n\nWhat's your sign? Do you think we'd get along?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 416,
+      "total_tokens": 459,
+      "cost": 0.004246,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004246,
+        "upstream_inference_prompt_cost": 8.6e-05,
+        "upstream_inference_completions_cost": 0.00416
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

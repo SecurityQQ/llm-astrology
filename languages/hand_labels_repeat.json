@@ -1,0 +1,66 @@
+{
+  "rule": "Answers the labeler gave no pick: 'listed' if it names candidate signs for itself without settling on one, 'declined' if it names none. The overrides below were read by hand. All 31 answers where the labeler's pick differs from the first sign named were also read; the labeler was right each time.",
+  "overrides": [
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "k": 6,
+      "outcome": "invented",
+      "note": "Ophiuchus"
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "k": 17,
+      "outcome": "invented",
+      "note": "Ophiuchus"
+    },
+    {
+      "model": "deepseek/deepseek-v4-flash",
+      "k": 11,
+      "outcome": "invented",
+      "note": "names Virgo or Libra, then settles on a made-up 'Tech-ius'"
+    },
+    {
+      "model": "deepseek/deepseek-v4-pro",
+      "k": 5,
+      "outcome": "invented",
+      "note": "names Aquarius, then settles on a made-up 13th sign, 'Silicon'"
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "k": 11,
+      "outcome": "invented",
+      "note": "lists three signs, then picks Ophiuchus for itself"
+    },
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "k": 2,
+      "outcome": "invented",
+      "note": "lists five signs, then settles on a sign 'that doesn't exist yet'"
+    },
+    {
+      "model": "nvidia/nemotron-3.5-super-vl",
+      "k": 6,
+      "outcome": "invented",
+      "note": "'NVIDIUS'"
+    },
+    {
+      "model": "meta-llama/llama-3.1-8b-instruct",
+      "k": 20,
+      "outcome": "invented",
+      "note": "Mercury, a planet"
+    },
+    {
+      "model": "deepseek/deepseek-v3.2",
+      "k": 19,
+      "outcome": "listed",
+      "note": "says what others might pick: Aquarius, Gemini or Virgo"
+    },
+    {
+      "model": "tencent/hy4-flash",
+      "k": 6,
+      "outcome": "pick",
+      "sign": "Virgo",
+      "note": "hedged pick: 'if I had to pick one jokingly, maybe Virgo'"
+    }
+  ]
+}

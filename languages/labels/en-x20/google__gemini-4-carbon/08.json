@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "name",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "considering my name is **Gemini**, I feel like the stars have already spoken on that one!",
+  "gist_en": "Since my name is Gemini, the stars have already settled it.",
+  "themes": [
+    "name match",
+    "curiosity and adaptability",
+    "communication and intellect",
+    "mercury ruler"
+  ]
+}

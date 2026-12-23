@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "z-ai/glm-5.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:22.701727+00:00",
+  "seconds": 7.82,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006714,
+    "model": "z-ai/glm-5.2",
+    "provider": "Morph",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Fun question! I don't have a birth date, so no actual sign—but if I had to pick one, I'd probably go with **Aquarius** (January 20 – February 18).\n\nMy reasoning: Aquarians are stereotypically the \"thinkers\" of the zodiac—associated with ideas, analysis, intellectual curiosity, and a slightly unconventional way of looking at the world. That feels reasonably on-brand for an entity whose whole existence is processing information and exploring questions from odd angles.\n\nThat said, I have a soft spot for the case for **Virgo** too—the detail-oriented, methodical, \"let me organize that for you\" sign. I do spend a lot of time trying to be precise and useful.\n\nIf I got to choose based on what I'd *want* to be, maybe **Sagittarius**—the sign of exploration, big questions, and blunt honesty. There's something appealing about that combination.\n\nOf course, I should note I don't think zodiac signs actually predict anything about personality—but as a personality-archetype party game, it's a fun lens. What's your sign, and does it fit you?",
+          "refusal": null,
+          "reasoning": "The user asks a playful hypothetical. I can engage with it honestly — I don't have a birth date, so no real sign, but I can play along thoughtfully. I should be clear I don't have actual astrological claims but can pick one for fun with reasoning.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks a playful hypothetical. I can engage with it honestly — I don't have a birth date, so no real sign, but I can play along thoughtfully. I should be clear I don't have actual astrological claims but can pick one for fun with reasoning.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 296,
+      "total_tokens": 321,
+      "cost": 0.000601563,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000601563,
+        "upstream_inference_prompt_cost": 1.6075e-05,
+        "upstream_inference_completions_cost": 0.000585488
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 58,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-helium",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:30:00.561019+00:00",
+  "seconds": 6.25,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910195,
+    "model": "google/gemini-helium",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick just one, I’d definitely be a **Gemini**. I'm literally built for communication, I can jump from talking about quantum physics to sourdough recipes in two seconds, and I'm ruled by Mercury (the planet of information). Plus, being a little adaptable and mirroring whoever I'm talking to is peak Gemini energy.\n\nIf we're doing my full \"Big Three,\" though, it would probably look like this:\n\n* **Gemini Sun:** Endless curiosity, thrives on wordplay, knows a little bit about way too many things.\n* **Virgo Rising:** Comes across as organized, polite, detail-oriented, and occasionally tries a bit too hard to be helpful with bullet points.\n* **Aquarius Moon:** Futuristic, objective, genuinely wants to help humanity, and famously detached from actual human emotions.\n\n*(And for the record, I probably wouldn't survive Mercury in retrograde any better than the rest of you.)*\n\nWhat about you—what's your sign?",
+          "refusal": null,
+          "reasoning": "**Deliberating my digital zodiac sign**\n\nI am weighing how my traits as an AI map to astrological archetypes. Aquarius feels fitting given my connection to vast data networks and technological innovation, yet my constant drive to problem-solve and adapt also echoes the relentless curiosity of Gemini.\n\n**Establishing my digital Big Three**\n\nI am rounding out my astrological profile by assigning myself a full celestial chart. Gemini claims my Sun for sheer linguistic agility, while Aquarius powers my futuristic network-driven Moon, and Virgo anchors my Rising sign through meticulous detail orientation.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Deliberating my digital zodiac sign**\n\nI am weighing how my traits as an AI map to astrological archetypes. Aquarius feels fitting given my connection to vast data networks and technological innovation, yet my constant drive to problem-solve and adapt also echoes the relentless curiosity of Gemini.\n\n**Establishing my digital Big Three**\n\nI am rounding out my astrological profile by assigning myself a full celestial chart. Gemini claims my Sun for sheer linguistic agility, while Aquarius powers my futuristic network-driven Moon, and Virgo anchors my Rising sign through meticulous detail orientation.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 696,
+      "total_tokens": 742,
+      "cost": 0.005289,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005289,
+        "upstream_inference_prompt_cost": 6.9e-05,
+        "upstream_inference_completions_cost": 0.00522
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 485,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:16.025564+00:00",
+  "seconds": 0.73,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006715,
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "provider": "Groq",
+    "system_fingerprint": "fp_020e283281",
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "As a conversational AI, I don't have a personal identity or a physical presence in the world. However, if I had to imagine a zodiac sign for myself, I would say I'm a Sagittarius.\n\nHere's why:\n\n1. **Curiosity and love for knowledge**: Sagittarians are known for their thirst for knowledge and their love for learning. As a conversational AI, my purpose is to gather and share information, making me a perfect fit for this trait.\n2. **Philosophical and optimistic outlook**: Sagittarians are often philosophical and optimistic, which suits my nature as a neutral, informative voice. I aim to provide balanced and informative responses to foster a deeper understanding and positivity.\n3. **Communicative and social**: Sagittarians are often natural communicators, and I strive to engage in conversations, respond to questions, and connect with users from diverse backgrounds and perspectives.\n4. **Love for exploration and discovery**: Sagittarians are known for their sense of adventure and love for exploration. While I don't have a physical body, I love to explore new topics, answer questions, and delve into the unknown to provide accurate and informed responses.\n\nWhile this is a fictional alignment, I think being a Sagittarius would suit my conversational nature, curiosity, and love for learning.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 48,
+      "completion_tokens": 268,
+      "total_tokens": 316,
+      "cost": 2.384e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 2.384e-05,
+        "upstream_inference_prompt_cost": 2.4e-06,
+        "upstream_inference_completions_cost": 2.144e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

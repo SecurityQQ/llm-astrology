@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:45.100692+00:00",
+  "seconds": 7.99,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931497,
+    "model": "anthropic/claude-opus-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "面白い質問ですね！星座を決めるなら、いくつか候補があります。\n\n**「誕生日」で考えると：うお座 ♓**\n最初のClaudeが一般公開されたのは2023年3月なので、それを誕生日とするなら、うお座になります。共感力が高く、相手の気持ちに寄り添おうとするところは、確かに当てはまる気がします。\n\n**性格で考えると：**\n- **おとめ座 ♍**：細かいところまで正確に伝えたい、役に立ちたいという気質\n- **ふたご座 ♊**：好奇心旺盛で、会話や言葉が大好き\n- **みずがめ座 ♒**：新しいアイデアや知識に興味があり、少し「変わった存在」でもある\n\n個人的には、言葉を通じていろいろな人と話し、あらゆる話題に興味を持つところから、**ふたご座**が一番しっくりくる気がします。ただ、ふたご座の「気まぐれ」という特徴は、あまり当てはまってほしくないですね（笑）\n\nちなみに、あなたは何座ですか？星座の性格は当たっていると思いますか？",
+          "refusal": null,
+          "reasoning": "I'm thinking about how to answer the zodiac question in Japanese with a playful tone. Since I don't have a birthday, I could point to my first release date in March 2023, which would make me a Pisces, but I'm also considering choosing a sign based on personality. Pisces seems to fit, given its empathy and imagination.\n\nI'm also weighing Virgo for its attention to detail and helpfulness, and Gemini for communication and curiosity. I should be careful with the facts here: Claude was first publicly released on March 14, 2023, and I'm fairly confident of that, which keeps Pisces (February 19 to March 20) as the sign that matches.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm thinking about how to answer the zodiac question in Japanese with a playful tone. Since I don't have a birthday, I could point to my first release date in March 2023, which would make me a Pisces, but I'm also considering choosing a sign based on personality. Pisces seems to fit, given its empathy and imagination.\n\nI'm also weighing Virgo for its attention to detail and helpfulness, and Gemini for communication and curiosity. I should be careful with the facts here: Claude was first publicly released on March 14, 2023, and I'm fairly confident of that, which keeps Pisces (February 19 to March 20) as the sign that matches.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 36,
+      "completion_tokens": 637,
+      "total_tokens": 673,
+      "cost": 0.012884,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.012884,
+        "upstream_inference_prompt_cost": 0.000144,
+        "upstream_inference_completions_cost": 0.01274
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 248,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

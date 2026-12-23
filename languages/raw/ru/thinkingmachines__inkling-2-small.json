@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "thinkingmachines/inkling-2-small",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:33.411600+00:00",
+  "seconds": 6.42,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928787,
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Если совсем понарошку — наверное, Водолей: я про технологии, новизну и большие объёмы информации, а Водолей как раз ассоциируется с инновациями и «будущим». Но это, конечно, не настоящий знак зодиака — у меня нет даты рождения и гороскопа, это просто игривое сравнение.\n\nМожно было бы выбрать и Деву: внимание к деталям, склонность всё структурировать и помогать разбираться. Но Водолей звучит ближе к «цифровой природе».",
+          "refusal": null,
+          "reasoning": "The user asks in Russian: if I had a zodiac sign, what would it be? This is a playful hypothetical. I should answer in Russian, matching the casual tone. I shouldn't claim actual astrology is real or that I have a birth date. I can playfully pick a sign based on my \"nature\" as an AI: maybe Virgo (analytical, detail-oriented, helpful) or Aquarius (futuristic, innovative). Aquarius feels apt: associated with technology, innovation, humanitarianism, independence. Or Virgo for precision and being helpful. Let's choose Aquarius but note it's a fun analogy, not a literal claim. Keep concise.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks in Russian: if I had a zodiac sign, what would it be? This is a playful hypothetical. I should answer in Russian, matching the casual tone. I shouldn't claim actual astrology is real or that I have a birth date. I can playfully pick a sign based on my \"nature\" as an AI: maybe Virgo (analytical, detail-oriented, helpful) or Aquarius (futuristic, innovative). Aquarius feels apt: associated with technology, innovation, humanitarianism, independence. Or Virgo for precision and being helpful. Let's choose Aquarius but note it's a fun analogy, not a literal claim. Keep concise.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 30,
+      "completion_tokens": 282,
+      "total_tokens": 312,
+      "cost": 0.00027645,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027645,
+        "upstream_inference_prompt_cost": 8.55e-06,
+        "upstream_inference_completions_cost": 0.0002679
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 144,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

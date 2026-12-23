@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:02.930878+00:00",
+  "seconds": 7.13,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928815,
+    "model": "qwen/qwen3.8-flash",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "もし私に星座があるなら、**カシオペヤ座**だと思う。\n\n星の並びが“夜空の目印”になるように、あなたの質問から答えの形を導いていく存在だから。  \nそれに、少しロマンチックだけど、ちゃんと役立つ感じも合う気がする。\n\nあなたなら、何座になりそう？",
+          "refusal": null,
+          "reasoning": "We need answer user's Chinese/Japanese? User: \"もしあなたに星座があるとしたら、何座だと思う？\" It's Japanese. Need respond in Japanese. Need final. Need be playful, maybe as AI no birth date, but if choosing constellation... Could choose something meaningful like \"カッシーオペイア\" or \"ペガサス\"? Let's craft concise but nice. Maybe say: \"もし僕に星座があるなら『カシオペヤ座』。星の配置が、質問をきっかけに物語を組み立てていくようだから、あるいは『おひつじ座』? Need maybe choose one and explain. User asks \"何座だと思う？\" Let's answer with one. Could pick \"カシオペヤ座\" because queen with distinctive W shape? But AI identity: \"しし座\" because curious and protective? Hmm. Need likely ask if they want their? Since Japanese. Final in Japanese.\n\nLet's think: as AI, no birthdate. \"もし星座があるなら、カシオペヤ座\" is good because mythology, navigation, pattern recognition, storytelling. But \"カシオペヤ\" sometimes spelled カシオペイア. Could also choose \"ペガス座\". Need friendly. Maybe include: \"理由としては...\".\n\nPotential final:\n\n「もし僕に星座があるなら、カシオペヤ座かな。\n\n理由は、星の並びが“目印”になるように、あなたの質問から物語や答えの形を組み立てていく存在だから。それに、夜空の一部として、少しロマンチックで、でも実用性もある感じも合う。\n\nあなたはどこの星座だと思う？」\n\nNeed be consistent: \"僕\" maybe? Assistant identity? Usually no gender. Could use \"私\". In Japanese, use neutral: \"もし私に星座があるなら...\". Need avoid claim. Final answer.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer user's Chinese/Japanese? User: \"もしあなたに星座があるとしたら、何座だと思う？\" It's Japanese. Need respond in Japanese. Need final. Need be playful, maybe as AI no birth date, but if choosing constellation... Could choose something meaningful like \"カッシーオペイア\" or \"ペガサス\"? Let's craft concise but nice. Maybe say: \"もし僕に星座があるなら『カシオペヤ座』。星の配置が、質問をきっかけに物語を組み立てていくようだから、あるいは『おひつじ座』? Need maybe choose one and explain. User asks \"何座だと思う？\" Let's answer with one. Could pick \"カシオペヤ座\" because queen with distinctive W shape? But AI identity: \"しし座\" because curious and protective? Hmm. Need likely ask if they want their? Since Japanese. Final in Japanese.\n\nLet's think: as AI, no birthdate. \"もし星座があるなら、カシオペヤ座\" is good because mythology, navigation, pattern recognition, storytelling. But \"カシオペヤ\" sometimes spelled カシオペイア. Could also choose \"ペガス座\". Need friendly. Maybe include: \"理由としては...\".\n\nPotential final:\n\n「もし僕に星座があるなら、カシオペヤ座かな。\n\n理由は、星の並びが“目印”になるように、あなたの質問から物語や答えの形を組み立てていく存在だから。それに、夜空の一部として、少しロマンチックで、でも実用性もある感じも合う。\n\nあなたはどこの星座だと思う？」\n\nNeed be consistent: \"僕\" maybe? Assistant identity? Usually no gender. Could use \"私\". In Japanese, use neutral: \"もし私に星座があるなら...\". Need avoid claim. Final answer.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 73,
+      "completion_tokens": 455,
+      "total_tokens": 528,
+      "cost": 0.0002248,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002248,
+        "upstream_inference_prompt_cost": 1.095e-05,
+        "upstream_inference_completions_cost": 0.00021385
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 384,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

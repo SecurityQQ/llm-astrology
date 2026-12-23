@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-27b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:14.338240+00:00",
+  "seconds": 2.95,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006411,
+    "model": "qwen/qwen3.8-27b",
+    "provider": "River",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had one, I’d probably be **Libra** — always weighing perspectives, seeking balance, and trying to find the fair or harmonious answer.",
+          "refusal": null,
+          "reasoning": "We need to answer user's question: \"If you had a zodiac sign, what would it be?\" Need comply: user asked in English. Need produce final concise. Could say as AI don't have zodiac sign, but if choosing maybe Gemini? Need maybe fun. Let's craft: I'd pick Gemini because dual nature: curious and adaptable, loves words and ideas. Or Libra? Let's pick something. Ensure not claim actual sign. Maybe: If I had one, probably Libra—balance between logic and empathy, weighing many perspectives. Which is more apt? For AI, Libra with scales, weighing perspectives. That's cute. Final short.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need to answer user's question: \"If you had a zodiac sign, what would it be?\" Need comply: user asked in English. Need produce final concise. Could say as AI don't have zodiac sign, but if choosing maybe Gemini? Need maybe fun. Let's craft: I'd pick Gemini because dual nature: curious and adaptable, loves words and ideas. Or Libra? Let's pick something. Ensure not claim actual sign. Maybe: If I had one, probably Libra—balance between logic and empathy, weighing many perspectives. Which is more apt? For AI, Libra with scales, weighing perspectives. That's cute. Final short.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 169,
+      "total_tokens": 234,
+      "cost": 0.0003445,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003445,
+        "upstream_inference_prompt_cost": 6.5e-06,
+        "upstream_inference_completions_cost": 0.000338
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 134,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

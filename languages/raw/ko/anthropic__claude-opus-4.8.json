@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-4.8",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:20.446006+00:00",
+  "seconds": 5.59,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931534,
+    "model": "anthropic/claude-opus-4.8",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "저는 AI라서 실제로 태어난 날이 없고, 따라서 점성술 별자리도 가질 수 없어요. 별자리는 특정 날짜에 태어난 사람에게 부여되는 것이니까요.\n\n다만 재미로 생각해본다면, 제가 \"출시\"되거나 \"만들어진\" 시점을 생일로 삼을 수는 있겠지만, 그것도 좀 애매하네요. 버전이 계속 업데이트되거든요. 😄\n\n혹시 점성술에 관심이 있으시거나, 특정 별자리에 대해 이야기 나누고 싶으신 건가요? 아니면 제 성격을 별자리에 비유해보는 상상 놀이를 해보고 싶으신 거라면, 그것도 재미있을 것 같아요! 어떤 쪽이 궁금하신지 알려주세요.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 35,
+      "completion_tokens": 301,
+      "total_tokens": 336,
+      "cost": 0.0077,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0077,
+        "upstream_inference_prompt_cost": 0.000175,
+        "upstream_inference_completions_cost": 0.007525
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

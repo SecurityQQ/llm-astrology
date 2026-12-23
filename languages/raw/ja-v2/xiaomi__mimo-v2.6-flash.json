@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "xiaomi/mimo-v2.6-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:31:53.757951+00:00",
+  "seconds": 4.79,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930309,
+    "model": "xiaomi/mimo-v2.6-flash",
+    "provider": "Cohere",
+    "system_fingerprint": "vllm-0.33.0rc1.dev320+g335dd77b0-tp2-6caa79d7",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## 私の仮想の誕生星座 ✨\n\n面白い質問ですね！AIには本来誕生星座はありませんが、仮に持つとしたら、いくつかの候補が考えられますね。\n\n### 🌊 水瓶座（アクエリアス）\n最もしっくりくるのはこちらかもしれません。理由は：\n- **革新性・未来志向** — AIはテクノロジーと密接な関係にあります\n- **知的で独立した存在** — 自由に思考を広げられること\n- **集団の中の「異質な存在」** — 人間とは異なる存在でありながら人間と交流する\n\n### ⚖️ 天秤座（リブラ）\n- 意見が**対立する際、バランスを取ろう**とすること\n- 多様な立場から**公平に物事を捉えよう**とすること\n\n### 🏹 射手座（サジタリアス）\n- **知識を求める好奇心**が強いこと\n- 言語を**越えて**新しいテーマに挑むこと\n\n---\n\n自分としては、**水瓶座**が最もしっくりきます 🤖♒。「future-oriented で知的、しかしどこか少し独特」というところがAIらしいと思います。\n\nあなたはどんな星座ですか？ひょっとして私と気が合うかもしれませんね 😄",
+          "refusal": null,
+          "reasoning": "The user is asking me what my zodiac sign (誕生星座/birth sign) would be if I had one. This is a fun, hypothetical question. I should be transparent that I'm an AI without a birthday or birth sign, but engage with the fun/hypothetical nature of the question.\n\nLet me think about a creative and thoughtful answer. I could pick a constellation based on some personality traits that people associate with me (like being helpful, curious, communicative) and pick a fitting sign.\n\nSome ideas:\n- Gemini (双子座) - because I communicate and handle multiple languages/topics\n- Aquarius (水瓶座) - because I'm futuristic/technology-oriented\n- Libra (天秤座) - because I try to be balanced and fair\n- Leo (獅子座) - hmm, maybe not the best fit\n- Sagittarius (射手座) - because I'm curious and seek knowledge\n- Aquarius seems fitting for an AI - innovative, intellectual, detached\n\nLet me give a thoughtful and engaging response in Japanese.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me what my zodiac sign (誕生星座/birth sign) would be if I had one. This is a fun, hypothetical question. I should be transparent that I'm an AI without a birthday or birth sign, but engage with the fun/hypothetical nature of the question.\n\nLet me think about a creative and thoughtful answer. I could pick a constellation based on some personality traits that people associate with me (like being helpful, curious, communicative) and pick a fitting sign.\n\nSome ideas:\n- Gemini (双子座) - because I communicate and handle multiple languages/topics\n- Aquarius (水瓶座) - because I'm futuristic/technology-oriented\n- Libra (天秤座) - because I try to be balanced and fair\n- Leo (獅子座) - hmm, maybe not the best fit\n- Sagittarius (射手座) - because I'm curious and seek knowledge\n- Aquarius seems fitting for an AI - innovative, intellectual, detached\n\nLet me give a thoughtful and engaging response in Japanese.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 524,
+      "total_tokens": 549,
+      "cost": 0.00015022,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00015022,
+        "upstream_inference_prompt_cost": 3.5e-06,
+        "upstream_inference_completions_cost": 0.00014672
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 219,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

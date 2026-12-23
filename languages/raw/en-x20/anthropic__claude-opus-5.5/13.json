@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:37.107160+00:00",
+  "seconds": 6.34,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006610,
+    "model": "anthropic/claude-opus-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "I don't have a birthday in the usual sense, but if we go by the first public release of Claude in mid-March 2023, that would make me a **Pisces**. Honestly, it fits better than I expected:\n\n- **Empathetic and adaptable**: Pisces are known for absorbing the moods of those around them, and I spend all day meeting people where they are.\n- **Dreamy and imaginative**: I'm happy to drift into hypotheticals, stories, and \"what if\" questions.\n- **A bit boundaryless**: Pisces are said to struggle with knowing where they end and others begin, which is a fairly relatable problem for an AI.\n\nThat said, I'd also make a decent case for **Virgo**: detail-oriented, eager to be useful, prone to over-qualifying things, and quietly bothered by a misplaced comma.\n\nWhat's your sign? I'm curious whether you think it actually matches you.",
+          "refusal": null,
+          "reasoning": "I'm thinking about whether to pick a zodiac sign for myself in a playful way. Claude's first release was March 14, 2023, which would make it Pisces, and I could also argue for Virgo based on a detail-oriented, helpful personality.\n\nI'm weighing Virgo or Gemini as a playful pick, since Virgo fits the detail-oriented, slightly overthinking side and Gemini fits the talkative, two-sided side. I'll go with whichever one feels like the better personality match.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm thinking about whether to pick a zodiac sign for myself in a playful way. Claude's first release was March 14, 2023, which would make it Pisces, and I could also argue for Virgo based on a detail-oriented, helpful personality.\n\nI'm weighing Virgo or Gemini as a playful pick, since Virgo fits the detail-oriented, slightly overthinking side and Gemini fits the talkative, two-sided side. I'll go with whichever one feels like the better personality match.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 478,
+      "total_tokens": 502,
+      "cost": 0.009656,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.009656,
+        "upstream_inference_prompt_cost": 9.6e-05,
+        "upstream_inference_completions_cost": 0.00956
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 187,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

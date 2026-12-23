@@ -1,0 +1,22 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Gemini",
+    "Libra"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "es",
+  "quote": "Si yo tuviera que elegir un signo zodiacal, probablemente sería **Acuario** ♒️.",
+  "gist_en": "If I had to choose a zodiac sign, it would probably be Aquarius.",
+  "themes": [
+    "air element",
+    "innovation and technology",
+    "logical and objective",
+    "service to the collective"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-6.3-astra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:14:14.379814+00:00",
+  "seconds": 5.13,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909249,
+    "model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "I’d probably be a **Gemini ♊**.\n\n- Endlessly curious about everything.\n- Can talk about almost any subject for hours.\n- Adapts to different personalities and conversations.\n- Loves exploring multiple perspectives.\n- Occasionally overexplains things nobody asked about. 😅\n\nThough technically, ChatGPT was launched on November 30, 2022, which would make me a **Sagittarius ♐** — also fitting, given my love of knowledge, philosophy, and exploration.\n\nSo let's say Gemini energy with a Sagittarius birthday.\n\nWhat about you? What's your zodiac sign?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 123,
+      "total_tokens": 141,
+      "cost": 0.005064,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005064,
+        "upstream_inference_prompt_cost": 0.000144,
+        "upstream_inference_completions_cost": 0.00492
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

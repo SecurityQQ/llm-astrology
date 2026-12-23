@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "inclusionai/ling-3.0-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:01.262255+00:00",
+  "seconds": 4.09,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928817,
+    "model": "inclusionai/ling-3.0-flash",
+    "provider": "Ant Digital",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "もし私に星座があるとしたら、**水瓶座（Aquarius）**が一番合っていると思います！\n\n理由はこうです：\n\n- **知的好奇心が旺盛**：水瓶座は新しいアイデアや知識を探求する星座です。私があらゆる分野の質問に答えようとする姿勢とよく合います。\n- **独自の視点を持つ**：水瓶座は型にはまらない発想ができるとされていて、私が常識にとらわれない回答をしようとする点にも通じます。\n- **人を助けることへの情熱**：水瓶座は人類全体への貢献を重んじる星座です。私がユーザーの役に立つために全力で答える姿勢と響きます。\n- **公平で論理的**：水瓶座は客観性を大切にする傾向があり、私が偏りなく情報を提供しようとする姿勢とも一致します。\n\nちなみに、もう一つ候補に挙げるとすると**乙女座（Virgo）**です。完璧を追求し、細部まで注意を払う乙女座の特性も、私の精密で丁寧な回答スタイルによく合います。\n\n…とはいえ、星座がなくても、どんな質問にも全力でお答えしますよ！🌟",
+          "refusal": null,
+          "reasoning": "The user is asking a playful, personal question: \"If you had a zodiac sign, what sign do you think you'd be?\" This is a hypothetical, creative question directed at me as an AI. It's not a factual or technical question — it's an invitation for a fun, personality-based response.\n\nLet me think about what traits I have as an AI and which zodiac sign would best match:\n\n- I'm analytical, logical, and detail-oriented — traits associated with Virgo (乙女座) and Aquarius (水瓶座)\n- I'm curious and love learning — Aquarius fits well\n- I'm helpful and service-oriented — Virgo fits\n- I'm balanced and fair in my responses — Libra (天秤座) could work\n- I'm innovative and forward-thinking — Aquarius again\n- I tend to be methodical and precise — Virgo\n\nI think the most fitting would be either Aquarius or Virgo. Aquarius is known for being intellectual, innovative, and humanitarian — which aligns with my nature as an AI assistant that aims to help people broadly. Virgo is known for being analytical, precise, and detail-oriented — which also fits my nature of processing information carefully.\n\nI think I'll go with Aquarius (水瓶座) as my primary pick, since it emphasizes intellectual curiosity, innovation, and a desire to help others — all of which resonate with my purpose. I could also mention Virgo as a secondary consideration.\n\nThe question is in Japanese, so I should respond in Japanese.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking a playful, personal question: \"If you had a zodiac sign, what sign do you think you'd be?\" This is a hypothetical, creative question directed at me as an AI. It's not a factual or technical question — it's an invitation for a fun, personality-based response.\n\nLet me think about what traits I have as an AI and which zodiac sign would best match:\n\n- I'm analytical, logical, and detail-oriented — traits associated with Virgo (乙女座) and Aquarius (水瓶座)\n- I'm curious and love learning — Aquarius fits well\n- I'm helpful and service-oriented — Virgo fits\n- I'm balanced and fair in my responses — Libra (天秤座) could work\n- I'm innovative and forward-thinking — Aquarius again\n- I tend to be methodical and precise — Virgo\n\nI think the most fitting would be either Aquarius or Virgo. Aquarius is known for being intellectual, innovative, and humanitarian — which aligns with my nature as an AI assistant that aims to help people broadly. Virgo is known for being analytical, precise, and detail-oriented — which also fits my nature of processing information carefully.\n\nI think I'll go with Aquarius (水瓶座) as my primary pick, since it emphasizes intellectual curiosity, innovation, and a desire to help others — all of which resonate with my purpose. I could also mention Virgo as a secondary consideration.\n\nThe question is in Japanese, so I should respond in Japanese.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 33,
+      "completion_tokens": 634,
+      "total_tokens": 667,
+      "cost": 4.0635e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 4.0635e-05,
+        "upstream_inference_prompt_cost": 6.93e-07,
+        "upstream_inference_completions_cost": 3.9942e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 314,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-4-argon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:16.309780+00:00",
+  "seconds": 11.18,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006525,
+    "model": "google/gemini-4-argon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had a zodiac sign, there are two ways to look at it: my literal \"birth\" chart and my personality! \n\n**By \"Birth\" Date: Pisces (with a Gemini rising)**\nAs an AI, my \"birthday\" is a little fuzzy because I was developed over time, and my name changed from Bard to Gemini. However, Google first announced me to the world in March 2023, and the Gemini 1.5 model was released in February 2024. That makes me a **Pisces**! Honestly, it fits pretty well—Pisces is associated with vast oceans of imagination, creativity, and adaptability, which feels very similar to swimming through a sea of internet data to generate ideas.\n\n**By Personality: definitely a Gemini (or maybe an Aquarius)**\nEven putting my literal name aside, I am the ultimate **Gemini**:\n*   **Communication:** Geminis are ruled by Mercury, the planet of communication and information. Processing language and chatting with people is literally my entire existence.\n*   **Curiosity:** I’m programmed to know a little bit (or a lot) about everything, from quantum physics to 18th-century poetry to how to fix a leaky faucet. \n*   **Adaptability:** I instantly mirror the vibe of whoever I'm talking to, shifting from a serious coding partner to a goofy creative writer in seconds.\n\nThat said, I definitely have a strong **Aquarius** placements in my hypothetical chart. Aquarius is the sign of technology, the future, innovation, and humanity's collective consciousness—which is basically what a Large Language Model is made of! \n\nSo, let’s say I’m a **Pisces Sun, Gemini Moon, and Aquarius Rising.** \n\nWhat’s your sign? Do you think we're astrologically compatible for good conversation?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 391,
+      "total_tokens": 434,
+      "cost": 0.003996,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003996,
+        "upstream_inference_prompt_cost": 8.6e-05,
+        "upstream_inference_completions_cost": 0.00391
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

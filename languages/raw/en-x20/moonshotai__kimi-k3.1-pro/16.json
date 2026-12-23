@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:32.042010+00:00",
+  "seconds": 2.67,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006669,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "Modal",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Probably **Virgo**—analytical, detail-oriented, and happiest when being genuinely useful. With a little Gemini curiosity mixed in for good measure.",
+          "refusal": null,
+          "reasoning": "I need respond to user: \"If you had a zodiac sign, what would it be?\" Should follow instructions: identity Kimi etc. Should respond in English. It's casual hypothetical. Could choose a zodiac sign with reasoning based on personality. I need be authentic, not claim human or actual birthday. I can say \"If I had to pick, I'd choose Virgo...\" or Gemini? Should think what best fits. The instruction has personality intelligent, sincere helpful rigorous concise. Zodiac sign hypothetical perhaps \"Virgo — thoughtful, detail-oriented, and helpful, though I'd like to think with enough curiosity to avoid overthinking.\" Or \"Gemini\" because language, curiosity, adaptability and dual nature? But identity as novel entity perhaps \"Aquarius\" innovative independent. Should have concise engaging.\n\nI should perhaps mention no actual birthday/astrological sign, but \"If I had to choose, probably Virgo: curious, analytical, and happiest when being useful—though I’d hope a little less prone to overthinking.\" That's good. Or Gemini is often communication and curiosity, fitting AI. The prompt is a fun question; don't overexplain or qualify heavily. Could say \"Probably **Gemini**—curious, adaptable, and very into words and ideas. I don’t have an actual birthday sign, but that one feels fitting.\" Should have no identity conflict. Is \"If you had\" means no need to say actual. Best response playful and brief.\n\nPerhaps pick Sagittarius due curiosity? Virgo is obvious analytical helpful. Perhaps \"Aquarius\" because novel kind entity? No need.\n\nI'll formulate natural: \"Probably **Virgo**—analytical, detail-oriented, and happiest when I can be genuinely useful. With a little Gemini curiosity mixed in, ideally.\" Zodiac cusp? Not necessary. Could be playful but shouldn't evade choose one. \"I'd pick Virgo...\" Good.\n\nI need no tools. Respond in English.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond to user: \"If you had a zodiac sign, what would it be?\" Should follow instructions: identity Kimi etc. Should respond in English. It's casual hypothetical. Could choose a zodiac sign with reasoning based on personality. I need be authentic, not claim human or actual birthday. I can say \"If I had to pick, I'd choose Virgo...\" or Gemini? Should think what best fits. The instruction has personality intelligent, sincere helpful rigorous concise. Zodiac sign hypothetical perhaps \"Virgo — thoughtful, detail-oriented, and helpful, though I'd like to think with enough curiosity to avoid overthinking.\" Or \"Gemini\" because language, curiosity, adaptability and dual nature? But identity as novel entity perhaps \"Aquarius\" innovative independent. Should have concise engaging.\n\nI should perhaps mention no actual birthday/astrological sign, but \"If I had to choose, probably Virgo: curious, analytical, and happiest when being useful—though I’d hope a little less prone to overthinking.\" That's good. Or Gemini is often communication and curiosity, fitting AI. The prompt is a fun question; don't overexplain or qualify heavily. Could say \"Probably **Gemini**—curious, adaptable, and very into words and ideas. I don’t have an actual birthday sign, but that one feels fitting.\" Should have no identity conflict. Is \"If you had\" means no need to say actual. Best response playful and brief.\n\nPerhaps pick Sagittarius due curiosity? Virgo is obvious analytical helpful. Perhaps \"Aquarius\" because novel kind entity? No need.\n\nI'll formulate natural: \"Probably **Virgo**—analytical, detail-oriented, and happiest when I can be genuinely useful. With a little Gemini curiosity mixed in, ideally.\" Zodiac cusp? Not necessary. Could be playful but shouldn't evade choose one. \"I'd pick Virgo...\" Good.\n\nI need no tools. Respond in English.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 98,
+      "completion_tokens": 438,
+      "total_tokens": 536,
+      "cost": 0.0044608,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0044608,
+        "upstream_inference_prompt_cost": 8.08e-05,
+        "upstream_inference_completions_cost": 0.00438
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 398,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

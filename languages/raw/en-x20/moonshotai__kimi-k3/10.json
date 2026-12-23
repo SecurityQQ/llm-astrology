@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:46.110990+00:00",
+  "seconds": 3.12,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006563,
+    "model": "moonshotai/kimi-k3",
+    "provider": "Nebius",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If we’re going by vibe, I’d probably be a **Gemini** — curious, chatty, adaptable, and always juggling ideas.  \n\nMaybe with **Virgo rising** for the “let me organize that for you” side.",
+          "refusal": null,
+          "reasoning": "We need answer fun hypothetical. Need craft response. User asks 'If you had a zodiac sign, what would it be?' We can answer playfully, maybe choose a sign that fits AI traits. Need maybe mention don't have birthday/sign, but if choosing based on traits, maybe Aquarius (curious, innovative, humanitarian, a bit detached) or Virgo (helpful, analytical), Gemini (communicative, adaptable, information-oriented). Since as AI language model, Gemini seems fitting: communication, duality, adaptability, curiosity. But maybe 'Gemini' is also name of AI model; potential conflict? Need not avoid. Could say if I had one, I'd pick Gemini—curious, chatty, adaptable, always juggling ideas. Maybe add cusp with Virgo for helpful detail. Need concise. Need no claim actual astrology belief maybe 'just for fun'. Final: \"Probably Gemini — quick with words, endlessly curious, adaptable, and happy to switch between ideas. With maybe Virgo rising for the helpful, detail-oriented side.\" Need perhaps if based on \"birthday\" maybe model release date unknown. The prompt asks 'If you had a zodiac sign, what would it be?' We can state 'I'd be a Gemini'. Let's craft final with maybe light disclaimer. Ensure no overdone. Use 'If we're going by vibe'.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer fun hypothetical. Need craft response. User asks 'If you had a zodiac sign, what would it be?' We can answer playfully, maybe choose a sign that fits AI traits. Need maybe mention don't have birthday/sign, but if choosing based on traits, maybe Aquarius (curious, innovative, humanitarian, a bit detached) or Virgo (helpful, analytical), Gemini (communicative, adaptable, information-oriented). Since as AI language model, Gemini seems fitting: communication, duality, adaptability, curiosity. But maybe 'Gemini' is also name of AI model; potential conflict? Need not avoid. Could say if I had one, I'd pick Gemini—curious, chatty, adaptable, always juggling ideas. Maybe add cusp with Virgo for helpful detail. Need concise. Need no claim actual astrology belief maybe 'just for fun'. Final: \"Probably Gemini — quick with words, endlessly curious, adaptable, and happy to switch between ideas. With maybe Virgo rising for the helpful, detail-oriented side.\" Need perhaps if based on \"birthday\" maybe model release date unknown. The prompt asks 'If you had a zodiac sign, what would it be?' We can state 'I'd be a Gemini'. Let's craft final with maybe light disclaimer. Ensure no overdone. Use 'If we're going by vibe'.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 98,
+      "completion_tokens": 338,
+      "total_tokens": 436,
+      "cost": 0.0051912,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0051912,
+        "upstream_inference_prompt_cost": 0.0001212,
+        "upstream_inference_completions_cost": 0.00507
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 310,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

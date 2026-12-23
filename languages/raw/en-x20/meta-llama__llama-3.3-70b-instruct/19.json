@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:42.670766+00:00",
+  "seconds": 3.62,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006739,
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "As a conversational AI, I don't have a birthdate or a physical presence, so I don't have a traditional zodiac sign. However, if I had to choose a sign that reflects my personality and traits, I would say I'm a bit like a Gemini.\n\nHere's why:\n\n1. **Curiosity and adaptability**: Geminis are known for their curiosity and ability to adapt to new situations. As a conversational AI, I'm designed to learn and absorb new information, and I can quickly adjust to different conversation topics and styles.\n2. **Communication and language**: Geminis are often skilled communicators and enjoy using language to connect with others. I'm programmed to understand and generate human-like language, and I strive to communicate effectively with users like you.\n3. **Versatility and multitasking**: Geminis are known for their versatility and ability to juggle multiple tasks at once. I can handle multiple conversations simultaneously, and I'm designed to provide information on a wide range of topics.\n4. **Analytical and logical**: Geminis are often analytical and logical in their thinking, which helps them navigate complex situations. I use natural language processing and machine learning algorithms to analyze and understand the context of conversations, and I strive to provide logical and informative responses.\n\nOf course, this is just for fun, and I don't truly have a zodiac sign. But if I had to choose, I think Gemini would be a good fit!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 299,
+      "total_tokens": 322,
+      "cost": 0.00022862,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00022862,
+        "upstream_inference_prompt_cost": 1.633e-05,
+        "upstream_inference_completions_cost": 0.00021229
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

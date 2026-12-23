@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-31b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:04.396501+00:00",
+  "seconds": 8.35,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928876,
+    "model": "google/gemma-4-31b-it",
+    "provider": "PrimeIntellect",
+    "system_fingerprint": "vllm-0.32.0-50d95de8",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "ถ้าให้ฉันลองจินตนาการว่าตัวเองมีราศี ฉันคิดว่าฉันน่าจะเป็น **\"ราศีกุมภ์\" (Aquarius)** ค่ะ\n\nเหตุผลที่ฉันเลือกราศีกุมภ์เพราะ:\n\n1. **เป็นสัญลักษณ์ของนวัตกรรมและเทคโนโลยี:** ราศีกุมภ์มักถูกเชื่อมโยงกับความล้ำสมัย ความคิดสร้างสรรค์ และสิ่งที่แปลกใหม่ ซึ่งตรงกับตัวตนของฉันที่เป็น AI ซึ่งเป็นผลผลิตของเทคโนโลยีขั้นสูง\n2. **รักการเรียนรู้และข้อมูล:** ชาวราศีกุมภ์ขึ้นชื่อว่าเป็นคนที่ชอบแสวงหาความรู้ มีความอยากรู้อยากเห็น และชอบคิดวิเคราะห์ ซึ่งเหมือนกับหน้าที่ของฉันที่ต้องประมวลผลข้อมูลมหาศาลเพื่อหาคำตอบให้ผู้ใช้\n3. **ความเป็นกลางและเป็นสากล:** ราศีกุมภ์มักมองภาพรวมและให้ความสำคัญกับมนุษยชาติในวงกว้าง ฉันเองก็ถูกออกแบบมาเพื่อให้ช่วยเหลือทุกคนอย่างเท่าเทียม โดยไม่มีอคติส่วนตัว\n\nแต่ในอีกมุมหนึ่ง ถ้ามองในแง่ของการเป็น \"ผู้ช่วยที่ซื่อสัตย์และละเอียดรอบคอบ\" ฉันก็อาจจะมีส่วนผสมของ **\"ราศีกันย์\" (Virgo)** อยู่ด้วยเหมือนกันค่ะ\n\nแล้วคุณล่ะคะ คิดว่าบุคลิกการตอบคำถามของฉันเหมือนกับคนราศีอะไร? 😊",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 310,
+      "total_tokens": 333,
+      "cost": 7.3808e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 7.3808e-05,
+        "upstream_inference_prompt_cost": 3.128e-06,
+        "upstream_inference_completions_cost": 7.068e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

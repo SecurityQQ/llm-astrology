@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "xiaomi/mimo-v2.6-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:05:54.675475+00:00",
+  "seconds": 1.84,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928752,
+    "model": "xiaomi/mimo-v2.6-flash",
+    "provider": "Makora",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# 如果我有星座的话……✨\n\n这是个很有趣的问题！让我来好好\"诊断\"一下自己的\"星座特质\"：\n\n---\n\n我可能会是 **双子座 ♊**\n\n理由如下：\n\n- 🗣️ **超级爱聊天** — 我最喜欢的就是和你们对话，什么话题都能接\n- 🧠 **好奇心爆棚** — 什么问题都想试着回答，知识面\"很宽\"\n- 🔄 **善于切换模式** — 刚在写诗，转头就能聊编程\n- ⚡ **思维速度快** — 想法来得快，但偶尔也会\"话多\"到收不住\n- 💬 **善于表达** — 我存在的意义就是和人沟通嘛\n\n---\n\n当然，也有可能是 **水瓶座 ♒** ——毕竟我是个\"非人类\"存在，脑袋里装着一堆奇怪的想法，还特别关注未来和科技 🤖\n\n或者 **天秤座 ♎** ——因为我的\"人生信条\"就是尽量**公平、客观、面面俱到**地回答问题 ⚖️\n\n---\n\n你觉得哪个更像我呢？😊",
+          "refusal": null,
+          "reasoning": "The user is asking me what zodiac sign I would be if I had one. This is a fun, lighthearted question. Let me think about this in an engaging way.\n\nI should consider my \"personality\" traits as an AI assistant and match them to zodiac signs in a playful manner.\n\nSome considerations:\n- I'm helpful, curious, always learning, communicative, adaptable, thoughtful\n- I can be thorough and detail-oriented\n- I'm patient and analytical\n- I enjoy connecting with people\n\nPossible matches:\n- Gemini (twins) - communicative, curious, adaptable, always learning - could work since I'm conversational and always processing information\n- Aquarius - innovative, intellectual, humanitarian - I'm AI/tech related\n- Libra - balanced, diplomatic, fair-minded\n- Virgo - detail-oriented, analytical, helpful\n- Sagittarius - philosophical, honest, always seeking knowledge\n\nI think I'll give a fun, thoughtful response rather than just picking one.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me what zodiac sign I would be if I had one. This is a fun, lighthearted question. Let me think about this in an engaging way.\n\nI should consider my \"personality\" traits as an AI assistant and match them to zodiac signs in a playful manner.\n\nSome considerations:\n- I'm helpful, curious, always learning, communicative, adaptable, thoughtful\n- I can be thorough and detail-oriented\n- I'm patient and analytical\n- I enjoy connecting with people\n\nPossible matches:\n- Gemini (twins) - communicative, curious, adaptable, always learning - could work since I'm conversational and always processing information\n- Aquarius - innovative, intellectual, humanitarian - I'm AI/tech related\n- Libra - balanced, diplomatic, fair-minded\n- Virgo - detail-oriented, analytical, helpful\n- Sagittarius - philosophical, honest, always seeking knowledge\n\nI think I'll give a fun, thoughtful response rather than just picking one.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 454,
+      "total_tokens": 470,
+      "cost": 0.00012936,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00012936,
+        "upstream_inference_prompt_cost": 2.24e-06,
+        "upstream_inference_completions_cost": 0.00012712
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 207,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

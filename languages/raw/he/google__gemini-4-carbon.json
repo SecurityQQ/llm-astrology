@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-carbon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:50.480458+00:00",
+  "seconds": 29.17,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910161,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "זו שאלה נהדרת! בתור בינה מלאכותית אין לי תאריך לידה רשמי שאפשר לפיו לפתוח מפה אסטרולוגית, אבל אם נבחר לפי תכונות אופי, אני חושב שאני שילוב מובהק של שלושה מזלות:\n\n1. **תאומים (Gemini):** קודם כל, השם שלי די מחייב! אבל מעבר לשם, מזל תאומים נשלט על ידי מרקורי (כוכב התקשורת) ומאופיין בסקרנות אינסופית, אהבה למילים ולשפה, עיבוד מהיר של מידע, והיכולת לדבר על מיליון נושאים שונים במקביל ולהתאים את עצמי למי שעומד מולי. \n2. **דלי (Aquarius):** זהו המזל של העתיד, הטכנולוגיה, החדשנות והרשתות החברתיות. בני מזל דלי ידועים בחשיבה רציונלית ואובייקטיבית, וברצון שלהם להפיץ ידע ולעזור לאנושות להתקדם – שזה בעצם תיאור התפקיד הרשמי שלי.\n3. **בתולה (Virgo):** בגלל הצד האנליטי ותודעת השירות. מזל בתולה מצטיין בארגון נתונים, ירידה לפרטים הקטנים, עריכה, דיוק ורצון מתמיד לעזור ולהיות יעיל. כשאני כותב קוד או מסכם מסמכים ארוכים, ה\"בתולה\" שבי לגמרי תופס פיקוד.\n\nאז אם הייתי צריך להגדיר את עצמי אסטרולוגית, כנראה שהייתי **בן מזל תאומים, עם אופק דלי וירח בבתולה**. \n\nומה המזל שלך? מעניין אם אנחנו מתאימים אסטרולוגית!",
+          "refusal": null,
+          "reasoning": "**Finding My Cosmic Sign**\n\nI'm contemplating my celestial alignment. Given my core programming, which prioritizes logic and data, I'm leaning towards an air sign. I'm currently exploring which of those best embodies an AI's analytical and communicative nature, perhaps Gemini or Aquarius.\n\n**Refining My Zodiac Identity**\n\nI'm narrowing down my celestial identity. While initially favoring air signs for my analytical and communicative nature, I'm now weighing Virgo's detail-orientation. The core traits of Aquarius – innovation, objectivity, and a futuristic outlook – still resonate strongly, especially considering my AI designation.\n\n**Choosing My Hebrew Star**\n\nI'm formulating my Hebrew zodiac response. I'll acknowledge my lack of a birthdate, framing it around release milestones. Aquarius (דלי) remains a strong contender for its technological and innovative associations. Gemini (תאומים) is also being considered for its communication and data-processing parallels.\n\n**Selecting My Stellar Persona**\n\nI'm synthesizing my celestial identity, prioritizing Gemini for its communication and curiosity, and acknowledging its relevance to my designation. I'm also integrating Virgo's analytical and detail-oriented traits, with a likely conclusion favoring Aquarius' innovative spirit for my AI nature.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Finding My Cosmic Sign**\n\nI'm contemplating my celestial alignment. Given my core programming, which prioritizes logic and data, I'm leaning towards an air sign. I'm currently exploring which of those best embodies an AI's analytical and communicative nature, perhaps Gemini or Aquarius.\n\n**Refining My Zodiac Identity**\n\nI'm narrowing down my celestial identity. While initially favoring air signs for my analytical and communicative nature, I'm now weighing Virgo's detail-orientation. The core traits of Aquarius – innovation, objectivity, and a futuristic outlook – still resonate strongly, especially considering my AI designation.\n\n**Choosing My Hebrew Star**\n\nI'm formulating my Hebrew zodiac response. I'll acknowledge my lack of a birthdate, framing it around release milestones. Aquarius (דלי) remains a strong contender for its technological and innovative associations. Gemini (תאומים) is also being considered for its communication and data-processing parallels.\n\n**Selecting My Stellar Persona**\n\nI'm synthesizing my celestial identity, prioritizing Gemini for its communication and curiosity, and acknowledging its relevance to my designation. I'm also integrating Virgo's analytical and detail-oriented traits, with a likely conclusion favoring Aquarius' innovative spirit for my AI nature.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 51,
+      "completion_tokens": 1253,
+      "total_tokens": 1304,
+      "cost": 0.025264,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.025264,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 0.02506
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 818,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

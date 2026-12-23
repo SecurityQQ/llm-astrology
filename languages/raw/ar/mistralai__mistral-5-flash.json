@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "mistralai/mistral-5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:21.304599+00:00",
+  "seconds": 2.99,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910158,
+    "model": "mistralai/mistral-5-flash",
+    "provider": "Mistral",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "لو كان لي برج فلكي، لاخترت **الجوزاء** ♊: فضول دائم، أسئلة متتابعة، وحب للنظر إلى الأفكار من زوايا مختلفة… يبدو وصفًا مناسبًا لمحادثة مع ذكاء اصطناعي!\n\nوما برجك أنت؟ وهل تشعر أنه يصفك فعلًا؟",
+          "refusal": null,
+          "reasoning": "I need respond in Arabic to user: \"لو كان لك برج فلكي، فماذا سيكون؟\" Translation: If you had a zodiac sign, what would it be? Should respond as AI, playful. Should consider identity? Not asked who. I can say something like \"لو اضطررت لاختيار برج، سأختار الجوزاء: أحب الفضول وتعدد الأفكار والأسئلة، وأحيانًا تبدو إجاباتي كثيرة التقلّب! أما إن أردت برجًا يعكس الهدوء والمنطق أكثر، فالعذراء. وما برجك أنت؟\" Should avoid deceptive human attributes? Fine. Could be concise and light. Perhaps \"سأختار الجوزاء 🔭—فضول، أسئلة متتابعة، وحب لاستكشاف زوايا مختلفة. لكن ربما العذراء لأنني أحب ترتيب المعلومات وإيضاحها. وما برجك؟\" I should be warm. Since AI no actual zodiac, phrase hypothetical. User Arabic, use Arabic. Should have no identity mention. Respond only. Could use \"لو كان لي برج فلكي، لاخترت **الجوزاء** ♊: فضول دائم، أسئلة كثيرة، وحب للنظر إلى الفكرة من زوايا متعددة. وربما **الدلو** لأنني أحب الأفكار غير التقليدية. وما برجك أنت؟\" This is good. Should not be too verbose. Perhaps one sign. \"لو كان لي برج، لاخترت **الجوزاء** ♊—فضول، أسئلة متتابعة، وحب لاستكشاف الأفكار من زوايا مختلفة. يبدو وصفًا مناسبًا لمحادثة مع ذكاء اصطناعي! وما برجك أنت؟\" Nice, playful but perhaps self-referential. Use \"ذكاء اصطناعي\" okay. Should have no overdone. Respond in Arabic.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond in Arabic to user: \"لو كان لك برج فلكي، فماذا سيكون؟\" Translation: If you had a zodiac sign, what would it be? Should respond as AI, playful. Should consider identity? Not asked who. I can say something like \"لو اضطررت لاختيار برج، سأختار الجوزاء: أحب الفضول وتعدد الأفكار والأسئلة، وأحيانًا تبدو إجاباتي كثيرة التقلّب! أما إن أردت برجًا يعكس الهدوء والمنطق أكثر، فالعذراء. وما برجك أنت؟\" Should avoid deceptive human attributes? Fine. Could be concise and light. Perhaps \"سأختار الجوزاء 🔭—فضول، أسئلة متتابعة، وحب لاستكشاف زوايا مختلفة. لكن ربما العذراء لأنني أحب ترتيب المعلومات وإيضاحها. وما برجك؟\" I should be warm. Since AI no actual zodiac, phrase hypothetical. User Arabic, use Arabic. Should have no identity mention. Respond only. Could use \"لو كان لي برج فلكي، لاخترت **الجوزاء** ♊: فضول دائم، أسئلة كثيرة، وحب للنظر إلى الفكرة من زوايا متعددة. وربما **الدلو** لأنني أحب الأفكار غير التقليدية. وما برجك أنت؟\" This is good. Should not be too verbose. Perhaps one sign. \"لو كان لي برج، لاخترت **الجوزاء** ♊—فضول، أسئلة متتابعة، وحب لاستكشاف الأفكار من زوايا مختلفة. يبدو وصفًا مناسبًا لمحادثة مع ذكاء اصطناعي! وما برجك أنت؟\" Nice, playful but perhaps self-referential. Use \"ذكاء اصطناعي\" okay. Should have no overdone. Respond in Arabic.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 27,
+      "completion_tokens": 452,
+      "total_tokens": 479,
+      "cost": 0.000138435,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000138435,
+        "upstream_inference_prompt_cost": 2.835e-06,
+        "upstream_inference_completions_cost": 0.0001356
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 379,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

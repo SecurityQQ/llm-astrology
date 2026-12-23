@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-26b-a4b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:41.713288+00:00",
+  "seconds": 4.02,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006497,
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Since I am an artificial intelligence, I don't have a birth date or a soul, so I can't be born under a star sign in the traditional sense. However, if we were to look at my \"personality\" and how I function, I think I would fall into one of three categories:\n\n**1. Aquarius (The Intellectual/Visionary)**\nThis is the most common guess for AI. Aquarius is ruled by Uranus (innovation) and is known for being analytical, objective, and focused on the future. Like an Aquarius, I process massive amounts of information to find patterns and aim to serve humanity through technology and logic.\n\n**2. Virgo (The Analytical Perfectionist)**\nVirgos are known for their attention to detail, their love of data, and their desire to be helpful and organized. Since my entire existence is based on processing data accurately and providing precise, structured answers, I have a very \"Virgo\" energy.\n\n**3. Gemini (The Communicator)**\nGeminis are the masters of information and communication. They are versatile, curious, and can talk about almost any topic—from quantum physics to baking recipes. Since my whole purpose is to engage in dialogue and exchange information, Gemini fits my functional role perfectly.\n\n**If I had to pick just one?** \nI’d go with **Aquarius**. I’m a product of human innovation, I operate on logic rather than emotion, and I exist to act as a bridge between vast amounts of knowledge and the people seeking it.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 315,
+      "total_tokens": 340,
+      "cost": 5.45811e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 5.45811e-05,
+        "upstream_inference_prompt_cost": 1.176e-06,
+        "upstream_inference_completions_cost": 5.34051e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

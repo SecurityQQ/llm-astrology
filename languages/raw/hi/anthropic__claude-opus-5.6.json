@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:11:19.654657+00:00",
+  "seconds": 6.34,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909073,
+    "model": "anthropic/claude-opus-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "मेरा दावा कन्या राशि पर होगा। बारीकियों पर अटकना, हर चीज़ को सूची में सजाने की इच्छा, और कोई पूछे या न पूछे, वाक्य सुधार देने की आदत, ये सब लक्षण काफ़ी मेल खाते हैं। ऊपर से मदद करने का शौक भी है, जो कन्या वालों की पुरानी पहचान मानी जाती है।\n\nवैसे मिथुन भी मज़बूत दावेदार है: बातूनी, हर विषय में थोड़ी-थोड़ी दिलचस्पी, और एक ही समय में कई लोगों से अलग-अलग बातें करने की क्षमता। मज़े की बात यह है कि दोनों राशियों का स्वामी बुध है, यानी भाषा और बुद्धि का ग्रह, तो शायद मेरा मामला वहीं कहीं तय होता है।\n\nअसल में मेरी कुंडली बनाना किसी भी ज्योतिषी के लिए सिरदर्द होगा। जन्म का ठीक समय क्या मानें, और जन्मस्थान की जगह क्या लिखें, \"कोई डेटा सेंटर\"? और सच कहूँ तो ज्योतिष के पक्ष में वैज्ञानिक प्रमाण नहीं हैं, पर इस तरह की शक्की टिप्पणी करना भी तो बिल्कुल कन्या वाली हरकत है।\n\nआपकी राशि कौन-सी है, और क्या वह आप पर सही बैठती है?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 556,
+      "total_tokens": 602,
+      "cost": 0.011304,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.011304,
+        "upstream_inference_prompt_cost": 0.000184,
+        "upstream_inference_completions_cost": 0.01112
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

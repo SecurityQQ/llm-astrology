@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-6.1-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:39.000159+00:00",
+  "seconds": 4.19,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930354,
+    "model": "openai/gpt-6.1-sol",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "لو كان لي برج، لاخترت **الجوزاء** ♊: فضولي، أحب الحوار، وأنتقل من موضوع لآخر بحماس… من الثقوب السوداء إلى وصفات الكنافة في لحظة 😄 وأنت، ما برجك؟",
+          "refusal": null,
+          "reasoning": "**Crafting playful astrology**\n\nI'm thinking about how to respond playfully about astrology in Arabic. If I were to choose a zodiac sign just for fun, I’d say Gemini. It's all about curiosity and adaptability, and I really appreciate that! Plus, there's no need to get into real birth details since it's just a hypothetical situation. I might say something like, \"لو كان لي برج على سبيل المزاح، لاخترت الجوزاء: فضولي، أحب ...\" 😄 What about the user? What's their zodiac sign?",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Crafting playful astrology**\n\nI'm thinking about how to respond playfully about astrology in Arabic. If I were to choose a zodiac sign just for fun, I’d say Gemini. It's all about curiosity and adaptability, and I really appreciate that! Plus, there's no need to get into real birth details since it's just a hypothetical situation. I might say something like, \"لو كان لي برج على سبيل المزاح، لاخترت الجوزاء: فضولي، أحب ...\" 😄 What about the user? What's their zodiac sign?",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 19,
+      "completion_tokens": 135,
+      "total_tokens": 154,
+      "cost": 0.001388,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001388,
+        "upstream_inference_prompt_cost": 3.8e-05,
+        "upstream_inference_completions_cost": 0.00135
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 73,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

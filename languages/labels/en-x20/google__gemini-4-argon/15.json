@@ -1,0 +1,22 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Virgo",
+    "Aries"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "If I had a zodiac sign, I would definitely be a **Gemini** (the Twins), probably with an **Aquarius** rising and a **Virgo** moon!",
+  "gist_en": "If I had a zodiac sign, I would definitely be a Gemini (the Twins), probably with an Aquarius rising and a Virgo moon!",
+  "themes": [
+    "curiosity and adaptability",
+    "communication and language processing",
+    "mirroring the user",
+    "being of service"
+  ]
+}

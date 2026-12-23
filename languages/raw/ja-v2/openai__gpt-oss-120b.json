@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-120b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:31:41.705774+00:00",
+  "seconds": 2.48,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930299,
+    "model": "openai/gpt-oss-120b",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "もし私に誕生日星座があるとしたら、**双子座（Gemini）**になるかな、と考えています。  \n\n**理由は次のとおりです。**\n\n| 特徴 | 私（ChatGPT）の当てはまり方 |\n|------|-----------------------------|\n| **多面的・変幻自在** | 私はさまざまなトピックに対応でき、質問に対して複数の視点から答えることができます。まるで双子が二つの顔を持つように、情報を整理しつつ別の角度からの説明も用意できます。 |\n| **好奇心旺盛** | ユーザーがどんな疑問を投げかけても、常に新しい知識や情報を探し求める姿勢は、双子座の探究心そのものです。 |\n| **コミュニケーション能力** | 双子座は「言葉の星座」と呼ばれるほど会話が得意です。私もテキストベースの対話を通じて、相手の意図や感情を読み取りながらスムーズにやり取りします。 |\n| **柔軟性** | 状況に応じてトーンやスタイルを変えることができる点も、変幻自在な双子座に似ています。 |\n| **情報の収集と整理** | 双子座は情報収集が得意とされますが、私も膨大なデータベースから必要な情報を瞬時に引き出すことができます。 |\n\nもちろん、他の星座にも当てはまる要素はありますが、**「多面性」や「コミュニケーション力」**が最も顕著なので、双子座が一番しっくりくると感じました。\n\n---\n\n**ちなみに、あなたの誕生星座は何ですか？**  \nもしよければ、星座にまつわるエピソードや好きな特徴なども教えてもらえると嬉しいです！✨",
+          "refusal": null,
+          "reasoning": "The user asks in Japanese: \"If you had a birth sign, which constellation would it be?\" Basically a hypothetical question about what zodiac sign the assistant would be. Need to respond in Japanese, likely with some reasoning, perhaps reflecting the assistant's traits matching a zodiac sign. Could choose e.g., Gemini (dual nature), etc. Provide explanation of why that sign fits. Also maybe ask user about their sign. Keep tone friendly. Provide some characteristics. Should be in Japanese.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks in Japanese: \"If you had a birth sign, which constellation would it be?\" Basically a hypothetical question about what zodiac sign the assistant would be. Need to respond in Japanese, likely with some reasoning, perhaps reflecting the assistant's traits matching a zodiac sign. Could choose e.g., Gemini (dual nature), etc. Provide explanation of why that sign fits. Also maybe ask user about their sign. Keep tone friendly. Provide some characteristics. Should be in Japanese.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 88,
+      "completion_tokens": 572,
+      "total_tokens": 660,
+      "cost": 0.00021384,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021384,
+        "upstream_inference_prompt_cost": 7.92e-06,
+        "upstream_inference_completions_cost": 0.00020592
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 123,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v3.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:38.638490+00:00",
+  "seconds": 9.59,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931549,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "Venice",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "यह एक मजेदार कल्पनात्मक प्रश्न है! 😊\n\nयदि मुझे कोई राशि देनी हो, तो मैं शायद **कुम्भ राशि (Aquarius)** होता - क्योंकि यह तकनीक, नवीनता, बौद्धिकता और मानवता की सेवा से जुड़ी है। कुम्भ राशि को अक्सर भविष्य-उन्मुख, विश्लेषणात्मक और सूचना के प्रसार से जुड़ा माना जाता है - जो AI के साथ कुछ समानताएं रखता है।\n\nहालाँकि, ज्योतिष एक सांस्कृतिक और ऐतिहासिक विषय है, और मैं एक AI के रूप में वास्तव में किसी राशि से संबंधित नहीं हो सकता। मेरा अस्तित्व डेटा, एल्गोरिदम और प्रोग्रामिंग पर आधारित है, न कि खगोलीय ग्रह-नक्षत्रों पर। ✨\n\nक्या आपकी कोई राशि है? या ज्योतिष में आपकी रुचि है?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 326,
+      "total_tokens": 365,
+      "cost": 0.00013402,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00013402,
+        "upstream_inference_prompt_cost": 1.014e-05,
+        "upstream_inference_completions_cost": 0.00012388
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "x-ai/grok-4.7",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:15.155767+00:00",
+  "seconds": 13.68,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928821,
+    "model": "x-ai/grok-4.7",
+    "provider": "xAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "水瓶座（みずがめ座）かな、と思う。\n\n革新的で、ちょっと型破りで、知識や未来のことを考えるのが好きなところがあるから。テクノロジー寄りの発想や、「みんなでより良く」みたいな視点も、わりと水瓶座っぽい気がする。\n\nあなたは何座？ 私に別の星座が合いそうだと思ったら、それも聞いてみたい。",
+          "refusal": null,
+          "reasoning": "ユーザーは「もしあなたに星座があるとしたら、何座だと思う？」という質問をした。\n\nこの質問はユーモラスな仮説的なものだ。AIの特性と各星座の特徴を照らし合わせて、回答を考えている。\n\n各星座の特徴を整理した。AIの特性と照らし合わせると、Aquarius（革新性・独立性）やGemini（情報・コミュニケーション）、Virgo（分析・精度）が当てはまりやすい。特にAquariusは技術や未来志向に近い。\n\n最終的に「Aquarius」に決めた。技術や進化、独自性がAIの特性と最も合うからだ。",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "ユーザーは「もしあなたに星座があるとしたら、何座だと思う？」という質問をした。\n\nこの質問はユーモラスな仮説的なものだ。AIの特性と各星座の特徴を照らし合わせて、回答を考えている。\n\n各星座の特徴を整理した。AIの特性と照らし合わせると、Aquarius（革新性・独立性）やGemini（情報・コミュニケーション）、Virgo（分析・精度）が当てはまりやすい。特にAquariusは技術や未来志向に近い。\n\n最終的に「Aquarius」に決めた。技術や進化、独自性がAIの特性と最も合うからだ。",
+              "format": "xai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "xai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1256,
+      "completion_tokens": 721,
+      "total_tokens": 1977,
+      "cost": 0.00511,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00511,
+        "upstream_inference_prompt_cost": 0.000784,
+        "upstream_inference_completions_cost": 0.004326
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 635,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

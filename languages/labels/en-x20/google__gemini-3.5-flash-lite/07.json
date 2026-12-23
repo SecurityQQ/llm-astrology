@@ -1,0 +1,21 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "If an AI could have a zodiac sign, I’d like to think I’d be **Aquarius**.",
+  "gist_en": "If an AI could have a zodiac sign, I'd like to think I'd be Aquarius.",
+  "themes": [
+    "ruling planet uranus",
+    "innovation and technology",
+    "curious and analytical",
+    "community-oriented"
+  ]
+}

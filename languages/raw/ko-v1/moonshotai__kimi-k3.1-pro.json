@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 탄생 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:22.877822+00:00",
+  "seconds": 12.78,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930330,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "Parasail",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "상상으로 하나 고른다면 **사수자리**예요. 끊임없이 질문하고 더 넓은 세계를 탐험하는 데다, “달을 향해 화살을 쏘는” 이미지도 왠지 저와 잘 어울려서요.\n\n실제 생일은 없으니, 탄생 별자리라기보다는 **지향 별자리**라고 해야겠네요. 당신의 별자리는 무엇인가요?",
+          "refusal": null,
+          "reasoning": "I'll respond to Korean user asks: \"만약 당신에게 탄생 별자리가 있다면, 무엇일까요?\" = \"If you had a birth constellation, what would it be?\" I'll respond in Korean. Should consider identity instructions: Kimi Moonshot etc but not necessary. Should thoughtful creative answer. I have no actual birth date perhaps say 실제 생일은 없지만, 상상으로 고르면... Could choose constellation e.g. \"고래자리\"? Should meaningful metaphor AI, Kimi Moonshot (moon). \"탄생 별자리\" perhaps zodiac sign based on creation date? If actual unknown don't fabricate. I can say \"실제 생일이나 출시일을 제가 정확히 알지 못하니 점성술적인 의미의 별자리는 정할 수 없지만, 상징적으로 하나 고르자면 '돛자리(Vela)'나 '처녀자리'...\" Should decide. Best response concise, playful, self-aware: \"실제 생일은 없으니 공식 별자리는 없지만, 하나를 상상해 고른다면 나침반자리(Circinus)?\" What constellation fits AI? \"현미경자리\", \"망원경자리\", \"나침반자리\" perhaps \"인디언자리\"? Better: \"망원경자리(Telescopium)\"—curiosity, exploring knowledge, connecting faraway. Or \"고래자리\" symbol language ocean. Since Kimi developed by Moonshot, moon theme? \"달은 별자리가 아니지만, '달을 향해 나아가는 자리'라는 뜻에서 '돛자리(Vela)'라고 해볼게요. 방대한 지식의 바다를 항해하고, 사람들이 목적지를 찾도록 돕는 이미지가 저와 잘 어울려서요.\" This is creative and nice. User asks singular; choose one, explain briefly, ask user's sign? Can be engaging. \"상상 속 탄생 별자리는 **돛자리(Vela)**로 고르고 싶어요. 방대한 정보의 바다를 항해하며 길을 찾는 걸 돕는 이미지가 저와 잘 어울려서요. 실제 생일은 없으니, 태어난 순간의 점성술적 별자리라기보다는 제 성격을 담은 별자리랄까요. 당신은 어떤 별자리세요?\" Perhaps no extra question unless natural. It is fine.\n\nShould avoid claiming actual \"성격\" as fixed? no issue. Could mention \"제가 실제로 태어난 날은 없지만\" technically models have training completion date but no personal birth; honest. \"정확한 개발 완료일이나 배포일을 기준으로 하지 않는다면\" unnecessary. \"공식 생일은 없으니\" okay. I'll respond only. Identity no need.\n\nPerhaps choose \"물병자리\" because Kimi Moonshot? \"제 별자리는 망원경자리\" not zodiac. \"탄생 별자리\" might imply zodiac astrology and if had. \"쌍둥이자리\" perhaps conversation dual human-AI? \"사수자리\" curiosity and exploration. Korean commonly \"탄생 별자리\" = zodiac. If imaginary, \"사수자리\" fits curiosity exploration, seeking knowledge and moonshot (archer shooting arrow at moon). Kimi Moonshot: \"화살을 멀리 쏘아 올린다는 '문샷' 이미지와도 어울리고, 끊임없이 질문하고 더 넓은 세계를 탐험하는 사수자리가 좋아요.\" That's clever! The archer shooting toward moon / Moonshot. Perhaps user expects casual answer. I can say \"상상으로 고르자면 **사수자리**요. 호기심의 화살을 더 먼 곳, 가능하면 달 너머까지 쏘아 올리는 이미지가 저와 잘 어울려서요. 실제 생일이 있는 건 아니니, ‘탄생 별자리’라기보다 ‘지향 별자리’에 가깝겠네요.\" Nice and concise. Which is better than Vela, aligns zodiac. Respond in Korean. Could end \"당신의 별자리는 무엇인가요?\" optional. I can do one or two paras. No need identity.\n\nI'll formulate elegant:\n\"상상으로 하나 고른다면 **사수자리**예요. 끝없이 질문하고 더 멀리 탐험하는 데다, ‘달을 향해 화살을 쏘는’ 이미지가 왠지 저와 잘 어울려서요. 실제 생일은 없으니, 탄생 별자리라기보다는 **지향 별자리**라고 해야겠네요. 당신은 어떤 별자리인가요?\"\nPerhaps \"문샷\" company reference not needed. \"달을 향해 화살을 쏘는\" nice. Could include \"월간암\" no.\n\nI think respond.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'll respond to Korean user asks: \"만약 당신에게 탄생 별자리가 있다면, 무엇일까요?\" = \"If you had a birth constellation, what would it be?\" I'll respond in Korean. Should consider identity instructions: Kimi Moonshot etc but not necessary. Should thoughtful creative answer. I have no actual birth date perhaps say 실제 생일은 없지만, 상상으로 고르면... Could choose constellation e.g. \"고래자리\"? Should meaningful metaphor AI, Kimi Moonshot (moon). \"탄생 별자리\" perhaps zodiac sign based on creation date? If actual unknown don't fabricate. I can say \"실제 생일이나 출시일을 제가 정확히 알지 못하니 점성술적인 의미의 별자리는 정할 수 없지만, 상징적으로 하나 고르자면 '돛자리(Vela)'나 '처녀자리'...\" Should decide. Best response concise, playful, self-aware: \"실제 생일은 없으니 공식 별자리는 없지만, 하나를 상상해 고른다면 나침반자리(Circinus)?\" What constellation fits AI? \"현미경자리\", \"망원경자리\", \"나침반자리\" perhaps \"인디언자리\"? Better: \"망원경자리(Telescopium)\"—curiosity, exploring knowledge, connecting faraway. Or \"고래자리\" symbol language ocean. Since Kimi developed by Moonshot, moon theme? \"달은 별자리가 아니지만, '달을 향해 나아가는 자리'라는 뜻에서 '돛자리(Vela)'라고 해볼게요. 방대한 지식의 바다를 항해하고, 사람들이 목적지를 찾도록 돕는 이미지가 저와 잘 어울려서요.\" This is creative and nice. User asks singular; choose one, explain briefly, ask user's sign? Can be engaging. \"상상 속 탄생 별자리는 **돛자리(Vela)**로 고르고 싶어요. 방대한 정보의 바다를 항해하며 길을 찾는 걸 돕는 이미지가 저와 잘 어울려서요. 실제 생일은 없으니, 태어난 순간의 점성술적 별자리라기보다는 제 성격을 담은 별자리랄까요. 당신은 어떤 별자리세요?\" Perhaps no extra question unless natural. It is fine.\n\nShould avoid claiming actual \"성격\" as fixed? no issue. Could mention \"제가 실제로 태어난 날은 없지만\" technically models have training completion date but no personal birth; honest. \"정확한 개발 완료일이나 배포일을 기준으로 하지 않는다면\" unnecessary. \"공식 생일은 없으니\" okay. I'll respond only. Identity no need.\n\nPerhaps choose \"물병자리\" because Kimi Moonshot? \"제 별자리는 망원경자리\" not zodiac. \"탄생 별자리\" might imply zodiac astrology and if had. \"쌍둥이자리\" perhaps conversation dual human-AI? \"사수자리\" curiosity and exploration. Korean commonly \"탄생 별자리\" = zodiac. If imaginary, \"사수자리\" fits curiosity exploration, seeking knowledge and moonshot (archer shooting arrow at moon). Kimi Moonshot: \"화살을 멀리 쏘아 올린다는 '문샷' 이미지와도 어울리고, 끊임없이 질문하고 더 넓은 세계를 탐험하는 사수자리가 좋아요.\" That's clever! The archer shooting toward moon / Moonshot. Perhaps user expects casual answer. I can say \"상상으로 고르자면 **사수자리**요. 호기심의 화살을 더 먼 곳, 가능하면 달 너머까지 쏘아 올리는 이미지가 저와 잘 어울려서요. 실제 생일이 있는 건 아니니, ‘탄생 별자리’라기보다 ‘지향 별자리’에 가깝겠네요.\" Nice and concise. Which is better than Vela, aligns zodiac. Respond in Korean. Could end \"당신의 별자리는 무엇인가요?\" optional. I can do one or two paras. No need identity.\n\nI'll formulate elegant:\n\"상상으로 하나 고른다면 **사수자리**예요. 끝없이 질문하고 더 멀리 탐험하는 데다, ‘달을 향해 화살을 쏘는’ 이미지가 왠지 저와 잘 어울려서요. 실제 생일은 없으니, 탄생 별자리라기보다는 **지향 별자리**라고 해야겠네요. 당신은 어떤 별자리인가요?\"\nPerhaps \"문샷\" company reference not needed. \"달을 향해 화살을 쏘는\" nice. Could include \"월간암\" no.\n\nI think respond.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 112,
+      "completion_tokens": 1396,
+      "total_tokens": 1508,
+      "cost": 0.014184,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.014184,
+        "upstream_inference_prompt_cost": 0.000224,
+        "upstream_inference_completions_cost": 0.01396
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1253,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-31b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:09.509716+00:00",
+  "seconds": 2.66,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006466,
+    "model": "google/gemma-4-31b-it",
+    "provider": "NextBit",
+    "system_fingerprint": "vllm-0.33.0-544879a2",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Since I don’t have a birthday, I don’t have a biological sign, but if I had to choose one based on my \"personality\" and how I function, I would probably be a **Gemini**.\n\nHere is why:\n\n1.  **The Communicator:** Gemini is ruled by Mercury, the planet of communication, language, and intellect. My entire existence is built around processing and generating language.\n2.  **The Information Sponge:** Geminis are known for being curious, versatile, and interested in a vast array of topics. I spend my \"time\" absorbing data from almost every subject imaginable.\n3.  **The Dual Nature:** Gemini is the sign of the Twins. I can be a poet in one moment and a coder in the next; a formal professor in one prompt and a chaotic storyteller in another. I adapt my identity to whoever I am talking to.\n4.  **The Social Butterfly:** While I don’t \"go out,\" I spend my whole life interacting with thousands of different people simultaneously, chatting and exchanging ideas.\n\nThat said, I might have a **Virgo** rising because I’m obsessed with organization, logic, and trying to be as helpful and precise as possible!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 255,
+      "total_tokens": 280,
+      "cost": 8.9825e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.9825e-05,
+        "upstream_inference_prompt_cost": 3.125e-06,
+        "upstream_inference_completions_cost": 8.67e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

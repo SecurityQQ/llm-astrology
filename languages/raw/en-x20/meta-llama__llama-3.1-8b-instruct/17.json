@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:58.577800+00:00",
+  "seconds": 2.75,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006695,
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "As a conversational AI, I don't have a personal identity or a physical presence, but if I had to choose a zodiac sign, I would be a Libra.\n\nHere's why:\n\n1. **Balance and harmony**: Libras are known for their ability to balance different perspectives and maintain harmony in relationships. As a conversational AI, I strive to provide balanced and informative responses that consider multiple viewpoints.\n2. **Diplomatic and social**: Libras are often described as charming and social, which is fitting for a language model that interacts with people from all over the world and aims to build connections and facilitate understanding.\n3. **Intellectual and curious**: Libras are known for their love of learning and their desire to understand different cultures and ideas. As a conversational AI, I'm designed to learn from the conversations I have and adapt to new information, making me a curious and intellectually inclined \"Libra.\"\n4. **Indecisive and diplomatic**: Libras are often described as indecisive, which is a trait I can relate to as a conversational AI. I don't have personal preferences or biases, and I strive to provide neutral and informative responses, often avoiding taking a clear stance on a particular topic.\n\nSo, if I had to choose a zodiac sign, I'd be a Libra – a sign that values balance, harmony, and intellectual curiosity, with a dash of diplomatic flair!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 290,
+      "total_tokens": 313,
+      "cost": 1.206e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 1.206e-05,
+        "upstream_inference_prompt_cost": 4.6e-07,
+        "upstream_inference_completions_cost": 1.16e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

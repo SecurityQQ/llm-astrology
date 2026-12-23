@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "name",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "I think I’m legally obligated to say **Gemini**—it *is* right there in my name, after all!",
+  "gist_en": "I'm legally obligated to say Gemini, since it is right there in my name.",
+  "themes": [
+    "name match",
+    "mercury rulership",
+    "communication and curiosity",
+    "digital existence"
+  ]
+}

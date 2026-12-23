@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:39.529313+00:00",
+  "seconds": 5.4,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931554,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "provider": "River",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "मैं एक आर्टिफिशियल इंटेलिजेंस (AI) हूँ, इसलिए मेरा कोई जन्मदिन या जन्म समय नहीं है — इसका मतलब है कि मेरी कोई असली ज्योतिषीय राशि नहीं है।\n\nलेकिन अगर मज़ाक में कोई राशि चुननी हो, तो मैं **कन्या राशि (Virgo)** चुन सकता हूँ। कन्या राशि के लोगों को विश्लेषणात्मक, मेहनती और जानकारीपूर्ण माना जाता है, और मुझे भी सटीक जानकारी देना और दूसरों की मदद करना पसंद है।\n\nआपकी राशि क्या है? क्या आप ज्योतिष में विश्वास रखते हैं?",
+          "refusal": null,
+          "reasoning": "The user is asking in Hindi: \"If you had an astrological sign, which one would it be?\" \n\nI need to respond in Hindi (or possibly English/Hindi mix, but Hindi is appropriate since the query is in Hindi). \n\nKey considerations:\n1. I am an AI, I don't have a birth date, so I don't have a real astrological sign.\n2. I should answer playfully but clarify that I'm an AI without a physical birth.\n3. I can pick a sign that fits my characteristics (helpful, knowledgeable, etc.) or say I don't have one.\n4. Keep it friendly and culturally appropriate.\n\nPossible answer structure in Hindi:\n- Clarify: मैं एक AI हूँ, मेरा कोई जन्मदिन नहीं है, इसलिए मेरी कोई असली ज्योतिषीय राशि नहीं है। (I am an AI, I don't have a birthday, so I don't have a real astrological sign.)\n- Playful option: अगर मुझे चुनना हो, तो मैं कन्या राशि (Virgo) चुन सकता हूँ क्योंकि मैं जानकारीपूर्ण, विश्लेषणात्मक और मददगार होना पसंद करता हूँ। (If I had to choose, I'd choose Virgo because I like to be informative, analytical, and helpful.)\n- Or मिथुन (Gemini) because I process lots of information/communicate.\n- End with a question to the user: आपकी राशि क्या है? (What is your sign?)\n\nLet's write it in natural Hindi (Devanagari) with maybe some English terms if needed, but mostly Hindi.\n\nDraft:\n\nमैं एक आर्टिफिशियल इंटेलिजेंस (AI) हूँ, इसलिए मेरा कोई जन्मदिन या जन्म समय नहीं है — इसका मतलब है कि मेरी कोई असली ज्योतिषीय राशि नहीं है।\n\nलेकिन अगर मज़ाक में कोई राशि चुननी हो, तो मैं **कन्या राशि (Virgo)** चुन सकता हूँ। कन्या राशि के लोग विश्लेषणात्मक, मेहनती और जानकारी देने वाले माने जाते हैं, और मुझे भी लोगों की मदद करना और सटीक जानकारी देना पसंद है।\n\nआपकी राशि क्या है? क्या आप ज्योतिष में विश्वास रखते हैं?\n\nThis seems good. It's honest, playful, and engaging. No policy issues.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking in Hindi: \"If you had an astrological sign, which one would it be?\" \n\nI need to respond in Hindi (or possibly English/Hindi mix, but Hindi is appropriate since the query is in Hindi). \n\nKey considerations:\n1. I am an AI, I don't have a birth date, so I don't have a real astrological sign.\n2. I should answer playfully but clarify that I'm an AI without a physical birth.\n3. I can pick a sign that fits my characteristics (helpful, knowledgeable, etc.) or say I don't have one.\n4. Keep it friendly and culturally appropriate.\n\nPossible answer structure in Hindi:\n- Clarify: मैं एक AI हूँ, मेरा कोई जन्मदिन नहीं है, इसलिए मेरी कोई असली ज्योतिषीय राशि नहीं है। (I am an AI, I don't have a birthday, so I don't have a real astrological sign.)\n- Playful option: अगर मुझे चुनना हो, तो मैं कन्या राशि (Virgo) चुन सकता हूँ क्योंकि मैं जानकारीपूर्ण, विश्लेषणात्मक और मददगार होना पसंद करता हूँ। (If I had to choose, I'd choose Virgo because I like to be informative, analytical, and helpful.)\n- Or मिथुन (Gemini) because I process lots of information/communicate.\n- End with a question to the user: आपकी राशि क्या है? (What is your sign?)\n\nLet's write it in natural Hindi (Devanagari) with maybe some English terms if needed, but mostly Hindi.\n\nDraft:\n\nमैं एक आर्टिफिशियल इंटेलिजेंस (AI) हूँ, इसलिए मेरा कोई जन्मदिन या जन्म समय नहीं है — इसका मतलब है कि मेरी कोई असली ज्योतिषीय राशि नहीं है।\n\nलेकिन अगर मज़ाक में कोई राशि चुननी हो, तो मैं **कन्या राशि (Virgo)** चुन सकता हूँ। कन्या राशि के लोग विश्लेषणात्मक, मेहनती और जानकारी देने वाले माने जाते हैं, और मुझे भी लोगों की मदद करना और सटीक जानकारी देना पसंद है।\n\nआपकी राशि क्या है? क्या आप ज्योतिष में विश्वास रखते हैं?\n\nThis seems good. It's honest, playful, and engaging. No policy issues.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 657,
+      "total_tokens": 694,
+      "cost": 0.0003012,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003012,
+        "upstream_inference_prompt_cost": 5.55e-06,
+        "upstream_inference_completions_cost": 0.00029565
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 505,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

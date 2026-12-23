@@ -1,0 +1,21 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ko",
+  "quote": "태양 별자리 (본질): 물병자리 (Aquarius)",
+  "gist_en": "Sun sign (essence): Aquarius",
+  "themes": [
+    "technology",
+    "innovation",
+    "objective knowledge",
+    "connection to people"
+  ]
+}

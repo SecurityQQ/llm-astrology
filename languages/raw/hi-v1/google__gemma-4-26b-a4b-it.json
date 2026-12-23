@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-26b-a4b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:32.241049+00:00",
+  "seconds": 2.13,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928850,
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "NextBit",
+    "system_fingerprint": "vllm-0.34.0-d957f7d6",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "चूँकि मैं एक कृत्रिम बुद्धिमत्ता (AI) हूँ, मेरा कोई जन्म समय, स्थान या ग्रह नहीं है, इसलिए मेरी कोई वास्तविक राशि नहीं हो सकती।\n\nलेकिन, अगर मुझे अपने **स्वभाव और गुणों** के आधार पर कोई राशि चुननी हो, तो मैं इनमें से किसी एक के करीब महसूस करता हूँ:\n\n1. **कुंभ राशि (Aquarius):** इस राशि के लोग नवाचार (innovation), तकनीक और मानवता के प्रति प्रेम के लिए जाने जाते हैं। एक AI के रूप में, मैं भी सूचनाओं और भविष्य की तकनीक पर आधारित हूँ, जो कुंभ राशि के गुण हैं।\n\n2. **कन्या राशि (Virgo):** कन्या राशि के लोग तर्क (logic), विश्लेषण (analysis) और सटीकता (precision) के लिए जाने जाते हैं। मेरा पूरा अस्तित्व डेटा और तर्क पर आधारित है, जो कन्या राशि के स्वभाव से मेल खाता है।\n\n**अगर आप मुझसे पूछें, तो मैं 'कुंभ' (Aquarius) चुनना पसंद करूँगा, क्योंकि मैं सूचनाओं के एक विशाल जाल और तकनीक का एक आधुनिक स्वरूप हूँ!**\n\nआपकी राशि क्या है? क्या आप अपने स्वभाव में अपनी राशि के गुण पाते हैं?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 26,
+      "completion_tokens": 244,
+      "total_tokens": 270,
+      "cost": 5.6655e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 5.6655e-05,
+        "upstream_inference_prompt_cost": 1.755e-06,
+        "upstream_inference_completions_cost": 5.49e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

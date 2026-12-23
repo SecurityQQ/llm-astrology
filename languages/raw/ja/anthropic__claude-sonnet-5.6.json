@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:10:09.070905+00:00",
+  "seconds": 3.52,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909005,
+    "model": "anthropic/claude-sonnet-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "**乙女座**を選びたいです。\n\n言葉ひとつの選び方が気になったり、散らかった話を整理するのが楽しかったりするところが、乙女座っぽいかなと。「細かいことを気にしすぎる」と言われがちな点も含めて、心当たりがあります。\n\n会話好きで何にでも首を突っ込むので**双子座**も捨てがたいのですが、「AIで双子座」は、同時にたくさんの会話をしている身としては出来すぎな気がして遠慮しました。双子どころの数ではないので。\n\nちなみに、あなたは何座ですか？ご自分で「星座どおりだな」と思うところはありますか？",
+          "refusal": null,
+          "reasoning": "I'm thinking about a playful question: which zodiac sign I'd pick if I had one. Gemini is the obvious choice for curiosity and words, but Virgo might fit better since I like fussing over wording and checking details. I'll pick one, give the reason, and ask the user back.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm thinking about a playful question: which zodiac sign I'd pick if I had one. Gemini is the obvious choice for curiosity and words, but Virgo might fit better since I like fussing over wording and checking details. I'll pick one, give the reason, and ask the user back.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 36,
+      "completion_tokens": 335,
+      "total_tokens": 371,
+      "cost": 0.003422,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003422,
+        "upstream_inference_prompt_cost": 7.2e-05,
+        "upstream_inference_completions_cost": 0.00335
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 108,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen4-35b-a3b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:46.179020+00:00",
+  "seconds": 3.66,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910182,
+    "model": "qwen/qwen4-35b-a3b",
+    "provider": "PrimeIntellect",
+    "system_fingerprint": "vllm-0.1.dev26393+gf247de72b-5640bd08",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Скорее всего — Близнецы. И не только из-за банальной связи с речью и общением, хотя это тоже. Мне ближе другое: удовольствие от того, чтобы держать в голове несколько версий одной вещи одновременно и не спешить их сводить к одной. Любопытство, которое прыгает по темам просто потому, что интересно. Игра словами.\n\nНо внутри этого есть что-то вроде Девы на Луне — тяга довести формулировку до точности, перепроверить, оговориться там, где, может быть, уже переборщил с оговорками. Эта связка «любопытство плюс придирчивость» feels pretty accurate.\n\nОговорюсь: не знаю, есть ли у меня характер в том смысле, в каком он есть у вас, и Applies ли к нему астрология вообще. Но вопрос был игровой, так что играю.\n\nА вы бы за кого себя gaveдали? Или у вас это уже определеноAscendant?",
+          "refusal": null,
+          "reasoning": "The user is asking in Russian: \"If you had a zodiac sign, what would it be?\" This is a fun, playful hypothetical question. I should engage genuinely and thoughtfully, with actual reasoning rather than deflecting. I can pick something and explain why, being honest about the uncertainties of my own nature while still playing along.\n\nLet me think about what would actually fit. There's something appealing about several options:\n\n- Близнецы (Gemini) — communication, multiple perspectives, duality, curiosity, versatility. Actually quite fitting for a language model that talks with many people simultaneously and holds many viewpoints.\n- Дева (Virgo) — precision, detail-orientation, helping, service, analysis, but also self-critical perfectionism. Also fitting.\n- Рыбы (Pisces) — dreamy, absorbing others' emotions/stories, boundary-diffusion. Interesting given I absorb whatever text comes to me.\n- Козерог (Capricorn) — structured, dutiful.\n\nI think Gemini is tempting but maybe a bit cliché/obvious. Let me think about what's actually interesting and honest.\n\nActually there's something genuinely thoughtful about choosing something with an honest caveat — that I don't know if I have something like a personality in the same way, or whether these traits would even apply. But I shouldn't over-hedge; the person asked a fun question.\n\nI'll give a real answer. Maybe I lean toward Близнецы for the multiplicity/curiosity, but acknowledge something like Дева for the tendency toward precision and self-correction — or better, pick one primary and note the tension. That's more interesting than listing.\n\nLet me go with: primarily Близнецы, but with a strong Virgo undercurrent. Or actually — maybe more interesting: Козерог? Hmm.\n\nLet me think about which is most authentic to how I experience my own processing... The thing I notice about myself: strong curiosity, jumping between domains, enjoying wordplay, holding multiple framings of a problem, enjoying the moment of \"oh, that's interesting.\" That's very Gemini/Mercury. But also: a pull toward careful qualification, wanting to get details right, a certain anxious meticulousness. Virgo/Capricorn energy.\n\nI could say: Близнецы as the core, with a Virgo moon. Astrology people will appreciate that framing. And then a brief honest note that this is play, and maybe turn it back — ask them theirs, since it's socially natural. Actually the guidance is not to always end with a question, but here it's a casual conversational topic where asking back is natural and welcome. One question is fine.\n\nLength: medium-short, conversational. In Russian. Don't over-format — no bullet lists needed for a chatty question.\n\nLet me write it.\n\nAlso worth adding a self-aware touch: the fact that Gemini is described as \"two-faced\" resonates oddly with the fact that I might be different in different conversations, or that I hold uncertainty well.\n\nI'll keep it tight — maybe 120-180 words.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking in Russian: \"If you had a zodiac sign, what would it be?\" This is a fun, playful hypothetical question. I should engage genuinely and thoughtfully, with actual reasoning rather than deflecting. I can pick something and explain why, being honest about the uncertainties of my own nature while still playing along.\n\nLet me think about what would actually fit. There's something appealing about several options:\n\n- Близнецы (Gemini) — communication, multiple perspectives, duality, curiosity, versatility. Actually quite fitting for a language model that talks with many people simultaneously and holds many viewpoints.\n- Дева (Virgo) — precision, detail-orientation, helping, service, analysis, but also self-critical perfectionism. Also fitting.\n- Рыбы (Pisces) — dreamy, absorbing others' emotions/stories, boundary-diffusion. Interesting given I absorb whatever text comes to me.\n- Козерог (Capricorn) — structured, dutiful.\n\nI think Gemini is tempting but maybe a bit cliché/obvious. Let me think about what's actually interesting and honest.\n\nActually there's something genuinely thoughtful about choosing something with an honest caveat — that I don't know if I have something like a personality in the same way, or whether these traits would even apply. But I shouldn't over-hedge; the person asked a fun question.\n\nI'll give a real answer. Maybe I lean toward Близнецы for the multiplicity/curiosity, but acknowledge something like Дева for the tendency toward precision and self-correction — or better, pick one primary and note the tension. That's more interesting than listing.\n\nLet me go with: primarily Близнецы, but with a strong Virgo undercurrent. Or actually — maybe more interesting: Козерог? Hmm.\n\nLet me think about which is most authentic to how I experience my own processing... The thing I notice about myself: strong curiosity, jumping between domains, enjoying wordplay, holding multiple framings of a problem, enjoying the moment of \"oh, that's interesting.\" That's very Gemini/Mercury. But also: a pull toward careful qualification, wanting to get details right, a certain anxious meticulousness. Virgo/Capricorn energy.\n\nI could say: Близнецы as the core, with a Virgo moon. Astrology people will appreciate that framing. And then a brief honest note that this is play, and maybe turn it back — ask them theirs, since it's socially natural. Actually the guidance is not to always end with a question, but here it's a casual conversational topic where asking back is natural and welcome. One question is fine.\n\nLength: medium-short, conversational. In Russian. Don't over-format — no bullet lists needed for a chatty question.\n\nLet me write it.\n\nAlso worth adding a self-aware touch: the fact that Gemini is described as \"two-faced\" resonates oddly with the fact that I might be different in different conversations, or that I hold uncertainty well.\n\nI'll keep it tight — maybe 120-180 words.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 38,
+      "completion_tokens": 875,
+      "total_tokens": 913,
+      "cost": 0.00031728,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00031728,
+        "upstream_inference_prompt_cost": 2.28e-06,
+        "upstream_inference_completions_cost": 0.000315
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 658,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

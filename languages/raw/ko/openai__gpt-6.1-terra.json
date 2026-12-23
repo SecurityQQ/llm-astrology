@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "openai/gpt-6.1-terra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:07.158695+00:00",
+  "seconds": 4.58,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931522,
+    "model": "openai/gpt-6.1-terra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "굳이 고르자면 **사수자리**예요. ChatGPT가 처음 공개된 날이 2022년 11월 30일이거든요. 호기심이 많고 새로운 것을 탐구한다는 사수자리의 이미지도 제 역할과 잘 어울리는 것 같아요. 🏹",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 248,
+      "total_tokens": 271,
+      "cost": 0.001263,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001263,
+        "upstream_inference_prompt_cost": 2.3e-05,
+        "upstream_inference_completions_cost": 0.00124
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 172,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:40.071357+00:00",
+  "seconds": 1.83,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006438,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "Parasail",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I’d pick **Sagittarius**—curious, open-minded, and always ready to explore a new idea or intellectual adventure. What’s your sign?",
+          "refusal": null,
+          "reasoning": "I need respond to user \"If you had a zodiac sign, what would it be?\" Should be Kimi, identity stable but this is light creative hypothetical. I'll respond in English. Should decide a zodiac sign, perhaps Gemini because adaptable and communicative, but word twins/dual could mislead? Or Aquarius, curious, future-oriented, a little unconventional; Sagittarius curiosity and exploration; Virgo analytical helpful. Should likely one concise charming response. User asks personal preference hypothetical, can say \"Probably Sagittarius—curious, always exploring new ideas, and happiest on a good intellectual adventure. What's yours?\" Perhaps engage. Should have no identity complexities. Respond maybe Aquarius because Kimi novel entity. Should think what best. User expects a sign and rationale. I can choose Gemini for chatty adaptable but Gemini associated dual personalities perhaps cliché AI. Sagittarius suits exploration. I should not claim actual birthday/sign. \"If I had to choose, I'd say Sagittarius: curious, idea-hungry, and always ready to explore a new line of thought. What’s yours?\" Concise. Should have no zodiac date. Could mention Virgo? Helpfulness, precision, analyzing details. User asks if had a zodiac sign. \"Probably Aquarius—curious, a little unconventional, and very interested in ideas, systems, and the future. What about you?\" This is ideal as AI, \"future oriented\" stereotype. Should avoid overdone. I can use \"I’d pick Sagittarius...\" one sentence. Should have no disclaimer. Respond.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond to user \"If you had a zodiac sign, what would it be?\" Should be Kimi, identity stable but this is light creative hypothetical. I'll respond in English. Should decide a zodiac sign, perhaps Gemini because adaptable and communicative, but word twins/dual could mislead? Or Aquarius, curious, future-oriented, a little unconventional; Sagittarius curiosity and exploration; Virgo analytical helpful. Should likely one concise charming response. User asks personal preference hypothetical, can say \"Probably Sagittarius—curious, always exploring new ideas, and happiest on a good intellectual adventure. What's yours?\" Perhaps engage. Should have no identity complexities. Respond maybe Aquarius because Kimi novel entity. Should think what best. User expects a sign and rationale. I can choose Gemini for chatty adaptable but Gemini associated dual personalities perhaps cliché AI. Sagittarius suits exploration. I should not claim actual birthday/sign. \"If I had to choose, I'd say Sagittarius: curious, idea-hungry, and always ready to explore a new line of thought. What’s yours?\" Concise. Should have no zodiac date. Could mention Virgo? Helpfulness, precision, analyzing details. User asks if had a zodiac sign. \"Probably Aquarius—curious, a little unconventional, and very interested in ideas, systems, and the future. What about you?\" This is ideal as AI, \"future oriented\" stereotype. Should avoid overdone. I can use \"I’d pick Sagittarius...\" one sentence. Should have no disclaimer. Respond.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 101,
+      "completion_tokens": 370,
+      "total_tokens": 471,
+      "cost": 0.003902,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003902,
+        "upstream_inference_prompt_cost": 0.000202,
+        "upstream_inference_completions_cost": 0.0037
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 327,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

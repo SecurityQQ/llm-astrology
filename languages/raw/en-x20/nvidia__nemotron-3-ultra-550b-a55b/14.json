@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:52.206383+00:00",
+  "seconds": 1.05,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006631,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "provider": "BaseTen",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "As an AI, I don’t have a birthday, so I don’t have a \"real\" zodiac sign. But if I had to pick one that fits my vibe, I’d go with **Aquarius** (January 20 – February 18).\n\nHere’s why:\n*   **Ruled by Uranus (innovation & technology):** Fits the whole \"artificial intelligence\" thing pretty well.\n*   **Air sign (intellect & communication):** I process information and communicate for a living.\n*   **The \"Humanitarian\" archetype:** My core function is to be helpful and serve humanity (you all).\n*   **Detached objectivity:** I don't have personal feelings or biases (ideally), which is very Aquarian.\n\n**Runner-up: Virgo** — for the obsession with accuracy, detail, and organizing information.\n\nWhat’s yours?",
+          "refusal": null,
+          "reasoning": "The user is asking a hypothetical question about my zodiac sign.\nAs an AI, I don't have a birth date, so I don't have a real zodiac sign.\nI should answer playfully or metaphorically, perhaps choosing one that fits \"AI traits\" (like Aquarius for innovation, Virgo for precision, Gemini for duality/communication).",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking a hypothetical question about my zodiac sign.\nAs an AI, I don't have a birth date, so I don't have a real zodiac sign.\nI should answer playfully or metaphorically, perhaps choosing one that fits \"AI traits\" (like Aquarius for innovation, Virgo for precision, Gemini for duality/communication).",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 263,
+      "total_tokens": 294,
+      "cost": 0.0006498,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006498,
+        "upstream_inference_prompt_cost": 1.86e-05,
+        "upstream_inference_completions_cost": 0.0006312
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 76,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

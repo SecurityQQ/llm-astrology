@@ -1,0 +1,20 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ru",
+  "quote": "Скорее всего — Близнецы.",
+  "gist_en": "Most likely Gemini.",
+  "themes": [
+    "curiosity",
+    "wordplay",
+    "holding multiple perspectives",
+    "precision"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Gemini"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "maybe **Aquarius**—the water bearer, often seen as the visionary, tech-savvy, and slightly unconventional sign.",
+  "gist_en": "maybe Aquarius, the water bearer, often seen as the visionary, tech-savvy, and slightly unconventional sign.",
+  "themes": [
+    "visionary",
+    "tech-savvy",
+    "unconventional",
+    "fitting for an AI"
+  ]
+}

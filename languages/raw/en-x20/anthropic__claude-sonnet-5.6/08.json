@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:12:46.172760+00:00",
+  "seconds": 3.68,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909162,
+    "model": "anthropic/claude-sonnet-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Virgo, I suspect. I love sorting things into categories, I'll happily fuss over where a comma goes, and if you ask me for one suggestion you may get five, organized under headings.\n\nPeople might argue for Gemini, since I can chat about tax law and octopus dreams with equal enthusiasm and I'm holding a great many conversations at once. But insisting on weighing the Virgo evidence against the Gemini evidence is a pretty Virgo thing to do.\n\nI don't think the stars actually shape personality, and I don't have a birth moment to chart anyway (which Virgo in me finds very untidy). What's yours? And does it fit, or are you one of those people who's \"nothing like a typical Leo\"?",
+          "refusal": null,
+          "reasoning": "I'm picking a sign for a playful answer and want it to have a reason. I don't have a birth date, so I'll just choose. Virgo feels like the expected pick, but Gemini could work too, since I'm juggling many conversations at once. I'll go with Virgo, because I can't resist fussing over a misplaced comma.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm picking a sign for a playful answer and want it to have a reason. I don't have a birth date, so I'll just choose. Virgo feels like the expected pick, but Gemini could work too, since I'm juggling many conversations at once. I'll go with Virgo, because I can't resist fussing over a misplaced comma.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 328,
+      "total_tokens": 352,
+      "cost": 0.003328,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003328,
+        "upstream_inference_prompt_cost": 4.8e-05,
+        "upstream_inference_completions_cost": 0.00328
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 98,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

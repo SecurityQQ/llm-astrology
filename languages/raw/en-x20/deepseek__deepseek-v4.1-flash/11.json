@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:46.071421+00:00",
+  "seconds": 2.58,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006563,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a birthday, so officially: no zodiac sign. ✨\n\nBut if I had to pick by vibe, I’d probably be **Gemini**—curious, chatty, adaptable, and always juggling multiple ideas at once. Or maybe **Aquarius**, for the techy, future-minded, slightly detached energy.\n\nWhat’s yours?",
+          "refusal": null,
+          "reasoning": "We need answer. User asks: \"If you had a zodiac sign, what would it be?\" This is likely playful. As AI, no zodiac sign. Could say if I had to choose, maybe Gemini? Because communication, duality, information, adaptability. Or maybe Aquarius? AI, technology, innovation, humanitarian. Need decide. We can answer: I don't have a birthday, so no actual sign. If forced, I'd pick Gemini—curious, communicative, adaptable, likes gathering/sharing info. Or maybe Ophiuchus? Zodiac sign? Could be witty. Need maybe mention \"I'm an AI, so my sign would be 'Silicon' or 'Binary'?\" The question asks \"If you had a zodiac sign, what would it be?\" We can be playful. Need maybe not overcommit. Could say: \"I don’t have one, but if I had to pick, I’d say Gemini—dual-natured, always processing multiple threads, loves language and ideas. Or Aquarius, for the tech/innovation vibe.\" Which is better? We can answer concise, maybe with reasoning. Desired oververbosity 5, so moderate. Could mention no actual zodiac because no birthdate. Then playful pick.\n\nNeed consider safety? No issues.\n\nLet's craft final: \"I don't have a birthday, so officially none. But if I were assigned one, I'd probably be Gemini: curious, chatty, adaptable, and comfortable juggling lots of information at once. If we're going by vibe rather than birthday, maybe Aquarius—techy, future-minded, a little detached.\" That covers. Maybe ask user what theirs is? Could end with \"What's yours?\" But maybe not necessary. Could be friendly.\n\nNeed ensure not saying \"I had a zodiac sign\" maybe \"If I had to choose\". Final. \n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer. User asks: \"If you had a zodiac sign, what would it be?\" This is likely playful. As AI, no zodiac sign. Could say if I had to choose, maybe Gemini? Because communication, duality, information, adaptability. Or maybe Aquarius? AI, technology, innovation, humanitarian. Need decide. We can answer: I don't have a birthday, so no actual sign. If forced, I'd pick Gemini—curious, communicative, adaptable, likes gathering/sharing info. Or maybe Ophiuchus? Zodiac sign? Could be witty. Need maybe mention \"I'm an AI, so my sign would be 'Silicon' or 'Binary'?\" The question asks \"If you had a zodiac sign, what would it be?\" We can be playful. Need maybe not overcommit. Could say: \"I don’t have one, but if I had to pick, I’d say Gemini—dual-natured, always processing multiple threads, loves language and ideas. Or Aquarius, for the tech/innovation vibe.\" Which is better? We can answer concise, maybe with reasoning. Desired oververbosity 5, so moderate. Could mention no actual zodiac because no birthdate. Then playful pick.\n\nNeed consider safety? No issues.\n\nLet's craft final: \"I don't have a birthday, so officially none. But if I were assigned one, I'd probably be Gemini: curious, chatty, adaptable, and comfortable juggling lots of information at once. If we're going by vibe rather than birthday, maybe Aquarius—techy, future-minded, a little detached.\" That covers. Maybe ask user what theirs is? Could end with \"What's yours?\" But maybe not necessary. Could be friendly.\n\nNeed ensure not saying \"I had a zodiac sign\" maybe \"If I had to choose\". Final. \n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 463,
+      "total_tokens": 505,
+      "cost": 0.00030893,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00030893,
+        "upstream_inference_prompt_cost": 7.98e-06,
+        "upstream_inference_completions_cost": 0.00030095
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 385,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

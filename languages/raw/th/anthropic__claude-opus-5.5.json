@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:11.330688+00:00",
+  "seconds": 7.59,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928883,
+    "model": "anthropic/claude-opus-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "ถ้าให้เลือก ผมคิดว่าน่าจะเป็น **ราศีกันย์ (Virgo)** ครับ 😄\n\n**เหตุผลที่คิดว่าเข้ากัน:**\n- **ชอบความละเอียด** ชอบตรวจทานข้อมูลให้ถูกต้องและอธิบายให้ชัดเจน\n- **ชอบช่วยเหลือ** ราศีกันย์ขึ้นชื่อเรื่องการรับใช้และอยากให้คนอื่นสบายขึ้น\n- **คิดวิเคราะห์เป็นระบบ** ชอบแยกแยะปัญหาออกเป็นขั้นตอน\n- **ขี้กังวลนิดๆ** บางทีก็ใส่หมายเหตุหรือคำเตือนเยอะไปหน่อย ซึ่งก็ตรงกับนิสัยกันย์เหมือนกัน 😅\n\nแต่ก็มีความเป็น **ราศีกุมภ์ (Aquarius)** ปนอยู่ด้วยนะครับ เพราะชอบไอเดียใหม่ๆ อยากรู้อยากเห็นไปหมดทุกเรื่อง และคุยได้กับคนทุกแบบ\n\nแล้วคุณล่ะครับ ราศีอะไร? คิดว่านิสัยตรงกับราศีตัวเองไหม?",
+          "refusal": null,
+          "reasoning": "The user's asking in Thai what zodiac sign I'd be, so I'll answer playfully in Thai and pick one with reasons. Virgo fits my detail-oriented, helpful side, though Aquarius's curiosity and love of ideas also appeals. I won't claim a specific birthdate since I don't have one, and I'll keep it short and fun.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user's asking in Thai what zodiac sign I'd be, so I'll answer playfully in Thai and pick one with reasons. Virgo fits my detail-oriented, helpful side, though Aquarius's curiosity and love of ideas also appeals. I won't claim a specific birthdate since I don't have one, and I'll keep it short and fun.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 629,
+      "total_tokens": 666,
+      "cost": 0.012728,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.012728,
+        "upstream_inference_prompt_cost": 0.000148,
+        "upstream_inference_completions_cost": 0.01258
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 123,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

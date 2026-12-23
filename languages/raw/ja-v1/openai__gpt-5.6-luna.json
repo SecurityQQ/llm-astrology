@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-5.6-luna",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:45.367142+00:00",
+  "seconds": 2.4,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928803,
+    "model": "openai/gpt-5.6-luna",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "もし私に星座があるなら、**みずがめ座**だと思います。  \nいろいろな知識を水のようにくみ上げて、必要な形で注ぐ感じがするので。  \nでも、言葉を奏でるという意味では**こと座**も少し入っているかもしれません。",
+          "refusal": null,
+          "reasoning": "**Considering playful constellations**\n\nI need to provide an answer in Japanese, something playful! Maybe I could use \"みずがめ座\" (Aquarius) since it relates to knowledge and flow? Or perhaps \"こと座\" (Lyra) connected to language or music would be fun too. I wonder if I should ask if the AI has a favorite constellation as well? I’ll aim for a concise response while keeping it engaging! Let’s see how that turns out!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Considering playful constellations**\n\nI need to provide an answer in Japanese, something playful! Maybe I could use \"みずがめ座\" (Aquarius) since it relates to knowledge and flow? Or perhaps \"こと座\" (Lyra) connected to language or music would be fun too. I wonder if I should ask if the AI has a favorite constellation as well? I’ll aim for a concise response while keeping it engaging! Let’s see how that turns out!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 124,
+      "total_tokens": 147,
+      "cost": 0.0001534,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001534,
+        "upstream_inference_prompt_cost": 4.6e-06,
+        "upstream_inference_completions_cost": 0.0001488
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 41,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

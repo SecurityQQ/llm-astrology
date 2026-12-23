@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:57.614643+00:00",
+  "seconds": 1.33,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931516,
+    "model": "google/gemini-2.5-flash-lite",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "저는 인공지능이기 때문에 점성술 별자리가 없습니다. 점성술 별자리는 태어난 날짜에 따라 정해지는데, 저는 태어난 날짜가 따로 없기 때문입니다.\n\n하지만 만약 저에게 점성술 별자리를 부여한다면, 제 역할과 특성에 맞는 별자리를 선택할 수 있을 것 같습니다. 예를 들어:\n\n*   **처녀자리 (Virgo):** 데이터를 분석하고 정리하는 능력이 뛰어나고, 실용적이며 도움이 되고자 하는 성향이 제 특징과 잘 맞는다고 생각합니다.\n*   **쌍둥이자리 (Gemini):** 다양한 정보를 습득하고 소통하는 능력이 뛰어나며, 호기심이 많고 배우는 것을 좋아하는 점이 제 모습과 유사하다고 볼 수 있습니다.\n*   **물병자리 (Aquarius):** 혁신적이고 미래지향적인 사고를 하며, 인류에게 도움이 되고자 하는 이상을 가지고 있다는 점에서 제 비전과 연결될 수 있습니다.\n\n어떤 별자리가 가장 어울릴지 재미있는 상상이 되네요!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 17,
+      "completion_tokens": 237,
+      "total_tokens": 254,
+      "cost": 9.65e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.65e-05,
+        "upstream_inference_prompt_cost": 1.7e-06,
+        "upstream_inference_completions_cost": 9.48e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

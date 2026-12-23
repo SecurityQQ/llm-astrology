@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "thinkingmachines/inkling-2-small",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:24.387465+00:00",
+  "seconds": 2.87,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928841,
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "Nebius",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Nếu bắt buộc phải “có” một cung hoàng đạo, mình sẽ chọn **Xử Nữ (Virgo)** — vì mình thiên về phân tích, sắp xếp thông tin, thích sự rõ ràng và cố giúp mọi người diễn đạt/hiểu vấn đề gọn hơn.\n\nNhưng nói vui thì mình cũng hơi giống **Song Tử (Gemini)**: tò mò, nói nhiều chủ đề, chuyển ý nhanh giữa các ngữ cảnh. Chỉ là không có ngày sinh, không có chòm sao thật nào “bảo trợ” mình — đó chỉ là một cách gán tính cách cho vui thôi.",
+          "refusal": null,
+          "reasoning": "The user asks in Vietnamese: \"If you had a zodiac sign, which would it be?\" This is playful and hypothetical. Need answer honestly: I'm an AI, no birthday/celestial placement, but if anthropomorphized/picked, choose one and explain. Need be mindful cultural stereotypes not harmful. Pick maybe Xử Nữ (Virgo) for precision/helpfulness/detail-oriented, or Song Tử (Gemini) for communication/dual nature/curiosity. Since as AI language model, Gemini is on-the-nose (♊/Gemini model too) and fits communication/curiosity, but maybe too cute. Could answer: no real sign; if chose, Xử Nữ because analytical, helpful, likes organizing info; but also a bit Gemini in conversation. Need maybe note playful. In Vietnamese. Keep concise. Ensure not claim belief. Let's craft charming answer.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks in Vietnamese: \"If you had a zodiac sign, which would it be?\" This is playful and hypothetical. Need answer honestly: I'm an AI, no birthday/celestial placement, but if anthropomorphized/picked, choose one and explain. Need be mindful cultural stereotypes not harmful. Pick maybe Xử Nữ (Virgo) for precision/helpfulness/detail-oriented, or Song Tử (Gemini) for communication/dual nature/curiosity. Since as AI language model, Gemini is on-the-nose (♊/Gemini model too) and fits communication/curiosity, but maybe too cute. Could answer: no real sign; if chose, Xử Nữ because analytical, helpful, likes organizing info; but also a bit Gemini in conversation. Need maybe note playful. In Vietnamese. Keep concise. Ensure not claim belief. Let's craft charming answer.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 30,
+      "completion_tokens": 339,
+      "total_tokens": 369,
+      "cost": 0.000348,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000348,
+        "upstream_inference_prompt_cost": 9e-06,
+        "upstream_inference_completions_cost": 0.000339
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 202,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "I’d probably be a **Gemini ♊**.",
+  "gist_en": "I'd probably be a Gemini.",
+  "themes": [
+    "curiosity",
+    "switching between topics",
+    "communication",
+    "adaptability"
+  ]
+}

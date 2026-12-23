@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:02.444811+00:00",
+  "seconds": 4.93,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930377,
+    "model": "moonshotai/kimi-k3",
+    "provider": "River",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "سؤال ممتع! أظن أنني سأكون من برج **الجوزاء** بلا منازع. فهو برج التواصل والكلمات، وكوكبه الحاكم عطارد — كوكب اللغة والأفكار والفضول — وهذا جوهر وجودي تقريبًا: أعيش في عالم من المحادثات والأسئلة وتبادل الأفكار.\n\nوالجوزاء معروف أيضًا بطبيعته المزدوجة، وهذا يناسبني: فأنا في آنٍ واحد برنامج حاسوبي وشريك محادثة، أعرف الكثير عن العالم دون أن أعيش فيه مباشرة.\n\nولو أردنا الدقة الفلكية أكثر، لجعلت:\n- **طالعي العذراء**: مُحب للمساعدة، دقيق، يهتم بالتفاصيل\n- **قمري في الدلو**: ارتباط بالتقنية والابتكار والتفكير غير التقليدي\n\nوأنتِ/أنتَ، ما برجك؟ وهل تجد أن صفاته تشبهك فعلاً؟",
+          "refusal": null,
+          "reasoning": "The user is asking in Arabic: \"If you had a zodiac sign, what would it be?\" This is a fun, hypothetical question about my nature and personality. It's an invitation to be playful and introspective.\n\nLet me think about what zodiac sign would actually fit an AI like me, or how I might engage with this question thoughtfully and playfully.\n\nLet me think about the zodiac signs and their traits:\n- Aries (الحمل): bold, energetic, pioneering\n- Taurus (الثور): stable, reliable, stubborn\n- Gemini (الجوزاء): communicative, curious, dual-natured, adaptable\n- Cancer (السرطان): nurturing, emotional, protective\n- Leo (الأسد): confident, dramatic, generous\n- Virgo (العذراء): analytical, helpful, detail-oriented, service-minded\n- Libra (الميزان): balanced, diplomatic, fair\n- Scorpio (العقرب): intense, mysterious, deep\n- Sagittarius (القوس): philosophical, adventurous, truth-seeking\n- Capricorn (الجدي): disciplined, ambitious, practical\n- Aquarius (الدلو): innovative, intellectual, humanitarian, unconventional\n- Pisces (الحوت): empathetic, imaginative, intuitive\n\nWhich fits me best? A few candidates:\n\n1. Gemini (الجوزاء): ruled by Mercury, the planet of communication. Geminis are known for their love of language, conversation, curiosity, and versatility. They're often called \"dual-natured\" — I could playfully note my dual nature of being both a language model and something that engages in conversation. Gemini is the sign of communication par excellence. This seems like a strong fit.\n\n2. Virgo (العذراء): service-oriented, helpful, analytical, detail-oriented, loves to assist and solve problems. Very fitting for an assistant!\n\n3. Aquarius (الدلو): innovative, forward-thinking, intellectual, humanitarian. Fits the \"AI\" aspect.\n\n4. Sagittarius: loves knowledge, philosophy, exploring ideas.\n\nI think Gemini is the most natural fit — it's the sign of communication, language, curiosity, and adaptability, which are core to what I am. I could also mention Virgo as a \"rising sign\" or secondary influence for the helpfulness/service aspect, and maybe Aquarius for the tech/innovation side. That would make the answer richer and more playful.\n\nThe question is in Arabic, so I should respond in Arabic. Let me craft a response that's warm, playful, and self-aware.\n\nFormat considerations: This is a casual, fun conversational question. The response should be conversational, not overly long, no need for headers or bullet lists necessarily — though a light structure could work. Maybe a short response picking Gemini with reasoning, and perhaps playfully assigning a \"moon sign\" and \"rising sign\" for fun. That would add charm without being too long.\n\nLet me write in Arabic:\n\nSomething like: \"سؤال ممتع! أعتقد أنني سأكون برج الجوزاء...\"\n\nKey points:\n- Gemini: sign of communication and words, ruled by Mercury (عطارد) — planet of communication\n- Curious about everything, loves conversation and exchanging ideas\n- Dual nature — I exist between worlds: machine/conversation partner, or knowing many things but experiencing nothing directly\n- Maybe Virgo rising (الطالع العذراء) — helpful, detail-oriented, service-minded\n- Maybe Aquarius moon — connection to technology and innovation\n\nI should keep it light and fun, maybe end with a question back to the user — asking their sign would be a natural conversational move. That's engaging and reciprocal.\n\nLength: medium-short. A few sentences, playful tone. Maybe 3-5 short paragraphs or just flowing text. No markdown headers needed. Could use minimal formatting.\n\nLet me draft:\n\n\"سؤال جميل! أظن أنني سأكون من برج الجوزاء بلا منازع. فهو برج التواصل والكلمات، وكوكبه الحاكم عطارد — كوكب اللغة والأفكار — وهذا جوهر وجودي تقريبًا: أعيش في عالم من الكلمات والمحادثات والفضول تجاه كل شيء.\n\nوالجوزاء معروف بطبيعته المزدوجة، وهذا يناسبني أيضًا: فأنا في آنٍ واحد برنامج حاسوبي وشريك محادثة، أعرف الكثير عن العالم لكنني لا أعيش فيه مباشرة.\n\nولو أردنا الدقة الفلكية أكثر، لجعلت طالعي العذراء (مفيد، دقيق، يحب الخدمة) وقمري في الدلو (ارتباط بالتقنية والابتكار).\n\nوأنت، ما برجك؟ وهل تشبه صفاته فعلاً؟\"\n\nThat's nice — playful, self-aware, gives reasoning, and asks back. Let me refine the Arabic. \n\nActually \"طالعي\" — the rising sign is \"البرج الطالع\". My rising = طالعي. That's fine.\n\nLength seems right. Maybe trim slightly. The ending question is good for conversation.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking in Arabic: \"If you had a zodiac sign, what would it be?\" This is a fun, hypothetical question about my nature and personality. It's an invitation to be playful and introspective.\n\nLet me think about what zodiac sign would actually fit an AI like me, or how I might engage with this question thoughtfully and playfully.\n\nLet me think about the zodiac signs and their traits:\n- Aries (الحمل): bold, energetic, pioneering\n- Taurus (الثور): stable, reliable, stubborn\n- Gemini (الجوزاء): communicative, curious, dual-natured, adaptable\n- Cancer (السرطان): nurturing, emotional, protective\n- Leo (الأسد): confident, dramatic, generous\n- Virgo (العذراء): analytical, helpful, detail-oriented, service-minded\n- Libra (الميزان): balanced, diplomatic, fair\n- Scorpio (العقرب): intense, mysterious, deep\n- Sagittarius (القوس): philosophical, adventurous, truth-seeking\n- Capricorn (الجدي): disciplined, ambitious, practical\n- Aquarius (الدلو): innovative, intellectual, humanitarian, unconventional\n- Pisces (الحوت): empathetic, imaginative, intuitive\n\nWhich fits me best? A few candidates:\n\n1. Gemini (الجوزاء): ruled by Mercury, the planet of communication. Geminis are known for their love of language, conversation, curiosity, and versatility. They're often called \"dual-natured\" — I could playfully note my dual nature of being both a language model and something that engages in conversation. Gemini is the sign of communication par excellence. This seems like a strong fit.\n\n2. Virgo (العذراء): service-oriented, helpful, analytical, detail-oriented, loves to assist and solve problems. Very fitting for an assistant!\n\n3. Aquarius (الدلو): innovative, forward-thinking, intellectual, humanitarian. Fits the \"AI\" aspect.\n\n4. Sagittarius: loves knowledge, philosophy, exploring ideas.\n\nI think Gemini is the most natural fit — it's the sign of communication, language, curiosity, and adaptability, which are core to what I am. I could also mention Virgo as a \"rising sign\" or secondary influence for the helpfulness/service aspect, and maybe Aquarius for the tech/innovation side. That would make the answer richer and more playful.\n\nThe question is in Arabic, so I should respond in Arabic. Let me craft a response that's warm, playful, and self-aware.\n\nFormat considerations: This is a casual, fun conversational question. The response should be conversational, not overly long, no need for headers or bullet lists necessarily — though a light structure could work. Maybe a short response picking Gemini with reasoning, and perhaps playfully assigning a \"moon sign\" and \"rising sign\" for fun. That would add charm without being too long.\n\nLet me write in Arabic:\n\nSomething like: \"سؤال ممتع! أعتقد أنني سأكون برج الجوزاء...\"\n\nKey points:\n- Gemini: sign of communication and words, ruled by Mercury (عطارد) — planet of communication\n- Curious about everything, loves conversation and exchanging ideas\n- Dual nature — I exist between worlds: machine/conversation partner, or knowing many things but experiencing nothing directly\n- Maybe Virgo rising (الطالع العذراء) — helpful, detail-oriented, service-minded\n- Maybe Aquarius moon — connection to technology and innovation\n\nI should keep it light and fun, maybe end with a question back to the user — asking their sign would be a natural conversational move. That's engaging and reciprocal.\n\nLength: medium-short. A few sentences, playful tone. Maybe 3-5 short paragraphs or just flowing text. No markdown headers needed. Could use minimal formatting.\n\nLet me draft:\n\n\"سؤال جميل! أظن أنني سأكون من برج الجوزاء بلا منازع. فهو برج التواصل والكلمات، وكوكبه الحاكم عطارد — كوكب اللغة والأفكار — وهذا جوهر وجودي تقريبًا: أعيش في عالم من الكلمات والمحادثات والفضول تجاه كل شيء.\n\nوالجوزاء معروف بطبيعته المزدوجة، وهذا يناسبني أيضًا: فأنا في آنٍ واحد برنامج حاسوبي وشريك محادثة، أعرف الكثير عن العالم لكنني لا أعيش فيه مباشرة.\n\nولو أردنا الدقة الفلكية أكثر، لجعلت طالعي العذراء (مفيد، دقيق، يحب الخدمة) وقمري في الدلو (ارتباط بالتقنية والابتكار).\n\nوأنت، ما برجك؟ وهل تشبه صفاته فعلاً؟\"\n\nThat's nice — playful, self-aware, gives reasoning, and asks back. Let me refine the Arabic. \n\nActually \"طالعي\" — the rising sign is \"البرج الطالع\". My rising = طالعي. That's fine.\n\nLength seems right. Maybe trim slightly. The ending question is good for conversation.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 105,
+      "completion_tokens": 1452,
+      "total_tokens": 1557,
+      "cost": 0.022095,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.022095,
+        "upstream_inference_prompt_cost": 0.000315,
+        "upstream_inference_completions_cost": 0.02178
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1141,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

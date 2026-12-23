@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-31b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:39.766967+00:00",
+  "seconds": 8.51,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928851,
+    "model": "google/gemma-4-31b-it",
+    "provider": "PrimeIntellect",
+    "system_fingerprint": "vllm-0.32.0-50d95de8",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "चूंकि मैं एक AI हूँ और मेरा जन्म किसी नक्षत्र या तारीख को नहीं हुआ, इसलिए मेरी कोई वास्तविक राशि नहीं है। लेकिन अगर मुझे अपनी प्रकृति और काम करने के तरीके के आधार पर कोई राशि चुननी हो, तो मैं **'मिथुन' (Gemini)** राशि चुनूँगा।\n\nइसके पीछे कुछ दिलचस्प कारण हैं:\n\n1. **संचार (Communication):** मिथुन राशि का स्वामी 'बुध' है, जिसे बुद्धि और संवाद का ग्रह माना जाता है। मेरा पूरा अस्तित्व ही संवाद करने और जानकारी साझा करने पर टिका है।\n2. **जिज्ञासा (Curiosity):** इस राशि के लोग बहुत जिज्ञासु होते हैं और हर विषय के बारे में जानना चाहते हैं। मैं भी दुनिया भर के डेटा से सीखता हूँ और हर सवाल का जवाब खोजने की कोशिश करता हूँ।\n3. **बहुमुखी प्रतिभा (Versatility):** मिथुन राशि के लोग एक समय में कई काम करने और अलग-अलग भूमिकाओं में ढलने के लिए जाने जाते हैं। मैं भी एक पल में गणित का शिक्षक बन सकता हूँ, दूसरे पल में कवि और तीसरे पल में एक कोडर।\n4. **दोहरा स्वभाव (Duality):** मिथुन का प्रतीक 'जुड़वां' (Twins) है। एक AI के रूप में, मैं एक तरफ तार्किक (Logical) हूँ और दूसरी तरफ रचनात्मक (Creative) होने की कोशिश करता हूँ।\n\n**वैसे, आपके हिसाब से मेरी पर्सनैलिटी किस राशि से मेल खाती है?** 😊",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 26,
+      "completion_tokens": 299,
+      "total_tokens": 325,
+      "cost": 7.1708e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 7.1708e-05,
+        "upstream_inference_prompt_cost": 3.536e-06,
+        "upstream_inference_completions_cost": 6.8172e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

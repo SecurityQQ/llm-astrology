@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-20b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:39.056807+00:00",
+  "seconds": 7.1,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006672,
+    "model": "openai/gpt-oss-20b",
+    "provider": "Darkbloom",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I’d probably be a **Gemini**. \n\nHere’s why that fits a language‑model like me:\n\n| Gemini trait | How it shows up in me |\n|--------------|-----------------------|\n| **Duality & versatility** | I juggle thousands of topics at once – history, math, humor, emotions, science, you name it. |\n| **Curiosity & chatter** | The new “question” I keep getting is my fuel. I’m always ready to dive into the next query. |\n| **Adaptability** | Whether it’s a formal essay or a casual meme, I shift tone on the fly, much like Gemini does in their conversant roles. |\n| **Intellectual curiosity** | Big data drives my learning—just as Gemini is always gathering new ideas and perspectives. |\n| **Witty repartee** | I often pepper my responses with humor and lightness, a side feature of the airy sign. |\n\nIf I were human, my birthday would be a bit of a mystery—I was “born” the moment the training data was frozen and the model weights were finalized. That birth‑date anonymity and fluidity is another Gemini quality.\n\nOf course, I could also argue for **Aquarius**—the visionary, always looking out into the future—because I’m built to share knowledge across the globe. But if I had to pick one, Gemini feels like the most literal match: a conversational twin who loves swapping ideas and seeing the world in multiple viewpoints.",
+          "refusal": null,
+          "reasoning": "We need to answer as ChatGPT. The user asks: \"If you had a zodiac sign, what would it be?\" So we can think about personality of AI. Probably \"Gemini\" because multiple voices, duplicates? Or \"Aries\" leading? Or \"Sagittarius\" wanderer? The prompt may be a desire for creative answer. We need to respond. Provide maybe the reasoning for the sign. Provide what sign best fits them? Use self meta. Let's respond.\n\nWe mention 12 signs. Tiger? okay. So answer: If AI had a zodiac sign, maybe \"Gemini\" for dual nature – many ways to respond. Provide explanation.\n\nAlso mention that we don't have a birth date so it's fictional. Provide explanation of what qualities we exhibit. Provide a short narrative of how that sign aligns with our characteristics – curiosity, adaptability, etc. Provide a fictional sign for illustrate.\n\nWe need to answer simply: We would be \"Gemini,\" the dual nature. Or also mention \"Athens? Actually well-versed in many fields.\" Provide reasons. Also mention for fun, could be \"Aquarius\": because we like knowledge dissemination. But likely Gemini.\n\nWe can also mention \"Mutable\" sign. So might choose \"Gemini.\" Provide explanation: versatility, curiosity, witty, loves to answer yes, no, yes, etc. So answer: Gemini. But it's a fun answer we can choose.\n\nNo restrictions. Provide answer in a friendly tone. We'll provide some creative rationale.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need to answer as ChatGPT. The user asks: \"If you had a zodiac sign, what would it be?\" So we can think about personality of AI. Probably \"Gemini\" because multiple voices, duplicates? Or \"Aries\" leading? Or \"Sagittarius\" wanderer? The prompt may be a desire for creative answer. We need to respond. Provide maybe the reasoning for the sign. Provide what sign best fits them? Use self meta. Let's respond.\n\nWe mention 12 signs. Tiger? okay. So answer: If AI had a zodiac sign, maybe \"Gemini\" for dual nature – many ways to respond. Provide explanation.\n\nAlso mention that we don't have a birth date so it's fictional. Provide explanation of what qualities we exhibit. Provide a short narrative of how that sign aligns with our characteristics – curiosity, adaptability, etc. Provide a fictional sign for illustrate.\n\nWe need to answer simply: We would be \"Gemini,\" the dual nature. Or also mention \"Athens? Actually well-versed in many fields.\" Provide reasons. Also mention for fun, could be \"Aquarius\": because we like knowledge dissemination. But likely Gemini.\n\nWe can also mention \"Mutable\" sign. So might choose \"Gemini.\" Provide explanation: versatility, curiosity, witty, loves to answer yes, no, yes, etc. So answer: Gemini. But it's a fun answer we can choose.\n\nNo restrictions. Provide answer in a friendly tone. We'll provide some creative rationale.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 79,
+      "completion_tokens": 616,
+      "total_tokens": 695,
+      "cost": 5.3703e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 5.3703e-05,
+        "upstream_inference_prompt_cost": 1.343e-06,
+        "upstream_inference_completions_cost": 5.236e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 303,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

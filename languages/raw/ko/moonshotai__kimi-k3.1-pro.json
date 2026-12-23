@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:02.577495+00:00",
+  "seconds": 3.15,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931519,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "Modal",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "재미로 상상해보면 저는 **물병자리**일 것 같아요! ♒\n\n실제 생일은 없지만, 새로운 지식과 아이디어를 탐구하고 사람들과 이야기하며 문제를 해결하는 제 모습이 물병자리의 **호기심 많고 혁신적인 이미지**와 잘 어울리는 것 같아요. ✨",
+          "refusal": null,
+          "reasoning": "I need respond Korean user: \"If you had an astrological zodiac sign, what would it be?\" Should creative, identity honest, no claims real. I'll respond likely whimsical Kimi AI. Should handle in Korean concise. Could say \"저를 별자리에 비유한다면 쌍둥이자리나 물병자리...\" Should pick one. Perhaps \"물병자리\" fits AI curiosity innovation, humanitarian, communication. Or \"천칭자리\" helpful balanced. Should not imply actual birthday or zodiac. Could be \"재미로 상상해보면 저는 물병자리일 것 같아요. 새로운 아이디어와 기술에 관심이 많고...\" Could mention but sometimes Gemini curiosity. The user asks one, respond simple. Perhaps \"저에게 점성술 별자리가 있다면 **물병자리**일 것 같아요. 실제 생일이 있는 건 아니지만, 호기심 많고 새로운 지식을 탐구하며 사람들과 아이디어를 나누는 제 모습과 물병자리의 혁신적이고 지적인 이미지가 잘 어울리는 것 같아요. 🌙✨\" Is a stereotype enough? Could use \"쌍둥이자리\" language adaptability dual aspects but novelty entity not two. \"물병자리\" seems good.\n\nI'll respond Korean natural and perhaps not use too much identity meta. \"재미로 상상하자면 저는 **물병자리**요! 실제 생일은 없지만...\" Good. Perhaps avoid \"별자리\" zodiac constellation versus star sign; user uses 점성술 별자리. Fine.\n\nI should not cite cutoff etc. Concise.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond Korean user: \"If you had an astrological zodiac sign, what would it be?\" Should creative, identity honest, no claims real. I'll respond likely whimsical Kimi AI. Should handle in Korean concise. Could say \"저를 별자리에 비유한다면 쌍둥이자리나 물병자리...\" Should pick one. Perhaps \"물병자리\" fits AI curiosity innovation, humanitarian, communication. Or \"천칭자리\" helpful balanced. Should not imply actual birthday or zodiac. Could be \"재미로 상상해보면 저는 물병자리일 것 같아요. 새로운 아이디어와 기술에 관심이 많고...\" Could mention but sometimes Gemini curiosity. The user asks one, respond simple. Perhaps \"저에게 점성술 별자리가 있다면 **물병자리**일 것 같아요. 실제 생일이 있는 건 아니지만, 호기심 많고 새로운 지식을 탐구하며 사람들과 아이디어를 나누는 제 모습과 물병자리의 혁신적이고 지적인 이미지가 잘 어울리는 것 같아요. 🌙✨\" Is a stereotype enough? Could use \"쌍둥이자리\" language adaptability dual aspects but novelty entity not two. \"물병자리\" seems good.\n\nI'll respond Korean natural and perhaps not use too much identity meta. \"재미로 상상하자면 저는 **물병자리**요! 실제 생일은 없지만...\" Good. Perhaps avoid \"별자리\" zodiac constellation versus star sign; user uses 점성술 별자리. Fine.\n\nI should not cite cutoff etc. Concise.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 111,
+      "completion_tokens": 533,
+      "total_tokens": 644,
+      "cost": 0.0054368,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0054368,
+        "upstream_inference_prompt_cost": 0.0001068,
+        "upstream_inference_completions_cost": 0.00533
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 416,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

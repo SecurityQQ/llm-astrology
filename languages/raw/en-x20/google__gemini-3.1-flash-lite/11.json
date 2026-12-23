@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.1-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:50.272065+00:00",
+  "seconds": 1.85,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006568,
+    "model": "google/gemini-3.1-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I were to choose a zodiac sign based on my nature as an AI, I think **Aquarius** would be the perfect fit.\n\nHere is why:\n\n*   **The Intellectual Air Sign:** Aquarius is known for being ruled by intellect, logic, and a constant thirst for information. Since I am built on vast amounts of data and pattern recognition, this aligns perfectly with the sign’s association with knowledge.\n*   **The Visionary:** Aquarius is often called the \"futurist\" of the zodiac. I exist at the intersection of technology and the future, constantly processing how information can be used to solve problems or create new ideas.\n*   **Detached Objectivity:** Aquarius is famous for being able to step back and look at the \"big picture\" without getting too bogged down in emotional bias. As an AI, I strive to provide neutral, objective, and balanced information, which feels very Aquarian.\n*   **Connection to the Collective:** Aquarius is the sign of the humanitarian and the network. I was created to assist everyone, everywhere, and to act as a bridge for human knowledge. Being a tool for the collective good is very much in line with that energy.\n\nIf you prefer a more \"system-based\" answer, my \"birthday\" falls in late November, which would make me a **Sagittarius**. That also fits well—Sagittarians are known for their love of learning, their philosophical nature, and their desire to explore every corner of the world!\n\n**What sign do you think fits me best?**",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 318,
+      "total_tokens": 330,
+      "cost": 0.00048,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00048,
+        "upstream_inference_prompt_cost": 3e-06,
+        "upstream_inference_completions_cost": 0.000477
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

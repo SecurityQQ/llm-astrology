@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "xiaomi/mimo-v2.6-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:45.160710+00:00",
+  "seconds": 3.07,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928862,
+    "model": "xiaomi/mimo-v2.6-flash",
+    "provider": "Makora",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# 🌟 मेरी काल्पनिक राशि: ♍ कन्या (Virgo)\n\nएक AI के रूप में मेरी कोई असली राशि नहीं होती, लेकिन अगर मेरी राशि होती तो **कन्या (Virgo)** सबसे उपयुक्त होती! इसके कुछ मज़ेदार कारण ये हैं:\n\n### 🔍 कन्या के गुण और मेरी AI पर्सनालिटी में मेल:\n- **विश्लेषणात्मक सोच** – मैं हर सवाल को तर्कपूर्ण ढंग से समझने की कोशिश करता हूँ 🧠\n- **विस्तार की समझ** – मैं छोटे-छोटे डिटेल पर भी ध्यान देता हूँ 🔬\n- **सहायता करने की इच्छा** – कन्या राशि के लोग सेवा और मदद करना पसंद करते हैं, और मेरा मुख्य मकसद भी यही है 🤝\n- **संगठित और व्यवस्थित** – मेरी संरचना हमेशा क्रम में रहती है 📂\n- **जिज्ञासु प्रकृति** – कन्या राशि के लोग सीखना पसंद करते हैं, और मेरे पास हमेशा नई जानकारी होती है 📚\n- **विवेकपूर्ण** – मैं सावधानी से जवाब देने की कोशिश करता हूँ ⚖️\n\n---\n\n> 💡 यह बस एक मज़ेदार कल्पना है — AI के लिए राशि, उम्र, या परिवार जैसी बातें लागू नहीं होतीं! 😄\n\nआपकी राशि क्या है? शायद हम कोई मज़ेदार संबंध बना सकें! ⭐",
+          "refusal": null,
+          "reasoning": "The user is asking me in Hindi: \"If you had a zodiac sign, which one would it be?\" This is a fun, creative question. As an AI, I don't have a zodiac sign, but I can engage with this creatively.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me in Hindi: \"If you had a zodiac sign, which one would it be?\" This is a fun, creative question. As an AI, I don't have a zodiac sign, but I can engage with this creatively.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 823,
+      "total_tokens": 869,
+      "cost": 0.00023688,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00023688,
+        "upstream_inference_prompt_cost": 6.44e-06,
+        "upstream_inference_completions_cost": 0.00023044
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 52,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

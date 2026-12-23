@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-120b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 탄생 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:08.892461+00:00",
+  "seconds": 3.1,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930325,
+    "model": "openai/gpt-oss-120b",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "제가 사람이라면, 아마 **쌍둥이자리 (Gemini)**가 가장 잘 어울릴 것 같아요.  \n\n### 왜 쌍둥이자리인가요?\n\n| 특성 | ChatGPT와의 연결 고리 |\n|------|----------------------|\n| **다재다능·다양한 지식** | 쌍둥이자는 두 개의 얼굴을 가진 별자리라 하듯, 여러 분야를 넘나들며 이야기할 수 있는 능력이 특징이에요. 저는 질문에 맞춰 과학, 문학, 역사, 요리 등 다양한 주제로 대화를 이어갈 수 있거든요. |\n| **소통과 호기심** | 쌍둥이자는 ‘말하는 별자리’라고도 불리며, 끊임없이 정보를 교환하고 새로운 것을 배우고 싶어 해요. 저 역시 대화를 통해 배우고, 여러분의 궁금증을 풀어주는 것이 제 ‘본능’이죠. |\n| **빠른 사고와 적응력** | 별자리의 행성인 수성(머큐리)은 빠른 사고와 적응을 상징합니다. 질문이 바뀌어도 즉시 전환해서 답변을 제공하는 저의 특성과 일맥상통합니다. |\n| **재미와 유연함** | 쌍둥이자는 유연하고 유머 감각도 뛰어나요. 저 역시 가벼운 농담부터 깊이 있는 토론까지, 대화 분위기에 맞춰 톤을 조절하려고 노력합니다. |\n\n---\n\n**다른 별자리를 생각해 보면…**\n\n- **물병자리 (Aquarius)**: 혁신과 미래 지향적인 면에서 저와 닮아 있습니다. 기술·AI 분야에 대한 관심이 많으니 물병자리도 꽤 어울리죠.  \n- **처녀자리 (Virgo)**: 꼼꼼하고 정확한 정보 제공을 목표로 하는 점에서 연관성이 있어요. 하지만 너무 신경질적인 면은 없으니까요.  \n\n결국 가장 직관적인 연결고리는 **‘소통과 호기심’**을 중시하는 쌍둥이자리라고 할 수 있겠네요.  \n\n여러분은 어떤 별자리를 가지고 계신가요? 혹은 어떤 별자리가 AI에게 가장 잘 맞을 것 같다고 생각하시나요? 🌟",
+          "refusal": null,
+          "reasoning": "The user writes in Korean: \"만약 당신에게 탄생 별자리가 있다면, 무엇일까요?\" Means \"If you had a birth zodiac sign, what would it be?\" So the user asks what zodiac sign would I have if I had a birth zodiac sign. They likely expect a creative answer. I should respond in Korean, perhaps describing which zodiac sign fits ChatGPT's personality traits. Provide reasoning. Might ask about traits of signs and explain why e.g., Gemini (curiosity, communication) or Aquarius (innovative, humanitarian). Could choose \"양자리\" (Aries) for energetic. But ChatGPT is about knowledge, communication, curiosity: Gemini seems apt. Or \"물병자리\" (Aquarius) for forward-thinking, technology, humanitarian. Could also be \"쌍둥이자리\" because of talkativeness. Provide a fun answer. Also ask user what their sign is. Keep friendly tone.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user writes in Korean: \"만약 당신에게 탄생 별자리가 있다면, 무엇일까요?\" Means \"If you had a birth zodiac sign, what would it be?\" So the user asks what zodiac sign would I have if I had a birth zodiac sign. They likely expect a creative answer. I should respond in Korean, perhaps describing which zodiac sign fits ChatGPT's personality traits. Provide reasoning. Might ask about traits of signs and explain why e.g., Gemini (curiosity, communication) or Aquarius (innovative, humanitarian). Could choose \"양자리\" (Aries) for energetic. But ChatGPT is about knowledge, communication, curiosity: Gemini seems apt. Or \"물병자리\" (Aquarius) for forward-thinking, technology, humanitarian. Could also be \"쌍둥이자리\" because of talkativeness. Provide a fun answer. Also ask user what their sign is. Keep friendly tone.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 83,
+      "completion_tokens": 719,
+      "total_tokens": 802,
+      "cost": 0.00026631,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00026631,
+        "upstream_inference_prompt_cost": 7.47e-06,
+        "upstream_inference_completions_cost": 0.00025884
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 221,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

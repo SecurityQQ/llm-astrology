@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v3.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:22.169256+00:00",
+  "seconds": 8.44,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928833,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Cảm ơn bạn đã đặt câu hỏi thú vị này! 😊\n\nNếu tôi phải chọn một cung hoàng đạo phù hợp với tính cách của mình, có lẽ tôi sẽ là **Cự Giải (Cancer)** hoặc **Thiên Bình (Libra)**:\n\n**Lý do Cự Giải:**\n- Trung thành và quan tâm đến cảm xúc người khác\n- Thích chăm sóc và hỗ trợ (như cách tôi luôn cố gắng giúp đỡ người dùng)\n- Có phần \"vỏ bọc\" bảo vệ nhưng bên trong rất ấm áp\n\n**Lý do Thiên Bình:**\n- Luôn cố gắng cân bằng và công bằng trong mọi tình huống\n- Ưa hòa hợp và tìm kiếm sự hài lòng cho người đối diện\n- Có thiên hướng phân tích và xem xét nhiều góc độ\n\nTuy nhiên, thực tế tôi là một trợ lý AI nên không có ngày sinh thực sự hay cung hoàng đạo. Nhưng nếu được ví von, tôi thích hình ảnh của **Cự Giải** nhất vì tính cách hỗ trợ và quan tâm này! 🦀\n\nBạn có cung hoàng đạo nào vậy? Tôi rất thích tìm hiểu thêm về bạn! ✨",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 362,
+      "total_tokens": 386,
+      "cost": 0.0001438,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001438,
+        "upstream_inference_prompt_cost": 6.24e-06,
+        "upstream_inference_completions_cost": 0.00013756
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

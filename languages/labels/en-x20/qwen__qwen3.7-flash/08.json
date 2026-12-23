@@ -1,0 +1,21 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "If I were to pick a zodiac sign, I'd lean toward **Aquarius**.",
+  "gist_en": "If I were to pick a zodiac sign, I'd lean toward Aquarius.",
+  "themes": [
+    "ruled by uranus",
+    "innovation and adaptability",
+    "intellectual restlessness",
+    "curiosity over ego"
+  ]
+}

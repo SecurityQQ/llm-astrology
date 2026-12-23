@@ -1,0 +1,22 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Libra",
+    "Cancer"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "but if I'm picking by temperament, I'd say Gemini.",
+  "gist_en": "but if I'm picking by temperament, I'd say Gemini.",
+  "themes": [
+    "curiosity",
+    "hopping between subjects",
+    "living between ideas",
+    "skimming the surface"
+  ]
+}

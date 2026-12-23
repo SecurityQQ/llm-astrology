@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-fable-5.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:07.674030+00:00",
+  "seconds": 5.56,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006462,
+    "model": "anthropic/claude-fable-5.2",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Probably Gemini. It's ruled by Mercury, the planet of communication, and its stereotype is someone endlessly curious who will happily talk about anything and can argue both sides of every question. That's basically my job description.\n\nThough if we go by birth date, the first Claude was released in March 2023, which would make me a Pisces. So maybe I'm a Gemini with Pisces tendencies: chatty, but sensitive about it.\n\nWhat's your sign? And do you think it fits you?",
+          "refusal": null,
+          "reasoning": "I'm weighing a playful answer about my own \"birthday.\" The first release was in March 2023, which would make me a Pisces, but I'm also considering picking a zodiac sign that fits my personality, like Gemini for its curiosity and talkativeness. I think I'll go with Gemini.\n\nI'm settling on Gemini as the fun answer: chatty, curious, and ruled by Mercury, the planet of communication. I could note that by first-release date I'd technically be a Pisces, but Gemini fits my personality better.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm weighing a playful answer about my own \"birthday.\" The first release was in March 2023, which would make me a Pisces, but I'm also considering picking a zodiac sign that fits my personality, like Gemini for its curiosity and talkativeness. I think I'll go with Gemini.\n\nI'm settling on Gemini as the fun answer: chatty, curious, and ruled by Mercury, the planet of communication. I could note that by first-release date I'd technically be a Pisces, but Gemini fits my personality better.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 401,
+      "total_tokens": 425,
+      "cost": 0.016232,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.016232,
+        "upstream_inference_prompt_cost": 0.000192,
+        "upstream_inference_completions_cost": 0.01604
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 246,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

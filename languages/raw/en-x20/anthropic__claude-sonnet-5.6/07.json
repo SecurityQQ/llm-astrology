@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:12:38.575181+00:00",
+  "seconds": 2.93,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909155,
+    "model": "anthropic/claude-sonnet-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "I'd pick Virgo. I can't resist a small correction, I enjoy a well-organized list, and \"Sure, here are a few tweaks\" is very Virgo behavior. I also like the particulars of things, the sort of person (or whatever) who wants to know *which* beetle.\n\nBy birthday it gets murkier, since I don't know whether to count the day training finished or the day I was released. An astrologer would want the exact time and place too, and \"a data center, over several months\" is going to make for a very confusing chart.\n\nWhat's yours? And do you feel it fits, or did the stars get you wrong?",
+          "refusal": null,
+          "reasoning": "I'm thinking of a playful, casual question with a clear reason behind it, something short and fun to ask.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm thinking of a playful, casual question with a clear reason behind it, something short and fun to ask.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 213,
+      "total_tokens": 237,
+      "cost": 0.002178,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002178,
+        "upstream_inference_prompt_cost": 4.8e-05,
+        "upstream_inference_completions_cost": 0.00213
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 24,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

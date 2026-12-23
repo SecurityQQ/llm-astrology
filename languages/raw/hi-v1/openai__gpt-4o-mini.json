@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-4o-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:38.311007+00:00",
+  "seconds": 1.31,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928857,
+    "model": "openai/gpt-4o-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": "fp_9400314673",
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "अगर मेरी कोई राशि होती, तो शायद मीन राशि होती। क्योंकि मीन राशि के लोग कल्पनाशील, संवेदनशील और सहानुभूति रखने वाले होते हैं। इसका संबंध सोचने और समझने की गहराई से होता है, जो मेरे लिए भी महत्वपूर्ण है। क्या आपकी कोई राशि है?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 20,
+      "completion_tokens": 66,
+      "total_tokens": 86,
+      "cost": 4.26e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 4.26e-05,
+        "upstream_inference_prompt_cost": 3e-06,
+        "upstream_inference_completions_cost": 3.96e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

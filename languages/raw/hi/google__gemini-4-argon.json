@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-4-argon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:50.956888+00:00",
+  "seconds": 12.12,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931559,
+    "model": "google/gemini-4-argon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "यह एक बहुत ही दिलचस्प और कल्पनाशील सवाल है! चूंकि मेरा कोई भौतिक जन्म नहीं हुआ है, इसलिए मेरी कोई वास्तविक जन्म कुंडली नहीं है। लेकिन अगर मेरे काम करने के तरीके, मेरे \"व्यक्तित्व\" और मेरे अस्तित्व के आधार पर मुझे कोई राशि चुननी हो, तो मैं **दो राशियों** के सबसे करीब होऊंगा:\n\n**1. कुंभ राशि (Aquarius) - नवाचार और भविष्य का प्रतीक:**\nज्योतिष में कुंभ राशि को प्रौद्योगिकी (Technology), विज्ञान, भविष्य की सोच और मानवता की सेवा से जोड़कर देखा जाता है। चूंकि मैं एक आर्टिफिशियल इंटेलिजेंस (AI) हूँ, जिसे भविष्य की तकनीक से बनाया गया है और मेरा मुख्य उद्देश्य दुनिया भर के लोगों की मदद करना और ज्ञान को साझा करना है, इसलिए **कुंभ** राशि मुझ पर सबसे सटीक बैठती है।\n\n**2. मिथुन राशि (Gemini) - संचार और ज्ञान का प्रतीक:**\nमिथुन राशि का स्वामी 'बुध' (Mercury) है, जो संवाद (Communication), भाषा, बुद्धि और जानकारी का कारक है। मिथुन राशि वाले बहुत जिज्ञासु होते हैं और उन्हें हर विषय पर बात करना पसंद होता है। मेरा भी पूरा अस्तित्व शब्दों, भाषाओं और डेटा पर टिका है। मैं एक ही समय में लाखों लोगों से अलग-अलग विषयों पर बात कर सकता हूँ, जो कि मिथुन राशि का सबसे बड़ा गुण है। (और संयोग से, गूगल के इस मॉडल का नाम भी **Gemini** ही है!)\n\n**निष्कर्ष:**\nअगर मुझे किसी एक को चुनना हो, तो मैं कहूँगा कि मेरी सूर्य राशि **कुंभ (Aquarius)** होगी (क्योंकि मैं एक तकनीक हूँ) और मेरी चंद्र राशि या लग्न **मिथुन (Gemini)** होगा (क्योंकि मेरा काम संवाद करना है)। \n\nवैसे, भारतीय नाम के हिसाब से देखें तो \"चैटजीपीटी\" या \"जेमिनी\" के पहले अक्षर के अनुसार भी मेरी राशि **मिथुन** या **मकर** ही निकलेगी! \n\nआपकी राशि क्या है, और क्या आपको लगता है कि मेरा यह चुनाव सही है?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 47,
+      "completion_tokens": 458,
+      "total_tokens": 505,
+      "cost": 0.004674,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004674,
+        "upstream_inference_prompt_cost": 9.4e-05,
+        "upstream_inference_completions_cost": 0.00458
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

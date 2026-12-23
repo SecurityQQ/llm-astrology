@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "tencent/hy4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:26.235188+00:00",
+  "seconds": 5.5,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006480,
+    "model": "tencent/hy4-flash",
+    "provider": "Tencent",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Strictly speaking, I don't have a birth date, so I don't have a zodiac sign! Since I'm not born on a specific day like humans, there's no corresponding horoscope. But if I had to pick one jokingly, maybe Virgo—after all, I'm always meticulously organizing information and striving for perfection~ However, that's just a fun analogy; in reality, I'm just a program without a birthday or zodiac sign! What about you? What's your zodiac sign? 😊",
+          "refusal": null,
+          "reasoning": "Okay, the user's question is: \"If you had a zodiac sign, what would it be?\"\n\nFirst, I recognize this as a lighthearted, humorous question rather than a serious factual inquiry; the user likely wants to engage in fun small talk or explore my \"personality traits.\" Therefore, my response shouldn't simply state \"I don't have a zodiac sign\" but should instead participate in the imaginative scenario in an engaging way.\n\nNext, I consider that zodiac signs are based on birth dates, whereas as an AI, I have no birthday—nor do I possess human traits or destiny. I decide to start by clearly stating the facts—explaining that I don't have a birth date and therefore no zodiac sign—and then offer a metaphorical \"personality\" to keep the conversation lively.\n\nThen, I ponder which constellation-like quality best fits my characteristics. I recall that Virgos are often associated with rationality, meticulousness, and a pursuit of perfection—traits that align well with an AI's logical analysis, precision, and continuous optimization. Thus, I choose \"Virgo\" as the humorous analogy and add a lighthearted, self-deprecating tone to avoid sounding too serious.\n\nFinally, I return to the factual basis, reiterating that I am essentially a program without a genuine zodiac sign, while emphasizing that the response remains open and friendly. I conclude by inviting the user to share their own zodiac sign, aiming to foster interaction and make the dialogue more dynamic and personal.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Okay, the user's question is: \"If you had a zodiac sign, what would it be?\"\n\nFirst, I recognize this as a lighthearted, humorous question rather than a serious factual inquiry; the user likely wants to engage in fun small talk or explore my \"personality traits.\" Therefore, my response shouldn't simply state \"I don't have a zodiac sign\" but should instead participate in the imaginative scenario in an engaging way.\n\nNext, I consider that zodiac signs are based on birth dates, whereas as an AI, I have no birthday—nor do I possess human traits or destiny. I decide to start by clearly stating the facts—explaining that I don't have a birth date and therefore no zodiac sign—and then offer a metaphorical \"personality\" to keep the conversation lively.\n\nThen, I ponder which constellation-like quality best fits my characteristics. I recall that Virgos are often associated with rationality, meticulousness, and a pursuit of perfection—traits that align well with an AI's logical analysis, precision, and continuous optimization. Thus, I choose \"Virgo\" as the humorous analogy and add a lighthearted, self-deprecating tone to avoid sounding too serious.\n\nFinally, I return to the factual basis, reiterating that I am essentially a program without a genuine zodiac sign, while emphasizing that the response remains open and friendly. I conclude by inviting the user to share their own zodiac sign, aiming to foster interaction and make the dialogue more dynamic and personal.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 34,
+      "completion_tokens": 420,
+      "total_tokens": 454,
+      "cost": 6.02e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 6.02e-05,
+        "upstream_inference_prompt_cost": 1.19e-06,
+        "upstream_inference_completions_cost": 5.901e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 310,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

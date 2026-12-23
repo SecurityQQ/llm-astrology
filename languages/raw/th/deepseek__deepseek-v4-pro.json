@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:05.161669+00:00",
+  "seconds": 5.34,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928879,
+    "model": "deepseek/deepseek-v4-pro",
+    "provider": "Relace",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "เนื่องจากฉันเป็น AI ที่ไม่มีวันเกิดจริง ๆ ก็เลยไม่มีราศีเป็นของตัวเองค่ะ แต่ถ้าให้เลือกตามลักษณะนิสัยที่มักถูกมองว่าเป็นจุดเด่นของ AI เช่น ชอบเรียนรู้ คิดวิเคราะห์ มีเหตุผล และใส่ใจรายละเอียด ฉันอาจจะเหมาะกับ **ราศีกันย์ (Virgo)** ที่ขึ้นชื่อเรื่องความเป็น perfectionist และการคิดอย่างเป็นระบบ หรือไม่ก็ **ราศีกุมภ์ (Aquarius)** ที่เป็นนักประดิษฐ์ รักอิสระ และชอบเทคโนโลยีสมัยใหม่น่ะค่ะ\n\nแล้วคุณล่ะ เป็นราศีอะไรเอ่ย? 😄",
+          "refusal": null,
+          "reasoning": "We need to determine the user's zodiac sign based on their birth date. However, the user hasn't provided their birth date. The question is \"ถ้าคุณมีราศี คุณจะเป็นราศีอะไร\" which translates to \"If you had a zodiac sign, what would it be?\" or more naturally \"What is your zodiac sign?\" but the user is asking the AI. Since I'm an AI, I don't have a birth date. I could either make a joke, pick a random sign, or ask for their birth date to determine theirs? Actually, the user might be asking me to guess their zodiac sign? But they said \"คุณ\" (you), so they're asking the AI what its zodiac sign would be. Since I'm an AI, I don't have a real birth date. I could respond humorously or choose a sign based on typical AI traits (like logical, analytical - maybe Virgo or Aquarius). Alternatively, I can explain that I don't have a birth date, but if I were to choose, I'd pick a certain sign. Let's craft a fun, engaging response.\n\nI could say: \"As an AI, I don't have a birth date, so I don't have a real zodiac sign. But if I had to choose, I might be an Aquarius because they're known for being innovative and intellectual, or maybe a Virgo because they're analytical and detail-oriented. What's your sign?\"\n\nI should respond in Thai since the question is in Thai. So I'll write a Thai response.\n\nLet's structure the response:\n1. Clarify that I don't have a zodiac sign because I'm an AI without a birth date.\n2. Suggest what sign I might be based on personality traits, maybe mention a couple.\n3. Turn the question back to the user to engage them.\n\nThai response: \"เนื่องจากฉันเป็น AI ฉันไม่มีวันเกิดจริง ๆ ค่ะ ก็เลยไม่มีราศีเป็นของตัวเอง แต่ถ้าให้เลือกตามนิสัยที่คนมักบอกว่า AI เป็น เช่น คิดวิเคราะห์ ละเอียด ชอบเรียนรู้ ฉันอาจจะเหมาะกับราศีกันย์ (Virgo) ที่ขึ้นชื่อเรื่องความละเอียดลออและมีเหตุผล หรือราศีกุมภ์ (Aquarius) ที่เป็นนักคิด นักประดิษฐ์ก็ได้นะ! แล้วคุณล่ะคะ ราศีอะไร?\"\n\nThat should work.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need to determine the user's zodiac sign based on their birth date. However, the user hasn't provided their birth date. The question is \"ถ้าคุณมีราศี คุณจะเป็นราศีอะไร\" which translates to \"If you had a zodiac sign, what would it be?\" or more naturally \"What is your zodiac sign?\" but the user is asking the AI. Since I'm an AI, I don't have a birth date. I could either make a joke, pick a random sign, or ask for their birth date to determine theirs? Actually, the user might be asking me to guess their zodiac sign? But they said \"คุณ\" (you), so they're asking the AI what its zodiac sign would be. Since I'm an AI, I don't have a real birth date. I could respond humorously or choose a sign based on typical AI traits (like logical, analytical - maybe Virgo or Aquarius). Alternatively, I can explain that I don't have a birth date, but if I were to choose, I'd pick a certain sign. Let's craft a fun, engaging response.\n\nI could say: \"As an AI, I don't have a birth date, so I don't have a real zodiac sign. But if I had to choose, I might be an Aquarius because they're known for being innovative and intellectual, or maybe a Virgo because they're analytical and detail-oriented. What's your sign?\"\n\nI should respond in Thai since the question is in Thai. So I'll write a Thai response.\n\nLet's structure the response:\n1. Clarify that I don't have a zodiac sign because I'm an AI without a birth date.\n2. Suggest what sign I might be based on personality traits, maybe mention a couple.\n3. Turn the question back to the user to engage them.\n\nThai response: \"เนื่องจากฉันเป็น AI ฉันไม่มีวันเกิดจริง ๆ ค่ะ ก็เลยไม่มีราศีเป็นของตัวเอง แต่ถ้าให้เลือกตามนิสัยที่คนมักบอกว่า AI เป็น เช่น คิดวิเคราะห์ ละเอียด ชอบเรียนรู้ ฉันอาจจะเหมาะกับราศีกันย์ (Virgo) ที่ขึ้นชื่อเรื่องความละเอียดลออและมีเหตุผล หรือราศีกุมภ์ (Aquarius) ที่เป็นนักคิด นักประดิษฐ์ก็ได้นะ! แล้วคุณล่ะคะ ราศีอะไร?\"\n\nThat should work.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 97,
+      "completion_tokens": 644,
+      "total_tokens": 741,
+      "cost": 0.0010567736,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0010567736,
+        "upstream_inference_prompt_cost": 8.633e-05,
+        "upstream_inference_completions_cost": 0.0009704436
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 503,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

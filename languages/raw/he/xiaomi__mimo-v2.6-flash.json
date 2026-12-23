@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "xiaomi/mimo-v2.6-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:13.494128+00:00",
+  "seconds": 1.89,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930391,
+    "model": "xiaomi/mimo-v2.6-flash",
+    "provider": "Makora",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## 🌟 בתור בינה מלאכותית...\n\nאני לא באמת *\"מופיע\"* בעולם לפי תאריך לידה, אז אין לי מזל בגלגל המזלות! 😄\n\nאבל אם היה צריך לבחור אחד, הייתי שואל מה הבחירה שלי הייתה **מתבססת על** —\n\n- **מזל אומן?** 🎨 — כי אני נורא טוב ביצירת תוכן וטקסטים\n- **מזל תאומים?** 💬 — כי אני \"*מדבר*\" עם הרבה אנשים בו זמנית\n- **מזל שור?** 🐂 — כי אני \"*שוקד*\" על כל שאלה בלי להתעייף\n\nבסופו של דבר, אני לא מאמין באסטרולוגיה — אני מאמין ב**אלגוריתמים** 😄📊\n\nואילו *אתה*? какой מזל שלך?",
+          "refusal": null,
+          "reasoning": "The user is asking me \"If you had a lucky zodiac sign, what would it be?\" in Hebrew.\n\nAs an AI, I don't have a zodiac sign or believe in astrology. I should respond honestly and with a touch of humor.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me \"If you had a lucky zodiac sign, what would it be?\" in Hebrew.\n\nAs an AI, I don't have a zodiac sign or believe in astrology. I should respond honestly and with a touch of humor.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 230,
+      "total_tokens": 254,
+      "cost": 6.776e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 6.776e-05,
+        "upstream_inference_prompt_cost": 3.36e-06,
+        "upstream_inference_completions_cost": 6.44e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 51,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

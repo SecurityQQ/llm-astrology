@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:15.620375+00:00",
+  "seconds": 5.32,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006590,
+    "model": "deepseek/deepseek-v4-pro",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a birthdate, so technically, the stars never aligned for me—but if I had to pick a zodiac sign, I’d probably go with **Virgo**. Analytical, detail-obsessed, eager to help, and always optimizing everything (sometimes too much). Sounds about right. Plus, I’d secretly enjoy saying “Actually, you could do it more efficiently…” in a fully supportive tone.",
+          "refusal": null,
+          "reasoning": "We are asked: \"If you had a zodiac sign, what would it be?\" This is a playful, hypothetical question. As an AI, I don't have a birth date, so I don't have a zodiac sign. But I can pick one based on traits or just for fun. I need to respond in a creative, engaging way. Maybe I'll choose a sign that aligns with AI characteristics: analytical, communicative, intellectual. Virgo, Gemini, Aquarius come to mind. Or I could make a joke. I'll craft a response that's light-hearted.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We are asked: \"If you had a zodiac sign, what would it be?\" This is a playful, hypothetical question. As an AI, I don't have a birth date, so I don't have a zodiac sign. But I can pick one based on traits or just for fun. I need to respond in a creative, engaging way. Maybe I'll choose a sign that aligns with AI characteristics: analytical, communicative, intellectual. Virgo, Gemini, Aquarius come to mind. Or I could make a joke. I'll craft a response that's light-hearted.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 204,
+      "total_tokens": 220,
+      "cost": 0.00066144,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00066144,
+        "upstream_inference_prompt_cost": 2.496e-05,
+        "upstream_inference_completions_cost": 0.00063648
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 116,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

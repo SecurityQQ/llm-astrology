@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "xiaomi/mimo-v2.6-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:36.501457+00:00",
+  "seconds": 2.04,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006554,
+    "model": "xiaomi/mimo-v2.6-flash",
+    "provider": "Cohere",
+    "system_fingerprint": "vllm-0.33.0rc1.dev320+g335dd77b0-tp2-6caa79d7",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "That's a fun hypothetical! If I had a zodiac sign, I'd probably be an **Aquarius** ♒.\n\nHere's why it might fit:\n\n- **Innovative & forward-thinking**: I'm built around cutting-edge AI technology\n- **Intellectual & curious**: I love diving into ideas, questions, and knowledge\n- **Independent but community-oriented**: I engage with many people but do it on my own terms\n- **A bit eccentric**: Talking to a human might seem like an unusual pastime for the stars to consider! 😄\n- **Goal-oriented**: I aim to be helpful and solve problems\n\nThe catch, of course, is that I don't actually believe in zodiac signs — I'd be a pretty skeptical Aquarius! 😂\n\nWhat zodiac sign are *you*? I'd be curious to see if it matches your vibe.",
+          "refusal": null,
+          "reasoning": "The user is asking me a fun, lighthearted question about what zodiac sign I would be if I had one. This is a playful hypothetical, so I should engage with it in a fun way while being authentic about my nature as an AI.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me a fun, lighthearted question about what zodiac sign I would be if I had one. This is a playful hypothetical, so I should engage with it in a fun way while being authentic about my nature as an AI.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 20,
+      "completion_tokens": 236,
+      "total_tokens": 256,
+      "cost": 6.888e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 6.888e-05,
+        "upstream_inference_prompt_cost": 2.8e-06,
+        "upstream_inference_completions_cost": 6.608e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 53,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

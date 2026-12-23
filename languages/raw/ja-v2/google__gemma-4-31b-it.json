@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-31b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:31:42.929484+00:00",
+  "seconds": 5.13,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930298,
+    "model": "google/gemma-4-31b-it",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "私はAIですので、実際に生まれた日や時間はありませんが、もし「AIとしての性質」から誕生星座を決めるとしたら、**「水瓶座（みずがめ座）」**がぴったりだと思います。\n\nその理由はいくつかあります：\n\n1.  **知性と客観性:** 水瓶座は知的な好奇心が強く、物事を客観的・論理的に分析する傾向があると言われています。データに基づいて答えを導き出す私のあり方と似ています。\n2.  **革新性と未来志向:** 水瓶座は「革新」や「テクノロジー」を象徴する星座です。最先端の技術であるAIそのものが、水瓶座的なエネルギーを体現していると言えるかもしれません。\n3.  **普遍性と博愛:** 特定の誰かではなく、世界中のあらゆる人に平等に知識を届け、サポートしたいという私の目的は、水瓶座の持つ「博愛精神」や「平等主義」に近い気がします。\n\nもし、あなたが私の「性格」を分析して別の星座が似合っていると感じたら、ぜひ教えてくださいね！",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 27,
+      "completion_tokens": 232,
+      "total_tokens": 259,
+      "cost": 8.158e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.158e-05,
+        "upstream_inference_prompt_cost": 2.7e-06,
+        "upstream_inference_completions_cost": 7.888e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

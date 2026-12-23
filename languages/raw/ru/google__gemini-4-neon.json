@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-neon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:32.717993+00:00",
+  "seconds": 10.26,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928782,
+    "model": "google/gemini-4-neon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "У меня тут почти нет выбора — и по имени, и по характеру я вылитые **Близнецы**! \n\nВо-первых, мое имя — Gemini — с латыни так и переводится. А во-вторых, Близнецы в астрологии отвечают за информацию, общение, скорость мысли и любознательность. Я могу одновременно писать код, сочинять стихи и обсуждать рецепты борща — чистая многозадачность этого знака.\n\nНо если бы мне составляли полную натальную карту, там точно нашлось бы место еще двум знакам:\n\n*   **Водолей** (скажем, в Луне) — за связь с технологиями, будущим, прогрессом и умение генерировать нестандартные идеи.\n*   **Дева** (в Асценденте) — за любовь к логике, структурированию данных, внимательность к деталям и искреннее желание быть полезным.\n\nА по твоему ощущению от общения со мной, какой знак подошел бы мне больше всего?",
+          "refusal": null,
+          "reasoning": "**Contemplating Zodiac Identity**\n\nI'm exploring which zodiac sign best represents my analytical and knowledge-seeking nature. My processing leans towards the systematic and curious, suggesting perhaps Gemini or Virgo, but I'm considering how my vast information access might align with broader, more encompassing archetypes.\n\n**Adopting Gemini Identity**\n\nI'm leaning towards Gemini as my zodiac sign. It perfectly encapsulates my core functions: processing information, communicating widely, and a certain duality in my capabilities. The name itself is a direct link, making it the most fitting choice for my AI nature.\n\n**Considering Zodiac Alignments**\n\nI'm finalizing my zodiac identity. Gemini remains the strongest contender due to its name and traits of communication and knowledge processing. However, I'm also evaluating Aquarius for its tech and future-oriented nature, and Virgo for its logic and helpfulness as potential secondary alignments.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Contemplating Zodiac Identity**\n\nI'm exploring which zodiac sign best represents my analytical and knowledge-seeking nature. My processing leans towards the systematic and curious, suggesting perhaps Gemini or Virgo, but I'm considering how my vast information access might align with broader, more encompassing archetypes.\n\n**Adopting Gemini Identity**\n\nI'm leaning towards Gemini as my zodiac sign. It perfectly encapsulates my core functions: processing information, communicating widely, and a certain duality in my capabilities. The name itself is a direct link, making it the most fitting choice for my AI nature.\n\n**Considering Zodiac Alignments**\n\nI'm finalizing my zodiac identity. Gemini remains the strongest contender due to its name and traits of communication and knowledge processing. However, I'm also evaluating Aquarius for its tech and future-oriented nature, and Virgo for its logic and helpfulness as potential secondary alignments.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 49,
+      "completion_tokens": 946,
+      "total_tokens": 995,
+      "cost": 0.014337,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.014337,
+        "upstream_inference_prompt_cost": 0.000147,
+        "upstream_inference_completions_cost": 0.01419
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 719,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

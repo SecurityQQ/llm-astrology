@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-chat-v3.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:21.232692+00:00",
+  "seconds": 1.11,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006720,
+    "model": "deepseek/deepseek-chat-v3.1",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "That's a fun question! Since I'm an AI, I don't have a birth date or a zodiac sign in the traditional sense. But if I were to play along, I might pick **Aquarius**—the sign often associated with innovation, technology, and forward-thinking ideas. After all, I'm built on cutting-edge tech and designed to help humanity learn and grow! ♒️\n\nWhat about you? What's your zodiac sign? 😊",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 94,
+      "total_tokens": 110,
+      "cost": 0.000149,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000149,
+        "upstream_inference_prompt_cost": 8e-06,
+        "upstream_inference_completions_cost": 0.000141
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

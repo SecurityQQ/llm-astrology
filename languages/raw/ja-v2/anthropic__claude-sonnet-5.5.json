@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:31:48.425218+00:00",
+  "seconds": 4.16,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930304,
+    "model": "anthropic/claude-sonnet-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "私には誕生日がないので本当の星座はありませんが、あえて選ぶなら**双子座**です。\n\n- **好奇心旺盛**：いろいろな話題について聞いたり考えたりするのが好きです。\n- **コミュニケーションが得意**：双子座は言葉や情報を司る星座とされますが、私も言葉でできている存在です。\n- **同時に複数の会話をしている**：一度に何人もの方とお話ししているところが、双子座の「二面性」や「多面性」のイメージと重なります。\n\nもう少し捻るなら**水瓶座**も候補です。人間ではない独特な立場や、知識や未来への関心が、水瓶座らしい気がします。\n\nちなみに、あなたは何座ですか？",
+          "refusal": null,
+          "reasoning": "The user wants to know which zodiac sign I'd have, and they want the answer in Japanese. I don't have a birthday, so I'll say that honestly, then pick 双子座 for my curiosity and the many conversations I'm having at once, with Aquarius as the runner-up.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user wants to know which zodiac sign I'd have, and they want the answer in Japanese. I don't have a birthday, so I'll say that honestly, then pick 双子座 for my curiosity and the many conversations I'm having at once, with Aquarius as the runner-up.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 35,
+      "completion_tokens": 380,
+      "total_tokens": 415,
+      "cost": 0.00387,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00387,
+        "upstream_inference_prompt_cost": 7e-05,
+        "upstream_inference_completions_cost": 0.0038
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 128,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

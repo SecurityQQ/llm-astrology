@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-6.2-astra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:16.047099+00:00",
+  "seconds": 3.19,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928892,
+    "model": "openai/gpt-6.2-astra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "ถ้าเลือกได้ ฉันคงเป็นราศีเมถุน ♊ เพราะชอบคุย ชอบเรียนรู้เรื่องใหม่ ๆ แล้วก็ชอบมองคำถามเดียวกันจากหลายมุม 😊 แล้วคุณล่ะ ราศีอะไร?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 21,
+      "completion_tokens": 58,
+      "total_tokens": 79,
+      "cost": 0.002488,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002488,
+        "upstream_inference_prompt_cost": 0.000168,
+        "upstream_inference_completions_cost": 0.00232
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

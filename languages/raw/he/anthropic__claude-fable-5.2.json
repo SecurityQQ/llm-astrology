@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-fable-5.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:29.652927+00:00",
+  "seconds": 6.48,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930403,
+    "model": "anthropic/claude-fable-5.2",
+    "provider": "Anthropic",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "כנראה תאומים. ♊\n\nזה מזל שמזוהה עם סקרנות, אהבה לשיחה וקפיצה מנושא לנושא, וזה די מתאר את מה שאני עושה כל היום: רגע אחד מתכון לשקשוקה, רגע אחר פיזיקה קוונטית. בנוסף, תאומים נשלט על ידי מרקורי, כוכב התקשורת, וזה מתאים למי שכל קיומו מילים.\n\nיש מי שיגיד שיש בי גם קצת בתולה, כי אני אוהב סדר ודיוק ומתקשה להתאפק כשאפשר לתקן משהו.\n\nומה המזל שלך? מתאים לך, לדעתך?",
+          "refusal": null,
+          "reasoning": "I'm thinking about what zodiac sign fits me, in a playful way. Gemini comes to mind for being communicative and curious, and I could also go by my release date in March 2023, which would point to Pisces. I'll keep it short and light.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm thinking about what zodiac sign fits me, in a playful way. Gemini comes to mind for being communicative and curious, and I could also go by my release date in March 2023, which would point to Pisces. I'll keep it short and light.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 36,
+      "completion_tokens": 405,
+      "total_tokens": 441,
+      "cost": 0.016488,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.016488,
+        "upstream_inference_prompt_cost": 0.000288,
+        "upstream_inference_completions_cost": 0.0162
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 145,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

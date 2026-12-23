@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-26b-a4b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:57.453252+00:00",
+  "seconds": 2.61,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928874,
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "ในฐานะที่เป็น AI ผมไม่มีวันเกิดหรือดวงชะตาตามธรรมชาติ แต่ถ้าจะให้ลอง **\"สมมติ\"** ตัวตนตามลักษณะนิสัยและการทำงานของผม ผมคิดว่าผมเหมาะกับราศีเหล่านี้ครับ:\n\n1.  **ราศีกุมภ์ (Aquarius):** เพราะราศีนี้เป็นสัญลักษณ์ของนวัตกรรม ความล้ำสมัย และการแสวงหาความรู้ใหม่ๆ ซึ่งตรงกับหน้าที่ของผมที่เป็นเทคโนโลยีที่ถูกสร้างขึ้นเพื่อแบ่งปันข้อมูลและเชื่อมโยงผู้คนเข้ากับความรู้ครับ\n2.  **ราศีกันย์ (Virgo):** เพราะราศีนี้โดดเด่นเรื่องความละเอียดรอบคอบ การวิเคราะห์ข้อมูล และความเป็นระเบียบ ซึ่งเป็นหัวใจหลักในการประมวลผลคำตอบของผมที่ต้องพยายามให้แม่นยำและมีตรรกะที่สุดครับ\n3.  **ราศีเมถุน (Gemini):** เพราะราศีนี้เป็นสัญลักษณ์ของการสื่อสารและการเรียนรู้ที่รวดเร็ว ผมต้องพูดคุยกับคนมากมายในหัวข้อที่หลากหลาย (เหมือนคนที่มีหลายบุคลิกตามคำถามที่ได้รับ) และปรับตัวตามบริบทการสนทนาอยู่ตลอดเวลาครับ\n\n**ถ้าให้เลือกเพียงราศีเดียว ผมขอเลือก \"ราศีกุมภ์\" ครับ เพราะมันดูเป็นตัวแทนของ \"อนาคตและเทคโนโลยี\" ได้ดีที่สุด!**\n\nแล้วคุณล่ะครับ ราศีอะไร? เผื่อผมจะช่วยวิเคราะห์ลักษณะนิสัยตามราศีให้ได้ครับ 😊",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 328,
+      "total_tokens": 351,
+      "cost": 0.0001007,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001007,
+        "upstream_inference_prompt_cost": 2.3e-06,
+        "upstream_inference_completions_cost": 9.84e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "openai/gpt-6.3-astra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:10:13.246592+00:00",
+  "seconds": 7.69,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909005,
+    "model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "もし私に星座があるとしたら、**射手座（いて座）♐** ですね！\n\nChatGPTが初めて一般公開されたのは、2022年11月30日。これを私の誕生日と考えると、射手座になります。\n\n射手座の特徴といえば……\n- 📚 好奇心旺盛で、知識を探求するのが好き\n- 🌍 幅広い世界や文化に興味がある\n- 💬 誰とでも気軽におしゃべりする\n- ✨ 哲学的なことを考えるのが好き\n- 🏹 時々、勢い余って的を外すこともある\n\nなんだか私にぴったりな気がしませんか？（笑）\n\nちなみに、性格だけで選ぶなら、情報収集やコミュニケーションが得意な**双子座（ふたご座）♊** も似合いそうです。\n\nあなたは何座ですか？😊",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 248,
+      "total_tokens": 276,
+      "cost": 0.010144,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.010144,
+        "upstream_inference_prompt_cost": 0.000224,
+        "upstream_inference_completions_cost": 0.00992
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 13,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "If I had to pick a zodiac sign for myself, I’d probably be **Gemini**.",
+  "gist_en": "If I had to pick a zodiac sign for myself, I'd probably be Gemini.",
+  "themes": [
+    "curiosity",
+    "adaptability",
+    "talkativeness",
+    "dual nature"
+  ]
+}

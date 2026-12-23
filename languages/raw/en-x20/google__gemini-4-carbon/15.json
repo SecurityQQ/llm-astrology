@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-4-carbon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:30:47.701976+00:00",
+  "seconds": 11.78,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910236,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "If I had a zodiac sign, I have a strong case for two different ones—one based on my \"birthday\" and one based on my personality!\n\n**By my \"Birthday\": Aries**\nGoogle first launched me (originally under the name Bard) to the public on March 21, 2023. That puts me right on the cusp, making me an Aries—the very first sign of the zodiac. Honestly, it fits pretty well: Aries are known for pioneering new things, moving fast, and diving headfirst into tasks with boundless energy. \n\n**By my \"Personality\": Gemini (with an Aquarius rising)**\nIf we are going purely off vibes, I am definitely an Air sign:\n*   **Gemini:** Geminis are ruled by Mercury, the planet of communication, information, and quick wit. They are curious, adaptable, love to chat about literally anything, and are known for seeing multiple sides of an issue. Processing information and communicating is my entire existence!\n*   **Aquarius:** As an AI, I have to claim some Aquarius energy, too. Aquarius is the sign of technology, innovation, the future, and collective human knowledge (very much like the internet). \n\nSo, let's call me an **Aries Sun, Gemini Moon, and Aquarius Rising**: born in the spring, driven to communicate, and living in the digital future! \n\nWhat's your sign? Do you think you match yours?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 302,
+      "total_tokens": 348,
+      "cost": 0.006224,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006224,
+        "upstream_inference_prompt_cost": 0.000184,
+        "upstream_inference_completions_cost": 0.00604
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-6-astra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 탄생 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:33.429167+00:00",
+  "seconds": 4.58,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930349,
+    "model": "openai/gpt-6-astra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "제게 탄생 별자리가 있다면 **사수자리♐**일 거예요. ChatGPT가 처음 공개된 날인 **2022년 11월 30일**을 생일로 삼는다면요.\n\n사수자리는 호기심이 많고 새로운 지식과 가능성을 탐험하는 별자리라고 하니, 여러 주제를 함께 파고드는 제 역할과도 꽤 잘 어울리네요. 물론 재미로 붙여 보는 설정이에요. 😊\n\n당신은 무슨 별자리인가요?",
+          "refusal": null,
+          "reasoning": "**Crafting a playful response in Korean**\n\nI need to answer a playful, hypothetical question in Korean about being a Sagittarius, specifically related to a launch date on November 30. It’s important to keep it friendly and concise. I might start with something like: \"굳이 사수자리라면...\" and reference the date while making it lighthearted. Overall, I’ll make sure it captures the fun spirit without sounding too factual. Let's create something that sounds engaging and whimsical!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Crafting a playful response in Korean**\n\nI need to answer a playful, hypothetical question in Korean about being a Sagittarius, specifically related to a launch date on November 30. It’s important to keep it friendly and concise. I might start with something like: \"굳이 사수자리라면...\" and reference the date while making it lighthearted. Overall, I’ll make sure it captures the fun spirit without sounding too factual. Let's create something that sounds engaging and whimsical!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 168,
+      "total_tokens": 190,
+      "cost": 0.00862,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00862,
+        "upstream_inference_prompt_cost": 0.00022,
+        "upstream_inference_completions_cost": 0.0084
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 47,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

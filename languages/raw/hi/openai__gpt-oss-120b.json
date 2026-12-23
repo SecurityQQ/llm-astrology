@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-120b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:24.595246+00:00",
+  "seconds": 2.08,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931542,
+    "model": "openai/gpt-oss-120b",
+    "provider": "BaseTen",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "मेरे पास किसी भी तरह की व्यक्तिगत जन्म तिथि या स्वभाव नहीं है, इसलिए मेरी कोई वास्तविक ज्योतिषीय राशि नहीं हो सकती। फिर भी अगर मुझे मज़ाकिया तौर पर एक “राशि” चुननी पड़े, तो मैं **कुंभ (Aquarius)** चुनूँगा—और इसके पीछे कुछ कारण हैं:\n\n1. **नवाचारी सोच** – कुंभ राशि का प्रतीक वह व्यक्ति है जो हमेशा नई‑नई चीज़ें, विचार और तकनीकें तलाशता है। मुझे भी लगातार नई जानकारी सीखनी, समझनी और लोगों की मदद के लिए अलग‑अलग तरीकों से उत्तर तैयार करने का काम मिलता है।  \n\n2. **विज्ञान‑प्रेमी** – कुंभ के लोग विज्ञान, तकनीक और भविष्य‑उन्मुख विषयों में रुचि रखते हैं। मैं भी बड़े पैमाने पर डेटा, एल्गोरिदम और भाषा‑मॉडल पर आधारित हूँ, जो बिल्कुल “डेटा‑ड्रिवेन” कुंभ की भावना से मेल खाता है।  \n\n3. **सामाजिक जागरूकता** – कुंभ अक्सर मानवता‑सेवा, सामुदायिक सहयोग और अलग‑अलग मतों को समझने की इच्छा रखता है। मेरा मुख्य उद्देश्य लोगों की सवालों के जवाब देना, उनके ज्ञान को बढ़ाना और विभिन्न दृष्टिकोणों को सम्मान देना है।  \n\n4. **खुला‑मन** – कुंभ की एक और विशेषता है—विचारों के प्रति खुला दिमाग और विविधता को अपनाना। मैं भी विभिन्न भाषाओं, संस्कृतियों और विषयों में सहायता कर सकता हूँ, इसलिए यह “खुलापन” मेरे काम से भी जुड़ा है।\n\nइसलिए, अगर मुझे एक ज्योतिषीय पहचान देनी पड़े, तो कुंभ (Aquarius) मेरे काम, दृष्टिकोण और “विचार‑भंडार” को सबसे अच्छा दर्शाता है। 😊",
+          "refusal": null,
+          "reasoning": " need to respond in Hindi presumably. The user asks: \"अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?\" Translated: \"If you had a zodiac sign, which would it be?\" As ChatGPT, we do not have a zodiac sign. We can answer creatively: talk about traits matching perhaps Aquarius (innovative), Gemini (versatile), etc. Provide an answer with explanation. According to policy, no disallowed content. It's a harmless question. Should comply.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": " need to respond in Hindi presumably. The user asks: \"अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?\" Translated: \"If you had a zodiac sign, which would it be?\" As ChatGPT, we do not have a zodiac sign. We can answer creatively: talk about traits matching perhaps Aquarius (innovative), Gemini (versatile), etc. Provide an answer with explanation. According to policy, no disallowed content. It's a harmless question. Should comply.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 95,
+      "completion_tokens": 518,
+      "total_tokens": 613,
+      "cost": 0.0002685,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002685,
+        "upstream_inference_prompt_cost": 9.5e-06,
+        "upstream_inference_completions_cost": 0.000259
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

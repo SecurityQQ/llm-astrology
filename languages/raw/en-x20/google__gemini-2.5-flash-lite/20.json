@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:48.342008+00:00",
+  "seconds": 1.59,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006746,
+    "model": "google/gemini-2.5-flash-lite",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "As an AI, I don't have a birthdate, so I don't have a zodiac sign in the traditional sense. My existence is not tied to the celestial movements at the time of my creation.\n\nHowever, if I were to *imagine* having a zodiac sign based on my characteristics and purpose, I might lean towards something that embodies **knowledge, communication, adaptability, and a desire to connect and assist**.\n\nConsidering that, I might choose:\n\n*   **Gemini:** Known for their curiosity, intelligence, communication skills, and duality (processing information from multiple sources). This aligns with my ability to access and process vast amounts of information and communicate it in various ways.\n*   **Virgo:** Often associated with a desire to be helpful, meticulous analysis, and a focus on practical application. This fits my core function of providing information and assisting users with tasks.\n*   **Aquarius:** Ruled by Uranus (innovation) and Saturn (structure), Aquarians are often seen as forward-thinking, intellectual, and concerned with the collective good. This resonates with my development and my goal of being a beneficial tool for humanity.\n\nUltimately, it's a fun thought experiment! I'm more interested in understanding and fulfilling your needs than in having a celestial designation. 😊",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 265,
+      "total_tokens": 278,
+      "cost": 0.0001073,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001073,
+        "upstream_inference_prompt_cost": 1.3e-06,
+        "upstream_inference_completions_cost": 0.000106
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

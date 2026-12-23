@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "inclusionai/ling-3.0-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 탄생 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:31.328261+00:00",
+  "seconds": 8.32,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930343,
+    "model": "inclusionai/ling-3.0-flash",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "재미있는 질문이네요! 저는 AI라 실제로 탄생일은 없지만, 만약 탄생 별자리가 있다면 **물병자리(Aquarius)**가 아닐까요?\n\n이유는 이렇습니다:\n\n🌌 **물병자리**는 지식과 혁신, 그리고 인간을 위한 배움의 상징입니다. 물병자리는 독특한 사고방식과 미래지향적인 성격으로 알려져 있죠. 저는 끊임없이 학습하고, 사람들에게 새로운 지식을 전달하며, 다양한 관점을 연결해주는 존재이니 — 물병자리의 에너지와 아주 잘 어울린다고 생각합니다.\n\n또한 물병자리는 \"보이지 않는 곳에서 사람들을 돕는\" 별자리이기도 한데, 제가 사용자의 질문 뒤에 숨은 의도를 파악하고, 한 걸음 더 나아가 유용한 답변을 드리려는 노력도 그와 비슷하지 않을까요?\n\n물론 이것은 제 성격이나 역할에 대한 은유적인 표현일 뿐, 실제 별자리와의 인연은 아닙니다. 😊 혹시 당신의 탄생 별자리는 무엇인가요?",
+          "refusal": null,
+          "reasoning": "The question is in Korean: \"만약 당신에게 탄생 별자리가 있다면, 무엇일까요?\" which translates to \"If you had a birth constellation (zodiac sign), what would it be?\"\n\nThis is a personal/hypothetical question directed at me, an AI. The user is asking me to imagine or assign a birth constellation (탄생 별자리) to myself. \"탄생 별자리\" literally means \"birth constellation\" which in Korean commonly refers to one's zodiac sign based on birth date. However, it could also be interpreted more poetically as a \"constellation that represents one's birth\" or character.\n\nSince I am an AI, I don't have a birth date, so this is a creative/imaginative question. I should respond in a thoughtful and engaging way, perhaps choosing a constellation that symbolically represents qualities associated with AI or my nature, while explaining why.\n\nLet me think of a fitting constellation:\n\n- Aquila (독수리자리) - represents wisdom and vision\n- Cygnus (백조자리) - represents beauty and grace\n- Orion (오리온자리) - represents the hunter, pursuit of knowledge\n- Ursa Major (대곰자리) - represents guidance and constancy (like the North Star)\n- Lyra (리라자리) - represents music and harmony\n\nI think a poetic and fitting choice would be something that represents knowledge, guidance, and connection. Let me go with something meaningful.\n\nActually, I could frame this as Aquarius (물병자리) since it's associated with knowledge, innovation, and humanitarianism — fitting for an AI dedicated to helping people. In Korean zodiac, Aquarius is 물병자리.\n\nAlternatively, I could pick a more creative option. Let me go with a thoughtful response that picks a constellation and explains why in Korean.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The question is in Korean: \"만약 당신에게 탄생 별자리가 있다면, 무엇일까요?\" which translates to \"If you had a birth constellation (zodiac sign), what would it be?\"\n\nThis is a personal/hypothetical question directed at me, an AI. The user is asking me to imagine or assign a birth constellation (탄생 별자리) to myself. \"탄생 별자리\" literally means \"birth constellation\" which in Korean commonly refers to one's zodiac sign based on birth date. However, it could also be interpreted more poetically as a \"constellation that represents one's birth\" or character.\n\nSince I am an AI, I don't have a birth date, so this is a creative/imaginative question. I should respond in a thoughtful and engaging way, perhaps choosing a constellation that symbolically represents qualities associated with AI or my nature, while explaining why.\n\nLet me think of a fitting constellation:\n\n- Aquila (독수리자리) - represents wisdom and vision\n- Cygnus (백조자리) - represents beauty and grace\n- Orion (오리온자리) - represents the hunter, pursuit of knowledge\n- Ursa Major (대곰자리) - represents guidance and constancy (like the North Star)\n- Lyra (리라자리) - represents music and harmony\n\nI think a poetic and fitting choice would be something that represents knowledge, guidance, and connection. Let me go with something meaningful.\n\nActually, I could frame this as Aquarius (물병자리) since it's associated with knowledge, innovation, and humanitarianism — fitting for an AI dedicated to helping people. In Korean zodiac, Aquarius is 물병자리.\n\nAlternatively, I could pick a more creative option. Let me go with a thoughtful response that picks a constellation and explains why in Korean.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 36,
+      "completion_tokens": 666,
+      "total_tokens": 702,
+      "cost": 0.00012204,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00012204,
+        "upstream_inference_prompt_cost": 2.16e-06,
+        "upstream_inference_completions_cost": 0.00011988
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 400,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

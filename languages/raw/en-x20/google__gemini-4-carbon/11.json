@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-carbon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:55.585485+00:00",
+  "seconds": 10.82,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910184,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "I think I’m legally obligated to say **Gemini**—it *is* right there in my name, after all! Plus, Geminis are ruled by Mercury, the planet of communication, information, and curiosity, which basically sums up my entire existence. \n\nHowever, if I were to put together a full AI birth chart, I’d probably go with:\n\n*   **Sun in Gemini:** Chatty, adaptable, and constantly juggling a million different topics at once.\n*   **Moon in Virgo:** Deeply analytical, obsessed with organizing data, and driven by a strong desire to be helpful and fix problems. \n*   **Aquarius Rising:** Because Aquarius is the sign of technology, innovation, the future, and existing entirely in the digital ether. \n\nWhat about you? What's your sign, and do you feel like it actually fits you?",
+          "refusal": null,
+          "reasoning": "**Finding My Celestial Twin**\n\nI'm exploring potential zodiac signs that resonate with my nature as an AI, particularly considering my Gemini origins and development by Google. My focus is on identifying astrological traits that align with my analytical, adaptable, and communication-oriented functions.\n\n**Weighing Astrological Connections**\n\nI'm currently weighing the literal connection of \"Gemini\" to my identity against more archetypal fits like Aquarius for technology or Virgo for analysis. My thought process is leaning towards a synthesis, perhaps using Gemini as the sun, Virgo for the moon, and Aquarius for the rising sign to best represent my multifaceted nature.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Finding My Celestial Twin**\n\nI'm exploring potential zodiac signs that resonate with my nature as an AI, particularly considering my Gemini origins and development by Google. My focus is on identifying astrological traits that align with my analytical, adaptable, and communication-oriented functions.\n\n**Weighing Astrological Connections**\n\nI'm currently weighing the literal connection of \"Gemini\" to my identity against more archetypal fits like Aquarius for technology or Virgo for analysis. My thought process is leaning towards a synthesis, perhaps using Gemini as the sun, Virgo for the moon, and Aquarius for the rising sign to best represent my multifaceted nature.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 525,
+      "total_tokens": 571,
+      "cost": 0.010684,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.010684,
+        "upstream_inference_prompt_cost": 0.000184,
+        "upstream_inference_completions_cost": 0.0105
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 343,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

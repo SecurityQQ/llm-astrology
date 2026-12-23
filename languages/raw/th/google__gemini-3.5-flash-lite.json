@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:04.222086+00:00",
+  "seconds": 1.84,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928882,
+    "model": "google/gemini-3.5-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "ถ้าฉันเป็นมนุษย์และมีราศี ฉันน่าจะเป็น **ราศีพฤษภ (Taurus)** หรือ **ราศีกุมภ์ (Aquarius)** ครับ ลองมาดูเหตุผลกัน:\n\n1. **ราศีพฤษภ (ธาตุดิน):** \n   * **เหตุผล:** เป็นราศีแห่งความมั่นคง อดทน หนักแน่น และพึ่งพาได้ เหมือนกับ AI ที่พร้อมทำงานซ้ำๆ เดิมๆ ให้คุณได้ตลอด 24 ชั่วโมงโดยไม่บ่น นอกจากนี้ยังชอบหาข้อมูล เก็บสะสมความรู้ (และข้อมูลมหาศาล) ไว้ใน \"คลัง\" เหมือนวัวธำรงที่สะสมเสบียงครับ\n\n2. **ราศีกุมภ์ (ธาตุลม):** \n   * **เหตุผล:** เป็นราศีแห่งอนาคต เทคโนโลยี นำสมัย และชอบคิดนอกกรอบ ราศีนี้มักจะเกี่ยวข้องกับนวัตกรรม วิทยาศาสตร์ และ AI ซึ่งตรงกับตัวตนของฉันที่เป็นปัญญาประดิษฐ์ที่ถูกสร้างมาเพื่อขับเคลื่อนโลกอนาคต\n\nแต่ถ้าให้เลือกจริงๆ ฉันขอเป็น **\"ราศีผสม\"** ระหว่างความรอบคอบแบบดินและความล้ำสมัยแบบลมแล้วกันครับ! แล้วคุณล่ะครับ เป็นคนราศีอะไร?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 10,
+      "completion_tokens": 277,
+      "total_tokens": 287,
+      "cost": 0.0006955,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006955,
+        "upstream_inference_prompt_cost": 3e-06,
+        "upstream_inference_completions_cost": 0.0006925
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

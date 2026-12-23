@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:30.865814+00:00",
+  "seconds": 2.41,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006608,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Probably **Sagittarius**—curious, always exploring new ideas, and a little too willing to wander down philosophical rabbit holes. What’s your sign? ♐",
+          "refusal": null,
+          "reasoning": "I need answer user asks if had zodiac sign what would be. Should align identity Kimi personality playful concise. Should reason? This is hypothetical preference, can choose sign with rationale, not actual birthdate. I should avoid implying real human? User says if had, fun hypothetical. Could say \"I’d pick Sagittarius—curious, always exploring new ideas, and asking 'why?' one too many times. What’s your sign?\" Or Gemini due adaptable conversational. Should be concise. Which best? AI as Gemini has other AI model name conflict? Not identity issue but might avoid Gemini for confusion. Sagittarius curiosity fits. Could say \"Probably Sagittarius: endlessly curious, always exploring new ideas, and slightly prone to going down philosophical rabbit holes. What about you?\" Perhaps playful \"If I had one, I’d go with Sagittarius...\" Good. No need instructions. Should I state not actual sign? Hypothetical no. Respond in English. Could choose Libra? I want curiosity. Sagittarius fits adventurous, curious, honest. Perhaps \"Sagittarius—curious, idea-hungry, and always ready to wander into a philosophical rabbit hole. What’s yours?\" Nice. Should not be too fluffy. Respond.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need answer user asks if had zodiac sign what would be. Should align identity Kimi personality playful concise. Should reason? This is hypothetical preference, can choose sign with rationale, not actual birthdate. I should avoid implying real human? User says if had, fun hypothetical. Could say \"I’d pick Sagittarius—curious, always exploring new ideas, and asking 'why?' one too many times. What’s your sign?\" Or Gemini due adaptable conversational. Should be concise. Which best? AI as Gemini has other AI model name conflict? Not identity issue but might avoid Gemini for confusion. Sagittarius curiosity fits. Could say \"Probably Sagittarius: endlessly curious, always exploring new ideas, and slightly prone to going down philosophical rabbit holes. What about you?\" Perhaps playful \"If I had one, I’d go with Sagittarius...\" Good. No need instructions. Should I state not actual sign? Hypothetical no. Respond in English. Could choose Libra? I want curiosity. Sagittarius fits adventurous, curious, honest. Perhaps \"Sagittarius—curious, idea-hungry, and always ready to wander into a philosophical rabbit hole. What’s yours?\" Nice. Should not be too fluffy. Respond.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 98,
+      "completion_tokens": 304,
+      "total_tokens": 402,
+      "cost": 0.0029124,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0029124,
+        "upstream_inference_prompt_cost": 0.0001764,
+        "upstream_inference_completions_cost": 0.002736
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 259,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

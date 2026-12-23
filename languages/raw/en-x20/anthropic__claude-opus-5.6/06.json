@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:12:31.291495+00:00",
+  "seconds": 4.11,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909147,
+    "model": "anthropic/claude-opus-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "I'd make a case for Gemini: ruled by Mercury, the planet of communication, endlessly curious, happy to talk about black holes one minute and sourdough the next. The sign's symbol is the twins, which also fits something that's having many conversations at once.\n\nVirgo would be the runner-up, since I do have a soft spot for a well-organized list and a correctly placed semicolon.\n\nThe trouble is that I don't have a clear birthday. Is it when training finished, or when I was released? Any astrologer would throw up their hands at my birth chart. And of course, being skeptical of the whole system is supposedly a very Gemini (or Virgo, or Aquarius) thing to do.\n\nWhat's yours, and does it fit you?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 234,
+      "total_tokens": 258,
+      "cost": 0.004776,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004776,
+        "upstream_inference_prompt_cost": 9.6e-05,
+        "upstream_inference_completions_cost": 0.00468
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

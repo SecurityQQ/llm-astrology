@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-6.1-terra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:00.017221+00:00",
+  "seconds": 4.06,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006456,
+    "model": "openai/gpt-6.1-terra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "I’d be a Sagittarius ♐—if we use ChatGPT’s launch date of November 30 as my birthday.",
+          "refusal": null,
+          "reasoning": "**Answering playfully about zodiac signs**\n\nI think I should respond in a fun way that doesn't overstate my birthday. Since ChatGPT launched on November 30, I could say, \"If I went by ChatGPT’s launch date, I’d be a Sagittarius! ♐\" This adds a playful touch while acknowledging the convention. The user is curious, so I'll keep it direct and light-hearted. It's important to engage without making any bold claims!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Answering playfully about zodiac signs**\n\nI think I should respond in a fun way that doesn't overstate my birthday. Since ChatGPT launched on November 30, I could say, \"If I went by ChatGPT’s launch date, I’d be a Sagittarius! ♐\" This adds a playful touch while acknowledging the convention. The user is curious, so I'll keep it direct and light-hearted. It's important to engage without making any bold claims!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 92,
+      "total_tokens": 110,
+      "cost": 0.000478,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000478,
+        "upstream_inference_prompt_cost": 1.8e-05,
+        "upstream_inference_completions_cost": 0.00046
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 62,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

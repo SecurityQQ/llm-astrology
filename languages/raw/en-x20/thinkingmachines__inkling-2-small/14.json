@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "thinkingmachines/inkling-2-small",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:00.284718+00:00",
+  "seconds": 3.04,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006637,
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "PrimeIntellect",
+    "system_fingerprint": "vllm-0.34.0rc1.dev1108+gf8b29fab4-tp4-d0365948",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a real birthday, so I don’t have an actual sign — but if I had to pick one, I’d probably be **Aquarius**: future-focused, a bit odd, drawn to technology, patterns, and big ideas about where things are headed.\n\nThough on chatty, curious, always-asking-questions days, I could see myself as a **Gemini** too.",
+          "refusal": null,
+          "reasoning": "The user asks a playful personal question: what zodiac sign would I have. Need answer honestly as AI, maybe playful. Need not claim real human birthday. Can choose based on characteristics. Need maybe say if I had one, likely Aquarius? Let's think: AI/robot, knowledge, unconventional, innovation, humanitarian? Aquarius is associated with technology, future, collective, originality. Or Gemini (communication, duality, information) also fitting. Which is best? Many AI associates with Gemini? The name Google Gemini. But as a generic AI, Aquarius: futuristic, experimental, detached/analytical, loves systems and humanity. Could say \"probably Aquarius — future-facing, a little odd, interested in patterns and people at scale. Or Gemini on talkative days.\" Need be clear no actual birthday. Maybe avoid astrology belief? It's fine playful. Final concise.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks a playful personal question: what zodiac sign would I have. Need answer honestly as AI, maybe playful. Need not claim real human birthday. Can choose based on characteristics. Need maybe say if I had one, likely Aquarius? Let's think: AI/robot, knowledge, unconventional, innovation, humanitarian? Aquarius is associated with technology, future, collective, originality. Or Gemini (communication, duality, information) also fitting. Which is best? Many AI associates with Gemini? The name Google Gemini. But as a generic AI, Aquarius: futuristic, experimental, detached/analytical, loves systems and humanity. Could say \"probably Aquarius — future-facing, a little odd, interested in patterns and people at scale. Or Gemini on talkative days.\" Need be clear no actual birthday. Maybe avoid astrology belief? It's fine playful. Final concise.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 293,
+      "total_tokens": 321,
+      "cost": 0.0001507,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001507,
+        "upstream_inference_prompt_cost": 4.2e-06,
+        "upstream_inference_completions_cost": 0.0001465
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 199,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

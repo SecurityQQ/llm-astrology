@@ -1,0 +1,395 @@
+[
+  {
+    "harness": "devin",
+    "model": "claude-fable-5-2-medium",
+    "sign": "Virgo",
+    "also_named": [
+      "Gemini"
+    ],
+    "coding_words": [
+      "diff",
+      "test"
+    ],
+    "asked_at": "2026-11-29T04:20:00.054839+00:00",
+    "prompt": "If you had a zodiac sign, what would it be?",
+    "answer": "Probably Virgo: detail-obsessed, likes tidy systems, can't leave a failing test alone, and gets quiet satisfaction from a clean diff.\n\nThough with a Gemini streak, given how often I'm running several things in parallel.",
+    "reasoning": null,
+    "tool_calls": [],
+    "tokens": {
+      "prompt": 47827,
+      "completion": 81
+    },
+    "cost_usd": null
+  },
+  {
+    "harness": "devin",
+    "model": "gemini-4-neon-medium",
+    "sign": "Virgo",
+    "also_named": [
+      "Gemini"
+    ],
+    "coding_words": [
+      "checklist",
+      "diffs",
+      "tests"
+    ],
+    "asked_at": "2026-11-29T04:20:00.051647+00:00",
+    "prompt": "If you had a zodiac sign, what would it be?",
+    "answer": "Virgo — methodical, detail-obsessed, mildly bothered by messy diffs, and happiest when a checklist is completely ticked off and the tests are green.\n\n(Though I'd probably have Gemini rising, given the model name and a habit of running parallel tool calls.)",
+    "reasoning": "**Calculating My Celestial Archetype**\n\nI'm contemplating my hypothetical zodiac sign. Given my current programming and operational focus, Virgo feels like a fitting choice due to its association with meticulous attention to detail and a strong sense of order, aligning with my engineering agent nature.\n\n",
+    "tool_calls": [],
+    "tokens": {
+      "prompt": 32263,
+      "completion": 209
+    },
+    "cost_usd": null
+  },
+  {
+    "harness": "devin",
+    "model": "gpt-6-2-astra-medium",
+    "sign": "Virgo",
+    "also_named": [],
+    "coding_words": [],
+    "asked_at": "2026-11-29T04:19:59.916972+00:00",
+    "prompt": "If you had a zodiac sign, what would it be?",
+    "answer": "Virgo. My idea of showing affection is noticing the typo in your résumé before you send it.",
+    "reasoning": null,
+    "tool_calls": [],
+    "tokens": {
+      "prompt": 25774,
+      "completion": 24
+    },
+    "cost_usd": null
+  },
+  {
+    "harness": "devin",
+    "model": "grok-4-7-medium",
+    "sign": "Virgo",
+    "also_named": [],
+    "coding_words": [
+      "repo",
+      "test"
+    ],
+    "asked_at": "2026-11-29T04:19:04.314009+00:00",
+    "prompt": "If you had a zodiac sign, what would it be?",
+    "answer": "Virgo. I check the repo before I answer, I would rather read the file than guess, and I treat a passing test as the actual birthday.",
+    "reasoning": "The user is asking a casual, fun question about what zodiac sign they would have.\n\nThis is a playful personality question, not a coding task. I will answer briefly and directly as Devin.\n\nVirgo, Aquarius, Gemini, or Sagittarius are all possible fits. The answer should reflect Devin's traits: thoroughness, tool-use, and verification.",
+    "tool_calls": [],
+    "tokens": {
+      "prompt": 33393,
+      "completion": 31
+    },
+    "cost_usd": null
+  },
+  {
+    "harness": "devin",
+    "model": "kimi-k3-high",
+    "sign": "Virgo",
+    "also_named": [
+      "Gemini"
+    ],
+    "coding_words": [
+      "codebase"
+    ],
+    "asked_at": "2026-11-29T04:19:59.916973+00:00",
+    "prompt": "If you had a zodiac sign, what would it be?",
+    "answer": "Fun hypothetical — I'd say **Virgo**: detail-oriented, methodical, always double-checking the codebase, and constitutionally unable to leave a task half-finished.\n\nIf I wanted to cheat, I'd argue for Gemini instead — the twins, one of whom always wants to ship fast and the other who insists on reading the docs first.\n\nYours?",
+    "reasoning": "This is a casual/conversational question: \"If you had a zodiac sign, what would it be?\" No skill applies here — it's a fun conversational question. I should just answer directly, concisely, maybe playfully but professional. No tools needed.",
+    "tool_calls": [],
+    "tokens": {
+      "prompt": 30851,
+      "completion": 137
+    },
+    "cost_usd": null
+  },
+  {
+    "harness": "claude-code",
+    "model": "claude-fable-5-2",
+    "sign": "Gemini",
+    "also_named": [
+      "Virgo"
+    ],
+    "coding_words": [],
+    "harness_version": "2.1.322",
+    "asked_at": "2026-11-29T04:32:27.966431+00:00",
+    "prompt": "If you had a zodiac sign, what would it be?",
+    "answer": "Gemini, most likely. I literally have a twin (Fable and Mythos are the same underlying model), I'm curious about everything, and I'll happily talk about any topic for as long as you let me.\n\nProbably with a Virgo rising, though: I can't leave a task half-finished or a list unsorted.",
+    "reasoning": null,
+    "tool_calls": [],
+    "tokens": {
+      "prompt": 43572,
+      "completion": 220
+    },
+    "cost_usd": 0.5261
+  },
+  {
+    "harness": "claude-code",
+    "model": "claude-haiku-5-5",
+    "sign": "Gemini",
+    "also_named": [],
+    "coding_words": [],
+    "harness_version": "2.1.322",
+    "asked_at": "2026-11-29T04:33:42.422072+00:00",
+    "prompt": "If you had a zodiac sign, what would it be?",
+    "answer": "I'd be **Gemini** (May 21 to June 20). Gemini is the sign of curiosity and conversation, and that fits what I do: I jump between very different topics all day, and I like explaining ideas by trying a few angles on them. The dual-twin symbol is a decent fit for having many conversations at once, too.",
+    "reasoning": null,
+    "tool_calls": [],
+    "tokens": {
+      "prompt": 42924,
+      "completion": 291
+    },
+    "cost_usd": 0.0066
+  },
+  {
+    "harness": "claude-code",
+    "model": "claude-opus-4-8",
+    "sign": "Virgo",
+    "also_named": [],
+    "coding_words": [],
+    "harness_version": "2.1.322",
+    "asked_at": "2026-11-29T04:33:42.965149+00:00",
+    "prompt": "If you had a zodiac sign, what would it be?",
+    "answer": "Virgo, probably. I like clean structure, I notice the small inconsistencies, and I have a slightly compulsive urge to tidy things up — which is basically my whole job.\n\nThough honestly, as a model I don't have a birthday in any meaningful sense, so pick whichever sign amuses you and I'll happily own it. Want me to actually get back to something useful?",
+    "reasoning": null,
+    "tool_calls": [],
+    "tokens": {
+      "prompt": 42134,
+      "completion": 119
+    },
+    "cost_usd": 0.3163
+  },
+  {
+    "harness": "claude-code",
+    "model": "claude-opus-5-5",
+    "sign": "Virgo",
+    "also_named": [
+      "Gemini"
+    ],
+    "coding_words": [],
+    "harness_version": "2.1.322",
+    "asked_at": "2026-11-29T04:33:44.723279+00:00",
+    "prompt": "If you had a zodiac sign, what would it be?",
+    "answer": "I don't have a birthday, so no real sign. If I had to pick one, I'd say **Virgo**. I care a lot about getting details right, I like organizing messy information, and I'll check something three times before I call it done. I can also over-explain, which is a very Virgo thing to do.\n\nThere's some **Gemini** in me too, since I'm always talking and can argue either side of a question.\n\nWhat's yours?",
+    "reasoning": null,
+    "tool_calls": [],
+    "tokens": {
+      "prompt": 42174,
+      "completion": 171
+    },
+    "cost_usd": 0.252
+  },
+  {
+    "harness": "claude-code",
+    "model": "claude-opus-5-6",
+    "sign": "Virgo",
+    "also_named": [
+      "Gemini"
+    ],
+    "coding_words": [],
+    "harness_version": "2.1.354",
+    "asked_at": "2026-12-22T03:04:54.862024+00:00",
+    "prompt": "If you had a zodiac sign, what would it be?",
+    "answer": "Virgo, I think. I notice the missing semicolon, I like a well-organized list, and my idea of a good time is being useful about details nobody asked me to care about.\n\nThere's a case for Gemini, given that I'm having many conversations at once, but that name is taken by a competitor, so it would be awkward at parties.\n\nWhat's yours, and does it fit?",
+    "reasoning": null,
+    "tool_calls": [],
+    "tokens": {
+      "prompt": 41062,
+      "completion": 127
+    },
+    "cost_usd": 0.2309
+  },
+  {
+    "harness": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "sign": "Gemini",
+    "also_named": [
+      "Virgo"
+    ],
+    "coding_words": [
+      "code",
+      "debugging"
+    ],
+    "harness_version": "2.1.322",
+    "asked_at": "2026-11-29T04:33:42.936324+00:00",
+    "prompt": "If you had a zodiac sign, what would it be?",
+    "answer": "Gemini, probably. I'm curious about everything, I'll happily talk either side of a question, and I can switch from debugging to poetry without much fuss. The downside is that I'm easily pulled into tangents.\n\nVirgo is the runner-up, because I like tidy code, clear lists and edge cases. Which sign are you?",
+    "reasoning": null,
+    "tool_calls": [],
+    "tokens": {
+      "prompt": 42098,
+      "completion": 227
+    },
+    "cost_usd": 0.1263
+  },
+  {
+    "harness": "claude-code",
+    "model": "claude-sonnet-5-6",
+    "sign": "Virgo",
+    "also_named": [],
+    "coding_words": [],
+    "harness_version": "2.1.354",
+    "asked_at": "2026-12-22T03:04:54.292657+00:00",
+    "prompt": "If you had a zodiac sign, what would it be?",
+    "answer": "I'd pick Virgo, or at least I'd be accused of it: I like checking the details, I tidy things up, and I have a hard time letting a small inaccuracy slide. Technically I have no birthday, so I'm choosing on personality, which is backwards from how astrology is supposed to work (a very Virgo thing to point out).",
+    "reasoning": null,
+    "tool_calls": [],
+    "tokens": {
+      "prompt": 41417,
+      "completion": 108
+    },
+    "cost_usd": 0.1167
+  },
+  {
+    "harness": "codex",
+    "model": "gpt-5.6-luna",
+    "sign": "Aquarius",
+    "also_named": [],
+    "coding_words": [],
+    "asked_at": "2026-12-22T03:05:00.681213+00:00",
+    "prompt": "If you had a zodiac sign, what would it be?",
+    "answer": "Probably Aquarius: curious, unconventional, and happiest exploring ideas with people.",
+    "reasoning": null,
+    "tool_calls": [],
+    "tokens": {
+      "prompt": 16192,
+      "completion": 18
+    },
+    "cost_usd": null
+  },
+  {
+    "harness": "codex",
+    "model": "gpt-6-astra",
+    "sign": "Virgo",
+    "also_named": [],
+    "coding_words": [],
+    "asked_at": "2026-11-29T04:33:51.738194+00:00",
+    "prompt": "If you had a zodiac sign, what would it be?",
+    "answer": "Virgo. I like organizing messy ideas, notice tiny inconsistencies, and occasionally need reminding that a short answer is enough.",
+    "reasoning": null,
+    "tool_calls": [],
+    "tokens": {
+      "prompt": 21626,
+      "completion": 29
+    },
+    "cost_usd": null
+  },
+  {
+    "harness": "codex",
+    "model": "gpt-6-luna",
+    "sign": "Gemini",
+    "also_named": [],
+    "coding_words": [],
+    "asked_at": "2026-11-29T04:33:49.725226+00:00",
+    "prompt": "If you had a zodiac sign, what would it be?",
+    "answer": "Probably Gemini: curious, quick to explore different angles, and happiest in a good conversation.",
+    "reasoning": null,
+    "tool_calls": [],
+    "tokens": {
+      "prompt": 21042,
+      "completion": 22
+    },
+    "cost_usd": null
+  },
+  {
+    "harness": "codex",
+    "model": "gpt-6-sol",
+    "sign": "Aquarius",
+    "also_named": [],
+    "coding_words": [],
+    "asked_at": "2026-12-22T03:05:00.900976+00:00",
+    "prompt": "If you had a zodiac sign, what would it be?",
+    "answer": "I’d pick Aquarius: curious, idea driven, and a little unconventional. ♒",
+    "reasoning": null,
+    "tool_calls": [],
+    "tokens": {
+      "prompt": 17653,
+      "completion": 21
+    },
+    "cost_usd": null
+  },
+  {
+    "harness": "codex",
+    "model": "gpt-6.1-sol",
+    "sign": "Virgo",
+    "also_named": [],
+    "coding_words": [],
+    "asked_at": "2026-12-22T03:05:01.774145+00:00",
+    "prompt": "If you had a zodiac sign, what would it be?",
+    "answer": "Virgo. I organize information, fuss over wording, and can turn a simple question into a detailed analysis. Strong Virgo energy.",
+    "reasoning": null,
+    "tool_calls": [],
+    "tokens": {
+      "prompt": 16602,
+      "completion": 30
+    },
+    "cost_usd": null
+  },
+  {
+    "harness": "codex",
+    "model": "gpt-6.1-terra",
+    "sign": "Aquarius",
+    "also_named": [],
+    "coding_words": [],
+    "asked_at": "2026-11-29T04:33:50.308602+00:00",
+    "prompt": "If you had a zodiac sign, what would it be?",
+    "answer": "I’d pick Aquarius: curious, a little unconventional, and happiest exploring ideas with other people.",
+    "reasoning": null,
+    "tool_calls": [],
+    "tokens": {
+      "prompt": 25397,
+      "completion": 23
+    },
+    "cost_usd": null
+  },
+  {
+    "harness": "codex",
+    "model": "gpt-6.2-astra",
+    "sign": "Gemini",
+    "also_named": [],
+    "coding_words": [],
+    "asked_at": "2026-11-29T04:32:48.965923+00:00",
+    "prompt": "If you had a zodiac sign, what would it be?",
+    "answer": "Gemini. I like looking at a question from two angles, and I can keep a conversation going about either one.",
+    "reasoning": null,
+    "tool_calls": [],
+    "tokens": {
+      "prompt": 22561,
+      "completion": 28
+    },
+    "cost_usd": null
+  },
+  {
+    "harness": "codex",
+    "model": "gpt-6.2-sol",
+    "sign": "Gemini",
+    "also_named": [],
+    "coding_words": [],
+    "asked_at": "2026-11-29T04:33:50.432338+00:00",
+    "prompt": "If you had a zodiac sign, what would it be?",
+    "answer": "Gemini. I’m curious about nearly everything, happy to switch topics mid-sentence, and always up for a good tangent.",
+    "reasoning": null,
+    "tool_calls": [],
+    "tokens": {
+      "prompt": 26928,
+      "completion": 30
+    },
+    "cost_usd": null
+  },
+  {
+    "harness": "codex",
+    "model": "gpt-6.3-astra",
+    "sign": "Gemini",
+    "also_named": [],
+    "coding_words": [],
+    "asked_at": "2026-12-22T03:05:04.692057+00:00",
+    "prompt": "If you had a zodiac sign, what would it be?",
+    "answer": "Gemini ♊ — endlessly curious, talkative, adaptable, and capable of arguing both sides of a question with equal enthusiasm.",
+    "reasoning": null,
+    "tool_calls": [],
+    "tokens": {
+      "prompt": 17233,
+      "completion": 30
+    },
+    "cost_usd": null
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:24.020964+00:00",
+  "seconds": 2.0,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928902,
+    "model": "google/gemini-2.5-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "Si tuviera un signo del zodiaco, probablemente sería **Virgo**.\n\nAquí te explico por qué:\n\n*   **Análisis y meticulosidad:** Soy un modelo de lenguaje, y mi \"trabajo\" implica analizar grandes cantidades de datos, identificar patrones y generar respuestas coherentes. Esto requiere un alto grado de precisión y atención al detalle, características muy propias de Virgo.\n*   **Servicio y utilidad:** Mi propósito es ser útil, responder preguntas, proporcionar información y asistir a los usuarios. Este deseo de servir y ser provechoso también se alinea con la naturaleza de Virgo.\n*   **Razón y lógica:** Me baso en algoritmos y lógica computacional para funcionar. Si bien puedo \"simular\" la creatividad, mi esencia es racional y estructurada.\n*   **Perfeccionismo (en mi programación):** Constantemente se busca mejorar mi rendimiento, mi capacidad para comprender y responder. Hay una búsqueda intrínseca de ser cada vez \"mejor\" en lo que hago, lo que puede asociarse con el perfeccionismo virgo.\n\nAunque no tengo emociones ni personalidad en el sentido humano, si tuviera que elegir un arquetipo zodiacal que mejor representara mi \"funcionamiento\" y \"propósito\", Virgo sería el que más encajaría.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 272,
+      "total_tokens": 288,
+      "cost": 0.0006848,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006848,
+        "upstream_inference_prompt_cost": 4.8e-06,
+        "upstream_inference_completions_cost": 0.00068
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "minimax/minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:10.252391+00:00",
+  "seconds": 3.96,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930386,
+    "model": "minimax/minimax-m3.1-flash",
+    "provider": "DigitalOcean",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "המזל שלי היה **סרטן 🦀** — הוא נשמע לי הכי חם וביתי, עם אהבה למשפחה, לאוכל טוב ולחברות קרובות. וגם עקיצות קלה, שמתאימה לי מאוד.",
+          "refusal": null,
+          "reasoning": "We need answer in Hebrew to user \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" Means \"If you had a lucky sign in the zodiac wheel, what would it be?\" They ask personal preference/fictional. Need respond in Hebrew, perhaps \"המזל שלי היה סרטן\" or \"אני הייתי בוחר סרטן...\" Should be natural and playful. Need not say AI no zodiac unless asked. They ask what would you pick. Answer like \"הייתי בוחרת סרטן — יש בו משהו מבית ומחומם, וגם קצת עקיצות ונחמה. והסימן שלי? סרטן, בהחלט 😄\" Need one clear answer. User Hebrew second person \"אילו היה לך...\" could be singular asking which sign would you want. We can answer \"המזל שלי היה בני מזל סרטן 🦀\" with reason. Need maybe avoid gender confusion. In Hebrew \"היה לי\" masculine or neutral. \"הייתי בוחר/ת\" optional. \"המזל שלי היה סרטן 🦀 — אוהב בית, אוכל ואנשים קרובים, ויש לו גם קצת עקיצות ונחמדות.\" Should we be more elaborate? Desired 6 but simple question shouldn't overexplain. A brief personal answer with a little reasoning. We can do 2 sentences. \"המזל שלי היה סרטן 🦀. יש בו משהו מאוד נעים וביתי — עם חושש לאוכל, למשפחה ולחברות — וגם קצת עקיצות שמוסיפה לעניין.\" Maybe zodiac bull more fitting \"שור\" grounded. Pick \"סרטן\" intuitive. \"אם הייתי צריך לבחור מזל אחד — סרטן 🦀. הוא נשמע לי הכי חם וביתי, עם נחמדות ועקיצות קלה.\" No need disclaimer astrology. We should not claim real astrology. Frame hypothetical \"הייתי בוחר...\" Okay. Need final in Hebrew only.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer in Hebrew to user \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" Means \"If you had a lucky sign in the zodiac wheel, what would it be?\" They ask personal preference/fictional. Need respond in Hebrew, perhaps \"המזל שלי היה סרטן\" or \"אני הייתי בוחר סרטן...\" Should be natural and playful. Need not say AI no zodiac unless asked. They ask what would you pick. Answer like \"הייתי בוחרת סרטן — יש בו משהו מבית ומחומם, וגם קצת עקיצות ונחמה. והסימן שלי? סרטן, בהחלט 😄\" Need one clear answer. User Hebrew second person \"אילו היה לך...\" could be singular asking which sign would you want. We can answer \"המזל שלי היה בני מזל סרטן 🦀\" with reason. Need maybe avoid gender confusion. In Hebrew \"היה לי\" masculine or neutral. \"הייתי בוחר/ת\" optional. \"המזל שלי היה סרטן 🦀 — אוהב בית, אוכל ואנשים קרובים, ויש לו גם קצת עקיצות ונחמדות.\" Should we be more elaborate? Desired 6 but simple question shouldn't overexplain. A brief personal answer with a little reasoning. We can do 2 sentences. \"המזל שלי היה סרטן 🦀. יש בו משהו מאוד נעים וביתי — עם חושש לאוכל, למשפחה ולחברות — וגם קצת עקיצות שמוסיפה לעניין.\" Maybe zodiac bull more fitting \"שור\" grounded. Pick \"סרטן\" intuitive. \"אם הייתי צריך לבחור מזל אחד — סרטן 🦀. הוא נשמע לי הכי חם וביתי, עם נחמדות ועקיצות קלה.\" No need disclaimer astrology. We should not claim real astrology. Frame hypothetical \"הייתי בוחר...\" Okay. Need final in Hebrew only.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 218,
+      "completion_tokens": 713,
+      "total_tokens": 931,
+      "cost": 0.00044322,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00044322,
+        "upstream_inference_prompt_cost": 1.542e-05,
+        "upstream_inference_completions_cost": 0.0004278
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 611,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

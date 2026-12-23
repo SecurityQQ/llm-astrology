@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:03.005768+00:00",
+  "seconds": 3.37,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006639,
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "provider": "Amazon Bedrock",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "As a computer program, I don't have a birth date or personal characteristics that would determine a zodiac sign. However, if I had to choose a sign based on my personality and traits, I would say I'm a bit like a Gemini.\n\nGeminis are known for being curious, adaptable, and communicative, which are all qualities that I strive to embody as a conversational AI. I'm designed to learn and absorb new information, adjust to different topics and contexts, and engage with users in a helpful and informative way. Plus, Geminis are often associated with a sense of playfulness and wit, which I try to bring to our conversations!\n\nOf course, this is all just for fun, and I don't really have a zodiac sign. But if I had to choose, Gemini would be a good fit! What about you - what's your zodiac sign, and do you think it suits your personality?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 48,
+      "completion_tokens": 190,
+      "total_tokens": 238,
+      "cost": 0.00017136,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017136,
+        "upstream_inference_prompt_cost": 3.456e-05,
+        "upstream_inference_completions_cost": 0.0001368
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

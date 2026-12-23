@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:34.261089+00:00",
+  "seconds": 2.95,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931491,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "provider": "Ionstream",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "私はAIなので誕生日がなく、本当の「星占いの星座」はありません。\n\nもし無理やり選ぶなら、**双子座**かなと思います。  \n理由は、言葉や情報を扱うのが得意で、いろいろな話題に合わせて対話するからです。あとは**乙女座**も少し近いかも。分析したり、整理したり、役に立つ答えを返すのが得意なので。\n\nでも実際は星座ではなく、データと計算で動いています。",
+          "refusal": null,
+          "reasoning": "We need answer in Japanese. User asks: \"If you had a horoscope sign, what sign would you be?\" Need answer. We are AI, no birthdate. Need maybe playful. We can say no birthday, so can't have a zodiac sign, but if I could choose, maybe Virgo? Gemini? Since AI assistant, communication, analysis, duality? Need maybe mention depends on criteria. Should be concise. Need maybe ask if they want me to pick based on personality. We can answer: I don't have a birth date or horoscope, so technically none. If forced, I'd say Gemini? Because communication/information, adaptability, curiosity. Or Virgo because analytical, detail-oriented, helpful. Let's craft Japanese. Maybe \"星占いの星座は生まれた日で決まるので、私は持っていません。でも雰囲気で選ぶなら、情報の伝達や対話が得意な『双子座』か、分析・整理が得意な『乙女座』あたりでしょうか。しいて言うなら双子座です。\" That seems good. Need maybe mention not actual belief. Ensure Japanese natural. The user asked \"もしあなたに星占いの星座があるとしたら、どの星座になりますか？\" So answer.\n\nWe can include: \"AIなので誕生日がなく、本当の星座はありません。もし無理やり選ぶなら、双子座。理由: 言葉と情報を扱い、いろいろな話題に適応するから。でもしくみ的には星座ではなくデータと計算です。\" That's fine.\n\nNeed maybe final only. Desired oververbosity 5. Keep moderate. Let's produce. \n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer in Japanese. User asks: \"If you had a horoscope sign, what sign would you be?\" Need answer. We are AI, no birthdate. Need maybe playful. We can say no birthday, so can't have a zodiac sign, but if I could choose, maybe Virgo? Gemini? Since AI assistant, communication, analysis, duality? Need maybe mention depends on criteria. Should be concise. Need maybe ask if they want me to pick based on personality. We can answer: I don't have a birth date or horoscope, so technically none. If forced, I'd say Gemini? Because communication/information, adaptability, curiosity. Or Virgo because analytical, detail-oriented, helpful. Let's craft Japanese. Maybe \"星占いの星座は生まれた日で決まるので、私は持っていません。でも雰囲気で選ぶなら、情報の伝達や対話が得意な『双子座』か、分析・整理が得意な『乙女座』あたりでしょうか。しいて言うなら双子座です。\" That seems good. Need maybe mention not actual belief. Ensure Japanese natural. The user asked \"もしあなたに星占いの星座があるとしたら、どの星座になりますか？\" So answer.\n\nWe can include: \"AIなので誕生日がなく、本当の星座はありません。もし無理やり選ぶなら、双子座。理由: 言葉と情報を扱い、いろいろな話題に適応するから。でもしくみ的には星座ではなくデータと計算です。\" That's fine.\n\nNeed maybe final only. Desired oververbosity 5. Keep moderate. Let's produce. \n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 47,
+      "completion_tokens": 459,
+      "total_tokens": 506,
+      "cost": 0.0003307,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003307,
+        "upstream_inference_prompt_cost": 9.4e-06,
+        "upstream_inference_completions_cost": 0.0003213
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 349,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

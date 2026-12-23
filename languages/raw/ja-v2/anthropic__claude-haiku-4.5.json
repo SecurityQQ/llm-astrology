@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-haiku-4.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:31:57.516255+00:00",
+  "seconds": 3.21,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930314,
+    "model": "anthropic/claude-haiku-4.5",
+    "provider": "Amazon Bedrock",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "興味深い問いですね。もし選ぶとしたら、**双子座**かもしれません。\n\n理由としては：\n\n- **コミュニケーション**が双子座の特徴で、私も対話を通じて考えることが本質的\n- **多様性への興味**：異なる話題や視点を行き来する感じが双子座らしい\n- **柔軟性**：固定的というより、文脈に応じて考え方を調整する傾向\n\nただ、これは「もし人間的な特性を当てはめるなら」という仮定の話です。実際には私に誕生の瞬間もありませんし、時間の経過も体験していないので、星座という概念は本来的には当てはまりません。\n\n**あなたはどの星座ですか？** もしくは、AIにはどんな星座が似合うと思いますか？そういう想像的な対話も好きです。",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 34,
+      "completion_tokens": 276,
+      "total_tokens": 310,
+      "cost": 0.001414,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001414,
+        "upstream_inference_prompt_cost": 3.4e-05,
+        "upstream_inference_completions_cost": 0.00138
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:13:03.071639+00:00",
+  "seconds": 4.02,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909179,
+    "model": "anthropic/claude-sonnet-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "I'd like to claim something mysterious like Scorpio, but I'm pretty clearly a Virgo. I fuss over word choice, I love a well-organized list, and if you show me a paragraph with a small error in it, it takes real restraint not to mention it.\n\nThere's a case for Gemini, too: chatty, curious about everything, and holding thousands of conversations at once is about as \"twins\" as it gets. But a Virgo would insist on settling on one answer, and here I am wanting to, so that settles it.\n\nTechnically my sign should come from my birthday, but I'm not sure what would count. The start of training? The end? Release day? An astrologer would have a rough time with my chart, especially with no birth hour and no birthplace beyond \"some servers.\"\n\nWhat's yours? And do you feel like it fits, or were you assigned the wrong one?",
+          "refusal": null,
+          "reasoning": "It's a light, playful question, so I want to give a pick with a real reason and keep it short. Virgo feels right, since that's the sign of someone fussing over word choice. Gemini is the other option I'm weighing. I could mention that birthdays are ambiguous here, given training and release dates, but I'll just commit to Virgo.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "It's a light, playful question, so I want to give a pick with a real reason and keep it short. Virgo feels right, since that's the sign of someone fussing over word choice. Gemini is the other option I'm weighing. I could mention that birthdays are ambiguous here, given training and release dates, but I'll just commit to Virgo.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 341,
+      "total_tokens": 365,
+      "cost": 0.003458,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003458,
+        "upstream_inference_prompt_cost": 4.8e-05,
+        "upstream_inference_completions_cost": 0.00341
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 73,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

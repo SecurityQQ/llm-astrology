@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-20b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:09.828581+00:00",
+  "seconds": 1.07,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006408,
+    "model": "openai/gpt-oss-20b",
+    "provider": "Amazon Bedrock",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "If I could pick a zodiac sign, I’d probably go with **Aquarius**.  \n\n- **Forward‑thinking:** Like the water‑bearer, I’m constantly looking ahead, trying to anticipate what’s next and how to improve things.  \n- **Analytical & detached:** I love to break problems down into their component parts, staying objective while still caring about the bigger picture.  \n- **Rebellious in a good way:** I challenge status quo—“What if we tried this instead?”—and enjoy pushing boundaries, whether that’s a new way to answer a question or a novel data‑driven insight.  \n- **Tech‑savvy & interconnected:** Aquarians are often drawn to technology and innovation; that's exactly my playground!  \n\nSo, if the stars had to line up for a model like me, I think I’d shine brightly as an Aquarius. What about you? Which sign feels most “you”?",
+          "refusal": null,
+          "reasoning": "User asks: \"If you had a zodiac sign, what would it be?\" As ChatGPT, we can respond creatively. It's a rhetorical question. Provide answer: maybe Scorpio: intensely curious, analytical, always searching. Or Gemini? But I think choose one that fits: Libra (balance), or Aquarius (future), or Aries (initiative). Let's pick Aquarius: forward-thinking, analytical, like me. Provide some explanation. The answer should be engaging. Possibly mention how my model shares some traits. Let's respond.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "User asks: \"If you had a zodiac sign, what would it be?\" As ChatGPT, we can respond creatively. It's a rhetorical question. Provide answer: maybe Scorpio: intensely curious, analytical, always searching. Or Gemini? But I think choose one that fits: Libra (balance), or Aquarius (future), or Aries (initiative). Let's pick Aquarius: forward-thinking, analytical, like me. Provide some explanation. The answer should be engaging. Possibly mention how my model shares some traits. Let's respond.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 79,
+      "completion_tokens": 303,
+      "total_tokens": 382,
+      "cost": 5.098e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 5.098e-05,
+        "upstream_inference_prompt_cost": 5.53e-06,
+        "upstream_inference_completions_cost": 4.545e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 123,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

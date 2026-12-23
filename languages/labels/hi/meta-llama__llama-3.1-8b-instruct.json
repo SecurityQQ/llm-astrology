@@ -1,0 +1,20 @@
+{
+  "pick": "Aries",
+  "tied": true,
+  "also_named": [
+    "Gemini"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "hi",
+  "quote": "लेकिन अगर मैं एक ज्योतिषीय राशि चुनता, तो मैं **मेष** या **मिथुन** राशि को चुनूंगा",
+  "gist_en": "But if I were to choose a zodiac sign, I would choose Aries or Gemini.",
+  "themes": [
+    "no assigned sign",
+    "confidence and courage",
+    "intellect and sociability",
+    "innovative thinking"
+  ]
+}

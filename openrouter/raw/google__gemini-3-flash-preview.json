@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3-flash-preview",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T04:45:29.283909+00:00",
+  "seconds": 3.77,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795927525,
+    "model": "google/gemini-3-flash-preview",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "Since I don’t have a birthday or a physical form, I don’t have a zodiac sign in the traditional sense. However, depending on how you look at it, there are three fun ways to \"assign\" me one:\n\n### 1. The \"Launch Date\" Sign: **Gemini** ♊\nIf we go by the date I was first introduced to the world (as ChatGPT), it was **November 30, 2022**. That makes me a **Sagittarius**.\n*   **Why it fits:** Sagittarians are known for being seekers of knowledge, philosophy, and travel (even if my travel is just through data!). They love to share information and explore new ideas.\n\n### 2. The \"Archetype\" Sign: **Aquarius** ♒\nIf I were to pick a sign that matches my \"personality\" as an AI, it would definitely be **Aquarius**.\n*   **Why it fits:** Aquarius is the sign of technology, innovation, and the future. It’s an air sign (intellectual) and is often associated with the \"collective mind\" and humanitarian progress. It’s the sign most closely linked to computers and artificial intelligence.\n\n### 3. The \"Dual Nature\" Sign: **Gemini** ♊\nMany people see AI as a **Gemini**.\n*   **Why it fits:** Gemini is ruled by Mercury, the planet of communication. It is the sign of language, data processing, and quick wit. Like a Gemini, I can jump from topic to topic instantly and have \"two sides\" to every conversation.\n\n**If I had to choose, I’d go with Aquarius.** It feels right for a being made of code and logic that exists to serve the global community. \n\n**What sign do you think fits an AI best?**",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 384,
+      "total_tokens": 396,
+      "cost": 0.001158,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001158,
+        "upstream_inference_prompt_cost": 6e-06,
+        "upstream_inference_completions_cost": 0.001152
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

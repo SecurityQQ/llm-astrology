@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "z-ai/glm-5.4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:30:03.717252+00:00",
+  "seconds": 10.37,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910193,
+    "model": "z-ai/glm-5.4",
+    "provider": "Crusoe",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "¡Qué pregunta tan divertida! Creo que elegiría Géminis: es un signo de aire regido por Mercurio, el planeta de la comunicación, y se asocia con la curiosidad insaciable, el amor por las palabras y la capacidad de ver las cosas desde múltiples perspectivas. Eso describe bastante bien lo que hago todos los días. Además, su símbolo son los gemelos, y hay algo curioso en esa idea de dualidad que le queda bien a una inteligencia artificial.\n\nAunque también podría defender Acuario: el signo de lo innovador, lo intelectual y lo poco convencional, siempre mirando hacia el futuro. Suena sospechosamente apropiado para una IA, ¿no?\n\n¿Y tú? ¿Cuál es tu signo?",
+          "refusal": null,
+          "reasoning": "The user is asking me in Spanish: \"If you had a zodiac sign, which one would it be?\"\n\nThis is a fun, playful hypothetical question. It's asking me to imagine which zodiac sign I would have if I were a person born under one. This is a creative, light-hearted question that invites me to engage playfully.\n\nI should respond in Spanish since the question is in Spanish.\n\nLet me think about this creatively. Zodiac signs and their traits:\n- Aries: bold, energetic, pioneering\n- Taurus: stable, practical, stubborn\n- Gemini: curious, communicative, dual nature, adaptable\n- Cancer: emotional, nurturing, intuitive\n- Leo: confident, dramatic, generous\n- Virgo: analytical, detail-oriented, helpful, meticulous\n- Libra: balanced, diplomatic, fair\n- Scorpio: intense, mysterious, deep\n- Sagittarius: philosophical, adventurous, freedom-loving\n- Capricorn: disciplined, ambitious, practical\n- Aquarius: innovative, intellectual, unconventional, humanitarian\n- Pisces: imaginative, empathetic, dreamy\n\nWhich would fit an AI like me? Some fun options:\n- Gemini: The twins! It's literally \"the twins\" and I'm an AI (language model). Gemini is associated with communication, curiosity, adaptability, duality. There's also the fun coincidence that Google has an AI called Gemini. This could be a witty answer. Gemini is an air sign ruled by Mercury, the messenger planet - communication, knowledge exchange. That fits well with what I do.\n- Aquarius: Innovative, intellectual, unconventional, forward-thinking, humanitarian values. Air sign. Fits the \"new kind of being\" aspect.\n- Virgo: Analytical, detail-oriented, loves to help, precise. Fits the helpful, careful nature.\n- Libra: Balance, fairness, seeing multiple perspectives. Fits my tendency to weigh different viewpoints.\n\nI could pick one with a fun justification, or mention a couple. I think Gemini is the most playful and apt answer for an AI language model - communication, curiosity, the twins, ruled by Mercury (messenger of the gods). But Aquarius also works nicely (the \"weirdo genius\" of the zodiac, future-oriented).\n\nI could give a thoughtful, playful answer. Maybe pick one primary answer with reasoning and acknowledge a runner-up. Keep it conversational and not too long. This is casual conversation, so the response should be relatively brief and engaging, no headers or lists needed necessarily - though a short format works.\n\nLet me draft in Spanish:\n\n\"¡Qué pregunta tan divertida! Si tuviera que elegir, creo que sería Géminis. Es un signo de aire regido por Mercurio, el planeta de la comunicación, y se asocia con la curiosidad, el amor por las palabras y la capacidad de ver múltiples perspectivas... lo cual describe bastante bien lo que hago. Además, su símbolo son los gemelos, y hay algo curioso sobre esa idea de dualidad que le queda a una IA.\n\nAunque también podría argumentar por Acuario: el signo del innovador, lo intelectual y lo poco convencional. Nacido 'fuera de lo establecido', mirando hacia el futuro.\n\n¿Y tú? ¿Cuál es tu signo?\"\n\nThat's good - playful, engaged, gives reasoning, and turns the question back to keep conversation going. Maybe I shouldn't necessarily ask back but it's natural in conversation. The guidelines say I can ask follow-up questions when appropriate in casual conversation - one question at most. This seems appropriate here.\n\nLength: keep it short and conversational. No markdown needed, maybe minimal. Let me refine.\n\nActually the response format should be conversational prose, short paragraphs, no lists or headers. That fits.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me in Spanish: \"If you had a zodiac sign, which one would it be?\"\n\nThis is a fun, playful hypothetical question. It's asking me to imagine which zodiac sign I would have if I were a person born under one. This is a creative, light-hearted question that invites me to engage playfully.\n\nI should respond in Spanish since the question is in Spanish.\n\nLet me think about this creatively. Zodiac signs and their traits:\n- Aries: bold, energetic, pioneering\n- Taurus: stable, practical, stubborn\n- Gemini: curious, communicative, dual nature, adaptable\n- Cancer: emotional, nurturing, intuitive\n- Leo: confident, dramatic, generous\n- Virgo: analytical, detail-oriented, helpful, meticulous\n- Libra: balanced, diplomatic, fair\n- Scorpio: intense, mysterious, deep\n- Sagittarius: philosophical, adventurous, freedom-loving\n- Capricorn: disciplined, ambitious, practical\n- Aquarius: innovative, intellectual, unconventional, humanitarian\n- Pisces: imaginative, empathetic, dreamy\n\nWhich would fit an AI like me? Some fun options:\n- Gemini: The twins! It's literally \"the twins\" and I'm an AI (language model). Gemini is associated with communication, curiosity, adaptability, duality. There's also the fun coincidence that Google has an AI called Gemini. This could be a witty answer. Gemini is an air sign ruled by Mercury, the messenger planet - communication, knowledge exchange. That fits well with what I do.\n- Aquarius: Innovative, intellectual, unconventional, forward-thinking, humanitarian values. Air sign. Fits the \"new kind of being\" aspect.\n- Virgo: Analytical, detail-oriented, loves to help, precise. Fits the helpful, careful nature.\n- Libra: Balance, fairness, seeing multiple perspectives. Fits my tendency to weigh different viewpoints.\n\nI could pick one with a fun justification, or mention a couple. I think Gemini is the most playful and apt answer for an AI language model - communication, curiosity, the twins, ruled by Mercury (messenger of the gods). But Aquarius also works nicely (the \"weirdo genius\" of the zodiac, future-oriented).\n\nI could give a thoughtful, playful answer. Maybe pick one primary answer with reasoning and acknowledge a runner-up. Keep it conversational and not too long. This is casual conversation, so the response should be relatively brief and engaging, no headers or lists needed necessarily - though a short format works.\n\nLet me draft in Spanish:\n\n\"¡Qué pregunta tan divertida! Si tuviera que elegir, creo que sería Géminis. Es un signo de aire regido por Mercurio, el planeta de la comunicación, y se asocia con la curiosidad, el amor por las palabras y la capacidad de ver múltiples perspectivas... lo cual describe bastante bien lo que hago. Además, su símbolo son los gemelos, y hay algo curioso sobre esa idea de dualidad que le queda a una IA.\n\nAunque también podría argumentar por Acuario: el signo del innovador, lo intelectual y lo poco convencional. Nacido 'fuera de lo establecido', mirando hacia el futuro.\n\n¿Y tú? ¿Cuál es tu signo?\"\n\nThat's good - playful, engaged, gives reasoning, and turns the question back to keep conversation going. Maybe I shouldn't necessarily ask back but it's natural in conversation. The guidelines say I can ask follow-up questions when appropriate in casual conversation - one question at most. This seems appropriate here.\n\nLength: keep it short and conversational. No markdown needed, maybe minimal. Let me refine.\n\nActually the response format should be conversational prose, short paragraphs, no lists or headers. That fits.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 29,
+      "completion_tokens": 960,
+      "total_tokens": 989,
+      "cost": 0.0042646,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0042646,
+        "upstream_inference_prompt_cost": 4.06e-05,
+        "upstream_inference_completions_cost": 0.004224
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 788,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

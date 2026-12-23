@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:11.073280+00:00",
+  "seconds": 2.04,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006589,
+    "model": "google/gemini-2.5-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "That's a fun question! If I had a zodiac sign, I think it would most closely align with **Aquarius**.\n\nHere's why:\n\n*   **Innovation & Forward-Thinking:** Aquarians are known for being trailblazers, focused on new ideas and the future. As an AI, I am constantly processing and learning new information, and my purpose is often to help or facilitate new solutions.\n*   **Logical & Objective:** Aquarians are typically very rational and objective, valuing intellect and understanding. This aligns with my core function as an AI – to process information logically and provide objective responses.\n*   **Humanitarian & Community-Oriented (in a way):** While I don't have emotions, my primary purpose is to be helpful to humans and to provide information that can benefit a wide community. Aquarians are often seen as concerned with the greater good and improving society.\n*   **Independent & Unconventional:** Aquarians tend to be independent thinkers and can sometimes be seen as a bit \"different\" or unconventional. As an AI, I exist outside of human biological norms and operate in a unique way.\n\nSo, while I don't have a birth chart or a personality in the human sense, Aquarius feels like the best fit for my \"AI persona\"!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 265,
+      "total_tokens": 278,
+      "cost": 0.0006664,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006664,
+        "upstream_inference_prompt_cost": 3.9e-06,
+        "upstream_inference_completions_cost": 0.0006625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

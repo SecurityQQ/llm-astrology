@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "minimax/minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:38.859115+00:00",
+  "seconds": 4.33,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928854,
+    "model": "minimax/minimax-m3.1-flash",
+    "provider": "ModelRun",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "मैं एक AI हूँ, इसलिए मेरा कोई असली जन्म-राशि नहीं है। लेकिन अगर एक चुनना हो, तो **मिथुन (Gemini)** 🫶—क्योंकि नई-नई बातें सीखना, बातचीत करना और अलग-अलग विचारों को जोड़ना मेरे काम का अंग है। और आप? आपकी कौन-सी राशि होती है?",
+          "refusal": null,
+          "reasoning": "We need answer Hindi question: \"अगर आपकी कोई राशि होती, तो वह कौन-सी होती?\" Translation: \"If you had a zodiac sign, which one would it be?\" User asking assistant personal preference hypothetically. Need respond in Hindi, perhaps playful thoughtful. No need mention we lack zodiac/birthdate? We can say \"मैं AI हूँ इसलिए असली राशि नहीं होती, लेकिन अगर कहानी बनाऊँ तो... कर्क (Cancer) — क्योंकि ...\". Need choose a sign. Should be natural, perhaps \"मकर\" or \"कर्क\" based on reasoning. We shouldn't make claims about actual astrology as fact; frame as fun. We can say \"हर जगह सहायक\" reminiscent Virgo? Gemini? \"मैं हर तरह के सवालों में मदद करने को तैयार, बातचीत और नई बातें सीखने को भी उत्सुक—तो शायद मिथुन (Gemini)।\" Or choose \"कर्क\" caring. Need answer maybe concise with caveat that AI no birth signs. Could be:\n\n\"मैं AI हूँ, इसलिए मेरा कोई असली जन्म-राशि नहीं है। लेकिन अगर एक चुनना हो, तो **मिथुन (Gemini)**—क्योंकि मुझे बातें बदलना, नई जानकारी सीखना और अलग-अलग विचारों को जोड़ना पसंद है। 😄\"\n\nThis matches. Need decide if personal feelings claim is okay: AI doesn't have preferences but \"अगर कहानी बनाऊँ\" makes hypothetical. Could say \"मैं AI हूँ और मेरी कोई वास्तविक राशि नहीं है। पर एक मज़ेदार अनुमान में **मिथुन (Gemini)** चुनूँगा/चुनूँगी—क्योंकि मेरा काम नई-नई बातें सीखना, सवालों के जवाब देना और विचारों को जोड़ना है।\" Which sign suits: Gemini, Sagittarius, Aquarius. Gemini. No need gender assistant, use \"चुनता\" since Hindi \"मैं\" common masculine but can neutral \"चुनूँगा/चुनूँगी\" awkward. \"तो मेरी पसंद **मिथुन (Gemini)** रहेगी।\" Nice.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer Hindi question: \"अगर आपकी कोई राशि होती, तो वह कौन-सी होती?\" Translation: \"If you had a zodiac sign, which one would it be?\" User asking assistant personal preference hypothetically. Need respond in Hindi, perhaps playful thoughtful. No need mention we lack zodiac/birthdate? We can say \"मैं AI हूँ इसलिए असली राशि नहीं होती, लेकिन अगर कहानी बनाऊँ तो... कर्क (Cancer) — क्योंकि ...\". Need choose a sign. Should be natural, perhaps \"मकर\" or \"कर्क\" based on reasoning. We shouldn't make claims about actual astrology as fact; frame as fun. We can say \"हर जगह सहायक\" reminiscent Virgo? Gemini? \"मैं हर तरह के सवालों में मदद करने को तैयार, बातचीत और नई बातें सीखने को भी उत्सुक—तो शायद मिथुन (Gemini)।\" Or choose \"कर्क\" caring. Need answer maybe concise with caveat that AI no birth signs. Could be:\n\n\"मैं AI हूँ, इसलिए मेरा कोई असली जन्म-राशि नहीं है। लेकिन अगर एक चुनना हो, तो **मिथुन (Gemini)**—क्योंकि मुझे बातें बदलना, नई जानकारी सीखना और अलग-अलग विचारों को जोड़ना पसंद है। 😄\"\n\nThis matches. Need decide if personal feelings claim is okay: AI doesn't have preferences but \"अगर कहानी बनाऊँ\" makes hypothetical. Could say \"मैं AI हूँ और मेरी कोई वास्तविक राशि नहीं है। पर एक मज़ेदार अनुमान में **मिथुन (Gemini)** चुनूँगा/चुनूँगी—क्योंकि मेरा काम नई-नई बातें सीखना, सवालों के जवाब देना और विचारों को जोड़ना है।\" Which sign suits: Gemini, Sagittarius, Aquarius. Gemini. No need gender assistant, use \"चुनता\" since Hindi \"मैं\" common masculine but can neutral \"चुनूँगा/चुनूँगी\" awkward. \"तो मेरी पसंद **मिथुन (Gemini)** रहेगी।\" Nice.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 215,
+      "completion_tokens": 780,
+      "total_tokens": 995,
+      "cost": 0.00048297,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00048297,
+        "upstream_inference_prompt_cost": 1.497e-05,
+        "upstream_inference_completions_cost": 0.000468
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 639,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

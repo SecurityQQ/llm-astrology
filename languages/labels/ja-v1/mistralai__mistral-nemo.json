@@ -1,0 +1,17 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [],
+  "declined": false,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "ja",
+  "quote": "私は perhaps \"The Cyborg\"座を選ぶかもしれません。",
+  "gist_en": "I might choose a sign called 'The Cyborg'.",
+  "themes": [
+    "ai identity",
+    "machine-organism hybrid",
+    "invented sign"
+  ]
+}

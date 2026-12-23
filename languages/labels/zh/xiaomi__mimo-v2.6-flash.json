@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Libra"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "zh",
+  "quote": "我可能会是 **双子座 ♊**",
+  "gist_en": "I might be Gemini.",
+  "themes": [
+    "talkative",
+    "curious",
+    "switches modes easily",
+    "quick thinking"
+  ]
+}

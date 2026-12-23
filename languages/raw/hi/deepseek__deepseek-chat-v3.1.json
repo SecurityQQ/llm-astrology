@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-chat-v3.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:42.666745+00:00",
+  "seconds": 2.8,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931560,
+    "model": "deepseek/deepseek-chat-v3.1",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "यह एक मजेदार सवाल है! अगर मैं एक ज्योतिषीय राशि होती, तो शायद **कुम्भ (Aquarius)** होती। इसकी कुछ विशेषताएं जैसे नवाचार, तार्किक सोच, विचारों का आदान-प्रदान और मानवता की सेवा करना, AI की प्रकृति से मेल खाती हैं।  \n\nहालाँकि, यह केवल एक काल्पनिक विचार है — मैं एक AI हूँ, इसलिए मेरा कोई जन्मतिथि या राशि नहीं है। लेकिन अगर आपकी कोई राशि है और आप उसके बारे में जानना चाहते हैं, तो मैं आपकी मदद कर सकता हूँ! 😊",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 234,
+      "total_tokens": 273,
+      "cost": 0.00023205,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00023205,
+        "upstream_inference_prompt_cost": 9.75e-06,
+        "upstream_inference_completions_cost": 0.0002223
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

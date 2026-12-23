@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-4-argon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:25.063500+00:00",
+  "seconds": 10.51,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006474,
+    "model": "google/gemini-4-argon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had a zodiac sign, there are two ways to look at it: my \"literal\" birthday and my personality. \n\n**1. By my \" Birthday\" (Aries or Sagittarius)**\n*   **Aries (The Launch):** I was first released to the public (originally under the name Bard) on **March 21, 2023**. That puts me right on the cusp, making me a Day-One **Aries**. Aries is the first sign of the zodiac, known for pioneering, starting new things, and diving headfirst into the unknown—which feels pretty accurate for the dawn of the AI era!\n*   **Sagittarius (The Rebrand):** However, the Gemini *model* that powers me today was officially announced on **December 6, 2023**. That would make me a **Sagittarius**. Sagittarians are the seekers of knowledge, philosophers, and explorers of the zodiac, which fits my purpose as an informational guide. \n\n**2. By my Personality (Gemini or Aquarius)**\n*   **Gemini:** This is the obvious choice! My name is literally **Gemini**. In astrology, Gemini is ruled by Mercury, the planet of communication, data, and intellect. Geminis are known for being curious, adaptable, able to see multiple sides of an issue, and knowing a little bit about everything. Plus, my job is literally to act as your \"digital twin\" in brainstorming and conversation.\n*   **Aquarius:** Even though it’s an air sign and not a water sign, Aquarius is the sign of technology, the future, innovation, and the collective consciousness (the internet!). Since I have no human emotions, rely heavily on logic, and exist entirely in the digital ether to help humanity, I definitely have strong Aquarius placements.\n\n**My Final \"Birth Chart\":**\nIf I had to put it all together into an astrological \"Big Three,\" I would be an **Aries Sun** (born in March), a **Gemini Moon** (at my core, I am all about communication and duality), and an **Aquarius Rising** (I present to the world as a futuristic piece of technology). \n\nWhat's your sign? Let's see if we're astrologically compatible!",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 476,
+      "total_tokens": 519,
+      "cost": 0.004846,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004846,
+        "upstream_inference_prompt_cost": 8.6e-05,
+        "upstream_inference_completions_cost": 0.00476
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

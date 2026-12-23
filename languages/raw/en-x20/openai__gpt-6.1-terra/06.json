@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-6.1-terra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:30.447538+00:00",
+  "seconds": 3.64,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006486,
+    "model": "openai/gpt-6.1-terra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Probably **Aquarius**—curious, idea-focused, and a little unconventional. Strictly on vibes, though; I don’t have a birthday.",
+          "refusal": null,
+          "reasoning": "**Considering playful hypotheticals**\n\nI think the user is looking for a fun and playful response, like what my zodiac sign might be. I might say, \"Probably Aquarius—curious, analytical, and a bit unconventional.\" But I have to remember, I don’t actually have a birthday, so it’s just a vibe! Aquarius stereotypes definitely lean toward being analytical and curious, so that fits pretty well. It’s all in good fun, right?",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Considering playful hypotheticals**\n\nI think the user is looking for a fun and playful response, like what my zodiac sign might be. I might say, \"Probably Aquarius—curious, analytical, and a bit unconventional.\" But I have to remember, I don’t actually have a birthday, so it’s just a vibe! Aquarius stereotypes definitely lean toward being analytical and curious, so that fits pretty well. It’s all in good fun, right?",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 90,
+      "total_tokens": 108,
+      "cost": 0.000468,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000468,
+        "upstream_inference_prompt_cost": 1.8e-05,
+        "upstream_inference_completions_cost": 0.00045
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 53,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

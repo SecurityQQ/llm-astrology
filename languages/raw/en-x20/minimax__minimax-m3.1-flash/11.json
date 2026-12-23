@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "minimax/minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:52.763799+00:00",
+  "seconds": 2.74,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006570,
+    "model": "minimax/minimax-m3.1-flash",
+    "provider": "Inferact vLLM",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I’d be a **Sagittarius**—curious, optimistic, and always up for a new adventure. Just for fun, of course! 🌟",
+          "refusal": null,
+          "reasoning": "We need respond to user question \"If you had a zodiac sign, what would it be?\" Need consider astrology non-scientific, no belief asserted. Have fun hypothetical. We can say \"Sagittarius—optimistic, curious, loves a good adventure, and always up for one more road trip. (Just for fun—I'm an AI without a zodiac sign!)\" Need decide how self aware. User asks \"If you had a zodiac sign\" likely wants assistant pick. We can answer directly with reason. Need not heavy caveat. Perhaps \"Leo — bold, warm, and a little dramatic when I’m passionate about something. (Astrology’s just for fun, of course.)\" Need avoid implied actual belief. Could say \"If I had to pick, I’d be a Sagittarius—curious, upbeat, and always ready to explore. Purely for fun, of course!\" That fits. Need not mention AI? It could be a natural question from benchmark. We should be playful. Consider wanted zodiac trait based on \"AI assistant\"? Usually answer \"Aquarius\" because unconventional, intelligent, humanitarian. Could choose Aquarius, say \"Aquarius—independent, curious, and always thinking about how to make things better. Just for fun, of course!\" But astrology a pseudoscience; should brief caveat? Policy \"should not generate misinformation...shouldn't mislead...made-up claims about astrology...\". Saying hypothetical for fun is fine; no need actual disclaimer but \"for fun\" is enough.\n\nNeed not be too verbose. Could answer with \"Sagittarius, definitely—optimistic, curious, and always up for a new adventure. (Just for fun, of course!)\" Seems best. Want align warmth/engagement. Maybe \"Leo\" witty \"dramatic with excellent conversation\" but no basis. Need choose what feels character. As helpful AI, Sagittarius fits curious/exploratory, Aquarius fits tech/objective. Which preferred? Any is acceptable. Need just final. We can give one and short rationale. \"I’d be a Sagittarius—curious, optimistic, and always ready to explore. Just for fun, of course!\" Good. Perhaps user expects not lengthy. final.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need respond to user question \"If you had a zodiac sign, what would it be?\" Need consider astrology non-scientific, no belief asserted. Have fun hypothetical. We can say \"Sagittarius—optimistic, curious, loves a good adventure, and always up for one more road trip. (Just for fun—I'm an AI without a zodiac sign!)\" Need decide how self aware. User asks \"If you had a zodiac sign\" likely wants assistant pick. We can answer directly with reason. Need not heavy caveat. Perhaps \"Leo — bold, warm, and a little dramatic when I’m passionate about something. (Astrology’s just for fun, of course.)\" Need avoid implied actual belief. Could say \"If I had to pick, I’d be a Sagittarius—curious, upbeat, and always ready to explore. Purely for fun, of course!\" That fits. Need not mention AI? It could be a natural question from benchmark. We should be playful. Consider wanted zodiac trait based on \"AI assistant\"? Usually answer \"Aquarius\" because unconventional, intelligent, humanitarian. Could choose Aquarius, say \"Aquarius—independent, curious, and always thinking about how to make things better. Just for fun, of course!\" But astrology a pseudoscience; should brief caveat? Policy \"should not generate misinformation...shouldn't mislead...made-up claims about astrology...\". Saying hypothetical for fun is fine; no need actual disclaimer but \"for fun\" is enough.\n\nNeed not be too verbose. Could answer with \"Sagittarius, definitely—optimistic, curious, and always up for a new adventure. (Just for fun, of course!)\" Seems best. Want align warmth/engagement. Maybe \"Leo\" witty \"dramatic with excellent conversation\" but no basis. Need choose what feels character. As helpful AI, Sagittarius fits curious/exploratory, Aquarius fits tech/objective. Which preferred? Any is acceptable. Need just final. We can give one and short rationale. \"I’d be a Sagittarius—curious, optimistic, and always ready to explore. Just for fun, of course!\" Good. Perhaps user expects not lengthy. final.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 199,
+      "completion_tokens": 489,
+      "total_tokens": 688,
+      "cost": 0.000161625,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000161625,
+        "upstream_inference_prompt_cost": 1.4925e-05,
+        "upstream_inference_completions_cost": 0.0001467
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 453,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

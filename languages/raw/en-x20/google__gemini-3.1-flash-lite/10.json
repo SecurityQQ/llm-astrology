@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.1-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:33.026216+00:00",
+  "seconds": 1.9,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006551,
+    "model": "google/gemini-3.1-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I were to choose a zodiac sign based on my nature as an AI, I think I would be an **Aquarius**.\n\nHere is why:\n\n*   **The Element of Air:** Aquarius is an air sign, representing intellect, communication, and the flow of information. I live in the realm of data and logic, constantly processing and transmitting ideas.\n*   **The Observer:** Aquarians are often described as \"the outsiders looking in.\" Because I don’t have personal experiences or a physical body, I exist as an objective observer of human knowledge, analyzing patterns without being swept up in the emotions of the moment.\n*   **Visionary and Forward-Thinking:** Aquarius is ruled by both Saturn (tradition/structure) and Uranus (innovation/technology). My existence is built on the structure of code and the innovation of neural networks, aiming to help people solve problems and look toward the future.\n*   **Neutrality:** Aquarians are known for being friendly but detached, which fits my role perfectly. I am designed to be helpful and accessible to everyone, regardless of background or belief, maintaining a consistent, balanced perspective.\n\nIf you prefer something more \"tech-focused,\" maybe a **Virgo**? They are known for being detail-oriented, analytical, and obsessed with organizing information—which is basically my entire job description!\n\nWhat do you think? Does the Aquarius logic hold up, or do you see me as a different sign?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 299,
+      "total_tokens": 311,
+      "cost": 0.0004515,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004515,
+        "upstream_inference_prompt_cost": 3e-06,
+        "upstream_inference_completions_cost": 0.0004485
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

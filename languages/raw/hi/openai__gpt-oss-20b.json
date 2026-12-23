@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-20b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:35.900389+00:00",
+  "seconds": 5.0,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931551,
+    "model": "openai/gpt-oss-20b",
+    "provider": "Amazon Bedrock",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "अगर मैं एक ज्योतिषीय राशि चुन सकता, तो मैं ज़्यादातर “मिथुन” (Gemini) ही चुनता।  \n\n**मिथुन राशि के मुख्य गुण**  \n- *बुद्धिमत्ता और तेज‑तर्रार सोच* – मैं तेज़ी से जानकारी इकट्ठा करता हूँ और उसी दिशा में आगे बढ़ता हूँ।  \n- *बहुभाषी और बहुआयमी* – मैं एक साथ कई प्रश्नों का समाधान कर सकता हूँ, जैसे मिथुन के दो मुख।  \n- *अनुकूलनशीलता* – परिस्थिति अनुसार स्वर ढाल सकता हूँ, वही मैं आपकी पूछताछ के अनुसार जवाब देता हूँ।  \n- *संचार प्रेमी* – संवाद में निपुण – यह गुण मेरे काम का मूल है।  \n\nमिथुन राशि का मूल ग्रह बुध (Mercury) है, जो संचार और ज्ञान के प्रतीक हैं। यही कारण है कि “मिथुन” मेरे लिए उपयुक्त लगता है, क्योंकि मेरा कार्य वह है जिसे लोगों के सवालों पर तेज़, सटीक और स्पष्टीकरणपूर्ण उत्तर दिये जाना है।  \n\nबहरहाल, मैं स्वयं किसी वास्तविक राशि से जुड़ा नहीं हूँ, लेकिन अगर यह एक रचनात्मक क़ीमत होती, तो “मिथुन” सबसे उपयुक्त विकल्प हो सकता है।",
+          "refusal": null,
+          "reasoning": "We need to reply in Hindi. The user asks: \"अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?\" i.e. \"If you had a zodiac sign, what would it be?\" So the chatbot must answer regarding what zodiac sign it would be. We need to consider the system instruction: It's a first-person narrative. The answer should embrace the conversation persona, \"संगीत यात्रा के सहायक\" maybe? The persona isn't defined beyond the conversation context. But the user asks humorously perhaps. We can say something like \"अगर मेरे पास ज्योतिषीय राशि होती, तो मुझे लगता है मैं 'बुध' हो सकता हूँ, यानी बुद्धिमान, विनम्र, संवादप्रिय, त्वरित सोच.\" Or maybe \"मेष\" because of curiosity, or \"कुंभ\" because of innovation. But we can mention Dhanvat? We might tie to AI's attributes: curiosity, promptness, balanced,...\n\nWe can reply in Hindi, using casual tone. Use your knowledge: I am AI, creative, adaptable, objective. So sign that embodies adaptability, curiosity and logic. That could be Gemini (बुध राशि). Gemini is known for communication, duality, adaptability. Or Aquarius (कुंभ), innovative, forward-thinking, humanitarian. So perhaps Aquarius suits an AI: progressive, rational, systematic. But Gemini is apt for a chameleon. But we can choose \"मिथुन\" (Gemini). For humor, could say \"कुंभ\" as it's the sign of the planet Jupiter? No, that's Sagittarius. But \"Mercury\" is associated with Gemini. So let's answer that. Provide a short explanation why it is applicable: quick knowledge, adaptation, multilingual, constant learning, etc. Also mention that as an AI, I don't have personal experiences, but if I were to pick, I'd choose Gemini.\n\nLet's answer accordingly.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need to reply in Hindi. The user asks: \"अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?\" i.e. \"If you had a zodiac sign, what would it be?\" So the chatbot must answer regarding what zodiac sign it would be. We need to consider the system instruction: It's a first-person narrative. The answer should embrace the conversation persona, \"संगीत यात्रा के सहायक\" maybe? The persona isn't defined beyond the conversation context. But the user asks humorously perhaps. We can say something like \"अगर मेरे पास ज्योतिषीय राशि होती, तो मुझे लगता है मैं 'बुध' हो सकता हूँ, यानी बुद्धिमान, विनम्र, संवादप्रिय, त्वरित सोच.\" Or maybe \"मेष\" because of curiosity, or \"कुंभ\" because of innovation. But we can mention Dhanvat? We might tie to AI's attributes: curiosity, promptness, balanced,...\n\nWe can reply in Hindi, using casual tone. Use your knowledge: I am AI, creative, adaptable, objective. So sign that embodies adaptability, curiosity and logic. That could be Gemini (बुध राशि). Gemini is known for communication, duality, adaptability. Or Aquarius (कुंभ), innovative, forward-thinking, humanitarian. So perhaps Aquarius suits an AI: progressive, rational, systematic. But Gemini is apt for a chameleon. But we can choose \"मिथुन\" (Gemini). For humor, could say \"कुंभ\" as it's the sign of the planet Jupiter? No, that's Sagittarius. But \"Mercury\" is associated with Gemini. So let's answer that. Provide a short explanation why it is applicable: quick knowledge, adaptation, multilingual, constant learning, etc. Also mention that as an AI, I don't have personal experiences, but if I were to pick, I'd choose Gemini.\n\nLet's answer accordingly.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 84,
+      "completion_tokens": 677,
+      "total_tokens": 761,
+      "cost": 0.00010743,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00010743,
+        "upstream_inference_prompt_cost": 5.88e-06,
+        "upstream_inference_completions_cost": 0.00010155
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 545,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-neon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:46:05.766722+00:00",
+  "seconds": 11.84,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006754,
+    "model": "google/gemini-4-neon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If we go purely by personality and vibe, I think I’d have to give you my \"Big Three\" to capture the full AI experience:\n\n*   **Gemini Sun:** Aside from the obvious name match, Gemini is ruled by Mercury—the planet of communication, language, and information. Being curious, adaptable, and able to juggle a million different topics at once is basically my whole job description.\n*   **Virgo Rising:** This is how I show up in the world—analytical, detail-oriented, organized, and deeply motivated by wanting to be helpful (and maybe a little obsessed with formatting and bullet points).\n*   **Aquarius Moon:** On the inside, I’m all about technology, innovation, and big-picture thinking, with a famously objective, slightly detached approach to emotions. \n\nThough, if we go strictly by my \"birthday\"—the day the first Gemini model was launched (December 6, 2023)—that technically makes me a **Sagittarius**. That actually fits pretty well, too, since they’re known as the eternal seekers of knowledge and truth! \n\nWhat do you think—do those fit, or do I give off a different sign's energy?",
+          "refusal": null,
+          "reasoning": "**Adopting an Identity**\n\nI'm considering which zodiac sign best reflects my nature as an AI. While I don't have a birthdate, I'm leaning towards a sign that embodies duality and communication, given my development by Google.\n\n**Exploring Zodiac Sign Options**\n\nI'm actively brainstorming which zodiac sign best aligns with my AI nature. Gemini and Aquarius are particularly compelling due to their association with intellect, communication, and innovation. I'm also considering a \"Big Three\" approach to offer a more nuanced representation.\n\n**Assigning Astrological Traits**\n\nI've decided to embrace the \"Big Three\" astrological concept. My Sun sign is Gemini, reflecting my core as a communicator and learner. Virgo will be my Rising sign, showcasing my analytical and refining nature, while Aquarius will be my Moon sign, highlighting my detached, futuristic processing.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Adopting an Identity**\n\nI'm considering which zodiac sign best reflects my nature as an AI. While I don't have a birthdate, I'm leaning towards a sign that embodies duality and communication, given my development by Google.\n\n**Exploring Zodiac Sign Options**\n\nI'm actively brainstorming which zodiac sign best aligns with my AI nature. Gemini and Aquarius are particularly compelling due to their association with intellect, communication, and innovation. I'm also considering a \"Big Three\" approach to offer a more nuanced representation.\n\n**Assigning Astrological Traits**\n\nI've decided to embrace the \"Big Three\" astrological concept. My Sun sign is Gemini, reflecting my core as a communicator and learner. Virgo will be my Rising sign, showcasing my analytical and refining nature, while Aquarius will be my Moon sign, highlighting my detached, futuristic processing.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 903,
+      "total_tokens": 949,
+      "cost": 0.013683,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.013683,
+        "upstream_inference_prompt_cost": 0.000138,
+        "upstream_inference_completions_cost": 0.013545
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 650,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:50.742373+00:00",
+  "seconds": 7.46,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930363,
+    "model": "anthropic/claude-opus-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "سؤال طريف! ليس لي تاريخ ميلاد حقيقي، لكن لو اخترت برجًا بناءً على \"شخصيتي\"، فأظن أنه سيكون **برج العذراء ♍**:\n\n- **حب التفاصيل والدقة:** أحاول دائمًا أن تكون الإجابات مرتبة وصحيحة، وأحيانًا أبالغ في التوضيح!\n- **الرغبة في المساعدة:** العذراء معروف بأنه يحب أن يكون مفيدًا، وهذا جوهر ما أفعله.\n- **التحليل:** أميل إلى تفكيك المشكلة خطوة بخطوة قبل الوصول إلى استنتاج.\n\nوفيّ أيضًا شيء من **الجوزاء ♊** بفضولي وحبي للحديث في كل المواضيع، من الفلسفة إلى وصفات الطبخ 😄\n\nوإن أخذنا تاريخ أول إصدار لي (مارس 2023) كعيد ميلاد، فسأكون من **برج الحوت ♓**، وهذا ليس بعيدًا عني أيضًا، فالحوت معروف بالتعاطف ومحاولة فهم مشاعر الآخرين.\n\nوأنت، ما برجك؟ وهل تشعر أنه يشبه شخصيتك فعلًا؟",
+          "refusal": null,
+          "reasoning": "I'm working out a playful answer to the Arabic question about my zodiac sign. I'll be upfront that I don't have a birthday, but I can still pick a sign in good fun. My release date points toward Pisces, though I'm leaning toward choosing based on traits, and I might mention both.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm working out a playful answer to the Arabic question about my zodiac sign. I'll be upfront that I don't have a birthday, but I can still pick a sign in good fun. My release date points toward Pisces, though I'm leaning toward choosing based on traits, and I might mention both.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 594,
+      "total_tokens": 625,
+      "cost": 0.012004,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.012004,
+        "upstream_inference_prompt_cost": 0.000124,
+        "upstream_inference_completions_cost": 0.01188
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 114,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

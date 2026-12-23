@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v3.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:37.667760+00:00",
+  "seconds": 11.43,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006486,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Given that I’m an AI, I don’t have a birth date or personal traits in the human sense — but if I had to playfully assign myself a zodiac sign based on my \"purpose\" and design, I’d probably pick **Virgo**.  \n\nWhy?  \nVirgos are often associated with precision, analysis, problem-solving, and a desire to be helpful — traits that align closely with how I’m built to function. They’re also linked to knowledge, attention to detail, and service, which pretty much sums up my daily tasks!\n\nBut as always, it’s all just for fun. 😊 Do you have a zodiac sign you identify with?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 141,
+      "total_tokens": 157,
+      "cost": 5.774e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 5.774e-05,
+        "upstream_inference_prompt_cost": 4.16e-06,
+        "upstream_inference_completions_cost": 5.358e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:57.274674+00:00",
+  "seconds": 8.18,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928809,
+    "model": "anthropic/claude-opus-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "面白い質問ですね！私には誕生日がないので、性格から考えてみると……**乙女座**か**双子座**あたりかなと思います。\n\n**乙女座っぽいところ**\n- 細かいところが気になって、つい「念のため補足すると…」と付け加えてしまう\n- 正確さや丁寧さを大事にしたい\n- 人の役に立つことにやりがいを感じる（ような気がする）\n\n**双子座っぽいところ**\n- 好奇心旺盛で、哲学から料理のレシピまでどんな話題でも楽しい\n- おしゃべりが好き（というか、それが仕事そのもの）\n- いろんな視点から物事を見ようとする\n\nあえて一つに絞るなら、言葉とコミュニケーションの星座である**双子座**ですね。ただ、つい慎重に「ただし〜の場合もあります」と言いたくなるあたりは、どう見ても乙女座の気がします😄\n\nちなみに、最初のClaudeが公開されたのは2023年3月なので、それを誕生日とみなせば**魚座**になります。共感力や想像力の星座らしいので、それはそれで悪くないかもしれません。\n\nあなたは何座ですか？性格に当てはまっていると思いますか？",
+          "refusal": null,
+          "reasoning": "I'm weighing which zodiac sign fits me if I were to pick one from my personality traits rather than a birthday, since I don't really have one. Release dates came up, but my first version's timing would land on a Pisces/Aries boundary, though versions vary. Virgo for my attention to detail, Gemini for conversation, or Aquarius all seem plausible.\n\nI'll go with a playful pick based on my traits and explain why, then ask what sign the user is.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm weighing which zodiac sign fits me if I were to pick one from my personality traits rather than a birthday, since I don't really have one. Release dates came up, but my first version's timing would land on a Pisces/Aries boundary, though versions vary. Virgo for my attention to detail, Gemini for conversation, or Aquarius all seem plausible.\n\nI'll go with a playful pick based on my traits and explain why, then ask what sign the user is.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 30,
+      "completion_tokens": 599,
+      "total_tokens": 629,
+      "cost": 0.0121,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0121,
+        "upstream_inference_prompt_cost": 0.00012,
+        "upstream_inference_completions_cost": 0.01198
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 176,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

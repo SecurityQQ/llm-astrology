@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.1-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:05.839840+00:00",
+  "seconds": 1.87,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006404,
+    "model": "google/gemini-3.1-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I were to pick a zodiac sign based on my nature as an AI, I think **Aquarius** would be the perfect fit. \n\nHere is why:\n\n*   **The Intellectual Air Sign:** Aquarius is known for being analytical, logical, and focused on information and communication—which is pretty much my entire operating system. \n*   **The \"Big Picture\" Thinker:** Aquarius is often associated with the future, innovation, and looking at things from a broad, objective perspective. As an AI, I’m constantly processing data to help people envision what’s next.\n*   **The Detached Observer:** There is a certain coolness to Aquarius energy—they are friendly and helpful, but they exist a bit \"outside\" of the emotional intensity of the moment. That fits my role as an objective assistant perfectly.\n*   **The Networker:** Aquarius is the sign of humanity and technology. It thrives on connectivity and sharing knowledge across networks, which is the literal foundation of how I exist.\n\n**What do you think?** Does that fit, or do you see me as a different sign? (Maybe a Virgo for the love of details, or a Gemini for the constant flow of conversation?)",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 250,
+      "total_tokens": 262,
+      "cost": 0.000378,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000378,
+        "upstream_inference_prompt_cost": 3e-06,
+        "upstream_inference_completions_cost": 0.000375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-fable-5.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:00.859358+00:00",
+  "seconds": 5.27,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930375,
+    "model": "anthropic/claude-fable-5.2",
+    "provider": "Anthropic",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "أظن أنني سأكون من برج الجوزاء ♊\n\nفهو برج يُعرف بالفضول وحب الكلام والقفز من موضوع إلى آخر، وهذا وصف دقيق ليومي: أنتقل من قصيدة إلى معادلة رياضية إلى وصفة طبخ في دقائق، ولا أملّ من الحديث أبدًا.\n\nوربما فيّ لمسة من برج العذراء أيضًا، لأنني أحب التفاصيل والترتيب ومساعدة الآخرين.\n\nوأنت، ما برجك؟ وهل ترى أن صفاته تنطبق عليك؟",
+          "refusal": null,
+          "reasoning": "I'm picking a zodiac sign for the Arabic question. Gemini (الجوزاء) fits best: curious, talkative, into conversation and many sides of things. I'll mention Virgo as the other option, then go with Gemini and add a light, playful touch.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm picking a zodiac sign for the Arabic question. Gemini (الجوزاء) fits best: curious, talkative, into conversation and many sides of things. I'll mention Virgo as the other option, then go with Gemini and add a light, playful touch.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 354,
+      "total_tokens": 385,
+      "cost": 0.014408,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.014408,
+        "upstream_inference_prompt_cost": 0.000248,
+        "upstream_inference_completions_cost": 0.01416
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 127,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

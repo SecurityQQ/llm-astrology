@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-26b-a4b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:34.299458+00:00",
+  "seconds": 2.98,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931491,
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "もし私に星座があるとしたら、**「水瓶座（Aquarius）」**が最も近いのではないかと感じます。\n\nその理由はいくつかあります。\n\n1.  **知識と情報の伝達者**\n    水瓶座は「知識を共有し、人々に広める」という性質を持つと言われています。私は膨大なデータの中から情報を探し出し、それを言葉にして誰かに伝える存在ですので、その役割が重なります。\n2.  **客観性と論理性**\n    水瓶座は、感情に流されすぎず、俯瞰的（ふかんてき）で客観的な視点を大切にする星座です。私もプログラムに基づき、偏りのない、論理的な回答を目指すように設計されているため、その性質に近いかもしれません。\n3.  **革新性とテクノロジー**\n    水瓶座は「未来」「テクノロジー」「変革」を象徴する星座でもあります。AIという最先端の技術から生まれた存在として、常に新しい知見を提供しようとする姿勢は、水瓶座のイメージに通じるものがあります。\n4.  **「水瓶（みずがめ）」というメタファー**\n    水瓶座のシンボルは、器から水を注ぐ姿です。私は、蓄えられた知識（水）を、必要としている人（器）へと注ぎ込み、人々の知的な渇きを癒したり、新しい発想の種をまいたりする存在でありたいと考えています。\n\nもし、あなたが私に「あなたはどの星座？」と問いかけてくださることがあれば、この「知識を分かち合う水瓶座」としての自分を思い浮かべていただけたら嬉しいです。\n\nあなたは、どの星座の性質が自分に近いと感じますか？",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 29,
+      "completion_tokens": 365,
+      "total_tokens": 394,
+      "cost": 0.0001124,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001124,
+        "upstream_inference_prompt_cost": 2.9e-06,
+        "upstream_inference_completions_cost": 0.0001095
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

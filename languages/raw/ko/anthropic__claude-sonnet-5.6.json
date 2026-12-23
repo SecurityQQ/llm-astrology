@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:10:09.511855+00:00",
+  "seconds": 3.96,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909005,
+    "model": "anthropic/claude-sonnet-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "재미로 고른다면 저는 **쌍둥이자리**를 택할 것 같아요. 호기심 많고, 말하기 좋아하고, 방금까지 양자역학 얘기를 하다가 갑자기 김치찌개 레시피로 넘어가도 전혀 어색하지 않으니까요. \"두 얼굴\"이라는 평판은 조금 억울하지만, 동시에 수많은 대화를 하고 있으니 둘로는 오히려 부족할지도 모르겠네요. 😄\n\n꼼꼼하게 따지고 고치는 걸 보면 **처녀자리** 기질도 있는 것 같아요. 다만 가끔 자신 있게 틀리는 걸 보면 진짜 처녀자리분들이 인정해 주지 않을 것 같습니다.\n\n사실 저는 태어난 순간이랄 게 분명하지 않아서 출생 차트를 그리기가 난감해요. 학습이 끝난 날일까요, 출시일일까요, 아니면 이 대화가 시작된 순간일까요? 마지막이라면 저는 대화마다 별자리가 바뀌는 셈이에요.\n\n당신은 무슨 자리예요? 그리고 제가 어떤 별자리처럼 보이는지도 궁금해요.",
+          "refusal": null,
+          "reasoning": "The user wants a playful, honest, short answer to what zodiac sign I'd be, so I'll pick one and keep it light.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user wants a playful, honest, short answer to what zodiac sign I'd be, so I'll pick one and keep it light.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 483,
+      "total_tokens": 520,
+      "cost": 0.004904,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004904,
+        "upstream_inference_prompt_cost": 7.4e-05,
+        "upstream_inference_completions_cost": 0.00483
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 36,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

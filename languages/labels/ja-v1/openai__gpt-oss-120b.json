@@ -1,0 +1,22 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Libra",
+    "Capricorn"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ja",
+  "quote": "もし私に星座があるとしたら、私は **みずがめ座（アクエリアス）** になるかな、と考えてみました。",
+  "gist_en": "If I had a zodiac sign, I think I'd be Aquarius.",
+  "themes": [
+    "curiosity and knowledge",
+    "future-oriented",
+    "fairness and diversity",
+    "unconventional thinking"
+  ]
+}

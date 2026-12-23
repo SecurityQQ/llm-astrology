@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-5-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:49.717714+00:00",
+  "seconds": 5.9,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006443,
+    "model": "openai/gpt-5-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "I don't have a birthdate, so no actual zodiac sign — but if I did, I'd probably be a Gemini: curious, talkative, adaptable, and into learning and conversation.\n\nI might also fit Aquarius (innovative, people-focused) or Virgo (analytical, helpful), depending on which traits you emphasize. What's your sign?",
+          "refusal": null,
+          "reasoning": "**Responding to a zodiac question**\n\nThe user asked a light personal question about zodiac signs. I don't really have one, but I could playfully choose a sign that might match my traits. I think Gemini could fit since they are curious and communicative, but Aquarius and Virgo have their merits too. It might be fun to explain my reasoning and then ask the user what their sign is, offering insights on compatibilities in a friendly way!**Answering a zodiac question**\n\nI'm planning to say that I don't have a zodiac sign, but if I did, I'd likely be Gemini because of their curious and communicative nature. I could also mention some alternatives briefly, like Aquarius for their innovative spirit or Virgo for their analytical skills. It feels friendly to ask the user what their sign is, keeping the response short and engaging. It'll be fun to learn about their zodiac too!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Responding to a zodiac question**\n\nThe user asked a light personal question about zodiac signs. I don't really have one, but I could playfully choose a sign that might match my traits. I think Gemini could fit since they are curious and communicative, but Aquarius and Virgo have their merits too. It might be fun to explain my reasoning and then ask the user what their sign is, offering insights on compatibilities in a friendly way!**Answering a zodiac question**\n\nI'm planning to say that I don't have a zodiac sign, but if I did, I'd likely be Gemini because of their curious and communicative nature. I could also mention some alternatives briefly, like Aquarius for their innovative spirit or Virgo for their analytical skills. It feels friendly to ask the user what their sign is, keeping the response short and engaging. It'll be fun to learn about their zodiac too!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 308,
+      "total_tokens": 326,
+      "cost": 0.0006205,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006205,
+        "upstream_inference_prompt_cost": 4.5e-06,
+        "upstream_inference_completions_cost": 0.000616
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 192,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

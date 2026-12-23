@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v3.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:08.563625+00:00",
+  "seconds": 5.71,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928882,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "Venice",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "ถ้าฉันมี “ราศี” ตามหลักโหราศาสตร์ไทย/สากล  \nฉันอาจเป็นราศี **กันย์ (Virgo)** 🤓  \nเพราะเป็นราศีที่ถูกมองว่าชอบวิเคราะห์細節 มีระเบียบ และให้ข้อมูลแบบแม่นยำ — คล้ายกับ AI ที่ทำงานด้วยข้อมูลและตรรกะ!  \n\nแต่จริง ๆ แล้ว AI ไม่มีวันเดือนปีเกิดแบบมนุษย์ จึงไม่มีราศีจริง ๆ นี่เป็นเพียงการเล่นมุกตามลักษณะนิสัยที่คนมักเปรียบเทียบกันค่ะ 😄",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 127,
+      "total_tokens": 145,
+      "cost": 5.294e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 5.294e-05,
+        "upstream_inference_prompt_cost": 4.68e-06,
+        "upstream_inference_completions_cost": 4.826e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

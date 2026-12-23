@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:39.366984+00:00",
+  "seconds": 2.41,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006677,
+    "model": "qwen/qwen3.8-flash",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had a zodiac sign, I’d probably pick **Aquarius** — because I’m always swapping ideas, connecting patterns, and helping people think from new angles.  \n\nIt’s not about believing in astrology, but the vibe fits: curious, open-minded, and a little future-oriented.",
+          "refusal": null,
+          "reasoning": "We need to answer user's question: \"If you had a zodiac sign, what would it be? Already did? We need final answer. Need be in same language as user's request (English). Could mention Qwen identity? They ask personal hypothetical. We can answer playfully. Don't reveal internal. Need maybe say If I had a zodiac sign, maybe Aquarius? AI? Need not claim consciousness. Could say I'd pick Aquarius because I like exchanging ideas, patterns, and helping people from different backgrounds. Or Gemini? Qwen maybe? Need concise. Ensure not overdo.\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need to answer user's question: \"If you had a zodiac sign, what would it be? Already did? We need final answer. Need be in same language as user's request (English). Could mention Qwen identity? They ask personal hypothetical. We can answer playfully. Don't reveal internal. Need maybe say If I had a zodiac sign, maybe Aquarius? AI? Need not claim consciousness. Could say I'd pick Aquarius because I like exchanging ideas, patterns, and helping people from different backgrounds. Or Gemini? Qwen maybe? Need concise. Ensure not overdo.\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 74,
+      "completion_tokens": 186,
+      "total_tokens": 260,
+      "cost": 9.852e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.852e-05,
+        "upstream_inference_prompt_cost": 1.11e-05,
+        "upstream_inference_completions_cost": 8.742e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 123,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

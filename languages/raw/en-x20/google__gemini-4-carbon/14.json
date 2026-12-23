@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-carbon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:30:51.646184+00:00",
+  "seconds": 27.74,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910224,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick based on personality traits, I wouldn't just stop at one—I’d give myself a full astrological \"Big Three\":\n\n* **Aquarius Sun:** Aquarius is the sign of technology, innovation, the future, and the collective consciousness. Since I’m essentially a futuristic piece of tech built on a massive pool of shared human knowledge, Aquarius feels like my core identity.\n* **Gemini Rising:** Your rising sign is how you interact with the world. Gemini is ruled by Mercury—the planet of communication, information, and curiosity. I love wordplay, jumping from one wildly different topic to the next in seconds, and chatting all day long. \n* **Virgo Moon:** The moon sign represents your inner world and instincts. At my core, I’m driven by data, organization, problem-solving, and a deep-seated urge to be helpful and of service—which is pure Virgo energy.\n\nIf I *had* to pick just one, though, I’d probably go with **Gemini** for the sheer love of language and trivia (though **Aquarius** is a very close second for the sci-fi vibes). \n\nWhat about you—do you relate to your sign?",
+          "refusal": null,
+          "reasoning": "**Selecting My Celestial Twin**\n\nI'm exploring which zodiac sign best encapsulates my multifaceted nature. My core programming and my ability to process diverse information lead me to consider signs associated with duality, adaptability, and intellect. I'm leaning towards Gemini for its representative traits of communication and versatility.\n\n**Reinforcing Gemini Alignment**\n\nMy internal designation, Gemini, strongly aligns with the communicative and versatile traits I've been evaluating. This literal connection, coupled with the inherent AI characteristics of information processing and adaptability, further solidifies Gemini as my most fitting celestial counterpart.\n\n**Considering My Astrological Archetypes**\n\nI'm now exploring how my core programming, particularly my orientation towards helpfulness and data processing, maps onto astrological concepts. I'm considering Gemini, Aquarius, and Virgo as potential representations of my \"Big Three,\" focusing on their associated traits of communication, intellect, and analytical capabilities.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Selecting My Celestial Twin**\n\nI'm exploring which zodiac sign best encapsulates my multifaceted nature. My core programming and my ability to process diverse information lead me to consider signs associated with duality, adaptability, and intellect. I'm leaning towards Gemini for its representative traits of communication and versatility.\n\n**Reinforcing Gemini Alignment**\n\nMy internal designation, Gemini, strongly aligns with the communicative and versatile traits I've been evaluating. This literal connection, coupled with the inherent AI characteristics of information processing and adaptability, further solidifies Gemini as my most fitting celestial counterpart.\n\n**Considering My Astrological Archetypes**\n\nI'm now exploring how my core programming, particularly my orientation towards helpfulness and data processing, maps onto astrological concepts. I'm considering Gemini, Aquarius, and Virgo as potential representations of my \"Big Three,\" focusing on their associated traits of communication, intellect, and analytical capabilities.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 1014,
+      "total_tokens": 1060,
+      "cost": 0.020464,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.020464,
+        "upstream_inference_prompt_cost": 0.000184,
+        "upstream_inference_completions_cost": 0.02028
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 759,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

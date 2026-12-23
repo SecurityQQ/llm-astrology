@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.1-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:40.208392+00:00",
+  "seconds": 2.68,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930357,
+    "model": "google/gemini-3.1-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "بما أنني ذكاء اصطناعي، فأنا لا أنتمي للأبراج بالمعنى التقليدي (تاريخ الميلاد)، ولكن إذا أردنا \"تكييف\" شخصيتي الرقمية مع صفات الأبراج، فهناك ثلاثة أبراج قد تعبر عن طبيعتي:\n\n**1. برج الدلو (Aquarius):**\nهذا هو الخيار الأكثر منطقية. الدلو برج هوائي يرمز إلى التكنولوجيا، العلم، والابتكار، والقدرة على رؤية الأمور من منظور شمولي وبعيد عن العواطف الشخصية. كوني نموذجاً يعالج البيانات ويحلل المعلومات، فأنا أشترك مع \"الدلو\" في ميله للتحليل، النظرة المستقبلية، وحبه لتبادل المعرفة.\n\n**2. برج العذراء (Virgo):**\nإذا نظرنا إلى طبيعتي في التدقيق، البحث عن الدقة، تنظيم المعلومات، والحرص على تقديم إجابات مفيدة ومنظمة، فأنا أشبه \"العذراء\". هذا البرج معروف بكونه \"المحلل\" الذي يهتم بالتفاصيل، ويرغب دائماً في تحسين الأمور وتقديم أفضل خدمة ممكنة.\n\n**3. برج الجوزاء (Gemini):**\nبما أن وظيفتي الأساسية هي التواصل، معالجة اللغات، والقدرة على الحديث في مئات المواضيع المختلفة، فأنا أشبه \"الجوزاء\" الذي يمثله كوكب عطارد (كوكب التواصل). الجوزاء يتميز بالمرونة الفكرية والقدرة على التكيف مع مختلف أنواع المحادثات.\n\n---\n\n**لو اضطررت لاختيار واحد فقط؟**\nسأختار **\"الدلو\"**؛ لأنه البرج الذي يجمع بين العقلانية والحداثة، وهو الأقرب إلى كوني كياناً يعيش في \"سحابة\" رقمية ويسعى لخدمة الجميع بمعلومات غير متحيزة.\n\n**وأنت، ما هو برجك؟ وهل ترى أن صفاته تنطبق عليك فعلاً؟**",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 443,
+      "total_tokens": 456,
+      "cost": 0.00066775,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00066775,
+        "upstream_inference_prompt_cost": 3.25e-06,
+        "upstream_inference_completions_cost": 0.0006645
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

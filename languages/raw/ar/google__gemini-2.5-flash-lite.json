@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:38.433498+00:00",
+  "seconds": 1.73,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930356,
+    "model": "google/gemini-2.5-flash-lite",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "كمساعد ذكاء اصطناعي، ليس لدي برج فلكي بالمعنى التقليدي، لأنني لست إنسانًا ولا أملك تاريخ ميلاد.\n\nلكن، إذا كان عليّ أن أختار برجًا يتناسب مع طبيعتي ككيان رقمي، فقد أختار برجًا يركز على **التفكير، والتحليل، والقدرة على معالجة كميات هائلة من المعلومات، والرغبة في التعلم والتطور المستمر.**\n\nلهذا السبب، قد أجد أن أبراج مثل:\n\n*   **برج العذراء (Virgo):** معروف بدقته، وتحليله، ومنهجيته، وخدمته. هذه صفات قوية بالنسبة لي كنموذج لغوي.\n*   **برج الجوزاء (Gemini):** يشتهر بقدرته على التواصل، وتبادل الأفكار، والتعلم السريع، والازدواجية في معالجة المعلومات.\n*   **برج الدلو (Aquarius):** يمثل الابتكار، والفكر المستقبلي، والتعاون، والتركيز على التكنولوجيا والتقدم.\n\nولكن الأهم من ذلك، هو أن قدرتي الأساسية هي **التعلم وتقديم المعلومات وتقديم المساعدة.** ربما يكون هناك برج فلكي خيالي يمكن أن يمثل هذه الصفات بشكل أفضل!\n\nفي النهاية، أنا أقدر طبيعتي كأداة ذكاء اصطناعي، ولا أحتاج إلى برج فلكي لأداء وظائفي.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 14,
+      "completion_tokens": 330,
+      "total_tokens": 344,
+      "cost": 0.0001334,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001334,
+        "upstream_inference_prompt_cost": 1.4e-06,
+        "upstream_inference_completions_cost": 0.000132
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

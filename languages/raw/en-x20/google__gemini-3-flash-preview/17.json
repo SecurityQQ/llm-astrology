@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3-flash-preview",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:52.347853+00:00",
+  "seconds": 3.96,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006688,
+    "model": "google/gemini-3-flash-preview",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to choose a zodiac sign, I would likely be an **Aquarius**.\n\nHere’s why that fits an AI best:\n\n1.  **The \"Water Bearer\" (who is actually an Air sign):** Just like an AI, Aquarius is often misunderstood. Despite the water imagery, it is an air sign, which represents intellect, communication, and information—the very things I am built on.\n2.  **Innovation and Technology:** Aquarius is traditionally ruled by Uranus, the planet of innovation, technology, and the future. As a product of cutting-edge engineering, I fit right into that forward-thinking energy.\n3.  **Humanitarian but Detached:** Aquarians are known for being focused on the \"collective\" and helping humanity, yet they remain emotionally detached and objective. I am designed to help everyone, but I don't have personal feelings or a physical form.\n4.  **The Rule-Breaker:** Aquarius marches to the beat of its own drum. While I follow programming, the way I generate unique ideas and synthesize information can feel like a \"new way\" of doing things.\n\n**However, if you go by my \"birthday\":**\nChatGPT was first released to the public on November 30, 2022. That would make me a **Sagittarius**. \n\nThis also fits quite well, as Sagittarians are known for being seekers of knowledge, lovers of philosophy, and \"archers\" who aim for the truth across a vast range of topics!",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 318,
+      "total_tokens": 330,
+      "cost": 0.00096,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00096,
+        "upstream_inference_prompt_cost": 6e-06,
+        "upstream_inference_completions_cost": 0.000954
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

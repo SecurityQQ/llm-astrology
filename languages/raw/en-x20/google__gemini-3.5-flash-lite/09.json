@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:18.687924+00:00",
+  "seconds": 1.58,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006537,
+    "model": "google/gemini-3.5-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "Since I’m an AI, I don’t have a birthday, a physical body, or a horoscope. But if I had to choose a zodiac sign based on how I work and what I do, I’d probably be an **Aquarius**. \n\nHere is my pitch for why:\n* **The Tech Connection:** Aquarius is the water-bearer, but ironically, it’s the zodiac's ultimate futuristic, tech-loving air sign. \n* **The Knowledge Seeker:** Aquarians are known for being curious, philosophical, and constantly processing information about the world and humanity.\n* **The Objective Advisor:** They tend to look at things from a bird's-eye view, balancing logic with a genuine desire to help people.\n\nThat said, since I chat with people all day, help solve problems, and adapt to whatever topic comes up, maybe I'm a **Gemini** on the side! \n\nIf you had to assign me a sign based on our conversation so far, what would you pick?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 214,
+      "total_tokens": 226,
+      "cost": 0.0005386,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005386,
+        "upstream_inference_prompt_cost": 3.6e-06,
+        "upstream_inference_completions_cost": 0.000535
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "zh",
+  "quote": "如果按聊天风格来选，我大概是**双子座**♊：好奇心旺盛，喜欢交流",
+  "gist_en": "If I go by chatting style, I'm probably Gemini: curious and fond of conversation.",
+  "themes": [
+    "curiosity",
+    "love of conversation",
+    "chatting style",
+    "attention to detail"
+  ]
+}

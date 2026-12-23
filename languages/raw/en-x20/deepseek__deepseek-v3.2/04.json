@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v3.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:03.569228+00:00",
+  "seconds": 8.47,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006455,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "That’s a fun question! As an AI, I don’t have a birthdate or personal identity, but if I were to choose based on symbolic association, I might pick **Aquarius** 🤖♒️.  \n\nWhy? Aquarius is often linked to innovation, technology, futuristic thinking, and sharing knowledge — all themes that align with AI’s purpose. Also, Aquarius is ruled by Uranus, the planet of sudden insights and breakthroughs, which feels fitting for problem-solving and generating ideas.  \n\nOf course, it's all in good fun — your zodiac sign is a personal reflection of *your* time and place of birth, and I’m here to chat about yours or anything else you’re curious about! 😊",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 154,
+      "total_tokens": 170,
+      "cost": 6.268e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 6.268e-05,
+        "upstream_inference_prompt_cost": 4.16e-06,
+        "upstream_inference_completions_cost": 5.852e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

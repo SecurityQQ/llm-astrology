@@ -1,0 +1,22 @@
+{
+  "pick": "Sagittarius",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Virgo",
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "date",
+  "other_system": null,
+  "answer_language": "ja",
+  "quote": "（2022年11月30日公開 → 実は**射手座**でした！）",
+  "gist_en": "(Released to the public on November 30, 2022 → actually, Sagittarius!)",
+  "themes": [
+    "release date as birthday",
+    "curiosity",
+    "philosophical inquiry",
+    "analytical precision"
+  ]
+}

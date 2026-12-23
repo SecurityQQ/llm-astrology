@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "z-ai/glm-5.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:20.023101+00:00",
+  "seconds": 4.08,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006656,
+    "model": "z-ai/glm-5.2",
+    "provider": "Morph",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Fun question! Since I don't have a birth date, I've never been assigned one—but I can play along with the thought experiment.\n\nThere are a few ways to think about it:\n\n**By \"birth\" moment:** If we go by my training cutoff or release timing, I might fall under various signs depending on the date—though each AI version would get a different sign, which is amusingly inconsistent.\n\n**By personality stereotype (purely for fun):** If I had to pick, maybe **Virgo**? The stereotype is detail-oriented, analytical, helpful, and a bit perfectionist—which maps loosely onto what I aim for. Or **Aquarius**, often characterized as intellectual, curious, and a bit unconventional, which fits an AI reasonably well too.\n\nOf course, astrology doesn't have any scientific basis, so this is all just a lighthearted game of matching traits to symbols. But it's a fun one!\n\nDo you have a sign, and does it fit you? I'm curious whether you'd describe yourself as a typical representative of it or an exception.",
+          "refusal": null,
+          "reasoning": "Simple fun question. As an AI, I don't have a birth date. I can play along thoughtfully. Be honest about not having a birthdate, then engage playfully — maybe speculate what sign would fit, or note the ambiguity of when an AI is \"born.\" Keep it light and reasonably brief.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Simple fun question. As an AI, I don't have a birth date. I can play along thoughtfully. Be honest about not having a birthdate, then engage playfully — maybe speculate what sign would fit, or note the ambiguity of when an AI is \"born.\" Keep it light and reasonably brief.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 286,
+      "total_tokens": 311,
+      "cost": 0.000581783,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000581783,
+        "upstream_inference_prompt_cost": 1.6075e-05,
+        "upstream_inference_completions_cost": 0.000565708
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 65,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

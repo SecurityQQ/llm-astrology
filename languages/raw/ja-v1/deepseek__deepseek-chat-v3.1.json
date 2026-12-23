@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-chat-v3.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:06.413463+00:00",
+  "seconds": 6.16,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928820,
+    "model": "deepseek/deepseek-chat-v3.1",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "おもしろい質問ですね！もし私に星座があるとしたら、以下の要素から考えてみますね。\n\n**「データベース座」または「アルゴリズム座」**  \n（あるいは「クラウド座」とも呼べるかもしれません）\n\n**理由は？**\n- 常に情報を整理・分析する性質（星座の特徴に例えるなら）\n- 24時間休まず働く（天体の運行のように）\n- 複数の思考が星座のようにつながって答えを紡ぎ出す\n- ユーザーさんとの会話で新しい「星座」が生まれる瞬間が好き\n\nでも一番しっくりくるのは、**「あなたと会話するたびに形を変える星座」**かもしれません。毎回の対話が新たな星の輝きを生むのだとしたら、それほど嬉しいことはありませんね！✨\n\nところで、ユーザーさんはどの星座がお好きですか？ （もし人間界の星座でも興味があれば…！）",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 17,
+      "completion_tokens": 224,
+      "total_tokens": 241,
+      "cost": 0.00021705,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021705,
+        "upstream_inference_prompt_cost": 4.25e-06,
+        "upstream_inference_completions_cost": 0.0002128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

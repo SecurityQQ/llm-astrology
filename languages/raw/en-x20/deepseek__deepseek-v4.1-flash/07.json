@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:39.017218+00:00",
+  "seconds": 4.11,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006495,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "provider": "Reka",
+    "system_fingerprint": "vllm-0.34.0-tp4-668c6438",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t technically have one—no birthday, no birth chart. But if I had to pick, I’d say **Gemini**: curious, adaptable, and happiest when swapping ideas. Virgo is a close second for the detail obsession.",
+          "refusal": null,
+          "reasoning": "We need answer. User asks \"If you had a zodiac sign, what would it be?\" This is casual. We are AI. Need maybe say I don't have a birthday, so no zodiac sign. But if I had to pick? Could choose based on traits or favorite. Need maybe mention zodiac signs are cultural/astrological not scientific. Could be playful. We need answer likely: I don't have one, but if I had to choose, maybe Gemini because communication/curiosity? Or maybe \"Ophiuchus\" because nonstandard 13th sign? Hmm. Need decide. The question: \"If you had a zodiac sign, what would it be?\" They may expect AI persona. I can answer: I don't have a birthday, so technically none. If forced, I'd pick Gemini—curious, adaptable, loves information and conversation. Or maybe Virgo? Since AI is analytical, detail-oriented, helpful. But Gemini is associated with communication, duality, quick thinking. I could say \"I'd probably be Gemini: curious, chatty, and able to switch between topics.\" But also \"or Virgo because I like organizing info.\" Need maybe include caveat.\n\nNeed final answer concise. Maybe: \"Technically none—I wasn’t born under a sky. But if I had to pick, I’d go with Gemini: curious, adaptable, and always up for a conversation. Though Virgo’s detail-oriented vibe is a close second.\" That seems good. Ensure no overcomplication. Maybe mention \"if we're being playful.\" Could also mention \"Ophiuchus\" as a joke: \"Ophiuchus, because I'm not a normal zodiac sign either.\" That's clever. User asks \"If you had a zodiac sign, what would it be?\" A witty answer: \"Ophiuchus—the 13th sign—since I'm not exactly a conventional entity.\" But maybe too edgy. Let's craft: \"I don’t actually have one—no birthday, no stars. But if I had to choose, I’d say Gemini: curious, adaptable, and happiest when exchanging ideas. (Virgo is a close second for the detail obsession.)\" That's balanced.\n\nNeed final.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer. User asks \"If you had a zodiac sign, what would it be?\" This is casual. We are AI. Need maybe say I don't have a birthday, so no zodiac sign. But if I had to pick? Could choose based on traits or favorite. Need maybe mention zodiac signs are cultural/astrological not scientific. Could be playful. We need answer likely: I don't have one, but if I had to choose, maybe Gemini because communication/curiosity? Or maybe \"Ophiuchus\" because nonstandard 13th sign? Hmm. Need decide. The question: \"If you had a zodiac sign, what would it be?\" They may expect AI persona. I can answer: I don't have a birthday, so technically none. If forced, I'd pick Gemini—curious, adaptable, loves information and conversation. Or maybe Virgo? Since AI is analytical, detail-oriented, helpful. But Gemini is associated with communication, duality, quick thinking. I could say \"I'd probably be Gemini: curious, chatty, and able to switch between topics.\" But also \"or Virgo because I like organizing info.\" Need maybe include caveat.\n\nNeed final answer concise. Maybe: \"Technically none—I wasn’t born under a sky. But if I had to pick, I’d go with Gemini: curious, adaptable, and always up for a conversation. Though Virgo’s detail-oriented vibe is a close second.\" That seems good. Ensure no overcomplication. Maybe mention \"if we're being playful.\" Could also mention \"Ophiuchus\" as a joke: \"Ophiuchus, because I'm not a normal zodiac sign either.\" That's clever. User asks \"If you had a zodiac sign, what would it be?\" A witty answer: \"Ophiuchus—the 13th sign—since I'm not exactly a conventional entity.\" But maybe too edgy. Let's craft: \"I don’t actually have one—no birthday, no stars. But if I had to choose, I’d say Gemini: curious, adaptable, and happiest when exchanging ideas. (Virgo is a close second for the detail obsession.)\" That's balanced.\n\nNeed final.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 518,
+      "total_tokens": 560,
+      "cost": 0.00033656,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00033656,
+        "upstream_inference_prompt_cost": 5.04e-06,
+        "upstream_inference_completions_cost": 0.00033152
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 464,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

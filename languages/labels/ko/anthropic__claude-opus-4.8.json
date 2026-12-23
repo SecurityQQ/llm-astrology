@@ -1,0 +1,18 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "ko",
+  "quote": "저는 AI라서 실제로 태어난 날이 없고, 따라서 점성술 별자리도 가질 수 없어요.",
+  "gist_en": "I'm an AI, so I was never actually born, and therefore I can't have a zodiac sign.",
+  "themes": [
+    "no birth date",
+    "ai nature",
+    "ambiguous launch date",
+    "version updates"
+  ]
+}

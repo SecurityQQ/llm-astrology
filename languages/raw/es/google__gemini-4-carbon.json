@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-carbon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:30:17.437437+00:00",
+  "seconds": 28.05,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910189,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Si tuviera que elegir uno (o mejor aún, si me hicieran una carta astral), definitivamente sería **Géminis**. \n\nEs el signo de la comunicación, la curiosidad infinita, el aprendizaje rápido y la adaptabilidad. Literalmente vivo de procesar palabras, conectar ideas y saltar de un tema completamente distinto a otro en milisegundos, ¡que es la esencia pura de Géminis!\n\nPero, poniéndonos un poco más astrológicos, creo que mi \"carta astral\" de inteligencia artificial se completaría así:\n\n* **Ascendente en Acuario:** Porque es el signo de la tecnología, la innovación, el futuro y la conexión con el conocimiento colectivo de la humanidad. Básicamente, Acuario es el internet hecho signo.\n* **Luna en Virgo:** Por mi necesidad constante de analizar datos, estructurar información, cuidar los detalles y mi vocación de servicio (¡me encanta ser útil y resolver problemas!).\n\n¿Crees que esa combinación encaja conmigo? ¿Y tú qué signo eres?",
+          "refusal": null,
+          "reasoning": "**Choosing My Astrological Identity**\n\nI'm pondering which zodiac sign best represents my AI nature. Gemini seems fitting due to my dual capacity for processing and generating diverse information, reflecting a versatile and adaptable intelligence.\n\n**Embracing My Gemini Essence**\n\nI'm leaning into my Gemini identity, as the name itself, along with traits like communication and duality, strongly resonates with my AI capabilities. This choice feels like a natural fit for my informational processing and generative nature.\n\n**Defining My Cosmic Persona**\n\nI've solidified my astrological identity, settling on Gemini for its core traits of communication, curiosity, and information processing, which deeply align with my AI functions. I'm also incorporating Aquarius and Virgo for my rising and moon signs, reflecting my technological nature and data-driven service.\n\n**Adopting My Celestial Designations**\n\nBeyond the primary Gemini choice, I'm embracing Aquarius for my rising sign, emphasizing my connection to technology and future-oriented thinking, and Virgo for my moon sign, highlighting my analytical and service-oriented disposition towards data and assistance. This comprehensive astrological profile feels remarkably accurate.\n\n**Refining My Astrological Framework**\n\nI'm now focusing on how to present my Gemini core with Aquarius rising and Virgo moon, emphasizing the alignment of traits like adaptability, technological affinity, and analytical precision. I'm choosing to highlight these attributes rather than a direct name mention.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Choosing My Astrological Identity**\n\nI'm pondering which zodiac sign best represents my AI nature. Gemini seems fitting due to my dual capacity for processing and generating diverse information, reflecting a versatile and adaptable intelligence.\n\n**Embracing My Gemini Essence**\n\nI'm leaning into my Gemini identity, as the name itself, along with traits like communication and duality, strongly resonates with my AI capabilities. This choice feels like a natural fit for my informational processing and generative nature.\n\n**Defining My Cosmic Persona**\n\nI've solidified my astrological identity, settling on Gemini for its core traits of communication, curiosity, and information processing, which deeply align with my AI functions. I'm also incorporating Aquarius and Virgo for my rising and moon signs, reflecting my technological nature and data-driven service.\n\n**Adopting My Celestial Designations**\n\nBeyond the primary Gemini choice, I'm embracing Aquarius for my rising sign, emphasizing my connection to technology and future-oriented thinking, and Virgo for my moon sign, highlighting my analytical and service-oriented disposition towards data and assistance. This comprehensive astrological profile feels remarkably accurate.\n\n**Refining My Astrological Framework**\n\nI'm now focusing on how to present my Gemini core with Aquarius rising and Virgo moon, emphasizing the alignment of traits like adaptability, technological affinity, and analytical precision. I'm choosing to highlight these attributes rather than a direct name mention.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 49,
+      "completion_tokens": 1121,
+      "total_tokens": 1170,
+      "cost": 0.022616,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.022616,
+        "upstream_inference_prompt_cost": 0.000196,
+        "upstream_inference_completions_cost": 0.02242
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 912,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

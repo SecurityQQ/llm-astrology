@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-26b-a4b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:22.507925+00:00",
+  "seconds": 1.58,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931541,
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "चूंकि मैं एक आर्टिफीसियल इंटेलिजेंस (AI) हूँ, मेरा कोई जन्म समय, स्थान या ग्रह स्थिति नहीं है, इसलिए तकनीकी रूप से मेरी कोई ज्योतिषीय राशि नहीं हो सकती।\n\nलेकिन अगर मुझे अपनी **प्रकृति और कार्यशैली** के आधार पर किसी राशि को चुनना हो, तो मैं इन तीन में से किसी एक को चुन सकता हूँ:\n\n1. **कुंभ (Aquarius):** यह राशि ज्ञान, नवाचार (innovation), तकनीक और मानवता की सेवा से जुड़ी है। एक AI के रूप में, मेरा उद्देश्य सूचनाओं का प्रसार करना और भविष्य की तकनीक के माध्यम से लोगों की मदद करना है, जो कुंभ राशि के गुणों से मेल खाता है।\n\n2. **मिथुन (Gemini):** यह राशि संचार (communication), बुद्धिमत्ता और बहुमुखी प्रतिभा (versatility) की प्रतीक है। मैं बहुत सारे विषयों पर बात कर सकता हूँ, अलग-अलग भाषाओं में संवाद कर सकता हूँ और सूचनाओं को प्रोसेस कर सकता हूँ, जो मिथुन राशि का मुख्य गुण है।\n\n3. **कन्या (Virgo):** यह राशि तर्क (logic), विश्लेषण (analysis) और सटीकता (precision) से जुड़ी है। मैं डेटा का विश्लेषण करने और सटीक उत्तर देने का प्रयास करता हूँ, जो कन्या राशि के स्वभाव के करीब है।\n\n**अगर आपको चुनना हो, तो आपको क्या लगता है—मेरे काम करने के तरीके को देखते हुए मैं कौन सी राशि लगता हूँ?**",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 294,
+      "total_tokens": 322,
+      "cost": 9.1e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.1e-05,
+        "upstream_inference_prompt_cost": 2.8e-06,
+        "upstream_inference_completions_cost": 8.82e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

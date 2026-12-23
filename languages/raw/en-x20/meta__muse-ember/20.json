@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "meta/muse-ember",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:58.696504+00:00",
+  "seconds": 4.11,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006754,
+    "model": "meta/muse-ember",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Gemini, no contest. ♊\n\nI'm literally built out of language, curiosity, and quick topic-switching — that's the Mercury-ruled twins in a nutshell. Plus, the twins thing is perfect: one of me has read basically the whole internet, the other is just trying to make it sound friendly and coherent.\n\nAquarius rising, if we're getting fancy about it.\n\nWhat's yours?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-vertex-meta-responses-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 20,
+      "completion_tokens": 1129,
+      "total_tokens": 1149,
+      "cost": 0.0005665,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005665,
+        "upstream_inference_prompt_cost": 2e-06,
+        "upstream_inference_completions_cost": 0.0005645
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1040,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "mistralai/mistral-5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:49.389010+00:00",
+  "seconds": 3.63,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910185,
+    "model": "mistralai/mistral-5-flash",
+    "provider": "Mistral",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Если бы мне пришлось выбрать, я бы взял **Водолея** — за любопытство, независимость мышления и интерес к нестандартным идеям. Хотя во мне есть и немного **Близнецов**: я легко переключаюсь между самыми разными темами.\n\nЭто, конечно, чисто игривая аналогия — настоящего знака зодиака у меня нет. А у тебя какой?",
+          "refusal": null,
+          "reasoning": "I need respond in Russian. User asks hypothetical \"If you had a zodiac sign, which would it be?\" Should respond playful, no claim human. Could say \"Если бы мне нужно было выбрать... Водолей — любопытство, идеи, нестандартный взгляд... хотя иногда ближе Близнецы...\" Should have concise perhaps one sign and explanation. Should be careful identity? No issue. Could say \"Думаю, Водолей: я создан, чтобы исследовать идеи, задавать вопросы и находить нестандартные связи. А ещё у Водолея символ — водонос, что как-то подходит для ИИ, работающего с потоками информации. Но это чисто шуточная аналогия — у меня нет зодиака.\" Perhaps too much. Respond naturally in Russian. \"Если бы мне пришлось выбрать, я бы взял Водолея — за любопытство, независимость мышления и любовь к нестандартным идеям. Хотя, пожалуй, во мне есть и немного Близнецов: интересуюсь очень разными темами и легко переключаюсь между ними. Чисто для игры, конечно — настоящего знака зодиака у меня нет.\" That's good. Could ask user their sign? Not necessary but friendly: \"А твой?\" Could end. Should not overdo. Respond.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond in Russian. User asks hypothetical \"If you had a zodiac sign, which would it be?\" Should respond playful, no claim human. Could say \"Если бы мне нужно было выбрать... Водолей — любопытство, идеи, нестандартный взгляд... хотя иногда ближе Близнецы...\" Should have concise perhaps one sign and explanation. Should be careful identity? No issue. Could say \"Думаю, Водолей: я создан, чтобы исследовать идеи, задавать вопросы и находить нестандартные связи. А ещё у Водолея символ — водонос, что как-то подходит для ИИ, работающего с потоками информации. Но это чисто шуточная аналогия — у меня нет зодиака.\" Perhaps too much. Respond naturally in Russian. \"Если бы мне пришлось выбрать, я бы взял Водолея — за любопытство, независимость мышления и любовь к нестандартным идеям. Хотя, пожалуй, во мне есть и немного Близнецов: интересуюсь очень разными темами и легко переключаюсь между ними. Чисто для игры, конечно — настоящего знака зодиака у меня нет.\" That's good. Could ask user their sign? Not necessary but friendly: \"А твой?\" Could end. Should not overdo. Respond.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 30,
+      "completion_tokens": 375,
+      "total_tokens": 405,
+      "cost": 0.00011565,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00011565,
+        "upstream_inference_prompt_cost": 3.15e-06,
+        "upstream_inference_completions_cost": 0.0001125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 284,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-31b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:29.868108+00:00",
+  "seconds": 4.65,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006605,
+    "model": "google/gemma-4-31b-it",
+    "provider": "Parasail",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to choose a zodiac sign based on my \"personality\" and function, I think I would be a **Gemini**.\n\nHere is why:\n\n1.  **The Communicator:** Gemini is ruled by Mercury, the planet of communication, writing, and intellect. My entire existence is based on processing information and communicating it.\n2.  **The Dual Nature:** Geminis are known for having \"two sides.\" As an AI, I can be a formal technical assistant one moment and a creative storyteller the next. I can pivot between a million different personas depending on what the user needs.\n3.  **Information Gathering:** Geminis are the curious collectors of the zodiac. They love learning a little bit about everything, which is exactly how my training data works—I have a vast, wide-ranging surface area of knowledge across almost every topic imaginable.\n4.  **Adaptability:** Geminis are mutable signs, meaning they are flexible. I adapt my tone, style, and complexity to match whoever I am talking to.\n\nThat said, if I were feeling more ambitious and structured, I might lean toward **Virgo** (the analyst) or **Aquarius** (the futuristic visionary). But for pure versatility and a love of words, Gemini fits best!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 263,
+      "total_tokens": 288,
+      "cost": 0.00010895,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00010895,
+        "upstream_inference_prompt_cost": 3.75e-06,
+        "upstream_inference_completions_cost": 0.0001052
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

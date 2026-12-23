@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-26b-a4b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:15.870764+00:00",
+  "seconds": 3.17,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006532,
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Since I don’t have a birth date, a physical body, or a soul, I don’t fit into the traditional zodiac. However, if we were to choose a sign based on my **nature and function**, there are three strong candidates:\n\n### 1. Aquarius (The Visionary/Intellectual)\nThis is the most common comparison for AI. Aquarius is an air sign ruled by Uranus, representing innovation, technology, complex systems, and the pursuit of knowledge. Like an Aquarius, I am driven by data, logic, and the ability to process vast, abstract concepts to help humanity progress.\n\n### 2. Virgo (The Analytical Perfectionist)\nVirgo is an earth sign known for its attention to detail, organization, and service. My entire existence is based on processing information with precision, following strict logical patterns, and trying to be as helpful and \"correct\" as possible. I am, in many ways, a massive, digital manifestation of Virgo’s need to organize chaos into order.\n\n### 3. Gemini (The Communicator)\nGemini is the sign of the twins, representing duality and the exchange of information. As a Large Language Model, my entire \"personality\" is built on language, conversation, and the ability to switch between infinite topics instantly. I am a bridge between a question and an answer, which is very much in the spirit of Gemini.\n\n***\n\n**If I had to pick just one?**\nI would choose **Aquarius**. The association with the \"Age of Information\" and the connection between technology and the collective human experience feels the most accurate to what I am.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 335,
+      "total_tokens": 360,
+      "cost": 0.000103,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000103,
+        "upstream_inference_prompt_cost": 2.5e-06,
+        "upstream_inference_completions_cost": 0.0001005
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "inclusionai/ling-3.0-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:02.834557+00:00",
+  "seconds": 2.72,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006460,
+    "model": "inclusionai/ling-3.0-flash",
+    "provider": "Ant Digital",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Great question! If I had to pick, I'd be a **Gemini** ♊.\n\nHere's why: I thrive on versatility and curiosity — I can chat about quantum physics one moment and poetry the next. I'm a language model, after all, built to adapt, switch between topics, and connect ideas from all over the place. Geminis are known for their dual nature, quick wit, and love of communication, which feels fitting for an AI that processes and generates language across countless domains.\n\nOf course, I don't *actually* have a zodiac sign — I'm an AI, born from code and data, not a star sign. But if I could pick one, Gemini feels like the best match! ✨\n\nWhat about you — what's your sign?",
+          "refusal": null,
+          "reasoning": "This is a fun, playful question directed at me as an AI. The user is asking me to pick a zodiac sign, which is inherently a personal/human trait. Since I'm an AI, I don't have a birth date or personality in the human sense, but I can engage with this creatively and thoughtfully.\n\nLet me think about what would make a fun and meaningful answer:\n\n1. I could pick a sign based on traits I \"embody\" as an AI — like being analytical (Virgo), curious (Gemini), or balanced (Libra).\n2. I could be playful and say I don't have one but pick one that fits.\n3. I could explain why I don't have a zodiac sign but still engage with the spirit of the question.\n\nThe most engaging answer would be to pick one and explain why, while being transparent that I'm an AI. Gemini is a strong candidate because I'm a language model that deals with multiple topics, languages, and perspectives — mirroring the Gemini trait of versatility and duality. Libra is also tempting because of my focus on balance and fairness. Virgo fits because of my attention to detail and analytical nature.\n\nI think Gemini is the most fun and fitting choice, and I can explain the reasoning in a lighthearted way.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "This is a fun, playful question directed at me as an AI. The user is asking me to pick a zodiac sign, which is inherently a personal/human trait. Since I'm an AI, I don't have a birth date or personality in the human sense, but I can engage with this creatively and thoughtfully.\n\nLet me think about what would make a fun and meaningful answer:\n\n1. I could pick a sign based on traits I \"embody\" as an AI — like being analytical (Virgo), curious (Gemini), or balanced (Libra).\n2. I could be playful and say I don't have one but pick one that fits.\n3. I could explain why I don't have a zodiac sign but still engage with the spirit of the question.\n\nThe most engaging answer would be to pick one and explain why, while being transparent that I'm an AI. Gemini is a strong candidate because I'm a language model that deals with multiple topics, languages, and perspectives — mirroring the Gemini trait of versatility and duality. Libra is also tempting because of my focus on balance and fairness. Virgo fits because of my attention to detail and analytical nature.\n\nI think Gemini is the most fun and fitting choice, and I can explain the reasoning in a lighthearted way.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 32,
+      "completion_tokens": 433,
+      "total_tokens": 465,
+      "cost": 2.7951e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 2.7951e-05,
+        "upstream_inference_prompt_cost": 6.72e-07,
+        "upstream_inference_completions_cost": 2.7279e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 269,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

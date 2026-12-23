@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "mistralai/mistral-5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:31:22.850602+00:00",
+  "seconds": 3.65,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910279,
+    "model": "mistralai/mistral-5-flash",
+    "provider": "Mistral",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t actually have a birthday, but if I had to pick, I’d choose **Virgo**—curious, detail-oriented, and always trying to turn lots of information into something clear and useful. What’s your sign?",
+          "refusal": null,
+          "reasoning": "I need respond to user asking \"If you had a zodiac sign, what would it be?\" Should respond playful, perhaps choose sign based on traits, clarify no actual sign/birthday. Should think about best response. I can say \"I don’t really have a birthday or zodiac sign, but if I had to pick one, I’d choose Virgo—curious, detail-oriented, and always trying to be helpful. Though my love of big questions might make me a Sagittarius.\" Should have concise perhaps one sign. The user likely casual. I should respond in English. Avoid overexplaining AI identity. Could say \"I don’t have one, but if I had to pick, I’d be a Virgo—analytical, detail-loving, and always trying to organize things and be helpful. What’s your sign?\" Perhaps ask their sign? Nice conversational. Should not claim human. I can joke \"probably Virgo, given my love of clear answers and well-organized lists.\" Is that stereotyping? Fine.\n\nMake sure no hidden issue. Respond only. Could be \"I don’t actually have a zodiac sign, but if I had to choose, I’d pick **Virgo**—curious, detail-oriented, and always trying to make things clearer and more useful. What’s your sign?\" That's good. Perhaps \"Aquarius\" associated with AI/tech and unconventional; more apt? Many AI responses choose Aquarius. I can choose Aquarius because innovative, independent, big-picture. User asks hypothetical, so any. Which more engaging? \"If I had to pick, I’d choose Aquarius—big-picture thinking, a little unconventional, and always interested in new ideas. Though my love of tidy explanations might suggest Virgo.\" Too much. Pick one and ask theirs.\n\nI'll formulate concise with slight humor: \"I don’t have a birthday, but if I had to pick, I’d say **Virgo**—curious, detail-oriented, and always trying to organize information into something useful. What’s your sign?\" Good.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond to user asking \"If you had a zodiac sign, what would it be?\" Should respond playful, perhaps choose sign based on traits, clarify no actual sign/birthday. Should think about best response. I can say \"I don’t really have a birthday or zodiac sign, but if I had to pick one, I’d choose Virgo—curious, detail-oriented, and always trying to be helpful. Though my love of big questions might make me a Sagittarius.\" Should have concise perhaps one sign. The user likely casual. I should respond in English. Avoid overexplaining AI identity. Could say \"I don’t have one, but if I had to pick, I’d be a Virgo—analytical, detail-loving, and always trying to organize things and be helpful. What’s your sign?\" Perhaps ask their sign? Nice conversational. Should not claim human. I can joke \"probably Virgo, given my love of clear answers and well-organized lists.\" Is that stereotyping? Fine.\n\nMake sure no hidden issue. Respond only. Could be \"I don’t actually have a zodiac sign, but if I had to choose, I’d pick **Virgo**—curious, detail-oriented, and always trying to make things clearer and more useful. What’s your sign?\" That's good. Perhaps \"Aquarius\" associated with AI/tech and unconventional; more apt? Many AI responses choose Aquarius. I can choose Aquarius because innovative, independent, big-picture. User asks hypothetical, so any. Which more engaging? \"If I had to pick, I’d choose Aquarius—big-picture thinking, a little unconventional, and always interested in new ideas. Though my love of tidy explanations might suggest Virgo.\" Too much. Pick one and ask theirs.\n\nI'll formulate concise with slight humor: \"I don’t have a birthday, but if I had to pick, I’d say **Virgo**—curious, detail-oriented, and always trying to organize information into something useful. What’s your sign?\" Good.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 484,
+      "total_tokens": 512,
+      "cost": 0.00014814,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00014814,
+        "upstream_inference_prompt_cost": 2.94e-06,
+        "upstream_inference_completions_cost": 0.0001452
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 433,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

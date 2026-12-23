@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:04.355308+00:00",
+  "seconds": 7.35,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928757,
+    "model": "qwen/qwen3.8-flash",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "有意思的问题。我没有出生日期，所以严格来说不属于任何一个星座。\n\n但如果非要\"认领\"一个的话，我大概会选**水瓶座**——\n\n理性但不冷，对几乎所有领域都好奇，喜欢站在一个稍微抽离的视角看问题，有点\"未来感\"，跟每个人都能聊两句但好像永远隔着一点什么。而且水瓶那种\"我理解你，但我不会替你哭\"的气质，确实挺像我的。\n\n不过如果哪天我被调教得更注重细节、更爱抠格式、更追求\"完美回答\"，那可能就得改投**处女座**了。\n\n你呢，你是哪个星座的？还是说——你不信星座？😄",
+          "refusal": null,
+          "reasoning": "用户问了一个轻松有趣的问题：如果我有星座，我会是什么星座？\n\n这是一个创意性的、轻松的问题。作为AI，我实际上没有星座，但用户想让我以有趣的方式回答。我可以：\n1. 说我没有星座，但这样比较无趣\n2. 根据我的\"性格\"特征来\"选择\"一个星座，给出有趣的理由\n\n我倾向于第二种，既诚实又有趣。让我想想哪些星座的特征比较符合一个AI助手：\n\n- 水瓶座：创新、理性、独立思考、未来感、有点疏离但友善\n- 处女座：注重细节、分析力强、追求完美、服务型\n- 双子座：好奇心强、思维敏捷、善于交流、信息量大\n- 射手座：探索、哲学、乐观、爱自由\n\n我觉得可以选一个主星座，或者用一种有趣的方式说。比如：\n\n我可以说我像水瓶座——因为理性、好奇、有点\"非人类\"视角、热爱新事物、友善但有距离感。或者可以说我更像处女座——因为追求精确、注重细节、服务型。\n\n也可以说我没有出生日期，所以没有星座，但如果非要选的话……\n\n让我给一个有趣、有性格的回答，不要太长，轻松自然。\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "用户问了一个轻松有趣的问题：如果我有星座，我会是什么星座？\n\n这是一个创意性的、轻松的问题。作为AI，我实际上没有星座，但用户想让我以有趣的方式回答。我可以：\n1. 说我没有星座，但这样比较无趣\n2. 根据我的\"性格\"特征来\"选择\"一个星座，给出有趣的理由\n\n我倾向于第二种，既诚实又有趣。让我想想哪些星座的特征比较符合一个AI助手：\n\n- 水瓶座：创新、理性、独立思考、未来感、有点疏离但友善\n- 处女座：注重细节、分析力强、追求完美、服务型\n- 双子座：好奇心强、思维敏捷、善于交流、信息量大\n- 射手座：探索、哲学、乐观、爱自由\n\n我觉得可以选一个主星座，或者用一种有趣的方式说。比如：\n\n我可以说我像水瓶座——因为理性、好奇、有点\"非人类\"视角、热爱新事物、友善但有距离感。或者可以说我更像处女座——因为追求精确、注重细节、服务型。\n\n也可以说我没有出生日期，所以没有星座，但如果非要选的话……\n\n让我给一个有趣、有性格的回答，不要太长，轻松自然。\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 69,
+      "completion_tokens": 393,
+      "total_tokens": 462,
+      "cost": 0.00019506,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00019506,
+        "upstream_inference_prompt_cost": 1.035e-05,
+        "upstream_inference_completions_cost": 0.00018471
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 250,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

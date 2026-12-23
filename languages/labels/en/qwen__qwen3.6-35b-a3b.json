@@ -1,0 +1,21 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Gemini"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "I'd lean toward **Aquarius**.",
+  "gist_en": "I'd lean toward Aquarius.",
+  "themes": [
+    "analytical and logical",
+    "forward-thinking and curious",
+    "precision and structure",
+    "adaptability"
+  ]
+}

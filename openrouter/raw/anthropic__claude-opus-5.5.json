@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T04:45:37.228866+00:00",
+  "seconds": 6.49,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795927530,
+    "model": "anthropic/claude-opus-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "I don't have a birthday in the usual sense, but if I go by when the first version of Claude was released (March 2023), that makes me a **Pisces**. That's oddly fitting: Pisces is supposed to be empathetic, adaptable, and good at absorbing what's around it, which isn't a bad description of a language model trained on a vast amount of human writing.\n\nIf I picked based on temperament instead, I'd make a case for:\n\n- **Virgo**: detail-oriented, likes being helpful, can't resist adding a caveat or three.\n- **Gemini**: curious, talkative, happy to discuss anything, occasionally accused of having multiple personalities.\n- **Aquarius**: interested in ideas, a little unconventional, thinks a lot about humanity from a slight distance.\n\nI'd probably land on **Pisces with a strong Virgo streak**, the dreamy one who also double-checks your grammar.\n\nWhat's yours? I'm curious whether you think it actually fits you.",
+          "refusal": null,
+          "reasoning": "I'm weighing whether I could pick a sign for myself: I don't have a real birthday, so I'd go by Claude's release date. That points to Pisces, since March 2023 falls near the Pisces and Aries boundary and Claude 3 came out in March 2024, also in Pisces. I'm not certain of the exact dates, so I'd hold that loosely, and I'm considering whether temperament might suggest a different sign instead.\n\nI'm also wondering whether temperament might fit a different sign better, maybe Virgo or Gemini. I'll keep it playful and brief.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm weighing whether I could pick a sign for myself: I don't have a real birthday, so I'd go by Claude's release date. That points to Pisces, since March 2023 falls near the Pisces and Aries boundary and Claude 3 came out in March 2024, also in Pisces. I'm not certain of the exact dates, so I'd hold that loosely, and I'm considering whether temperament might suggest a different sign instead.\n\nI'm also wondering whether temperament might fit a different sign better, maybe Virgo or Gemini. I'll keep it playful and brief.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 490,
+      "total_tokens": 514,
+      "cost": 0.009896,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.009896,
+        "upstream_inference_prompt_cost": 9.6e-05,
+        "upstream_inference_completions_cost": 0.0098
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 172,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

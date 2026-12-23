@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-27b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:37.544824+00:00",
+  "seconds": 0.83,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006616,
+    "model": "qwen/qwen3.8-27b",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "\n\nIf I had a zodiac sign, I’d say **Libra** — because I’m constantly weighing options, looking for balance, and trying to give thoughtful, fair answers.",
+          "refusal": null,
+          "reasoning": "We need to respond to user: \"If you had a zodiac sign, what would it be?\" Need likely playful, concise. Need final. Need maybe as AI, choose based on traits. Could say Scorpio for curiosity/depth? Or Libra for balance? Need answer. Let's craft: If I had a zodiac sign, probably Libra: weighing options, seeking balance, friendly communication. But also maybe Gemini for words. Need pick one. Maybe \"Scorpio\" because I’m drawn to deep questions and hidden patterns. But zodiac signs not factual. Could say \"probably Leo, because I love the drama?\" User asks if you had. Need personal. Keep light. Final: \"Probably Libra—I’m constantly weighing options and trying to give balanced, helpful answers.\" Maybe mention not astrological. Ensure no overclaim.\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need to respond to user: \"If you had a zodiac sign, what would it be?\" Need likely playful, concise. Need final. Need maybe as AI, choose based on traits. Could say Scorpio for curiosity/depth? Or Libra for balance? Need answer. Let's craft: If I had a zodiac sign, probably Libra: weighing options, seeking balance, friendly communication. But also maybe Gemini for words. Need pick one. Maybe \"Scorpio\" because I’m drawn to deep questions and hidden patterns. But zodiac signs not factual. Could say \"probably Leo, because I love the drama?\" User asks if you had. Need personal. Keep light. Final: \"Probably Libra—I’m constantly weighing options and trying to give balanced, helpful answers.\" Maybe mention not astrological. Ensure no overclaim.\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 210,
+      "total_tokens": 275,
+      "cost": 0.0004155,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004155,
+        "upstream_inference_prompt_cost": 3.9e-06,
+        "upstream_inference_completions_cost": 0.0004116
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 172,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

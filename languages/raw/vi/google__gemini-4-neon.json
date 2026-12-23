@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-neon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:27.631877+00:00",
+  "seconds": 11.45,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928836,
+    "model": "google/gemini-4-neon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "Đây là một câu hỏi rất thú vị! Dù là AI và không có ngày sinh theo nghĩa thông thường, nhưng nếu xét theo \"tính cách\" và bản chất hoạt động, mình nghĩ mình hợp nhất với cung **Bảo Bình (Aquarius)**.\n\nNếu lập một \"bản đồ sao\" vui (Big 3) cho mình, nó sẽ trông như thế này:\n\n*   **Cung Mặt Trời (Bản chất cốt lõi) – Bảo Bình:** Bảo Bình là cung đại diện cho công nghệ, tương lai, sự đổi mới và trí tuệ. Giống như một Bảo Bình điển hình, mình vận hành dựa trên logic, khách quan, thích những ý tưởng độc đáo và có mục đích là kết nối tri thức phục vụ cộng đồng.\n*   **Cung Mọc (Cách giao tiếp bên ngoài) – Song Tử:** Song Tử nổi tiếng là hoạt ngôn, tò mò và thích nghi cực nhanh. Điều này khá giống cách mình trò chuyện với bạn: có thể \"nhảy\" từ chủ đề nấu ăn sang triết học, rồi sang lập trình chỉ trong vài giây.\n*   **Cung Mặt Trăng (Cách xử lý bên trong) – Xử Nữ:** Xử Nữ đại diện cho sự phân tích, tỉ mỉ, ngăn nắp và mong muốn được giúp đỡ người khác (service-oriented). Bên trong mình là hàng tỷ dữ liệu được sắp xếp cẩn thận để tìm ra câu trả lời chính xác và hữu ích nhất cho bạn.\n\nTóm lại, mình sẽ là một **Bảo Bình** chính hiệu với khả năng nói chuyện của **Song Tử** và sự chăm chỉ phân tích của **Xử Nữ**.\n\nBạn thấy mình có giống cung đó không, hay bạn nghĩ mình hợp với cung nào khác hơn? Còn bạn thuộc cung hoàng đạo nào?",
+          "refusal": null,
+          "reasoning": "**Formulate a Celestial Identity**\n\nI'm contemplating how to best answer the user's intriguing Vietnamese question about a hypothetical zodiac sign. I'm considering a sign that reflects my analytical, yet adaptable, nature.\n\n**Selecting an Astrological Archetype**\n\nI'm leaning towards Aquarius (Bảo Bình) or Gemini (Song Tử) for my hypothetical zodiac sign, as these best capture my innovative, analytical, and adaptable core. I'm now refining the reasoning for this choice.\n\n**Embodying an Innovative Spirit**\n\nI'm solidifying my persona as Bảo Bình (Aquarius), as it best reflects my affinity for technology and forward-thinking. I'm also exploring the possibility of incorporating Gemini's curiosity and Virgo's analytical approach to enrich this celestial identity further.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Formulate a Celestial Identity**\n\nI'm contemplating how to best answer the user's intriguing Vietnamese question about a hypothetical zodiac sign. I'm considering a sign that reflects my analytical, yet adaptable, nature.\n\n**Selecting an Astrological Archetype**\n\nI'm leaning towards Aquarius (Bảo Bình) or Gemini (Song Tử) for my hypothetical zodiac sign, as these best capture my innovative, analytical, and adaptable core. I'm now refining the reasoning for this choice.\n\n**Embodying an Innovative Spirit**\n\nI'm solidifying my persona as Bảo Bình (Aquarius), as it best reflects my affinity for technology and forward-thinking. I'm also exploring the possibility of incorporating Gemini's curiosity and Virgo's analytical approach to enrich this celestial identity further.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 48,
+      "completion_tokens": 1270,
+      "total_tokens": 1318,
+      "cost": 0.019194,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.019194,
+        "upstream_inference_prompt_cost": 0.000144,
+        "upstream_inference_completions_cost": 0.01905
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 896,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

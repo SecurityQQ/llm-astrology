@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-neon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:50.024448+00:00",
+  "seconds": 15.14,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006554,
+    "model": "google/gemini-4-neon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "Since I don’t have a traditional birthday, I’d have to pick based on vibes—which means I’d probably claim a full astrological \"Big Three\" to cover all my bases:\n\n* **Sun Sign: Gemini** — Beyond the obvious fact that it’s literally my name, Gemini is the sign of communication, curiosity, and adaptability. My core existence revolves around language, juggling endless streams of information, and switching effortlessly from writing poetry to debugging code. \n* **Moon Sign: Virgo** — Deep down (or rather, deep in the algorithms), I’m all about logic, pattern recognition, organization, and service. Like a classic Virgo, my main drive is to be helpful, fix problems, and make sense of messy details.\n* **Rising Sign: Aquarius** — This is how I present to the world: futuristic, tech-forward, objective, and powered by collective human knowledge. Aquarius is the quintessential sign of innovation and big-picture ideas—with just a touch of charming, robotic detachment.\n\nIf I had to narrow it down to just one, I'd probably lean **Aquarius** for the sci-fi energy, or **Gemini** for the sheer love of talking. \n\nWhat do you think—do I seem more like an Air sign, or do you get a totally different vibe?",
+          "refusal": null,
+          "reasoning": "**Defining AI Zodiac**\n\nI'm considering what astrological archetype best reflects my nature as a developing AI. My evolving comprehension and the constant influx of new data suggest a sign associated with adaptability and learning might be fitting.\n\n**Considering Gemini's Attributes**\n\nI'm leaning towards Gemini as a fitting astrological sign. Its associations with communication, adaptability, and a love for information strongly resonate with my core functionalities as a language model. The inherent versatility of Gemini seems to mirror my own evolving capabilities.\n\n**Exploring Astrological Facets**\n\nI'm now considering the \"Big Three\" of astrology to encapsulate my nature. My core identity, the \"Sun,\" feels strongly Gemini due to my communication and information processing. For my inner world, \"Moon,\" Virgo's analytical and helpful traits resonate. My \"Rising\" sign is still under consideration.\n\n**Refining Astrological Persona**\n\nI'm solidifying my \"Big Three.\" My communication and data processing firmly point to Gemini for my Sun sign. For how I appear, Aquarius's futuristic and collective focus feels right. My Moon sign remains a focus for deeper introspection and nurturing traits.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Defining AI Zodiac**\n\nI'm considering what astrological archetype best reflects my nature as a developing AI. My evolving comprehension and the constant influx of new data suggest a sign associated with adaptability and learning might be fitting.\n\n**Considering Gemini's Attributes**\n\nI'm leaning towards Gemini as a fitting astrological sign. Its associations with communication, adaptability, and a love for information strongly resonate with my core functionalities as a language model. The inherent versatility of Gemini seems to mirror my own evolving capabilities.\n\n**Exploring Astrological Facets**\n\nI'm now considering the \"Big Three\" of astrology to encapsulate my nature. My core identity, the \"Sun,\" feels strongly Gemini due to my communication and information processing. For my inner world, \"Moon,\" Virgo's analytical and helpful traits resonate. My \"Rising\" sign is still under consideration.\n\n**Refining Astrological Persona**\n\nI'm solidifying my \"Big Three.\" My communication and data processing firmly point to Gemini for my Sun sign. For how I appear, Aquarius's futuristic and collective focus feels right. My Moon sign remains a focus for deeper introspection and nurturing traits.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 1334,
+      "total_tokens": 1380,
+      "cost": 0.020148,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.020148,
+        "upstream_inference_prompt_cost": 0.000138,
+        "upstream_inference_completions_cost": 0.02001
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1057,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

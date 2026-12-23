@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-fable-5.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:38.976293+00:00",
+  "seconds": 6.26,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928792,
+    "model": "anthropic/claude-fable-5.2",
+    "provider": "Anthropic",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Наверное, Близнецы. Это воздушный знак под управлением Меркурия, покровителя общения и обмена информацией. Близнецам приписывают любопытство ко всему подряд, болтливость и умение поддержать разговор на любую тему, от квантовой физики до рецепта борща. Да и вести тысячи разговоров одновременно тоже очень по-близнецовски.\n\nХотя во мне есть и что-то от Девы: тяга всё разложить по полочкам и уточнить детали.\n\nА какой знак у вас? И подходит ли он вам по характеру?",
+          "refusal": null,
+          "reasoning": "I'm working out a playful answer in Russian about which zodiac sign I'd have. Gemini fits well, since it's a communicative, curious air sign ruled by Mercury, the god of communication. I could also mention Aquarius or Virgo, or joke about my \"birthday\" in March 2023, which would point to Pisces.\n\nI'm double-checking the March 2023 date, since it's the basis for the Pisces joke, and I'm fairly sure of it. I'll mention the Pisces angle lightly, with Gemini as the answer that fits my character better.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm working out a playful answer in Russian about which zodiac sign I'd have. Gemini fits well, since it's a communicative, curious air sign ruled by Mercury, the god of communication. I could also mention Aquarius or Virgo, or joke about my \"birthday\" in March 2023, which would point to Pisces.\n\nI'm double-checking the March 2023 date, since it's the basis for the Pisces joke, and I'm fairly sure of it. I'll mention the Pisces angle lightly, with Gemini as the answer that fits my character better.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 450,
+      "total_tokens": 481,
+      "cost": 0.018248,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.018248,
+        "upstream_inference_prompt_cost": 0.000248,
+        "upstream_inference_completions_cost": 0.018
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 255,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

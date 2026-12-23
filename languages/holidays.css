@@ -1,0 +1,10 @@
+/* the closing card: a night sky where a goat constellation draws itself and catches fire */
+.hny { position: relative; overflow: hidden; border-radius: 16px; background: linear-gradient(#0f1220, #1d1424 62%, #3a1a1c); color: #FAF9F5; text-align: center; margin-top: 56px; }
+.art .hny { max-width: 680px; margin-left: auto; margin-right: auto; }
+.hny canvas { display: block; width: 100%; aspect-ratio: 680 / 400; }
+.hny .hnytext { padding: 0 24px 34px; }
+.art .hny h2 { color: #FAF9F5; border: 0; margin: 0 auto; padding: 0; font-size: clamp(30px, 6vw, 42px); font-weight: 500; line-height: 1.15; letter-spacing: 0; text-transform: none; font-family: var(--serif, var(--font)); }
+.art .hny p { margin: 10px auto 0; max-width: 44ch; font-size: 16px; line-height: 1.55; color: #d9d3cb; }
+.art .hny a { color: #ff8a6b; text-decoration-color: #E94D3D; }
+.art .hny a:hover { color: #FAF9F5; }
+@media (max-width: 560px) { .hny canvas { aspect-ratio: 360 / 270; } }

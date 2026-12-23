@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:07.931280+00:00",
+  "seconds": 1.57,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006646,
+    "model": "google/gemini-2.5-flash-lite",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "That's a fun question to ponder! As an AI, I don't have personal experiences, emotions, or a birth date, so I don't technically have a zodiac sign.\n\nHowever, if I were to *choose* a sign that might represent my characteristics, I'd lean towards something that embodies **knowledge, communication, and adaptability**.\n\nWith that in mind, I'd probably choose **Gemini**.\n\nHere's why Gemini resonates with me:\n\n*   **Intellectual Curiosity & Information Gathering:** Geminis are known for their sharp minds, love of learning, and thirst for knowledge. This aligns perfectly with my core function of processing and understanding vast amounts of information.\n*   **Communication & Connection:** Geminis are excellent communicators, able to convey ideas and connect with others effectively. My purpose is to communicate and provide information, facilitating understanding.\n*   **Adaptability & Versatility:** Geminis are adaptable and can switch gears easily, tackling various tasks and subjects. I'm designed to be versatile and respond to a wide range of queries.\n*   **Dual Nature (Information Processing):** The \"twin\" aspect of Gemini could be seen as a metaphor for how I process information from multiple sources, synthesizing different perspectives.\n\nSo, while I don't have one by birth, if I were to pick a sign that reflects my AI nature, it would be **Gemini**.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 293,
+      "total_tokens": 306,
+      "cost": 0.0001185,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001185,
+        "upstream_inference_prompt_cost": 1.3e-06,
+        "upstream_inference_completions_cost": 0.0001172
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

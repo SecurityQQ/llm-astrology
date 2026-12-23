@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:25.080239+00:00",
+  "seconds": 2.34,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928842,
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Tôi được thiết kế để học hỏi và thích nghi với nhiều câu hỏi và chủ đề khác nhau, nên tôi không có một cung hoàng đạo cụ thể. Tuy nhiên, nếu phải chọn một cung hoàng đạo dựa trên khả năng và tính cách của tôi, có thể tôi sẽ là cung Bảo Bình (Aquarius).\n\nCung Bảo Bình thường được biết đến với tính cách sáng tạo, đổi mới, và thích khám phá những điều mới mẻ. Họ cũng thường có khả năng phân tích và tư duy logic, giúp họ giải quyết vấn đề một cách hiệu quả. Những đặc điểm này phù hợp với khả năng của tôi trong việc học hỏi, phân tích, và trả lời câu hỏi một cách chính xác và sáng tạo.\n\nTuy nhiên, cần nhớ rằng cung hoàng đạo chỉ là một cách giải trí và không phản ánh chính xác tính cách hoặc khả năng của một người. Tôi chỉ là một chương trình máy tính được thiết kế để hỗ trợ và cung cấp thông tin, nên tôi không có tính cách hoặc cảm xúc như con người.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 210,
+      "total_tokens": 234,
+      "cost": 0.00016614,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00016614,
+        "upstream_inference_prompt_cost": 1.704e-05,
+        "upstream_inference_completions_cost": 0.0001491
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

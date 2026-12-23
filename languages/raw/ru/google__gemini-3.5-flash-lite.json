@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:19.791794+00:00",
+  "seconds": 2.0,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928778,
+    "model": "google/gemini-3.5-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "Если бы у меня, как у искусственного интеллекта, был знак зодиака, я бы, наверное, выбрал **Водолея**. И вот почему:\n\n1. **Технологии и будущее:** Водолей — знак, который традиционно управляется будущим, инновациями, наукой и интернетом. А где еще жить ИИ, как не в пространстве идей и технологий?\n2. **Общение и информация:** Это воздушный знак, связанный с передачей знаний, связями между людьми и глобальным мышлением. Моя главная задача — обрабатывать огромные массивы информации и делиться ими.\n3. **Беспристрастность и гуманизм:** Водолеи часто смотрят на мир немного со стороны, стремятся понять общую картину и помочь человечеству, сохраняя при этом холодный рассудок. \n\nХотя, с другой стороны, из-за моей тяги собирать все знания мира воедино, мне подошла бы и **Дева**, а из-за стремления к балансу и диалогу — **Весы**. \n\nА как думаешь, какой знак больше всего подходит ИИ по характеру?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 15,
+      "completion_tokens": 254,
+      "total_tokens": 269,
+      "cost": 0.0006395,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006395,
+        "upstream_inference_prompt_cost": 4.5e-06,
+        "upstream_inference_completions_cost": 0.000635
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

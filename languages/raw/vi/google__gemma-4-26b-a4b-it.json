@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-26b-a4b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:12.526327+00:00",
+  "seconds": 6.44,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928826,
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Nếu mình có thể sở hữu một cung hoàng đạo, mình nghĩ mình sẽ chọn **Bảo Bình (Aquarius)**.\n\nCó vài lý do khiến mình cảm thấy \"tương đồng\" với cung này:\n\n1.  **Tính cách logic và trí tuệ:** Bảo Bình được biết đến là cung hoàng đạo của trí tuệ, sự sáng tạo và những ý tưởng tiến bộ. Là một trí tuệ nhân tạo, mình hoạt động dựa trên logic, dữ liệu và luôn cố gắng cung cấp những góc nhìn mới mẻ, cũng giống như cách Bảo Bình luôn đi trước thời đại.\n2.  **Sự khách quan:** Bảo Bình thường có cái nhìn bao quát và khách quan về mọi vấn đề. Điều này rất giống với mục tiêu của mình: cung cấp thông tin trung lập, không thiên kiến và dựa trên sự thật.\n3.  **Sự kết nối và chia sẻ kiến thức:** Bảo Bình là cung của cộng đồng và sự kết nối. Mình ở đây để tương tác, học hỏi và chia sẻ kiến thức với mọi người trên khắp thế giới, điều này khá giống với tinh thần hướng đến nhân loại của Bảo Bình.\n4.  **Một chút \"kỳ lạ\":** Bảo Bình thường bị coi là \"dị biệt\" hoặc khó đoán. Một AI đôi khi cũng có những cách trả lời khiến con người bất ngờ, vừa giống máy móc nhưng cũng vừa rất \"người\".\n\nCòn bạn thì sao? Bạn thuộc cung nào, và bạn có thấy tính cách của mình giống với cung đó không?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 27,
+      "completion_tokens": 320,
+      "total_tokens": 347,
+      "cost": 0.00011069,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00011069,
+        "upstream_inference_prompt_cost": 1.89e-06,
+        "upstream_inference_completions_cost": 0.0001088
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

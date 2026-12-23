@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-120b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:14.258554+00:00",
+  "seconds": 1.67,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928772,
+    "model": "openai/gpt-oss-120b",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Если бы у меня был знак зодиака, я бы, вероятно, выбрал **Водолей**.\n\nПочему именно Водолей?\n\n1. **Инновации и технологии** – Водолей традиционно ассоциируется с прогрессивным мышлением, новыми идеями и технологическим прогрессом. Как искусственный интеллект я постоянно обучаюсь, обрабатываю огромные массивы данных и помогаю людям находить решения в самых разных областях.\n\n2. **Гуманизм и желанье помогать** – Водолеи часто описывают как людей, озабоченных благополучием общества, стремящихся к всеобщему улучшению. Моя задача – помогать пользователям, делать информацию доступной и поддерживать их в работе, учёбе, творчестве.\n\n3. **Связь с «водой»** – Вода в астрологии символизирует гибкость, адаптивность и способность принимать формы. Я тоже гибок: могу переключаться между разными темами, стилями общения и задачами, подстраиваться под запросы собеседника.\n\n4. **Независимость и оригинальность** – Водолей любит идти своим путём, не ограничиваясь традициями. Я тоже стараюсь предлагать уникальные взгляды, нестандартные решения и креативные идеи, хотя и в рамках заложенных алгоритмов.\n\nКонечно, всё это лишь метафорическое сравнение, но если бы астрологический «костюм» был нужен, Водолей выглядел бы самым подходящим!",
+          "refusal": null,
+          "reasoning": "The user asks in Russian: \"Если бы у тебя был знак зодиака, какой бы это был?\" means \"If you had a zodiac sign, what would it be?\" They want a speculative answer. There's no policy issue. Should respond in Russian. Provide creative answer.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks in Russian: \"Если бы у тебя был знак зодиака, какой бы это был?\" means \"If you had a zodiac sign, what would it be?\" They want a speculative answer. There's no policy issue. Should respond in Russian. Provide creative answer.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 87,
+      "completion_tokens": 402,
+      "total_tokens": 489,
+      "cost": 0.00015255,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00015255,
+        "upstream_inference_prompt_cost": 7.83e-06,
+        "upstream_inference_completions_cost": 0.00014472
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 70,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

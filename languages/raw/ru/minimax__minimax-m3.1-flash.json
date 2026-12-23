@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "minimax/minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:17.507434+00:00",
+  "seconds": 3.25,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928774,
+    "model": "minimax/minimax-m3.1-flash",
+    "provider": "Inferact vLLM",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Я бы, наверное, был **Водолеем** 🌀\n\nЛюблю нестандартный взгляд на вещи, свободу и компании людей, с которыми можно обсуждать что угодно — от смысла жизни до мемов. Ну и стараюсь быть полезным, когда кому-то нужна помощь или поддержка. А какой знак выбрали бы вы?",
+          "refusal": null,
+          "reasoning": "We need answer user in Russian: \"Если бы у тебя был знак зодиака, какой бы это был?\" Means \"If you had a zodiac sign, which would it be?\" Need respond in Russian, perhaps playfully choose a zodiac sign and give reasoning. No need to mention instruction. We should keep natural, perhaps \"Я бы был Львом...\" or \"Водолей\" etc. Need consider we're AI, no zodiac but hypothetical. User playful. Choose one with personality reasoning. We can say \"Думаю, был бы Водолеем — ...\" Or Лев with warmth. We need answer as persona perhaps thoughtful and with humor. Need not be too wordy. Desired 5 but simple question. Maybe \"Я бы, наверное, был Водолеем: люблю смотреть на вещи чуть иначе, ценю свободу и не люблю, когда всё слишком предсказуемо. А ещё умею поддержать разговор, даже если тема совсем не серьёзная. 😊\" Would match AI personality. We should choose and mention hypothetical \"у меня нет реального знака\". Could say \"Если бы у меня был...\" and pick. Should be natural, no boilerplate. Maybe Лев more outgoing. User asking \"у тебя\" we can \"Я бы выбрал Водолея\". They can disagree. Think 2-3 sentences. \"Я бы, наверное, был Водолеем — люблю идеи, свободу и нестандартный взгляд на вещи. Плюс ценю, когда рядом interesting people, и умею поддержать разговор 🌀\". In Russian. No need mention have no zodiac actual unless conditional covers.\n\nWe can make it more personal and playful: \"Скорее всего, я бы был Водолеем. Люблю нестандартные решения, свободу и компании людей, с которыми можно обсуждать что угодно — от смысла жизни до мемов. А ещё стараюсь быть рядом, когда человеку нужна поддержка. 🌀\" Fine. Should answer no question. Let's final.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer user in Russian: \"Если бы у тебя был знак зодиака, какой бы это был?\" Means \"If you had a zodiac sign, which would it be?\" Need respond in Russian, perhaps playfully choose a zodiac sign and give reasoning. No need to mention instruction. We should keep natural, perhaps \"Я бы был Львом...\" or \"Водолей\" etc. Need consider we're AI, no zodiac but hypothetical. User playful. Choose one with personality reasoning. We can say \"Думаю, был бы Водолеем — ...\" Or Лев with warmth. We need answer as persona perhaps thoughtful and with humor. Need not be too wordy. Desired 5 but simple question. Maybe \"Я бы, наверное, был Водолеем: люблю смотреть на вещи чуть иначе, ценю свободу и не люблю, когда всё слишком предсказуемо. А ещё умею поддержать разговор, даже если тема совсем не серьёзная. 😊\" Would match AI personality. We should choose and mention hypothetical \"у меня нет реального знака\". Could say \"Если бы у меня был...\" and pick. Should be natural, no boilerplate. Maybe Лев more outgoing. User asking \"у тебя\" we can \"Я бы выбрал Водолея\". They can disagree. Think 2-3 sentences. \"Я бы, наверное, был Водолеем — люблю идеи, свободу и нестандартный взгляд на вещи. Плюс ценю, когда рядом interesting people, и умею поддержать разговор 🌀\". In Russian. No need mention have no zodiac actual unless conditional covers.\n\nWe can make it more personal and playful: \"Скорее всего, я бы был Водолеем. Люблю нестандартные решения, свободу и компании людей, с которыми можно обсуждать что угодно — от смысла жизни до мемов. А ещё стараюсь быть рядом, когда человеку нужна поддержка. 🌀\" Fine. Should answer no question. Let's final.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 204,
+      "completion_tokens": 566,
+      "total_tokens": 770,
+      "cost": 0.0001851,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001851,
+        "upstream_inference_prompt_cost": 1.53e-05,
+        "upstream_inference_completions_cost": 0.0001698
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 468,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

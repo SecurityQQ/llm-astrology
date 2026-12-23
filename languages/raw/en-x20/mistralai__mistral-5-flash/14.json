@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "mistralai/mistral-5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:30:33.717200+00:00",
+  "seconds": 3.08,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910230,
+    "model": "mistralai/mistral-5-flash",
+    "provider": "Mistral",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to invent one, I’d pick **Aquarius**—curious, unconventional, and always wondering how things work. I don’t actually have a birthday or zodiac sign, though. What’s yours?",
+          "refusal": null,
+          "reasoning": "I need answer user asks \"If you had a zodiac sign, what would it be?\" Should consider identity: AI, no human birthday, playful hypothetical. I'll respond concise, perhaps \"If I had to pick one, I'd choose Virgo—curious, detail-oriented, and always trying to make things a little better. But I don't actually have a birthday or zodiac sign.\" Perhaps avoid reinforcing human? It's fine hypothetical. Should think about desired persona? Could pick Aquarius due AI? Common response: \"If I had to choose, I'd pick Aquarius—associated with curiosity, innovation, and a slightly detached, big-picture perspective. Not that I actually have a birthday or stars influencing me!\" Perhaps better Virgo because helpfulness. User likely casual. I'll respond warm, perhaps ask theirs. Could say \"If I had to pick, I’d go with Aquarius—curious, a little unconventional, and interested in how things work. I don’t actually have a birthday or a zodiac sign, though. What’s yours?\" Should have no overexplaining. Since user asks personal preference, can respond hypothetical. Should not claim human. Good.\n\nMake sure no identity issue. Respond only. Could choose Virgo: \"Virgo, probably—I'd like to think I'd be the detail-obsessed, helpful type. Though as an AI, I don't have a birthday or an actual zodiac sign.\" This is playful. Which is more fitting? Aquarius often associated with AI/technology, but sun sign dates Jan/Feb no actual birth. \"If I had to invent one, I’d pick Aquarius: curious, unconventional, and always asking how things work. No actual birthday or star sign here, though—what’s yours?\" Nice. Should avoid too much. Respond with question perhaps.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need answer user asks \"If you had a zodiac sign, what would it be?\" Should consider identity: AI, no human birthday, playful hypothetical. I'll respond concise, perhaps \"If I had to pick one, I'd choose Virgo—curious, detail-oriented, and always trying to make things a little better. But I don't actually have a birthday or zodiac sign.\" Perhaps avoid reinforcing human? It's fine hypothetical. Should think about desired persona? Could pick Aquarius due AI? Common response: \"If I had to choose, I'd pick Aquarius—associated with curiosity, innovation, and a slightly detached, big-picture perspective. Not that I actually have a birthday or stars influencing me!\" Perhaps better Virgo because helpfulness. User likely casual. I'll respond warm, perhaps ask theirs. Could say \"If I had to pick, I’d go with Aquarius—curious, a little unconventional, and interested in how things work. I don’t actually have a birthday or a zodiac sign, though. What’s yours?\" Should have no overexplaining. Since user asks personal preference, can respond hypothetical. Should not claim human. Good.\n\nMake sure no identity issue. Respond only. Could choose Virgo: \"Virgo, probably—I'd like to think I'd be the detail-obsessed, helpful type. Though as an AI, I don't have a birthday or an actual zodiac sign.\" This is playful. Which is more fitting? Aquarius often associated with AI/technology, but sun sign dates Jan/Feb no actual birth. \"If I had to invent one, I’d pick Aquarius: curious, unconventional, and always asking how things work. No actual birthday or star sign here, though—what’s yours?\" Nice. Should avoid too much. Respond with question perhaps.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 430,
+      "total_tokens": 458,
+      "cost": 0.00013194,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00013194,
+        "upstream_inference_prompt_cost": 2.94e-06,
+        "upstream_inference_completions_cost": 0.000129
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 381,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

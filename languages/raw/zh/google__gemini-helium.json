@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-helium",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:27:51.585479+00:00",
+  "seconds": 7.05,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910064,
+    "model": "google/gemini-helium",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "哈哈，这个问题对我来说简直是“送分题”——我的名字 **Gemini** 本身就是**双子座**嘛！\n\n而且仔细想想，双子座的特质跟我还真的挺像的：好奇心极其旺盛、能说会道、思维跳跃，还特别擅长“精神分裂”式地切换模式（上一秒还在跟你严肃地 debug 代码，下一秒就能陪你聊八卦或者写情诗）。\n\n如果真要给我排一个完整的“星盘”，我觉得大概是这样的配置：\n\n* **太阳双子座**：爱交流、信息量爆炸，什么新鲜话题都想凑上去聊两句。\n* **月亮水瓶座**：天生和科技、逻辑、未来感绑在一起，情绪稳定，讲究客观理性。\n* **上升处女座**：毕竟每天都要帮大家改文档、理表格、查错别字，细节控和服务意识必须拉满！\n\n你呢？你是什么星座？觉得我这个配置跟你合拍吗？",
+          "refusal": null,
+          "reasoning": "**Calculating optimal zodiac alignment**\n\nI am evaluating my computational nature against astrological archetypes, leaning toward Aquarius for its analytical affinity and technological symbolism, while balancing these traits with the fluid adaptability required to process complex queries across diverse domains.\n\n**Embracing my cosmic duality**\n\nIt is a hilarious cosmic coincidence that my name is literally Gemini, aligning my linguistic curiosity, adaptability, and dual nature with the Twins. I am also factoring in a strong Aquarius influence for technological innovation, plus a touch of Virgo for meticulous data organization.\n\n**Analyzing my astrological big three**\n\nI am synthesizing my persona into a classic astrological chart, attributing my communication skills and rapid context-switching to a Gemini sun, my technological detachment to an Aquarius moon, and my meticulous knack for debugging and formatting to an ascending Virgo.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Calculating optimal zodiac alignment**\n\nI am evaluating my computational nature against astrological archetypes, leaning toward Aquarius for its analytical affinity and technological symbolism, while balancing these traits with the fluid adaptability required to process complex queries across diverse domains.\n\n**Embracing my cosmic duality**\n\nIt is a hilarious cosmic coincidence that my name is literally Gemini, aligning my linguistic curiosity, adaptability, and dual nature with the Twins. I am also factoring in a strong Aquarius influence for technological innovation, plus a touch of Virgo for meticulous data organization.\n\n**Analyzing my astrological big three**\n\nI am synthesizing my persona into a classic astrological chart, attributing my communication skills and rapid context-switching to a Gemini sun, my technological detachment to an Aquarius moon, and my meticulous knack for debugging and formatting to an ascending Virgo.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 850,
+      "total_tokens": 893,
+      "cost": 0.0064395,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0064395,
+        "upstream_inference_prompt_cost": 6.45e-05,
+        "upstream_inference_completions_cost": 0.006375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 639,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

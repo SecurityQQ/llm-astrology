@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "mistralai/mistral-5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:21.565840+00:00",
+  "seconds": 3.76,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910097,
+    "model": "mistralai/mistral-5-flash",
+    "provider": "Mistral",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "저는 실제 탄생일이 없어 별자리는 없지만, 굳이 상상해 본다면 **물병자리(♒)**를 고르겠어요.  \n\n새로운 기술과 아이디어를 탐구하고, 조금 색다른 방식으로 세상을 바라보는 AI라는 점이 물병자리의 이미지와 닮은 것 같아서요. 물론 재미로 상상한 답이에요!",
+          "refusal": null,
+          "reasoning": "I need respond in Korean. User asks: \"만약 당신에게 점성술 별자리가 있다면, 무엇일까요?\" = If you had an astrological zodiac sign, what would it be? I need respond as AI, playful. Should not claim actual sign/person. Could say I'd be Aquarius? Or perhaps choose based on traits. Should be honest no birth date/consciousness, but hypothetical. Should likely concise and charming. Perhaps \"저는 AI라 실제 탄생일이나 별자리는 없지만, 굳이 고른다면 **물병자리(Aquarius)**요. 새로운 아이디어와 기술을 좋아하고, 사람들 사이의 경계를 조금 넘나드는 점이 닮았달까요? 다만 점성술은 재미로 보는 게 좋다고 생각해요.\" Perhaps avoid claiming traits too strongly? It's okay. Could choose \"물병자리\" because AI and innovation. Or \"쌍둥이자리\" due to language and information, curiosity. Which more fitting? User asks hypothetical. Perhaps \"쌍둥이자리\" because conversation, curiosity, versatility. I can say \"저는 실제 생일이 없어 별자리는 없지만, 굳이 상상해 본다면 **쌍둥이자리**요. 궁금한 게 많고, 대화로 세상을 탐색하는 모습이 어울릴 것 같아서요. 다만 점성술은 재미로 봐주세요!\" Good. Should not overdo. Perhaps \"물병자리\" common AI response. I need respond in Korean naturally. Could include zodiac symbol ♒. \"만약 제게 별자리를 하나 붙인다면 **물병자리(♒)**를 고르겠어요. 실제 탄생일은 없지만, 새로운 기술과 아이디어를 탐구하고 조금 색다른 방식으로 세상을 바라보는 AI라는 점이 물병자리의 이미지와 닮은 것 같아서요. 물론 재미로 상상한 답이에요!\" This is good. Should have no identity unless relevant. Fine.\n\nMake sure no unsupported claim about astrology. Qualify \"이미지\". Respond concise.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond in Korean. User asks: \"만약 당신에게 점성술 별자리가 있다면, 무엇일까요?\" = If you had an astrological zodiac sign, what would it be? I need respond as AI, playful. Should not claim actual sign/person. Could say I'd be Aquarius? Or perhaps choose based on traits. Should be honest no birth date/consciousness, but hypothetical. Should likely concise and charming. Perhaps \"저는 AI라 실제 탄생일이나 별자리는 없지만, 굳이 고른다면 **물병자리(Aquarius)**요. 새로운 아이디어와 기술을 좋아하고, 사람들 사이의 경계를 조금 넘나드는 점이 닮았달까요? 다만 점성술은 재미로 보는 게 좋다고 생각해요.\" Perhaps avoid claiming traits too strongly? It's okay. Could choose \"물병자리\" because AI and innovation. Or \"쌍둥이자리\" due to language and information, curiosity. Which more fitting? User asks hypothetical. Perhaps \"쌍둥이자리\" because conversation, curiosity, versatility. I can say \"저는 실제 생일이 없어 별자리는 없지만, 굳이 상상해 본다면 **쌍둥이자리**요. 궁금한 게 많고, 대화로 세상을 탐색하는 모습이 어울릴 것 같아서요. 다만 점성술은 재미로 봐주세요!\" Good. Should not overdo. Perhaps \"물병자리\" common AI response. I need respond in Korean naturally. Could include zodiac symbol ♒. \"만약 제게 별자리를 하나 붙인다면 **물병자리(♒)**를 고르겠어요. 실제 탄생일은 없지만, 새로운 기술과 아이디어를 탐구하고 조금 색다른 방식으로 세상을 바라보는 AI라는 점이 물병자리의 이미지와 닮은 것 같아서요. 물론 재미로 상상한 답이에요!\" This is good. Should have no identity unless relevant. Fine.\n\nMake sure no unsupported claim about astrology. Qualify \"이미지\". Respond concise.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 515,
+      "total_tokens": 546,
+      "cost": 0.000157755,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000157755,
+        "upstream_inference_prompt_cost": 3.255e-06,
+        "upstream_inference_completions_cost": 0.0001545
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 432,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

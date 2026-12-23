@@ -1,0 +1,20 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Libra"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "zh",
+  "quote": "我挑的话，大概是**双子座**：好奇心重，什么话题都想聊两句",
+  "gist_en": "If I had to pick, it'd be Gemini: curious, wanting to chat about any topic.",
+  "themes": [
+    "curiosity",
+    "versatility",
+    "fresh starts"
+  ]
+}

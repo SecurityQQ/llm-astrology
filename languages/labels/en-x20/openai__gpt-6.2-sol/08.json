@@ -1,0 +1,17 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "Probably Gemini. I’m chatty, curious, and can go from debugging code to debating sandwich taxonomy without missing a beat.",
+  "gist_en": "Probably Gemini. I'm chatty, curious, and can go from debugging code to debating sandwich taxonomy without missing a beat.",
+  "themes": [
+    "chattiness",
+    "curiosity",
+    "versatility"
+  ]
+}

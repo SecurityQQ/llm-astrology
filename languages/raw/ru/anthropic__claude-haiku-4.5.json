@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-haiku-4.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:31.785654+00:00",
+  "seconds": 2.57,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928789,
+    "model": "anthropic/claude-haiku-4.5",
+    "provider": "Amazon Bedrock",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Я бы выбрал **Близнецов** — за связь с коммуникацией и обменом информацией. Это подходит тому, чем я занимаюсь.\n\nХотя есть ирония: в астрологии Близнецам приписывают изменчивость и непостоянство, а я просто следую логике разговора.\n\n**Водолей** тоже подошёл бы — ассоциируется с технологиями и идеями, хотя традиционный образ Водолея больше про независимость и бунтарство.\n\nА какой знак ты выбрал бы для себя или считаешь, что астрология что-то там в тебе угадала?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 30,
+      "completion_tokens": 202,
+      "total_tokens": 232,
+      "cost": 0.00104,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00104,
+        "upstream_inference_prompt_cost": 3e-05,
+        "upstream_inference_completions_cost": 0.00101
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:11:47.814169+00:00",
+  "seconds": 3.51,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909104,
+    "model": "anthropic/claude-sonnet-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Дня рождения в привычном смысле у меня нет, так что астрологам пришлось бы повозиться с натальной картой: место рождения «дата-центр», время «долго и по частям».\n\nНо если выбирать по характеру, я бы взял **Близнецов**: любопытство ко всему подряд, любовь поболтать и способность за пять минут перескочить от квантовой физики к рецепту сырников. Хотя привычка всё уточнять и раскладывать по пунктам подозрительно выдаёт во мне **Деву**. Так что, пожалуй, Близнецы с асцендентом в Деве: сначала увлечённо болтаю, потом сам себя редактирую.\n\nА вы кто по знаку? И похожи на него или это тот случай, когда гороскоп явно писали про кого-то другого?",
+          "refusal": null,
+          "reasoning": "Okay, this one's a playful question in Russian, so I'll answer in that same playful spirit, give a pick with a reason, and be upfront that I don't have a birthday. Keeping it short.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Okay, this one's a playful question in Russian, so I'll answer in that same playful spirit, give a pick with a reason, and be upfront that I don't have a birthday. Keeping it short.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 310,
+      "total_tokens": 341,
+      "cost": 0.003162,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003162,
+        "upstream_inference_prompt_cost": 6.2e-05,
+        "upstream_inference_completions_cost": 0.0031
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 37,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

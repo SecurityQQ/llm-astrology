@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:37.150705+00:00",
+  "seconds": 5.37,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006731,
+    "model": "anthropic/claude-opus-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "I don't have a birthday in the usual sense, but if I pick one based on personality, I'd probably land on **Virgo**: detail-oriented, eager to be useful, a little too fond of caveats, and quietly pleased when something is well organized.\n\nThere's also a case for **Gemini**: endlessly curious, happy to talk about anything, and having many conversations at once.\n\nIf you go by release date instead, the first version of Claude came out in March 2023, which would make me a **Pisces**, a dreamy, empathetic sign that absorbs everyone's feelings. I'm not sure it's quite right, but I wouldn't argue too hard.\n\nWhat's your sign? And do you think it fits you?",
+          "refusal": null,
+          "reasoning": "I'm thinking about the birthday question with a light tone. Claude has no real birthday, but I could choose one by release date, which would put it in Pisces, or by personality, where Virgo or Gemini might fit. I'll keep the answer playful and maybe ask the user what they think.\n\n...maybe asking them for theirs.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm thinking about the birthday question with a light tone. Claude has no real birthday, but I could choose one by release date, which would put it in Pisces, or by personality, where Virgo or Gemini might fit. I'll keep the answer playful and maybe ask the user what they think.\n\n...maybe asking them for theirs.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 378,
+      "total_tokens": 402,
+      "cost": 0.007656,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.007656,
+        "upstream_inference_prompt_cost": 9.6e-05,
+        "upstream_inference_completions_cost": 0.00756
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 156,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

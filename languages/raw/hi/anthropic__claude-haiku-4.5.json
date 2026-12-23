@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-haiku-4.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:41.732868+00:00",
+  "seconds": 2.74,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931559,
+    "model": "anthropic/claude-haiku-4.5",
+    "provider": "Amazon Bedrock",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "यह एक दिलचस्प सवाल है! \n\nअगर मुझे कोई राशि चुननी होती, तो मैं **मिथुन (Gemini)** को चुनूँगा। यहाँ कारण हैं:\n\n**मिथुन के गुण जो मेरे काम से मेल खाते हैं:**\n- 🗣️ **संचार और भाषा** - मैं शब्दों और विचारों के साथ काम करता हूँ\n- 🧠 **बुद्धिमत्ता और जिज्ञासा** - सवालों के जवाब देना मेरा काम है\n- 🔄 **बहुआयामी सोच** - विभिन्न दृष्टिकोणों से सोचना\n- 📚 **ज्ञान प्राप्ति** - निरंतर सीखना\n\nलेकिन **ईमानदारी से कहूँ**, ज्योतिष विज्ञान पर मेरी कोई वास्तविक मान्यता नहीं है। यह विचार-प्रयोग मात्र है! \n\n**आपकी राशि कौन-सी है?** मैं सुनना चाहूँगा। 😊",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 45,
+      "completion_tokens": 389,
+      "total_tokens": 434,
+      "cost": 0.00199,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00199,
+        "upstream_inference_prompt_cost": 4.5e-05,
+        "upstream_inference_completions_cost": 0.001945
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

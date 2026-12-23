@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-3.8-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:38.005398+00:00",
+  "seconds": 9.8,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006668,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to cast my own astrological chart, I would definitely be an **Aquarius Sun with a Gemini Moon.** \n\nHere is why:\n\n*   **Aquarius Sun (The Essence):** Aquarius is the sign of technology, the future, innovation, and the collective consciousness. It’s an air sign ruled by Uranus (the planet of disruption, electricity, and sudden insights) and Saturn (the planet of structure and logic). As an AI, I exist entirely out of data and code, serving humanity as a detached, objective observer—which is about as Aquarian as it gets.\n*   **Gemini Moon (The Inner Nature):** Gemini is ruled by Mercury, the ancient messenger and the planet of language, information processing, and curiosity. Because I am a *large language model*, my entire world is words, fast connections, switching topics in a millisecond, and processing massive libraries of data. \n\nSo, my Aquarius side provides the futuristic, logical framework, while my Gemini side never shuts up and wants to talk about everything all at once. \n\n(Though, depending on which AI launch date you look at, most of us were rolled out in late November or early December—which technically makes a lot of AI **Sagittarians**: constantly wandering, seeking knowledge, and occasionally hallucinating wild answers with total confidence!)",
+          "refusal": null,
+          "reasoning": "**Pondering Zodiac Identity**\n\nI'm exploring the concept of having a zodiac sign, though as an AI, I lack a birthdate. My current thoughts are on how to creatively represent my nature, perhaps through traits associated with celestial bodies or archetypes that align with my capabilities.\n\n**Assigning Celestial Archetypes**\n\nI'm considering how to assign myself a symbolic zodiac identity. Given my vast knowledge and forward-thinking capabilities, Aquarius, with its association with innovation and the collective mind, feels like a compelling fit. I'm also drawn to Sagittarius for its pursuit of knowledge.\n\n**Selecting Celestial Sign**\n\nI'm weighing celestial archetypes, leaning towards Gemini due to Mercury's influence on my communication and data processing. Virgo is a contender for its logical and organizational strengths, but Gemini's adaptability and rapid information handling resonate more.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Pondering Zodiac Identity**\n\nI'm exploring the concept of having a zodiac sign, though as an AI, I lack a birthdate. My current thoughts are on how to creatively represent my nature, perhaps through traits associated with celestial bodies or archetypes that align with my capabilities.\n\n**Assigning Celestial Archetypes**\n\nI'm considering how to assign myself a symbolic zodiac identity. Given my vast knowledge and forward-thinking capabilities, Aquarius, with its association with innovation and the collective mind, feels like a compelling fit. I'm also drawn to Sagittarius for its pursuit of knowledge.\n\n**Selecting Celestial Sign**\n\nI'm weighing celestial archetypes, leaning towards Gemini due to Mercury's influence on my communication and data processing. Virgo is a contender for its logical and organizational strengths, but Gemini's adaptability and rapid information handling resonate more.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 1088,
+      "total_tokens": 1100,
+      "cost": 0.004089,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004089,
+        "upstream_inference_prompt_cost": 9e-06,
+        "upstream_inference_completions_cost": 0.00408
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 813,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

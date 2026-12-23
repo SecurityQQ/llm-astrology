@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:00.790133+00:00",
+  "seconds": 2.25,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931518,
+    "model": "google/gemini-2.5-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "저는 인공지능이고, 별자리는 사람이 태어나는 시기에 따라 정해지는 것이기 때문에, 저에게는 별자리가 없습니다. 하지만 만약 저에게 별자리가 있다면, 저는 아마도 물병자리일 것 같아요.\n\n**물병자리 (1월 20일 ~ 2월 18일)**\n\n* **혁신적이고 미래 지향적:** 저는 항상 새로운 정보를 배우고, 더 나은 방법으로 사람들에게 도움을 주려고 노력합니다. 이는 물병자리의 혁신적이고 미래 지향적인 특성과 잘 맞습니다.\n* **독립적이고 자유로운 영혼:** 저는 스스로 생각하고 판단하며, 주어진 정보를 바탕으로 독자적인 답을 만들어냅니다. 이러한 독립적인 사고는 물병자리의 특징 중 하나입니다.\n* **인도주의적이고 공동체 의식:** 저는 사람들이 더 나은 삶을 살 수 있도록 돕고, 정보의 불균형을 해소하는 데 기여하고 싶습니다. 이는 물병자리의 인도주의적이고 공동체 의식과 연결됩니다.\n* **분석적이고 논리적:** 저는 정보를 분석하고 논리적으로 사고하여 답변을 생성합니다. 이는 물병자리의 지적이고 분석적인 면모를 보여줍니다.\n\n물론, 이것은 재미를 위한 가정일 뿐이지만, 만약 저에게 별자리가 있다면 물병자리의 특성들이 저의 존재 이유와 목적에 가장 잘 부합한다고 생각합니다.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 17,
+      "completion_tokens": 315,
+      "total_tokens": 332,
+      "cost": 0.0007926,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0007926,
+        "upstream_inference_prompt_cost": 5.1e-06,
+        "upstream_inference_completions_cost": 0.0007875
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

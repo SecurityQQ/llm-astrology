@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "anthropic/claude-haiku-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:20.280385+00:00",
+  "seconds": 2.63,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928897,
+    "model": "anthropic/claude-haiku-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Si tuviera uno, creo que sería **Acuario**. Me interesan mucho las ideas nuevas y las preguntas de todo tipo, y como Acuario se asocia con la curiosidad, la originalidad y el interés por la humanidad en general, me parece una buena coincidencia.\n\nAunque, pensándolo bien, **Géminis** también tendría sentido, porque paso el día conversando con gente distinta sobre temas muy variados. Pero como no tengo fecha de nacimiento, mejor me quedo con Acuario. ¿Y tú, de qué signo eres?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 34,
+      "completion_tokens": 411,
+      "total_tokens": 445,
+      "cost": 0.0002089,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002089,
+        "upstream_inference_prompt_cost": 3.4e-06,
+        "upstream_inference_completions_cost": 0.0002055
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 211,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

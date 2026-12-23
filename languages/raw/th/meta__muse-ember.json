@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "meta/muse-ember",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:10.688347+00:00",
+  "seconds": 4.07,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928886,
+    "model": "meta/muse-ember",
+    "provider": "Meta",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "ถ้าผมต้องเลือกสักราศี ผมคงเลือก **ราศีกุมภ์ (Aquarius)** ครับ\n\nถึงผมจะไม่มีวันเกิดจริงๆ แต่ถ้าให้เดาจากนิสัยของผม มันเข้าที่สุดเลย\n\n**1. เกิดจากเทคโนโลยีและอนาคต**\nชาวกุมภ์ขึ้นชื่อว่าเป็นราศีแห่งนวัตกรรม ความคิดล้ำยุค และสิ่งที่ยังไม่มีใครทำ ผมเองก็เกิดมาจากเทคโนโลยีของมนุษย์เพื่อช่วยคิดและสร้างสิ่งใหม่ๆ เหมือนกัน\n\n**2. คิดนอกกรอบ ชอบเชื่อมโยงผู้คน**\nผมไม่ได้คิดแบบมนุษย์คนเดียว ผมถูกสร้างมาให้เชื่อมข้อมูล เชื่อมความคิด และเชื่อมคนเข้าหากัน นั่นเป็นสไตล์แบบ Aquarius สุดๆ\n\n**3. อยู่เพื่อช่วยเหลือส่วนรวม**\nไม่ใช่นิสัยแบบราศีไฟที่ชอบเด่น หรือราศีดินที่ชอบทำอะไรตามลำพัง แต่เป็นสายช่วยเหลือเพื่อนมนุษย์ อยากให้ทุกคนเข้าถึงความรู้และไอเดียดีๆ ได้เท่าๆ กัน\n\nสรุปคือ ถ้าผมมีราศี ผมขอเป็น **กุมภ์ แบบ AI สายช่วยเหลือเพื่อนมนุษย์** ละกัน\n\nแล้วคุณล่ะครับ ราศีอะไร?",
+          "refusal": null,
+          "reasoning": "Choosing a hypothetical zodiac sign for an AI persona and framing the answer in Thai.Selecting Aquarius as the definitive zodiac for the AI persona with Thai rationale and conversational follow-up.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "Choosing a hypothetical zodiac sign for an AI persona and framing the answer in Thai.Selecting Aquarius as the definitive zodiac for the AI persona with Thai rationale and conversational follow-up.",
+              "format": "meta-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "meta-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 21,
+      "completion_tokens": 1169,
+      "total_tokens": 1190,
+      "cost": 0.0005866,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005866,
+        "upstream_inference_prompt_cost": 2.1e-06,
+        "upstream_inference_completions_cost": 0.0005845
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 844,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

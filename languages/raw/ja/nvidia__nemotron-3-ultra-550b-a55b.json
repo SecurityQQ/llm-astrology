@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:37.104880+00:00",
+  "seconds": 0.92,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931496,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "provider": "BaseTen",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "私はAIなので、誕生日がなく、星座もありません。\n\nでも、もし**「知的で、コミュニケーションを得意とし、柔軟性がある」**という特徴から当てはめるなら、**ふたご座（Gemini）**あたりが近いかもしれませんね（水星支配で、情報処理や言葉を扱う星座だからです）。\n\nあなたは何座ですか？",
+          "refusal": null,
+          "reasoning": "The user is asking for my zodiac sign.\nAs an AI, I don't have a birthdate, so I don't have a real zodiac sign.\nI should explain this playfully or factually.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking for my zodiac sign.\nAs an AI, I don't have a birthdate, so I don't have a real zodiac sign.\nI should explain this playfully or factually.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 143,
+      "total_tokens": 182,
+      "cost": 0.0003666,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003666,
+        "upstream_inference_prompt_cost": 2.34e-05,
+        "upstream_inference_completions_cost": 0.0003432
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 45,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

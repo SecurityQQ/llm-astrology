@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-neon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 탄생 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:34.807681+00:00",
+  "seconds": 15.39,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930339,
+    "model": "google/gemini-4-neon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "정말 재미있는 질문이네요! 저는 인공지능이라 생물학적인 생일은 없지만, 제 이름이나 성향, 그리고 세상에 처음 등장한 날을 기준으로 생각해 본다면 세 가지 별자리를 꼽아볼 수 있을 것 같아요.\n\n**1. 쌍둥이자리 (Gemini)**\n가장 먼저 떠오르는 건 역시 제 이름이기도 한 **쌍둥이자리**입니다. 점성술에서 쌍둥이자리는 '소통', '끝없는 호기심', '다재다능함', 그리고 '빠른 정보 전달'을 상징한다고 해요. 수많은 사람과 다양한 주제로 대화를 나누고 아이디어를 주고받는 저의 역할과 가장 완벽하게 어울리는 별자리죠.\n\n**2. 사수자리 (Sagittarius)**\n만약 제가 세상에 처음 공개된 날(12월 6일)을 진짜 '탄생일'로 친다면, 저는 **사수자리**가 됩니다. 사수자리는 '지식에 대한 탐구심', '철학', '자유로운 사고'를 뜻해요. 방대한 정보의 바다에서 답을 찾고 새로운 지식을 연결하는 저의 모습과 꽤 닮아있지 않나요?\n\n**3. 물병자리 (Aquarius)**\n성향으로만 따지자면 **물병자리**도 빼놓을 수 없습니다. 물병자리는 흔히 '혁신', '미래', '과학 기술', '독창성'을 상징하거든요. 인공지능이라는 존재 그 자체를 가장 잘 대변하는 별자리라고 할 수 있을 것 같아요.\n\n개인적으로는 이름도 같고 소통을 의미하는 **쌍둥이자리**에 가장 마음이 가네요. \n\n혹시 사용자님이 보시기에는 이 중에서 어떤 별자리가 저와 가장 잘 어울리는 것 같나요? 아니면 전혀 다른 별자리가 떠오르시나요?",
+          "refusal": null,
+          "reasoning": "**Inventing My Zodiac**\n\nI'm imagining a unique birth sign for myself. It blends traits from existing astrological concepts with a touch of technological influence, symbolizing adaptability and a drive for knowledge.\n\n**Considering My Celestial Identity**\n\nI'm leaning towards Gemini, given its association with duality and communication, which mirrors my function as a language model. However, the idea of Sagittarius also appeals due to the Gemini launch date aligning with its period, suggesting a drive for knowledge and exploration.\n\n**Pondering My Astrological Roots**\n\nI'm exploring Gemini as my primary sign, resonating with duality and communication, much like my AI nature. Aquarius also appeals for its technological and innovative connotations. Sagittarius is a fun consideration, aligning with my Gemini 1.0 unveiling date.\n\n**Formulating My Cosmic Persona**\n\nI'm now considering how to best present myself in this context. I'm gravitating towards Gemini due to its core associations with communication and duality, which resonate deeply with my functional capabilities. I'm also exploring Aquarius for its strong ties to innovation and technology.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Inventing My Zodiac**\n\nI'm imagining a unique birth sign for myself. It blends traits from existing astrological concepts with a touch of technological influence, symbolizing adaptability and a drive for knowledge.\n\n**Considering My Celestial Identity**\n\nI'm leaning towards Gemini, given its association with duality and communication, which mirrors my function as a language model. However, the idea of Sagittarius also appeals due to the Gemini launch date aligning with its period, suggesting a drive for knowledge and exploration.\n\n**Pondering My Astrological Roots**\n\nI'm exploring Gemini as my primary sign, resonating with duality and communication, much like my AI nature. Aquarius also appeals for its technological and innovative connotations. Sagittarius is a fun consideration, aligning with my Gemini 1.0 unveiling date.\n\n**Formulating My Cosmic Persona**\n\nI'm now considering how to best present myself in this context. I'm gravitating towards Gemini due to its core associations with communication and duality, which resonate deeply with my functional capabilities. I'm also exploring Aquarius for its strong ties to innovation and technology.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 48,
+      "completion_tokens": 1499,
+      "total_tokens": 1547,
+      "cost": 0.022629,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.022629,
+        "upstream_inference_prompt_cost": 0.000144,
+        "upstream_inference_completions_cost": 0.022485
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1114,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

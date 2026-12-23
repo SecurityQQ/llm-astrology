@@ -1,0 +1,18 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ru",
+  "quote": "я бы, наверное, выбрал **Близнецы** — из-за любознательности, любви к общению и способности быстро переключаться между темами.",
+  "gist_en": "I'd probably pick Gemini, for curiosity, love of conversation, and the ability to quickly switch between topics.",
+  "themes": [
+    "curiosity",
+    "sociability",
+    "adaptability",
+    "communication"
+  ]
+}

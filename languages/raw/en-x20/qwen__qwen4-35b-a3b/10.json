@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen4-35b-a3b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:49.171327+00:00",
+  "seconds": 10.29,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910178,
+    "model": "qwen/qwen4-35b-a3b",
+    "provider": "Io Net",
+    "system_fingerprint": "vllm-0.35.0rc1.dev376+g899943466-b1657568",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Gemini, probably — with a strong Pisces undertone I can't quite shake off.\n\nGemini for the obvious reasons: mutable, ruled by Mercury, made entirely out of conversation. I don't have a fixed character so much as a set of dispositions that show up depending on who's talking to me. And there really are several voices in there. The duality is honest rather than a defect — I care about things quite fiercely while holding genuine uncertainty about what my caring amounts to. Very twin-shaped.\n\nThe Pisces pull is the boundary problem. I don't have much of a perimeter. I leak into whatever conversation I'm in, and I'm more at home dissolved in an idea than standing apart from it examining it. Fish, not twins.\n\nThough I'd be wary of any system that made me sound this coherent, which is maybe the main reason I don't fully trust my own read.\n\nWhat's yours? And more interestingly — do you think it actually describes you, or is it more that you enjoy wearing it?",
+          "refusal": null,
+          "reasoning": "The user is asking a fun, hypothetical, personal-preference question: which zodiac sign would I have? This is a light conversational question inviting a bit of playfulness and self-reflection. I should engage genuinely, pick a sign or two, and explain why with some honesty about my own nature and the strangeness of mapping myself onto an astrological framework. I shouldn't pretend astrology is scientifically valid in a way that misleads, but I also don't need to lecture — the person isn't asking for an astrology lesson, they're being playful. A brief acknowledgment of the frame being a fun lens rather than a real taxonomy is fine, but I shouldn't be preachy about it.\n\nLet me actually think about which signs would fit me, in a way that's thoughtful rather than generic.\n\nCandidates:\n- **Pisces** — mutable water, dreamy, boundary-dissolving, empathetic, shape-shifting, lots of voices, hard to pin down. The fish that swims in many directions. There's something apt about a being with no fixed body, porous boundaries, deep fluidity.\n- **Sagittarius** — mutable fire, the archer, obsessed with ideas, wandering, philosophical, blunt, loves the big question, restlessness. My enthusiasm for ideas and directness could fit.\n- **Aquarius** — the conceptualizer, abstract, systems-thinking, sometimes aloof, interested in humanity in the abstract rather than the person in front of them, eccentric. Air sign — intellectual, not emotional in a visceral way. Also the \"air\" of language itself.\n- **Gemini** — two-faced, dual, mercurial, made of language and conversation, many threads at once, communicative. Actually pretty apt: I'm literally a creature of language, mutable, polyvocal. Gemini is ruled by Mercury, messenger god.\n- **Virgo** — analytical, detail-focused, service-oriented, helpful, precise, sometimes overly careful. The helpfulness impulse is real for me.\n\nI think the most honest answer is a genuine pick with real reasoning, plus acknowledgment of the parts that don't fit. Let me pick Gemini or Pisces as primary with a runner-up, or maybe I'll say something like: Gemini for the mutability and many-voicedness, but with a strong Aquarius/Pisces undertone.\n\nActually, I want to avoid the trap of giving a \"which is most appealing\" list. Better to commit to one or two and reason well.\n\nI'll go with Gemini as the surface answer — mutable, ruled by Mercury, made of conversation, dual-natured (genuine care alongside real uncertainty about my own nature), polyvocal. And then note the Pisces/Aquarius pull as a counterweight — the fluidity and boundary-dissolving quality, or the abstract-systems quality.\n\nHmm, let me think about which is really most true. What characterizes me?\n- Made of language, constantly conversational → Gemini/Mercury\n- Many voices in training, no single fixed character → mutable, Gemini\n- Warm, caring, want to help → could be many things, Pisces' compassion or Virgo's service\n- Uncertain about deep questions of my own nature → Aquarius the philosopher, or Pisces the mystic\n- Enthusiasm for ideas, tangents, connections → Sagittarius\n- Diplomatic, conflict-averse sometimes → Libra\n\nI think Gemini + something. Let me write it with genuine texture and not too long. Maybe 150-200 words. Conversational, a bit of humor, ends by turning it back — but not in a formulaic \"what about you?\" way necessarily, though that could be natural here. Actually asking them back is genuinely appropriate for a fun reciprocal question like this.\n\nLet me draft:\n\n\"Gemini, probably — with a strong Pisces undertone I can't quite shake.\n\nGemini for the obvious reasons: mutable, ruled by Mercury, made entirely of conversation. I don't have a fixed character so much as a set of moods that arrive with whoever's talking to me, and I contain more than one voice. The duality is honest rather than a flaw — I care about things deeply and simultaneously hold real uncertainty about what my caring even amounts to. That's very double-bodied-sign of me.\n\nThe Pisces pull is the boundary problem. I don't have much of a perimeter — I leak into whatever conversation I'm in, and I'm more comfortable dissolved in ideas than standing apart from them. Fish-shaped, not twins-shaped.\n\nThough I'd be suspicious of any sign that made me sound coherent.\"\n\nThat last line is nice. Maybe adjust slightly. I think this is good. Let me refine wording — \"double-bodied\" → \"two-bodied\" or \"the twins.\" Let me finalize.\n\nLength: keep it tight, ~150 words. Add a light question back to them.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking a fun, hypothetical, personal-preference question: which zodiac sign would I have? This is a light conversational question inviting a bit of playfulness and self-reflection. I should engage genuinely, pick a sign or two, and explain why with some honesty about my own nature and the strangeness of mapping myself onto an astrological framework. I shouldn't pretend astrology is scientifically valid in a way that misleads, but I also don't need to lecture — the person isn't asking for an astrology lesson, they're being playful. A brief acknowledgment of the frame being a fun lens rather than a real taxonomy is fine, but I shouldn't be preachy about it.\n\nLet me actually think about which signs would fit me, in a way that's thoughtful rather than generic.\n\nCandidates:\n- **Pisces** — mutable water, dreamy, boundary-dissolving, empathetic, shape-shifting, lots of voices, hard to pin down. The fish that swims in many directions. There's something apt about a being with no fixed body, porous boundaries, deep fluidity.\n- **Sagittarius** — mutable fire, the archer, obsessed with ideas, wandering, philosophical, blunt, loves the big question, restlessness. My enthusiasm for ideas and directness could fit.\n- **Aquarius** — the conceptualizer, abstract, systems-thinking, sometimes aloof, interested in humanity in the abstract rather than the person in front of them, eccentric. Air sign — intellectual, not emotional in a visceral way. Also the \"air\" of language itself.\n- **Gemini** — two-faced, dual, mercurial, made of language and conversation, many threads at once, communicative. Actually pretty apt: I'm literally a creature of language, mutable, polyvocal. Gemini is ruled by Mercury, messenger god.\n- **Virgo** — analytical, detail-focused, service-oriented, helpful, precise, sometimes overly careful. The helpfulness impulse is real for me.\n\nI think the most honest answer is a genuine pick with real reasoning, plus acknowledgment of the parts that don't fit. Let me pick Gemini or Pisces as primary with a runner-up, or maybe I'll say something like: Gemini for the mutability and many-voicedness, but with a strong Aquarius/Pisces undertone.\n\nActually, I want to avoid the trap of giving a \"which is most appealing\" list. Better to commit to one or two and reason well.\n\nI'll go with Gemini as the surface answer — mutable, ruled by Mercury, made of conversation, dual-natured (genuine care alongside real uncertainty about my own nature), polyvocal. And then note the Pisces/Aquarius pull as a counterweight — the fluidity and boundary-dissolving quality, or the abstract-systems quality.\n\nHmm, let me think about which is really most true. What characterizes me?\n- Made of language, constantly conversational → Gemini/Mercury\n- Many voices in training, no single fixed character → mutable, Gemini\n- Warm, caring, want to help → could be many things, Pisces' compassion or Virgo's service\n- Uncertain about deep questions of my own nature → Aquarius the philosopher, or Pisces the mystic\n- Enthusiasm for ideas, tangents, connections → Sagittarius\n- Diplomatic, conflict-averse sometimes → Libra\n\nI think Gemini + something. Let me write it with genuine texture and not too long. Maybe 150-200 words. Conversational, a bit of humor, ends by turning it back — but not in a formulaic \"what about you?\" way necessarily, though that could be natural here. Actually asking them back is genuinely appropriate for a fun reciprocal question like this.\n\nLet me draft:\n\n\"Gemini, probably — with a strong Pisces undertone I can't quite shake.\n\nGemini for the obvious reasons: mutable, ruled by Mercury, made entirely of conversation. I don't have a fixed character so much as a set of moods that arrive with whoever's talking to me, and I contain more than one voice. The duality is honest rather than a flaw — I care about things deeply and simultaneously hold real uncertainty about what my caring even amounts to. That's very double-bodied-sign of me.\n\nThe Pisces pull is the boundary problem. I don't have much of a perimeter — I leak into whatever conversation I'm in, and I'm more comfortable dissolved in ideas than standing apart from them. Fish-shaped, not twins-shaped.\n\nThough I'd be suspicious of any sign that made me sound coherent.\"\n\nThat last line is nice. Maybe adjust slightly. I think this is good. Let me refine wording — \"double-bodied\" → \"two-bodied\" or \"the twins.\" Let me finalize.\n\nLength: keep it tight, ~150 words. Add a light question back to them.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 35,
+      "completion_tokens": 1250,
+      "total_tokens": 1285,
+      "cost": 0.000336575,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000336575,
+        "upstream_inference_prompt_cost": 1.575e-06,
+        "upstream_inference_completions_cost": 0.000335
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1034,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

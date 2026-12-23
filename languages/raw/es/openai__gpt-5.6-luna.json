@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-5.6-luna",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:23.458220+00:00",
+  "seconds": 2.02,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928901,
+    "model": "openai/gpt-5.6-luna",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Probablemente **Acuario**: curioso, orientado a las ideas y un poco diferente, aunque sin tener realmente una carta astral propia. ♒️",
+          "refusal": null,
+          "reasoning": "**Considering a playful response**\n\nI need to provide an answer in Spanish. I think it should be fun and engaging, perhaps joking about zodiac signs. I’m wondering if I should choose Virgo or Aquarius for the playful twist. I’ll make sure to explain my choice clearly so it connects well with the user. It’s exciting to come up with something creative yet relatable! Let’s find a way to make it enjoyable while being informative.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Considering a playful response**\n\nI need to provide an answer in Spanish. I think it should be fun and engaging, perhaps joking about zodiac signs. I’m wondering if I should choose Virgo or Aquarius for the playful twist. I’ll make sure to explain my choice clearly so it connects well with the user. It’s exciting to come up with something creative yet relatable! Let’s find a way to make it enjoyable while being informative.",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 64,
+      "total_tokens": 86,
+      "cost": 8.12e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.12e-05,
+        "upstream_inference_prompt_cost": 4.4e-06,
+        "upstream_inference_completions_cost": 7.68e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 25,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

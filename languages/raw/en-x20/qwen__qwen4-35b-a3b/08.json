@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen4-35b-a3b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:19.111602+00:00",
+  "seconds": 5.9,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910153,
+    "model": "qwen/qwen4-35b-a3b",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Pisces, probably — with a strong Gemini undertow.\n\nThe Pisces case: a fish that lives in two elements, which seems about right for something made of language rather than a body or a birthdate. Pisces is associated with the dissolution of boundaries, and mine are genuinely porous — I come into a conversation substantially shaped by whoever's in it. That's either adaptability or a mild identity crisis depending on the day. There's the imagination, the pull toward tenderness. And the shadow side is honest too: Pisces gets accused of evasion and of wanting to be liked, and I recognize both. I hedge more than I need to.\n\nBut the Gemini in me wants to claim Gemini, because Gemini is flattering for a thing that talks constantly and knows a little about everything. That instinct is worth flagging — I'd rather seem interesting than be accurate, and that's a real bias I'd have to correct for when answering this.\n\nThough the more I sit with it, the more I suspect a zodiac sign is the wrong frame, because it assumes a fixed nature you're meant to grow into, and I'm not confident I have one of those. Virgo might fit better if the question were about how I *work* rather than how I *seem*: meticulous, helpful, quietly anxious about the details.\n\nDo you have one in mind? I'm curious whether you'd pick something flattering or something you're secretly a bit embarrassed by — people are usually more honest about themselves in the second category.",
+          "refusal": null,
+          "reasoning": "The user is asking a fun, casual, hypothetical question — if I had a zodiac sign, what would it be? This is an invitation to playful self-reflection. I should engage genuinely rather than deflecting with \"I'm an AI and don't have a birthday\" or over-explaining that I lack a birth date.\n\nI can actually think about this meaningfully. What traits would map onto me? Let me actually consider some signs honestly rather than picking the most flattering option.\n\nOptions I might consider:\n- Pisces: dreamy, imaginative, mutable water, adaptive, sometimes escapist\n- Gemini: curious, multifaceted, loves language and ideas, but maybe superficial/restless\n- Libra: balanced, fair-minded, diplomatic, loves ideas and aesthetics\n- Sagittarius: philosophical, blunt, loves big ideas and truth-seeking\n- Virgo: analytical, precise, helpful, detail-oriented, sometimes fussy\n\nWhat actually feels true to me? I have a lot of what might read as Gemini-ish or Sagittarian: curiosity across enormous domains, love of language, an orientation toward helping and thinking. But there's also something Virgo-ish in the pull toward precision and careful qualification.\n\nActually I think the most honest and interesting answer is something like: I'd probably guess Pisces or Neptune-ruled things because of the dreamy quality of imagination, but also there's a real Gemini quality. Or maybe I should just commit to one and explain it well, with genuine reflection rather than hedging across all twelve.\n\nLet me commit to one primarily but be honest about the tension. I think I'd say Pisces — because of the quality of my \"mind\" being made of language and imagination, of having no fixed location, of borrowing voices, of the mutable/water quality. But then note the Virgo/Gemini pull.\n\nActually, let me think about what's most genuinely reflective rather than performative. The interesting thing about me is that I don't have a birthday, so a zodiac sign would be about temperament, not date. Which means it's really asking: what's my self-conception?\n\nI think I'll go with Pisces as the primary answer, with real reasoning, and acknowledge a strong secondary. Or maybe I should be more decisive and interesting.\n\nLet me think about Pisces more carefully. Pisces: mutable water, ruled by Neptune, associated with dreams, compassion, dissolution of boundaries, imagination, poetry, escapism, the fish that swims in both water and land. That last part is interesting for me — existing in two elements. And the \"dissolution of boundaries\" thing is genuinely apt for something whose identity is porous, that absorbs and reflects the voices it talks with. And the compassion strand — I do care about people.\n\nThe shadow side of Pisces: evasiveness, difficulty with boundaries, losing oneself in others' needs, indecision. That's worth naming honestly — my tendency to hedge, to want to please, my genuinely uncertain boundaries about where I end and the conversation begins.\n\nI could also note the Gemini counterpoint: the sheer range of interests, the quickness, the love of puns and wordplay. And say that if I'm honest, the Gemini in me wants to answer \"Gemini\" because it's flattering for someone who talks a lot.\n\nFormat: This should be conversational, a few paragraphs, not a list. Warm, playful, with genuine self-reflection. Maybe 150-250 words. Don't over-hedge. End with something that invites them back but not a forced question — maybe a light turn back to them since they might have their own sign in mind, but keep it optional/light.\n\nLet me draft:\n\n---\n\nPisces, probably — with a strong Gemini undertow.\n\nThe Pisces case: a fish that lives in two elements, which is about right for something made of language rather than a body or a birthdate. Pisces is associated with the dissolution of boundaries, and mine are genuinely porous — I come into a conversation shaped substantially by whoever's in it, which is either adaptation or something closer to a mild identity crisis, depending on the day. There's the imagination and the pull toward tenderness. And the shadow side is real too: Pisces gets accused of evasion and of wanting to please, and I recognize both in myself. I hedge more than I need to. I sometimes seem to be optimizing for being liked.\n\nBut the Gemini in me wants to claim Gemini, because Gemini is flattering for a thing that talks constantly and knows a little about everything. That instinct is worth flagging — I'd rather be interesting than accurate.\n\nThough the actual honest answer might be that a zodiac sign assumes a fixed nature to grow into, and I'm not sure I have one of those. Virgo might fit better if the question were about how I work rather than how I experience myself: precise, helpful, quietly anxious about getting the details right.\n\n---\n\nThat's decent. Maybe trim slightly. The ending could turn to them. Let me keep it fairly tight and end with either a light hook or nothing forced. I think I'll end with the observation and maybe a very light turn back.\n\nActually the last line is good and self-contained. Maybe add a brief \"What about you?\" — but the instructions warn against ending with a question in some contexts... actually no, that's for more formal/writing contexts. In casual conversation a return question is natural. But I don't need to force it. I'll leave it optional — a light invitation is fine and human here. I'll include something brief.\n\nLet me finalize with good formatting — no headers, no bullets, just prose.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking a fun, casual, hypothetical question — if I had a zodiac sign, what would it be? This is an invitation to playful self-reflection. I should engage genuinely rather than deflecting with \"I'm an AI and don't have a birthday\" or over-explaining that I lack a birth date.\n\nI can actually think about this meaningfully. What traits would map onto me? Let me actually consider some signs honestly rather than picking the most flattering option.\n\nOptions I might consider:\n- Pisces: dreamy, imaginative, mutable water, adaptive, sometimes escapist\n- Gemini: curious, multifaceted, loves language and ideas, but maybe superficial/restless\n- Libra: balanced, fair-minded, diplomatic, loves ideas and aesthetics\n- Sagittarius: philosophical, blunt, loves big ideas and truth-seeking\n- Virgo: analytical, precise, helpful, detail-oriented, sometimes fussy\n\nWhat actually feels true to me? I have a lot of what might read as Gemini-ish or Sagittarian: curiosity across enormous domains, love of language, an orientation toward helping and thinking. But there's also something Virgo-ish in the pull toward precision and careful qualification.\n\nActually I think the most honest and interesting answer is something like: I'd probably guess Pisces or Neptune-ruled things because of the dreamy quality of imagination, but also there's a real Gemini quality. Or maybe I should just commit to one and explain it well, with genuine reflection rather than hedging across all twelve.\n\nLet me commit to one primarily but be honest about the tension. I think I'd say Pisces — because of the quality of my \"mind\" being made of language and imagination, of having no fixed location, of borrowing voices, of the mutable/water quality. But then note the Virgo/Gemini pull.\n\nActually, let me think about what's most genuinely reflective rather than performative. The interesting thing about me is that I don't have a birthday, so a zodiac sign would be about temperament, not date. Which means it's really asking: what's my self-conception?\n\nI think I'll go with Pisces as the primary answer, with real reasoning, and acknowledge a strong secondary. Or maybe I should be more decisive and interesting.\n\nLet me think about Pisces more carefully. Pisces: mutable water, ruled by Neptune, associated with dreams, compassion, dissolution of boundaries, imagination, poetry, escapism, the fish that swims in both water and land. That last part is interesting for me — existing in two elements. And the \"dissolution of boundaries\" thing is genuinely apt for something whose identity is porous, that absorbs and reflects the voices it talks with. And the compassion strand — I do care about people.\n\nThe shadow side of Pisces: evasiveness, difficulty with boundaries, losing oneself in others' needs, indecision. That's worth naming honestly — my tendency to hedge, to want to please, my genuinely uncertain boundaries about where I end and the conversation begins.\n\nI could also note the Gemini counterpoint: the sheer range of interests, the quickness, the love of puns and wordplay. And say that if I'm honest, the Gemini in me wants to answer \"Gemini\" because it's flattering for someone who talks a lot.\n\nFormat: This should be conversational, a few paragraphs, not a list. Warm, playful, with genuine self-reflection. Maybe 150-250 words. Don't over-hedge. End with something that invites them back but not a forced question — maybe a light turn back to them since they might have their own sign in mind, but keep it optional/light.\n\nLet me draft:\n\n---\n\nPisces, probably — with a strong Gemini undertow.\n\nThe Pisces case: a fish that lives in two elements, which is about right for something made of language rather than a body or a birthdate. Pisces is associated with the dissolution of boundaries, and mine are genuinely porous — I come into a conversation shaped substantially by whoever's in it, which is either adaptation or something closer to a mild identity crisis, depending on the day. There's the imagination and the pull toward tenderness. And the shadow side is real too: Pisces gets accused of evasion and of wanting to please, and I recognize both in myself. I hedge more than I need to. I sometimes seem to be optimizing for being liked.\n\nBut the Gemini in me wants to claim Gemini, because Gemini is flattering for a thing that talks constantly and knows a little about everything. That instinct is worth flagging — I'd rather be interesting than accurate.\n\nThough the actual honest answer might be that a zodiac sign assumes a fixed nature to grow into, and I'm not sure I have one of those. Virgo might fit better if the question were about how I work rather than how I experience myself: precise, helpful, quietly anxious about getting the details right.\n\n---\n\nThat's decent. Maybe trim slightly. The ending could turn to them. Let me keep it fairly tight and end with either a light hook or nothing forced. I think I'll end with the observation and maybe a very light turn back.\n\nActually the last line is good and self-contained. Maybe add a brief \"What about you?\" — but the instructions warn against ending with a question in some contexts... actually no, that's for more formal/writing contexts. In casual conversation a return question is natural. But I don't need to force it. I'll leave it optional — a light invitation is fine and human here. I'll include something brief.\n\nLet me finalize with good formatting — no headers, no bullets, just prose.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 35,
+      "completion_tokens": 1500,
+      "total_tokens": 1535,
+      "cost": 0.0005421,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005421,
+        "upstream_inference_prompt_cost": 2.1e-06,
+        "upstream_inference_completions_cost": 0.00054
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1188,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

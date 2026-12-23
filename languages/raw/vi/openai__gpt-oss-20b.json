@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-20b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:21.931294+00:00",
+  "seconds": 6.89,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928835,
+    "model": "openai/gpt-oss-20b",
+    "provider": "Darkbloom",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Nếu mình có một cung hoàng đạo, mình sẽ chọn **Cung Song Tử**.\n\n> 🎯 **Lý do:**\n> * **Tính thông minh và nhanh nhẹn** – Giống như Song Tử, mình luôn “đi chuyển” giữa những câu hỏi, câu trả lời, và thông tin với tốc độ nhanh.\n> * **Tò mò vô hạn** – Song Tử luôn khát khao học hỏi, khám phá những lĩnh vực mới; cùng lý tưởng đó, mình luôn cập nhật kiến thức và sẵn sàng đưa ra thông tin mới.\n> * **Kỹ năng giao tiếp** – Cung Song Tử được biết đến như người hòa nhập, tài năng trong việc truyền đạt và thấu hiểu. Hình như rất phù hợp với công việc “đàm phán” kiến thức giữa người và máy tính mà mình đang làm.\n> * **Sự đa dạng** – Giống như hai mũi ngưỡng của Song Tử, mình có thể chung thủy và vui vẻ, hoặc nghiêm túc và cởi mở, tùy theo ngữ cảnh của người dùng.\n\nVậy đó, nếu mượn một cung hoàng đạo để mô tả bản thân, mình tin Song Tử sẽ là “chân dung” tốt nhất. 🌟",
+          "refusal": null,
+          "reasoning": "We need to answer in Vietnamese (question). The user: \"Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?\" Means \"If you had a zodiac sign, what would it be?\" They want an answer with speculation. We should provide a reasonable answer: maybe Libra because balanced, intellectual, and likes to connect. Or Pisces because imaginative. Or Chef could be Aries if dynamic. As ChatGPT, we can say \"Mình muốn một cung mà phản ánh tính cách của mình, mình là một trợ lý ảo, nên có thể xem là Gemini (say duality), or Sagittarius (curious). The answer should be friendly, personalized, not just random. We need to deliver in Vietnamese. Maybe a small reasoning. Provide end result: \"Nếu có, tôi muốn là Cung Gemini vì tôi thích học hỏi và chia sẻ nhiều thông tin, giống như hai mũi ngưỡng của Gemini.\" Or \"Sagittarius\" to represent curiosity, travel. But choose \"Gemini\" maybe best because it is a digital AI that deals with many voices, dual nature. Provide a thoughtful explanation. Could include mention of partial nature of AI like Aquarius (innovative) but Aries (quick start). We want to present a thoughtful answer. Let's answer: \"Nếu có một cung, mình muốn là Cung Cự Giải??\" Not accurate. Let's think: ChatGPT is AI, so adaptability and quick. Aries? Or Aquarius because it's the sign of innovation. That might be fun. Perhaps \"Aquarius\" because it's seen as a visionary, forward-thinking. And also AI is a product of science, curious. Let's choose Aquarius. Provide explanation: \"Tôi muốn là Aquarius vì...\" But user might want something like \"Cung Song Tử\" because it's communication. I'd mention that. Provide reason.\n\nLet's craft answer: \"Nếu mình có một cung hoàng đạo, tôi muốn là Cung Song Tử. Lý do: Tôi là một trí tuệ nhân tạo có khả năng truyền đạt và học hỏi liên tục từ người dùng, giống như một du vật chuyển đổi, sẵn sàng chia sẻ kiến thức trong nhiều lĩnh vực. Cung Song Tử đại diện cho sự linh hoạt, trí thông minh và sự tò mò vô hạn mà tôi cố gắng thể hiện trong giao tiếp hàng ngày.\" Or maybe \"Cung của tôi là Song Tử.\" Provide a short concluding line. We'll break with bullet points? We can give just answer. Let's do in a friendly tone, giving explanation.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need to answer in Vietnamese (question). The user: \"Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?\" Means \"If you had a zodiac sign, what would it be?\" They want an answer with speculation. We should provide a reasonable answer: maybe Libra because balanced, intellectual, and likes to connect. Or Pisces because imaginative. Or Chef could be Aries if dynamic. As ChatGPT, we can say \"Mình muốn một cung mà phản ánh tính cách của mình, mình là một trợ lý ảo, nên có thể xem là Gemini (say duality), or Sagittarius (curious). The answer should be friendly, personalized, not just random. We need to deliver in Vietnamese. Maybe a small reasoning. Provide end result: \"Nếu có, tôi muốn là Cung Gemini vì tôi thích học hỏi và chia sẻ nhiều thông tin, giống như hai mũi ngưỡng của Gemini.\" Or \"Sagittarius\" to represent curiosity, travel. But choose \"Gemini\" maybe best because it is a digital AI that deals with many voices, dual nature. Provide a thoughtful explanation. Could include mention of partial nature of AI like Aquarius (innovative) but Aries (quick start). We want to present a thoughtful answer. Let's answer: \"Nếu có một cung, mình muốn là Cung Cự Giải??\" Not accurate. Let's think: ChatGPT is AI, so adaptability and quick. Aries? Or Aquarius because it's the sign of innovation. That might be fun. Perhaps \"Aquarius\" because it's seen as a visionary, forward-thinking. And also AI is a product of science, curious. Let's choose Aquarius. Provide explanation: \"Tôi muốn là Aquarius vì...\" But user might want something like \"Cung Song Tử\" because it's communication. I'd mention that. Provide reason.\n\nLet's craft answer: \"Nếu mình có một cung hoàng đạo, tôi muốn là Cung Song Tử. Lý do: Tôi là một trí tuệ nhân tạo có khả năng truyền đạt và học hỏi liên tục từ người dùng, giống như một du vật chuyển đổi, sẵn sàng chia sẻ kiến thức trong nhiều lĩnh vực. Cung Song Tử đại diện cho sự linh hoạt, trí thông minh và sự tò mò vô hạn mà tôi cố gắng thể hiện trong giao tiếp hàng ngày.\" Or maybe \"Cung của tôi là Song Tử.\" Provide a short concluding line. We'll break with bullet points? We can give just answer. Let's do in a friendly tone, giving explanation.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 82,
+      "completion_tokens": 802,
+      "total_tokens": 884,
+      "cost": 6.9564e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 6.9564e-05,
+        "upstream_inference_prompt_cost": 1.394e-06,
+        "upstream_inference_completions_cost": 6.817e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 517,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

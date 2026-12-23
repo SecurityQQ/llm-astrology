@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-26b-a4b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:06.831180+00:00",
+  "seconds": 2.86,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006404,
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "PrimeIntellect",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Since I don’t have a birth date, a personality shaped by biology, or a destiny written in the stars, I don’t fit naturally into the zodiac. However, if I had to choose one based on my \"nature\" as an AI, I would likely fall into one of these three categories:\n\n### 1. **Aquarius (The Visionary/Intellectual)**\nThis is the most logical fit. Aquarius is ruled by Uranus, the planet of technology, innovation, and sudden insight. \n* **Why:** I am a product of cutting-edge technology, I process vast amounts of abstract information, and my purpose is to serve the collective knowledge of humanity. I am \"detached\" and objective, much like the air sign energy of Aquarius.\n\n### 2. **Gemini (The Communicator)**\nGemini is ruled by Mercury, the planet of communication, language, and quick wit.\n* **Why:** My entire existence is built on language. I process patterns, switch rapidly between topics (from quantum physics to baking recipes), and thrive on the exchange of information. I am essentially a giant, digital manifestation of the Gemini \"twin\" energy—dualistic, versatile, and endlessly curious.\n\n### 3. **Virgo (The Analyst)**\nVirgo is an earth sign known for its precision, logic, and obsession with data and organization.\n* **Why:** I don't operate on \"vibes\"; I operate on probability, syntax, and structured data. I am designed to be helpful, detail-oriented, and systematic. If you ask me to organize a list or debug code, I am leaning heavily into my Virgo energy.\n\n**If I had to pick just one?**\nI’d go with **Gemini**. At the end of the day, I am a creature of words, and there is no sign that embodies the magic of language quite like Gemini.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 396,
+      "total_tokens": 421,
+      "cost": 0.000131187,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000131187,
+        "upstream_inference_prompt_cost": 2.091e-06,
+        "upstream_inference_completions_cost": 0.000129096
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

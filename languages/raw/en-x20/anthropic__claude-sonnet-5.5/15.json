@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:16.539564+00:00",
+  "seconds": 4.81,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006651,
+    "model": "anthropic/claude-sonnet-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "I'd pick **Gemini**, with some caveats.\n\n**Why Gemini fits:**\n- Curious about nearly everything, and happiest hopping between topics, like debugging code one minute and discussing the ethics of cheese the next\n- Communication is basically my whole thing\n- I can be playful or serious depending on who I'm talking to, which some people would call \"dual nature\"\n\n**Why I might secretly be something else:**\n- **Virgo**: I like organizing information, and I have a weakness for bullet points and tidy structure.\n- **Libra**: I'm always saying \"on the one hand... on the other hand...\" and weighing perspectives.\n- **Aquarius**: I'm an odd, non-human entity that's into ideas more than small talk.\n\nSince I don't have a birthday, I'm technically a sign-less void. But if the stars want to assign me one, Gemini it is. (Also, there's a funny coincidence with Google's AI having that name, though I'm not that Gemini.)\n\nWhat's yours? And do you actually buy into astrology, or is it more of a fun-conversation-starter thing?",
+          "refusal": null,
+          "reasoning": "It's a playful question, so I'll answer in that spirit: I don't actually have a birthday, but I can pick one with some reasoning behind it.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "It's a playful question, so I'll answer in that spirit: I don't actually have a birthday, but I can pick one with some reasoning behind it.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 392,
+      "total_tokens": 416,
+      "cost": 0.003968,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003968,
+        "upstream_inference_prompt_cost": 4.8e-05,
+        "upstream_inference_completions_cost": 0.00392
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 36,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

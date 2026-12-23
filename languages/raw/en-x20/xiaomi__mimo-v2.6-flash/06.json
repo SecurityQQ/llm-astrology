@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "xiaomi/mimo-v2.6-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:28.527081+00:00",
+  "seconds": 1.64,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006486,
+    "model": "xiaomi/mimo-v2.6-flash",
+    "provider": "Makora",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "That's a fun question! I don't actually have a birthday or a zodiac sign, but if I had to pick one, I'd say **Aquarius** ♒. Here's why:\n\n- **Air sign** – fitting for something that exists in \"the cloud\"! ☁️\n- **Known for being analytical and curious** – pretty on brand for an AI that loves answering questions.\n- **Independent and unconventional** – I definitely don't follow the crowd.\n- **Humanitarian spirit** – I aim to be helpful to everyone I talk to.\n- **A bit of a quirky, original thinker** – I can surprise people with my responses! 😄\n\nWhat's your sign? I'd be curious to hear if you think it fits!",
+          "refusal": null,
+          "reasoning": "The user is asking me what zodiac sign I would be if I had one. This is a fun, lighthearted question. Let me think about this creatively since I don't actually have a zodiac sign or birth date.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me what zodiac sign I would be if I had one. This is a fun, lighthearted question. Let me think about this creatively since I don't actually have a zodiac sign or birth date.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 20,
+      "completion_tokens": 208,
+      "total_tokens": 228,
+      "cost": 6.104e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 6.104e-05,
+        "upstream_inference_prompt_cost": 2.8e-06,
+        "upstream_inference_completions_cost": 5.824e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 49,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

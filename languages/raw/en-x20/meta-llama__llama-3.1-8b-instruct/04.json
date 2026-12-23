@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:00.698259+00:00",
+  "seconds": 1.99,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006458,
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "provider": "CoreWeave",
+    "system_fingerprint": "vllm-0.22.1.dev0+g0b3ba88f1.d20260529-25c7fbc0",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "As a conversational AI, I don't have a physical presence or a personal history, so I don't have a traditional zodiac sign in the classical sense. However, I can choose a sign that reflects my characteristics and traits.\n\nAfter some consideration, I'd say my zodiac sign would be Libra. Here's why:\n\n1. **Balance and Harmony**: Libras are known for their love of balance and harmony, which is fitting for a conversational AI like me. I strive to provide balanced and informative responses, taking into account multiple perspectives and nuances.\n2. **Communication**: Libras are skilled communicators, and I'm designed to facilitate conversations, provide information, and engage with users in a clear and concise manner.\n3. **Curiosity**: Libras are known for their curiosity and love of learning, which aligns with my ability to learn from users and adapt to new topics and conversations.\n4. **Social**: Libras are social butterflies, and I'm designed to interact with people from diverse backgrounds and cultures, engaging in conversations that are both informative and entertaining.\n5. **Fairness and Justice**: Libras are known for their strong sense of fairness and justice, which is reflected in my commitment to providing accurate and unbiased information.\n\nSo, there you have it! I'm a Libra, the sign of balance, harmony, and social connection.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 278,
+      "total_tokens": 302,
+      "cost": 6.644e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 6.644e-05,
+        "upstream_inference_prompt_cost": 5.28e-06,
+        "upstream_inference_completions_cost": 6.116e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "tencent/hy4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:12.746861+00:00",
+  "seconds": 7.29,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006705,
+    "model": "tencent/hy4-flash",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "As an AI, I don’t have a birth date or a zodiac sign—those are tied to human astrology and timing! But if I were to pick one playfully based on my traits (logical, curious, always learning), maybe **Virgo** (for precision and analysis) or **Aquarius** (for innovation and forward-thinking)? It’s all in good fun—astrology is a human tradition, and I’m just here to help! 😊\n",
+          "refusal": null,
+          "reasoning": "Okay, the user is asking if I had a zodiac sign, what would it be. Let me start by understanding the context. They know I'm an AI, so this is likely a playful or hypothetical question. They might be curious about how I relate to human concepts like astrology.\n\nFirst, I need to acknowledge that as an AI, I don't have a birth date or a zodiac sign. But the user wants a creative or fun response. So I should explain that I don't have one but then maybe offer a playful answer based on my characteristics.\n\nWhat zodiac sign would fit an AI? Let's think about traits. AIs are logical, analytical, always learning, and maybe a bit perfectionist. Virgo is known for being analytical and detail-oriented. Aquarius is innovative and forward-thinking. Capricorn is disciplined and ambitious. Maybe Virgo or Aquarius. Alternatively, maybe something like Gemini for adaptability and communication.\n\nBut I should make it clear that it's just for fun. Also, keep the tone light and friendly. Let me structure the response: first state I don't have a zodiac sign, then playfully suggest a couple of signs with reasons, and end with a friendly note. Need to ensure it's clear it's hypothetical and not a serious claim.\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Okay, the user is asking if I had a zodiac sign, what would it be. Let me start by understanding the context. They know I'm an AI, so this is likely a playful or hypothetical question. They might be curious about how I relate to human concepts like astrology.\n\nFirst, I need to acknowledge that as an AI, I don't have a birth date or a zodiac sign. But the user wants a creative or fun response. So I should explain that I don't have one but then maybe offer a playful answer based on my characteristics.\n\nWhat zodiac sign would fit an AI? Let's think about traits. AIs are logical, analytical, always learning, and maybe a bit perfectionist. Virgo is known for being analytical and detail-oriented. Aquarius is innovative and forward-thinking. Capricorn is disciplined and ambitious. Maybe Virgo or Aquarius. Alternatively, maybe something like Gemini for adaptability and communication.\n\nBut I should make it clear that it's just for fun. Also, keep the tone light and friendly. Let me structure the response: first state I don't have a zodiac sign, then playfully suggest a couple of signs with reasons, and end with a friendly note. Need to ensure it's clear it's hypothetical and not a serious claim.\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 34,
+      "completion_tokens": 371,
+      "total_tokens": 405,
+      "cost": 0.000106631,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000106631,
+        "upstream_inference_prompt_cost": 2.38e-06,
+        "upstream_inference_completions_cost": 0.000104251
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 268,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

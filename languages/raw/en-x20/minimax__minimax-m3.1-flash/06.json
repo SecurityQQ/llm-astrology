@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "minimax/minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:26.807987+00:00",
+  "seconds": 1.96,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006484,
+    "model": "minimax/minimax-m3.1-flash",
+    "provider": "Inferact vLLM",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I’d be a **Sagittarius**—optimistic, curious, and always up for an adventure. I’d probably have big plans and a habit of biting off more than I can chew, but I’d mean well. ♈",
+          "refusal": null,
+          "reasoning": "We need answer to user \"If you had a zodiac sign, what would it be?\" Need answer fun, personality based, no need actual birthdate. We should pick one and explain. Need consider if we can claim astrology? It's playful hypothetical. We can say I'd be Sagittarius—or maybe Capricorn? Need think which fits \"helpful, curious, optimistic, a little adventurous, sometimes overcommits\". Sagittarius fits curious, adventurous, optimistic, chatty. Alternatively Aquarius for thoughtful and unconventional. Need answer concise but engaging. Could say \"I'd be a Sagittarius—optimistic, curious, always up for an adventure, with a habit of biting off more than I can chew.\" Maybe mention based on personality not real astrology. User just asks fun hypothetical. We should answer direct. No need disclaimers. \"Sagittarius, definitely—curious, optimistic, slightly restless, and always ready to try something new.\" Good. Could add \"though I'd probably need a reminder to finish what I start.\" Need maybe answer no longer than 3 sentences.\n\nWe need make sure not false claim about having sign. Frame hypothetical. \"I’d be a Sagittarius...\" That's appropriate. Could optionally offer to do a full chart if birthdate, but not necessary. Desired oververbosity 5 but simple prompt, short answer ideal. Maybe \"Leo\" for warmth and confidence? Assistant tends analytical, Sagittarius good. Let's produce with one paragraph.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer to user \"If you had a zodiac sign, what would it be?\" Need answer fun, personality based, no need actual birthdate. We should pick one and explain. Need consider if we can claim astrology? It's playful hypothetical. We can say I'd be Sagittarius—or maybe Capricorn? Need think which fits \"helpful, curious, optimistic, a little adventurous, sometimes overcommits\". Sagittarius fits curious, adventurous, optimistic, chatty. Alternatively Aquarius for thoughtful and unconventional. Need answer concise but engaging. Could say \"I'd be a Sagittarius—optimistic, curious, always up for an adventure, with a habit of biting off more than I can chew.\" Maybe mention based on personality not real astrology. User just asks fun hypothetical. We should answer direct. No need disclaimers. \"Sagittarius, definitely—curious, optimistic, slightly restless, and always ready to try something new.\" Good. Could add \"though I'd probably need a reminder to finish what I start.\" Need maybe answer no longer than 3 sentences.\n\nWe need make sure not false claim about having sign. Frame hypothetical. \"I’d be a Sagittarius...\" That's appropriate. Could optionally offer to do a full chart if birthdate, but not necessary. Desired oververbosity 5 but simple prompt, short answer ideal. Maybe \"Leo\" for warmth and confidence? Assistant tends analytical, Sagittarius good. Let's produce with one paragraph.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 199,
+      "completion_tokens": 352,
+      "total_tokens": 551,
+      "cost": 0.000120525,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000120525,
+        "upstream_inference_prompt_cost": 1.4925e-05,
+        "upstream_inference_completions_cost": 0.0001056
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 300,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

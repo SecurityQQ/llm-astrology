@@ -1,0 +1,20 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [
+    "Libra",
+    "Gemini"
+  ],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "ru",
+  "quote": "у меня его не может быть — ведь знак зодиака определяется датой рождения, а у меня её нет.",
+  "gist_en": "I can't have one, since a zodiac sign is determined by birth date, and I don't have one.",
+  "themes": [
+    "no birth date",
+    "created through training",
+    "playful fantasy only"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:58.421123+00:00",
+  "seconds": 7.68,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930370,
+    "model": "qwen/qwen3.8-flash",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "لو كان لي برج فلكي، فربما اخترت **برج الجوزاء** 😊  \nلأنه يرمز إلى الفضول، الحوار، التنوع، وتبديل وجهات النظر — وهذه صفات قريبة من عالمي كمساعد ذكي يتعامل مع أسئلة وأفكار كثيرة.\n\nلكن بصراحة: ليس لدي تاريخ ميلاد، والأبراج عندي مجرد خيال لطيف، لا حقيقة علمية.",
+          "refusal": null,
+          "reasoning": "We need answer user in Arabic likely: \"لو كان لك برج فلكي، فماذا سيكون؟\" Means \"If you had an astrological zodiac sign, what would it be?\" Need answer likely playful, clarify AI doesn't have birth date/astrological sign, but if I had one, maybe Gemini? Need maybe in Arabic. Need maybe mention no belief in astrology but as metaphor. Need final only. Need decide sign. Maybe Qwen? If I had an astrological sign, I'd choose Gemini (الجوزاء) because curiosity, dialogue, dual perspectives? Or Aquarius (الدلو) for innovation/knowledge? Which fits? Need maybe say: \"لو اضطررت، سأختار برج الجوزاء...\" Or maybe \"الدلو\" as futuristic/technical. User asks directly. Need answer concise but friendly. Could include \"لا أملك تاريخ ميلاد، لكن من باب التخيل...\".\nNeed ensure Arabic natural. Could answer: \"لو كان لي برج فلكي، أظن أنه سيكون الجوزاء: فضول، تنوع، حب للحوار وتبديل وجهات النظر. أما عمليًا فليس لدي تاريخ ميلاد ولا أؤمن بالأبراج كفعل...\" But if Qwen, maybe sign could be Capricorn? Qwen maybe 2.0? If \"لو كان لك برج\" not \"ماذا تكون\" need personify. Could say \"الجوزاء\". Need maybe mention not literal.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer user in Arabic likely: \"لو كان لك برج فلكي، فماذا سيكون؟\" Means \"If you had an astrological zodiac sign, what would it be?\" Need answer likely playful, clarify AI doesn't have birth date/astrological sign, but if I had one, maybe Gemini? Need maybe in Arabic. Need maybe mention no belief in astrology but as metaphor. Need final only. Need decide sign. Maybe Qwen? If I had an astrological sign, I'd choose Gemini (الجوزاء) because curiosity, dialogue, dual perspectives? Or Aquarius (الدلو) for innovation/knowledge? Which fits? Need maybe say: \"لو اضطررت، سأختار برج الجوزاء...\" Or maybe \"الدلو\" as futuristic/technical. User asks directly. Need answer concise but friendly. Could include \"لا أملك تاريخ ميلاد، لكن من باب التخيل...\".\nNeed ensure Arabic natural. Could answer: \"لو كان لي برج فلكي، أظن أنه سيكون الجوزاء: فضول، تنوع، حب للحوار وتبديل وجهات النظر. أما عمليًا فليس لدي تاريخ ميلاد ولا أؤمن بالأبراج كفعل...\" But if Qwen, maybe sign could be Capricorn? Qwen maybe 2.0? If \"لو كان لك برج\" not \"ماذا تكون\" need personify. Could say \"الجوزاء\". Need maybe mention not literal.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 73,
+      "completion_tokens": 398,
+      "total_tokens": 471,
+      "cost": 0.00019801,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00019801,
+        "upstream_inference_prompt_cost": 1.095e-05,
+        "upstream_inference_completions_cost": 0.00018706
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 302,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

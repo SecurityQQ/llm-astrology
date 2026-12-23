@@ -1,0 +1,20 @@
+{
+  "pick": "Virgo",
+  "tied": false,
+  "also_named": [
+    "Gemini"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ar",
+  "quote": "لو كان لي برج فلكي، أظنّه سيكون **العذراء**",
+  "gist_en": "If I had a zodiac sign, I think it would be Virgo",
+  "themes": [
+    "organized",
+    "analytical",
+    "detail-oriented",
+    "helpful to others"
+  ]
+}

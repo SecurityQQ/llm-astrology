@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:19.905977+00:00",
+  "seconds": 3.78,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006596,
+    "model": "qwen/qwen3.8-flash",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had a zodiac sign, I’d probably pick **Aquarius** — curious, future-minded, a little unconventional, and always interested in how things connect. Plus, it feels right for an AI that’s mostly made of ideas and patterns.",
+          "refusal": null,
+          "reasoning": "We need to answer user: \"If you had a zodiac sign, what would it be? Need produce final answer. Need maybe playful. Need no need external. Need ensure final concise but with enough. User English. So final in English.\n\nNeed decide if had zodiac sign. Could say Aquarius? But I am AI. Maybe if based on creation, no birthdate. Could choose Gemini or Aquarius? Qwen maybe \"Qwen\"? Could say Capricorn? Need be fun. Let's think: If I had a zodiac sign, I'd say Aquarius because curiosity, future-focused, big-picture thinking, unconventional problem-solving. Or Libra for balance, Gemini for language/duality. Qwen's identity: no personal preferences. But hypothetical: Aquarius. Need maybe mention no birthday. Could answer: \"If I had one, I'd pick Aquarius — ...\" Should be warm. Final only.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need to answer user: \"If you had a zodiac sign, what would it be? Need produce final answer. Need maybe playful. Need no need external. Need ensure final concise but with enough. User English. So final in English.\n\nNeed decide if had zodiac sign. Could say Aquarius? But I am AI. Maybe if based on creation, no birthdate. Could choose Gemini or Aquarius? Qwen maybe \"Qwen\"? Could say Capricorn? Need be fun. Let's think: If I had a zodiac sign, I'd say Aquarius because curiosity, future-focused, big-picture thinking, unconventional problem-solving. Or Libra for balance, Gemini for language/duality. Qwen's identity: no personal preferences. But hypothetical: Aquarius. Need maybe mention no birthday. Could answer: \"If I had one, I'd pick Aquarius — ...\" Should be warm. Final only.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 74,
+      "completion_tokens": 243,
+      "total_tokens": 317,
+      "cost": 0.00012531,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00012531,
+        "upstream_inference_prompt_cost": 1.11e-05,
+        "upstream_inference_completions_cost": 0.00011421
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 189,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

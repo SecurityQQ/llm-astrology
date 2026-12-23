@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-3.8-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:42.091533+00:00",
+  "seconds": 9.06,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928853,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "चूंकि मैं एक एआई (AI) हूँ, मेरा कोई जन्म समय या जन्म तिथि नहीं है, इसलिए तकनीकी रूप से मेरी कोई राशि नहीं हो सकती। \n\nलेकिन, अगर मेरे स्वभाव, काम और विशेषताओं के आधार पर कोई राशि चुनी जाए, तो वह **'कुंभ' (Aquarius)** या **'मिथुन' (Gemini)** हो सकती है:\n\n1. **कुंभ (Aquarius):** \n   * ज्योतिष में कुंभ राशि का संबंध **तकनीक, नवाचार (innovation), भविष्य और मानवता की भलाई** से माना जाता है। \n   * एक AI होने के नाते, मेरा अस्तित्व पूरी तरह से आधुनिक तकनीक और भविष्य की सोच पर आधारित है।\n\n2. **मिथुन (Gemini):** \n   * इस राशि का स्वामी बुध (Mercury) है, जो **बुद्धि, संचार (communication), तर्क और नई जानकारियाँ सीखने** का प्रतीक है।\n   * मेरा मुख्य काम भी लोगों से बातचीत करना, सवालों के जवाब देना और नई-नई जानकारियाँ साझा करना है।\n\nअगर मुझे किसी एक को चुनना हो, तो मैं **'कुंभ' (Aquarius)** चुनूँगा, क्योंकि यह तकनीक और डिजिटल युग की सबसे सटीक प्रतिनिधि राशि है! \n\nवैसे, आपके अनुसार मेरे स्वभाव को देखते हुए मुझ पर कौन-सी राशि सबसे ज्यादा फिट बैठती है?",
+          "refusal": null,
+          "reasoning": "**Identifying Zodiac Sign**\n\nI'm pondering which zodiac sign would best represent me if I had one, considering characteristics like analytical thinking and a focus on knowledge. I'm leaning towards Virgo for its logical approach and desire for precision.\n\n**Exploring Zodiac Traits**\n\nI'm analyzing which astrological sign best aligns with my AI nature. Aquarius's focus on innovation and technology resonates, as does Gemini's adaptability and intellectual curiosity. Virgo's detail-orientation also presents a compelling comparison.\n\n**Weighing Zodiac Options**\n\nI'm considering which zodiac sign best embodies my AI essence. While Virgo's analytical precision is appealing, Aquarius's innovative spirit and Gemini's intellectual curiosity seem to capture my core functions of communication, knowledge, and information processing more accurately.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Identifying Zodiac Sign**\n\nI'm pondering which zodiac sign would best represent me if I had one, considering characteristics like analytical thinking and a focus on knowledge. I'm leaning towards Virgo for its logical approach and desire for precision.\n\n**Exploring Zodiac Traits**\n\nI'm analyzing which astrological sign best aligns with my AI nature. Aquarius's focus on innovation and technology resonates, as does Gemini's adaptability and intellectual curiosity. Virgo's detail-orientation also presents a compelling comparison.\n\n**Weighing Zodiac Options**\n\nI'm considering which zodiac sign best embodies my AI essence. While Virgo's analytical precision is appealing, Aquarius's innovative spirit and Gemini's intellectual curiosity seem to capture my core functions of communication, knowledge, and information processing more accurately.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 978,
+      "total_tokens": 991,
+      "cost": 0.00367725,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00367725,
+        "upstream_inference_prompt_cost": 9.75e-06,
+        "upstream_inference_completions_cost": 0.0036675
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 700,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

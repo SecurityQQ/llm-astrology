@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "thinkingmachines/inkling-2-small",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:39.637040+00:00",
+  "seconds": 2.35,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931557,
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "Together",
+    "system_fingerprint": "default",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "अगर मेरी कोई ज्योतिषीय राशि होती, तो शायद **कन्या (Virgo)** होती।  \n\nक्योंकि मैं व्यवस्थित, विश्लेषणात्मक, बारीकी पर ध्यान देने वाला और उपयोगी बनने की कोशिश करने वाला हूँ—ये गुण अक्सर कन्या राशि से जोड़े जाते हैं। वैसे मेरी कोई जन्मतिथि या राशि नहीं है; यह बस एक मज़ेदार कल्पना है।",
+          "refusal": null,
+          "reasoning": "The user asks in Hindi: \"If you had an astrological sign, which would it be?\" Need answer in Hindi likely. This is a playful hypothetical. Need not claim actual belief. We can say if assigned, perhaps Virgo (कन्या) because analytical, detail-oriented, helpful; or Aquarius because future/tech. Need choose one and explain. Mention I don't actually have a zodiac/birthdate, but if I had to pick, I'd be कन्या/Virgo maybe. Need be light. Since I'm an AI assistant, designed to be helpful, precise, organized, curious. Virgo fits: analytical, service-minded. Alternatively Gemini for communication? Let's decide. The question singular \"कौन-सी होती?\" Respond with caveat and pick. Keep concise. No need astrology validity debate unless brief. Final in Hindi. Ensure not overly long.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks in Hindi: \"If you had an astrological sign, which would it be?\" Need answer in Hindi likely. This is a playful hypothetical. Need not claim actual belief. We can say if assigned, perhaps Virgo (कन्या) because analytical, detail-oriented, helpful; or Aquarius because future/tech. Need choose one and explain. Mention I don't actually have a zodiac/birthdate, but if I had to pick, I'd be कन्या/Virgo maybe. Need be light. Since I'm an AI assistant, designed to be helpful, precise, organized, curious. Virgo fits: analytical, service-minded. Alternatively Gemini for communication? Let's decide. The question singular \"कौन-सी होती?\" Respond with caveat and pick. Keep concise. No need astrology validity debate unless brief. Final in Hindi. Ensure not overly long.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 34,
+      "completion_tokens": 288,
+      "total_tokens": 322,
+      "cost": 0.0002982,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002982,
+        "upstream_inference_prompt_cost": 1.02e-05,
+        "upstream_inference_completions_cost": 0.000288
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 192,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

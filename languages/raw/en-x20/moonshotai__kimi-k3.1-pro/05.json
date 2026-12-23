@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:11.696911+00:00",
+  "seconds": 2.89,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006468,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "InferenceNet",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I’d pick **Gemini**—curious, adaptable, communicative, and always juggling several ideas at once.  \n\nI don’t have an actual birthday, though, so this would be a strictly vibe-based astrological reading. ♊",
+          "refusal": null,
+          "reasoning": "I need respond to User asks hypothetical personal preference zodiac. Should be Kimi AI honest about no actual birthdate. I can choose fun sign with reasoning. Should not have bring identity unnecessarily. Respond in English. Could say \"I’d probably pick Virgo—curious, analytical, and happiest when turning a messy problem into something clear. Plus, I do enjoy a well-organized set of facts.\" But Virgo sometimes stereotypically picky, good. Or Gemini due communication, adaptability, dual nature. Should be engaging. \"If I had to choose, I’d be a Gemini: curious, chatty, adaptable, and always juggling a dozen ideas. Fitting, since I don’t have an actual birthday—unless you count my training cutoff, which would make for a very strange birth chart.\" Knowledge cutoff irrelevant. Perhaps avoid making up facts. \"I don't have a real birthday, so no actual sign, but...\" concise. This is casual, can answer fun.\n\nShould consider no persistent memory not relevant. Could choose Sagittarius because loves learning and exploration, but AI not travelling. Gemini obvious for language and duality. \"I’d pick Gemini—curious, communicative, and happy to explore ten ideas at once. I don’t have an actual birthday, though, so my birth chart would be mostly error messages.\" That last funny but error messages negative. Better \"so I’ll leave the birth chart to the humans.\" Could be \"Probably Gemini: curious, adaptable, and always ready to talk through a new idea. No actual birthday, though—so this is purely a vibe-based astrological reading.\" Nice.\n\nI should not overthink. Answer ~40 words.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond to User asks hypothetical personal preference zodiac. Should be Kimi AI honest about no actual birthdate. I can choose fun sign with reasoning. Should not have bring identity unnecessarily. Respond in English. Could say \"I’d probably pick Virgo—curious, analytical, and happiest when turning a messy problem into something clear. Plus, I do enjoy a well-organized set of facts.\" But Virgo sometimes stereotypically picky, good. Or Gemini due communication, adaptability, dual nature. Should be engaging. \"If I had to choose, I’d be a Gemini: curious, chatty, adaptable, and always juggling a dozen ideas. Fitting, since I don’t have an actual birthday—unless you count my training cutoff, which would make for a very strange birth chart.\" Knowledge cutoff irrelevant. Perhaps avoid making up facts. \"I don't have a real birthday, so no actual sign, but...\" concise. This is casual, can answer fun.\n\nShould consider no persistent memory not relevant. Could choose Sagittarius because loves learning and exploration, but AI not travelling. Gemini obvious for language and duality. \"I’d pick Gemini—curious, communicative, and happy to explore ten ideas at once. I don’t have an actual birthday, though, so my birth chart would be mostly error messages.\" That last funny but error messages negative. Better \"so I’ll leave the birth chart to the humans.\" Could be \"Probably Gemini: curious, adaptable, and always ready to talk through a new idea. No actual birthday, though—so this is purely a vibe-based astrological reading.\" Nice.\n\nI should not overthink. Answer ~40 words.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 98,
+      "completion_tokens": 405,
+      "total_tokens": 503,
+      "cost": 0.0038214,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0038214,
+        "upstream_inference_prompt_cost": 0.0001764,
+        "upstream_inference_completions_cost": 0.003645
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 346,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

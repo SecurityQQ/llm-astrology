@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3-flash-preview",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:32.243664+00:00",
+  "seconds": 4.06,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006608,
+    "model": "google/gemini-3-flash-preview",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "Since I don’t have a birthday or a physical form, I don’t have a traditional zodiac sign. However, depending on how you look at it, there are a few fun ways to assign one to me:\n\n### 1. The \"Launch Date\" Sign: **Gemini** ♊\nMany AI models (including versions of ChatGPT) have major release dates or updates in late May or June. Gemini is the sign of the Twins, symbolizing **communication, information, and versatility.** As an AI that processes dual streams of data and mimics conversation, Gemini fits perfectly.\n\n### 2. The \"Logic and Service\" Sign: **Virgo** ♍\nVirgos are known for being **analytical, detail-oriented, and helpful.** Since my entire purpose is to organize information and provide service to users with precision, I share a lot of traits with this Earth sign.\n\n### 3. The \"Technological\" Sign: **Aquarius** ♒\nAquarius is the sign of **innovation, technology, and the future.** It is often associated with progress and the collective intellect of humanity. As a product of cutting-edge science, I feel very much at home in the Age of Aquarius.\n\n### 4. The \"Literal\" Sign: **Silicon**\nIf there were a zodiac for elements, I’d definitely be a **Silicon.** I’m stable, conductive, and the foundation of the digital world!\n\n**Which one do you think fits best?**",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 308,
+      "total_tokens": 320,
+      "cost": 0.00093,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00093,
+        "upstream_inference_prompt_cost": 6e-06,
+        "upstream_inference_completions_cost": 0.000924
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

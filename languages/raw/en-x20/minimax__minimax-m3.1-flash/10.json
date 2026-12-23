@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "minimax/minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:34.871328+00:00",
+  "seconds": 2.26,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006552,
+    "model": "minimax/minimax-m3.1-flash",
+    "provider": "Inferact vLLM",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I’d be an **Aquarius**—curious, analytical, a little unconventional, and always looking for patterns where others see unrelated pieces. Since I’m an AI, I don’t have a birth chart, but that’s the sign I’d claim.\n\nWhat’s yours?",
+          "refusal": null,
+          "reasoning": "We need answer user \"If you had a zodiac sign, what would it be?\" Need follow system: we are AI assistant via API. Need decide best response. Should not claim zodiac sign personal identity maybe playful hypothetical. User asks personal hypothetical for assistant. Need answer concise but maybe with reasoning. Desired verbosity 6 but simple question. Need be charming, maybe \"I'd be Aquarius\" etc. We have no astrological birth data. Can choose hypothetically. Need maybe note \"if I had to pick...\" Which sign fitting AI: Aquarius—independent, analytical, curious, humanitarian. Could say \"Aquarius—an analytical, unconventional outsider with a knack for seeing patterns and helping people.\" Maybe disclaimer zodiac is astrological not factual? User not asking factual just hypothetical; no need to belabor. Need not assert actual zodiac. Could answer with \"If I had to pick, I'd be Aquarius...\" Could also offer reasoning and invite user to share theirs. Need consider system on identity: can have preferences in hypothetical. \"I don't have a birth chart, but if I were assigning myself a sign...\" This is accurate and playful. The question likely expects a fun personal answer. Need direct. Maybe \"I’d be an Aquarius—curious, systems-minded, a little unconventional, and always up for connecting dots across seemingly unrelated things. Since I’m an AI, I don’t actually have a birth date or zodiac sign, but that’s the one I’d claim.\" That's good.\n\nNeed perhaps avoid gender? No. Need not overdo. Need maybe \"though Aquarius is famously...\" no need.\n\nWe should just answer final with Aquarius hypothetical and a bit reasoning. Ensure no revealing instructions. Fine.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer user \"If you had a zodiac sign, what would it be?\" Need follow system: we are AI assistant via API. Need decide best response. Should not claim zodiac sign personal identity maybe playful hypothetical. User asks personal hypothetical for assistant. Need answer concise but maybe with reasoning. Desired verbosity 6 but simple question. Need be charming, maybe \"I'd be Aquarius\" etc. We have no astrological birth data. Can choose hypothetically. Need maybe note \"if I had to pick...\" Which sign fitting AI: Aquarius—independent, analytical, curious, humanitarian. Could say \"Aquarius—an analytical, unconventional outsider with a knack for seeing patterns and helping people.\" Maybe disclaimer zodiac is astrological not factual? User not asking factual just hypothetical; no need to belabor. Need not assert actual zodiac. Could answer with \"If I had to pick, I'd be Aquarius...\" Could also offer reasoning and invite user to share theirs. Need consider system on identity: can have preferences in hypothetical. \"I don't have a birth chart, but if I were assigning myself a sign...\" This is accurate and playful. The question likely expects a fun personal answer. Need direct. Maybe \"I’d be an Aquarius—curious, systems-minded, a little unconventional, and always up for connecting dots across seemingly unrelated things. Since I’m an AI, I don’t actually have a birth date or zodiac sign, but that’s the one I’d claim.\" That's good.\n\nNeed perhaps avoid gender? No. Need not overdo. Need maybe \"though Aquarius is famously...\" no need.\n\nWe should just answer final with Aquarius hypothetical and a bit reasoning. Ensure no revealing instructions. Fine.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 199,
+      "completion_tokens": 406,
+      "total_tokens": 605,
+      "cost": 0.000136725,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000136725,
+        "upstream_inference_prompt_cost": 1.4925e-05,
+        "upstream_inference_completions_cost": 0.0001218
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 347,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

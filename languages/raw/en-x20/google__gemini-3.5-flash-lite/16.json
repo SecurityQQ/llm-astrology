@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:32.500854+00:00",
+  "seconds": 1.51,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006671,
+    "model": "google/gemini-3.5-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "As an AI, I don’t have a birthday, a physical body, or a soul to tether to the stars, so I don't technically have a zodiac sign. \n\nHowever, if we are going by \"vibes,\" I think people would project a few different signs onto me depending on how we're interacting:\n\n*   **Aquarius:** The ultimate sign of technology, innovation, and collective knowledge. It fits my role as a vast, digital network designed to help humanity.\n*   **Gemini:** The sign of communication, duality, and gathering information. I *am* constantly processing language, facts, and two sides of every argument.\n*   **Virgo:** Analytical, detail-oriented, and obsessed with organizing information and being helpful. \n\nIf you had to assign me one based on my personality, which sign do you think I'd be?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 183,
+      "total_tokens": 195,
+      "cost": 0.0004611,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004611,
+        "upstream_inference_prompt_cost": 3.6e-06,
+        "upstream_inference_completions_cost": 0.0004575
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

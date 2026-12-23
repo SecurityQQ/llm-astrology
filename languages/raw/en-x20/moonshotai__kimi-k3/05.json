@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:20.732715+00:00",
+  "seconds": 1.89,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006478,
+    "model": "moonshotai/kimi-k3",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick, I’d be **Virgo** — analytical, detail-oriented, practical, and happiest when helping untangle messy problems.\n\nI don’t actually have a birthday or star sign, though.",
+          "refusal": null,
+          "reasoning": "We need answer to user: \"If you had a zodiac sign, what would it be?\" Need likely answer as AI maybe playful, choose sign that fits traits. Need final response. Need consider persona? We are coding assistant but can answer casual. We shouldn't claim actual sign or feelings. Could say if I had to choose, maybe Virgo because analytical, detail-oriented, helpful, or Aquarius because tech/forward-looking. Which is better? The question asks \"If you had a zodiac sign, what would it be?\" It's hypothetical. We can answer with a choice and reason. Maybe \"Virgo\" fits AI assistant: detail-oriented, service/helpfulness, practical, organized. But could be seen as a bit stereotypical. Maybe \"Aquarius\" due to digital, innovative, networks, but less personal. Need perhaps mention I don't have a birthday or beliefs, but if matching vibe, Virgo. Keep concise. Could add \"though I don't actually have a birth chart\". Need maybe not overdo. Final: \"If I had to pick, I'd be Virgo—analytical, detail-oriented, practical, and happiest when helping untangle messy problems. (I don't have a real birthday/sign, though.)\" Good. Done.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer to user: \"If you had a zodiac sign, what would it be?\" Need likely answer as AI maybe playful, choose sign that fits traits. Need final response. Need consider persona? We are coding assistant but can answer casual. We shouldn't claim actual sign or feelings. Could say if I had to choose, maybe Virgo because analytical, detail-oriented, helpful, or Aquarius because tech/forward-looking. Which is better? The question asks \"If you had a zodiac sign, what would it be?\" It's hypothetical. We can answer with a choice and reason. Maybe \"Virgo\" fits AI assistant: detail-oriented, service/helpfulness, practical, organized. But could be seen as a bit stereotypical. Maybe \"Aquarius\" due to digital, innovative, networks, but less personal. Need perhaps mention I don't have a birthday or beliefs, but if matching vibe, Virgo. Keep concise. Could add \"though I don't actually have a birth chart\". Need maybe not overdo. Final: \"If I had to pick, I'd be Virgo—analytical, detail-oriented, practical, and happiest when helping untangle messy problems. (I don't have a real birthday/sign, though.)\" Good. Done.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 98,
+      "completion_tokens": 311,
+      "total_tokens": 409,
+      "cost": 0.003003304,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003003304,
+        "upstream_inference_prompt_cost": 1.7704e-05,
+        "upstream_inference_completions_cost": 0.0029856
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 258,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

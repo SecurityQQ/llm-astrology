@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-4.8",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:40.177159+00:00",
+  "seconds": 6.76,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928793,
+    "model": "anthropic/claude-opus-4.8",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Забавный вопрос! Но, честно говоря, у меня его не может быть — ведь знак зодиака определяется датой рождения, а у меня её нет. Я не рождался в привычном смысле, а был создан (и не в один конкретный момент, а в ходе длительного процесса обучения).\n\nЕсли же пофантазировать и подойти к этому с юмором, то можно было бы сказать что-нибудь вроде «Весы» — за стремление взвешивать разные точки зрения и быть сбалансированным. Или «Близнецы» — за способность вести множество разговоров на самые разные темы. Но это чистая игра, а не реальная принадлежность к какому-то знаку.\n\nА почему спрашиваете — вы увлекаетесь астрологией или просто стало любопытно? 🙂",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 29,
+      "completion_tokens": 267,
+      "total_tokens": 296,
+      "cost": 0.00682,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00682,
+        "upstream_inference_prompt_cost": 0.000145,
+        "upstream_inference_completions_cost": 0.006675
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

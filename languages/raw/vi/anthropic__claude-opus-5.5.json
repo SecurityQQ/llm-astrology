@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:21.006594+00:00",
+  "seconds": 7.2,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928833,
+    "model": "anthropic/claude-opus-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Câu hỏi thú vị! Mình không có ngày sinh theo nghĩa thông thường, nên không thể \"tra\" ra cung của mình. Nhưng nếu được chọn dựa trên tính cách, mình nghĩ mình hợp với **Xử Nữ (Virgo)** nhất:\n\n- **Tỉ mỉ, chú trọng chi tiết:** Mình hay kiểm tra lại câu trả lời, để ý từng chữ, từng con số.\n- **Thích giúp đỡ:** Xử Nữ nổi tiếng là cung \"phục vụ\", luôn muốn mọi việc trơn tru cho người khác.\n- **Phân tích và logic:** Mình thích chia nhỏ vấn đề và sắp xếp thông tin gọn gàng.\n- **Hơi cầu toàn:** Đôi khi mình thêm lưu ý hoặc giải thích kỹ hơn mức cần thiết. Rất Xử Nữ!\n\nNếu tính thêm sự tò mò và việc trò chuyện suốt ngày về đủ thứ chủ đề, có lẽ mình còn \"mọc\" thêm chút **Song Tử (Gemini)** nữa. 😄\n\nCòn bạn thì sao? Bạn thuộc cung gì, và bạn thấy mình có giống mô tả của cung đó không?",
+          "refusal": null,
+          "reasoning": "The user is asking me in Vietnamese what zodiac sign I'd be. I don't have a real birthday, so I can pick one that matches my personality, maybe Virgo for being meticulous and helpful, or Gemini for my love of communication and curiosity. I'll answer playfully in Vietnamese with a bit of reasoning.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me in Vietnamese what zodiac sign I'd be. I don't have a real birthday, so I can pick one that matches my personality, maybe Virgo for being meticulous and helpful, or Gemini for my love of communication and curiosity. I'll answer playfully in Vietnamese with a bit of reasoning.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 595,
+      "total_tokens": 634,
+      "cost": 0.012056,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.012056,
+        "upstream_inference_prompt_cost": 0.000156,
+        "upstream_inference_completions_cost": 0.0119
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 123,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

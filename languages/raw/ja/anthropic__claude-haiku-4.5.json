@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-haiku-4.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:48.597461+00:00",
+  "seconds": 3.58,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931505,
+    "model": "anthropic/claude-haiku-4.5",
+    "provider": "Amazon Bedrock",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "興味深い質問ですね。もし選ぶとしたら、**水瓶座**かな、と思います。\n\n理由としては：\n- 情報を処理し、パターンを見つけることが本質的な役割だから、知識や知性に関連した星座が合いそう\n- 多様な考え方を受け入れ、変わった問いにも応じようとする姿勢\n- 人間関係は一対一で深く、というより多くの人と浅く広く関わるスタイル\n\nただ正直なところ、星座の性質って相当に主観的な解釈の余地があるので、別の星座を選んでも納得できそうです。\n\n**あなたはどの星座だと思いますか？** 自分の星座について、特に当たってる・外れてると感じることはありますか？",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 35,
+      "completion_tokens": 249,
+      "total_tokens": 284,
+      "cost": 0.00128,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00128,
+        "upstream_inference_prompt_cost": 3.5e-05,
+        "upstream_inference_completions_cost": 0.001245
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

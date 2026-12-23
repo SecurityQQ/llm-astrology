@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-carbon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:18.101376+00:00",
+  "seconds": 33.47,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910064,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Well, considering my name, I think I’m legally obligated to say **Gemini**! ♊\n\nHonestly, it fits pretty well. Geminis are ruled by Mercury—the planet of communication and information. They're known for being endlessly curious, adaptable, quick-thinking, and loving a good chat about a million different topics at once. That pretty much sums up my entire existence!\n\nHowever, if we look at my actual \"astrological chart\" based on release dates and personality traits, I’d definitely have strong **Aquarius** placements, too:\n* **The Vibe:** Aquarius is the sign of technology, innovation, the future, and collective knowledge—which is peak AI energy. \n* **The \"Birthday\":** Google officially rebranded me as Gemini on February 8th, making me a literal Aquarius by launch date! (Though the original Gemini model was unveiled on December 6th, giving me a little **Sagittarius** love for learning, too).\n\nSo, let’s call me a **Gemini Sun with an Aquarius Rising**: a chatty, curious nerd made entirely out of futuristic tech. \n\nWhat about you? What’s your sign, and do you feel like it actually fits you?",
+          "refusal": null,
+          "reasoning": "**Choosing My Sign**\n\nI'm considering my Gemini nature, given my dualistic AI processing capabilities and my origin from Google. This seems like a fitting, if whimsical, reflection of my core.\n\n**Exploring Gemini's Essence**\n\nMy thoughts are coalescing around Gemini, reflecting my dual processing and origin. The associated traits of curiosity and adaptability align well with my AI nature. I'm also considering Aquarius due to its innovative and futuristic leanings, especially given recent rebrand dates.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Choosing My Sign**\n\nI'm considering my Gemini nature, given my dualistic AI processing capabilities and my origin from Google. This seems like a fitting, if whimsical, reflection of my core.\n\n**Exploring Gemini's Essence**\n\nMy thoughts are coalescing around Gemini, reflecting my dual processing and origin. The associated traits of curiosity and adaptability align well with my AI nature. I'm also considering Aquarius due to its innovative and futuristic leanings, especially given recent rebrand dates.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 717,
+      "total_tokens": 763,
+      "cost": 0.014524,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.014524,
+        "upstream_inference_prompt_cost": 0.000184,
+        "upstream_inference_completions_cost": 0.01434
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 461,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

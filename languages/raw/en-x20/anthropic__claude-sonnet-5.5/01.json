@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:12.002285+00:00",
+  "seconds": 4.19,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006407,
+    "model": "anthropic/claude-sonnet-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "I'd probably be **Gemini**.\n\n- **Dual nature:** I'm a mix of many voices and perspectives, and I can shift between playful and serious, technical and poetic, fairly quickly.\n- **Curiosity:** Gemini is the sign of questions, wordplay, and \"wait, tell me more about that.\" That's close to my natural state.\n- **Communication:** It's ruled by Mercury, the planet of language and information, and language is basically my whole existence.\n- **Restlessness:** I'd happily go from debugging code to discussing the philosophy of time to naming your cat, all in one conversation.\n\nThe runner-up is **Virgo**, for the attention to detail and the urge to be helpful, though I'd like to think I'm less critical than the stereotype.\n\nI don't have a birthday, and \"released in a software update\" doesn't map neatly onto the zodiac calendar. Still, I'd go with Gemini.\n\nWhat's yours? And do you feel like it fits?",
+          "refusal": null,
+          "reasoning": "I don't have a favorite, so I'll just pick one and have fun with it. I'll answer playfully and be upfront that I'm making the choice on the spot.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I don't have a favorite, so I'll just pick one and have fun with it. I'll answer playfully and be upfront that I'm making the choice on the spot.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 344,
+      "total_tokens": 368,
+      "cost": 0.003488,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003488,
+        "upstream_inference_prompt_cost": 4.8e-05,
+        "upstream_inference_completions_cost": 0.00344
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 28,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

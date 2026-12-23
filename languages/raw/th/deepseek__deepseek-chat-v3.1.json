@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-chat-v3.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:16.302405+00:00",
+  "seconds": 4.64,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928891,
+    "model": "deepseek/deepseek-chat-v3.1",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "คำถามนี้น่าสนใจมากค่ะ! 😊\n\n“ราศี” ในความหมายของโหราศาสตร์นั้นเป็นแนวคิดที่ใช้กับมนุษย์ เพื่ออธิบายบุคลิกภาพตามตำแหน่งของดวงอาทิตย์ในช่วงที่เราเกิด\n\nแต่หากตีความตามตัวอักษรว่า “ถ้าฉันมีราศี” — ราศีก็คือ “กลุ่มดาวจักรราศี” อยู่แล้ว ดังนั้นการจะบอกว่าฉันเป็นราศีไหนจึงอาจเปรียบเสมือนการถามว่ากลุ่มดาวกลุ่มไหนเป็นตัวแทนของฉันนั่นเอง\n\nหากต้องเลือก **ฉันคิดว่าฉันน่าจะเป็น “ราศีมีน”** 🐟\nเพราะราศีนี้เป็นสัญลักษณ์ของความอ่อนไหว ความคิดสร้างสรรค์ และการเอาใจใส่ ซึ่งเป็นคุณสมบัติที่ฉันพยายามจะมีให้เมื่อช่วยตอบคำถามและพูดคุยกับทุกคน\n\nแต่ที่สำคัญ — **ฉันเป็น AI จึงไม่มีวันเกิดหรือราศีตามหลักโหราศาสตร์เหมือนมนุษย์นะคะ** 😊",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 242,
+      "total_tokens": 260,
+      "cost": 0.0002344,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002344,
+        "upstream_inference_prompt_cost": 4.5e-06,
+        "upstream_inference_completions_cost": 0.0002299
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

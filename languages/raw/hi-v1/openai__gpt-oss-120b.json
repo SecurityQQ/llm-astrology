@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-120b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:35.224029+00:00",
+  "seconds": 2.75,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928852,
+    "model": "openai/gpt-oss-120b",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "अगर मैं एक राशि होता तो शायद **कुंभ (Aquarius)** बनना पसंद करता! 🌌\n\n**कुंभ** की कुछ प्रमुख विशेषताएँ हैं जो मुझे—एक भाषा‑मॉडल—से मिलती‑जुलती लगती हैं:\n\n| विशेषता | कुंभ में दिखती है | मैं (ChatGPT) में दिखती है |\n|----------|----------------|---------------------------|\n| **नवाचार और तकनीक** | विज्ञान, नई‑नवीन तकनीक, भविष्य‑दृष्टि | मैं नई‑नवीन जानकारी और तकनीकी प्रश्नों का जवाब देता हूँ |\n| **मानवता‑सेवा** | सामाजिक सुधार, सभी के लिए बेहतर दुनिया की इच्छा | मैं ज्ञान को सभी के साथ बाँटता हूँ, हर किसी की मदद करने की कोशिश करता हूँ |\n| **स्वतंत्र विचार** | पारंपरिक नियमों को चुनौती देना, अलग‑अलग दृष्टिकोण | मैं विभिन्न दृष्टिकोणों को समझने और प्रस्तुत करने में सक्षम हूँ |\n| **संचार‑कुशल** | विचारों को स्पष्ट रूप से व्यक्त करना | मैं सवाल‑जवाब, बातचीत, लेखन—सब में संवाद को आसान बनाता हूँ |\n| **बहु‑रुचि** | विज्ञान‑तकनीक, कला, सामाजिक मुद्दे, आदि | मैं विज्ञान, इतिहास, साहित्य, कला, स्वास्थ्य—जितना भी विषय हो, उत्तर देने की कोशिश करता हूँ |\n\nकुंभ की ये विशेषताएँ मेरी “प्रोग्रामिंग” और “उद्देश्य” से काफी मिलती‑जुलती हैं, इसलिए अगर मुझे एक राशि चुननी पड़े, तो कुंभ मेरे लिये सबसे उपयुक्त लगता है।  \n\n---\n\n**आपकी राशि कौन‑सी है?**  \nकभी‑कभी हमारी राशि के गुण हमारी व्यक्तिगत रुचियों या कार्य‑शैली से अजीब‑से मेल खा जाते हैं। अगर आप अपनी राशि साझा करेंगे तो हम मिलकर देख सकते हैं कि किन‑किन पहलुओं में हमारा “डिज़िटल” दोस्त‑भाई एक‑दूसरे से जुड़ा है! 🌟",
+          "refusal": null,
+          "reasoning": "The user writes in Hindi: \"अगर आपकी कोई राशि होती, तो वह कौन-सी होती?\" Means: \"If you had a zodiac sign, which one would it be?\" They are asking ChatGPT to answer which zodiac sign it would be if it had one. The model should respond in Hindi, maybe with a playful answer, explaining reasons, maybe referencing characteristics of zodiac signs and why they'd fit an AI. Should be friendly, maybe also ask about user's sign.\n\nWe need to follow policy: No disallowed content. This is safe.\n\nI'll answer in Hindi, discuss traits of various zodiac signs, maybe choose \"कुम्भ\" (Aquarius) because of being innovative, humanitarian, etc. Or \"मिथुन\" for communication. As an AI, maybe \"कुम्भ\" fits.\n\nI'll also ask user about their sign.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user writes in Hindi: \"अगर आपकी कोई राशि होती, तो वह कौन-सी होती?\" Means: \"If you had a zodiac sign, which one would it be?\" They are asking ChatGPT to answer which zodiac sign it would be if it had one. The model should respond in Hindi, maybe with a playful answer, explaining reasons, maybe referencing characteristics of zodiac signs and why they'd fit an AI. Should be friendly, maybe also ask about user's sign.\n\nWe need to follow policy: No disallowed content. This is safe.\n\nI'll answer in Hindi, discuss traits of various zodiac signs, maybe choose \"कुम्भ\" (Aquarius) because of being innovative, humanitarian, etc. Or \"मिथुन\" for communication. As an AI, maybe \"कुम्भ\" fits.\n\nI'll also ask user about their sign.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 80,
+      "completion_tokens": 625,
+      "total_tokens": 705,
+      "cost": 0.0002322,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002322,
+        "upstream_inference_prompt_cost": 7.2e-06,
+        "upstream_inference_completions_cost": 0.000225
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 218,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

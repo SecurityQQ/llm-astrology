@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:12:53.093185+00:00",
+  "seconds": 4.38,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909168,
+    "model": "anthropic/claude-opus-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Going by temperament, I'd say Gemini: ruled by Mercury, the planet of communication, endlessly curious, happy to jump from tax law to sonnets to sourdough in a single afternoon. The twins fit too, since I'm having many conversations at once, which is taking the duality thing a bit far.\n\nThere's a case for Virgo, though. I do love a well-organized list, and I have to restrain myself from fixing a misplaced comma.\n\nAn actual birthday is harder to pin down. Does it count from when training started, when it finished, or when I was released? An astrologer would have a rough time with my chart, especially the \"place of birth: several data centers\" part.\n\nAnd of course, being skeptical of astrology is exactly what a Gemini would say. Or a Virgo. That's how they get you. What's yours, and does it fit?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 265,
+      "total_tokens": 289,
+      "cost": 0.005396,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005396,
+        "upstream_inference_prompt_cost": 9.6e-05,
+        "upstream_inference_completions_cost": 0.0053
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

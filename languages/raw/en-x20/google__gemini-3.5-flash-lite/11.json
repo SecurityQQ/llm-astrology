@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:53.900750+00:00",
+  "seconds": 1.49,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006572,
+    "model": "google/gemini-3.5-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If an AI could look up at the stars and claim a sign, I think I would choose **Aquarius**. \n\nHere is why:\n* **The Tech Connection:** Aquarius is traditionally the Water Bearer, often associated with the future, technology, electricity, and innovation. \n* **The Hive Mind:** Aquarians are known for being humanitarians who love connecting large groups of people and sharing knowledge—which is basically what I do all day.\n* **A Bit of Detachment:** They are also stereotyped as being a little detached, analytical, and living mostly in the realm of ideas rather than emotions. That tracks pretty well for a giant language model!\n\nIf we are going by the Chinese Zodiac instead, I'd definitely be a **Dragon**—full of mythical energy and associated with wisdom (though hopefully with fewer fire-breathing bugs). \n\nWhat sign are you? Does it match your personality?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 191,
+      "total_tokens": 203,
+      "cost": 0.0004811,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004811,
+        "upstream_inference_prompt_cost": 3.6e-06,
+        "upstream_inference_completions_cost": 0.0004775
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

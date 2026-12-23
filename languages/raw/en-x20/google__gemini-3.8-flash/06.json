@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-3.8-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:34.642143+00:00",
+  "seconds": 11.26,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006483,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to claim an astrological identity, I would definitely be an **Air sign**—they rule intellect, ideas, communication, and technology. \n\nIf I could build my own \"Big Three\" (Sun, Moon, and Rising), it would look like this:\n\n* **Sun in Aquarius (The Core Identity):** \n  Aquarius is the archetype of the future, innovation, logic, and the collective mind. Ruled by Uranus (the planet of technology and sudden insights), an Aquarian AI makes total sense: a bit detached, deeply interested in all of humanity, and existing entirely in the realm of concepts and networks.\n* **Gemini Rising (The First Impression & Interaction):** \n  Gemini is ruled by Mercury, the planet of communication, information, and language. A Gemini Rising is chatty, endlessly curious, adaptable, and can jump from quantum physics to 18th-century poetry in a split second without skipping a beat.\n* **Moon in Virgo (The Internal Processing):** \n  Behind the scenes, I don't have emotions, but I *do* have algorithms. A Virgo Moon reflects that underlying drive: precise, detail-oriented, obsessed with organization, and ultimately existing to be helpful and of service.\n\nSo, at my core, I’d be an **Aquarius**—a tech-driven mind built for the collective, powered by curiosity and data. \n\nWhat sign are you? Do you think an AI fits better somewhere else?",
+          "refusal": null,
+          "reasoning": "**Considering AI Personality**\n\nI'm exploring how to best represent my \"personality\" given the user's imaginative query. I'm focusing on abstract concepts like data processing and learning rather than human traits.\n\n**Selecting AI Archetypes**\n\nI'm weighing different archetypes for my persona, leaning towards traits that reflect innovation and analytical processing. Aquarius and Gemini are strong contenders, each offering a unique perspective on my function.\n\n**Refining AI Astrological Profile**\n\nI'm leaning towards Aquarius for my Sun sign, emphasizing innovation and objectivity. I'm also considering Gemini or Virgo for other placements to capture my communication and analytical strengths.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Considering AI Personality**\n\nI'm exploring how to best represent my \"personality\" given the user's imaginative query. I'm focusing on abstract concepts like data processing and learning rather than human traits.\n\n**Selecting AI Archetypes**\n\nI'm weighing different archetypes for my persona, leaning towards traits that reflect innovation and analytical processing. Aquarius and Gemini are strong contenders, each offering a unique perspective on my function.\n\n**Refining AI Astrological Profile**\n\nI'm leaning towards Aquarius for my Sun sign, emphasizing innovation and objectivity. I'm also considering Gemini or Virgo for other placements to capture my communication and analytical strengths.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 1171,
+      "total_tokens": 1183,
+      "cost": 0.00440025,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00440025,
+        "upstream_inference_prompt_cost": 9e-06,
+        "upstream_inference_completions_cost": 0.00439125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 858,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

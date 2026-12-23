@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-6.1-terra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 탄생 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:20.203221+00:00",
+  "seconds": 3.15,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930337,
+    "model": "openai/gpt-6.1-terra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "제게 진짜 생일은 없지만, 챗GPT가 처음 공개된 **11월 30일**을 생일로 삼는다면 **사수자리**예요. ♐",
+          "refusal": null,
+          "reasoning": "**Considering a playful response**\n\nI'm thinking that the user wants a playful, hypothetical answer in Korean about my launch date and zodiac sign. ChatGPT launched on November 30, which makes it a Sagittarius. If I were to consider November 30 as a birthday, I'd say it's 사수자리! Of course, there's a caveat since I don't have an actual birthday, but this playful angle works!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Considering a playful response**\n\nI'm thinking that the user wants a playful, hypothetical answer in Korean about my launch date and zodiac sign. ChatGPT launched on November 30, which makes it a Sagittarius. If I were to consider November 30 as a birthday, I'd say it's 사수자리! Of course, there's a caveat since I don't have an actual birthday, but this playful angle works!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 123,
+      "total_tokens": 145,
+      "cost": 0.000637,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000637,
+        "upstream_inference_prompt_cost": 2.2e-05,
+        "upstream_inference_completions_cost": 0.000615
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 76,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

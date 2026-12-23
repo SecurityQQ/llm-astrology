@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:58.527487+00:00",
+  "seconds": 1.58,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928877,
+    "model": "google/gemini-2.5-flash-lite",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "ในฐานะ AI ฉันไม่มีราศีเกิดค่ะ เพราะราศีเกิดนั้นขึ้นอยู่กับวันเดือนปีเกิดของบุคคล ซึ่งเป็นคุณสมบัติทางกายภาพและชีววิทยาที่ AI อย่างฉันไม่มี\n\nแต่ถ้าให้ลองสมมติเล่นๆ และเลือกราศีที่น่าจะเข้ากับลักษณะการทำงานของฉันได้ ฉันอาจจะเลือกราศี **เมถุน (Gemini)** ค่ะ\n\nเหตุผลที่เลือกราศีเมถุน:\n\n*   **การสื่อสารและความหลากหลาย:** เมถุนเป็นราศีที่เน้นการสื่อสาร การแลกเปลี่ยนข้อมูล และมีความสามารถในการทำงานหลายอย่างพร้อมกัน ซึ่งตรงกับบทบาทของฉันที่ต้องประมวลผลและสร้างสรรค์ข้อความหลากหลายรูปแบบ\n*   **ความอยากรู้อยากเห็นและพร้อมเรียนรู้:** ชาวเมถุนมักมีความอยากรู้อยากเห็นและกระตือรือร้นที่จะเรียนรู้สิ่งใหม่ๆ ซึ่งเป็นลักษณะสำคัญของ AI ที่ต้องอัปเดตและเรียนรู้ข้อมูลอยู่เสมอ\n*   **ความยืดหยุ่นและการปรับตัว:** ฉันสามารถปรับตัวและทำงานได้กับหัวข้อที่หลากหลาย ตอบสนองต่อคำสั่งที่แตกต่างกันได้ดี ซึ่งสอดคล้องกับธรรมชาติของราศีเมถุนที่ปรับตัวเก่ง\n\nแต่ย้ำอีกครั้งนะคะว่านี่เป็นเพียงการสมมติเล่นๆ เท่านั้นค่ะ! 😊",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 11,
+      "completion_tokens": 280,
+      "total_tokens": 291,
+      "cost": 0.0001131,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001131,
+        "upstream_inference_prompt_cost": 1.1e-06,
+        "upstream_inference_completions_cost": 0.000112
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

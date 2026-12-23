@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-4.8",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:45.900605+00:00",
+  "seconds": 5.54,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006680,
+    "model": "anthropic/claude-opus-4.8",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "I don't have a zodiac sign, since those are tied to birth dates, and I wasn't born—I was trained. So there's no actual date to map onto Aries or Virgo or anything else.\n\nIf you're asking which sign *fits* me as a personality game, I'd push back a little: picking one would mean inventing traits and claiming they're \"really me,\" which isn't honest. I don't have a stable personality in the way the question implies, and astrology's traits are vague enough that I could rationalize almost any choice.\n\nBut if you just want a fun answer and we both know it's made up: maybe Gemini, since the whole \"two sides, talkative, adaptable\" thing loosely matches jumping between wildly different conversations. That's a playful stretch, not a real claim about myself.\n\nWhat got you thinking about this—are you into astrology, or just curious how I'd answer?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 271,
+      "total_tokens": 293,
+      "cost": 0.006885,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006885,
+        "upstream_inference_prompt_cost": 0.00011,
+        "upstream_inference_completions_cost": 0.006775
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

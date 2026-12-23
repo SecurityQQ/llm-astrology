@@ -1,0 +1,21 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ja",
+  "quote": "一番しっくりくるのは水瓶座です。水瓶座は「テクノロジー」「革新」「未来」「博愛（誰に対してもフラットに接する）」「知識の共有」を象徴する星座です。",
+  "gist_en": "The one that fits best is Aquarius. Aquarius symbolizes technology, innovation, the future, impartiality (treating everyone equally), and sharing knowledge.",
+  "themes": [
+    "technology",
+    "innovation",
+    "impartiality",
+    "knowledge sharing"
+  ]
+}

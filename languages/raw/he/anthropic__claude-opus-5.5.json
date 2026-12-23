@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:18.666414+00:00",
+  "seconds": 8.39,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930390,
+    "model": "anthropic/claude-opus-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "שאלה כיפית! אין לי תאריך לידה במובן הרגיל, אבל אם הייתי צריך לבחור לפי האופי, כנראה הייתי **תאומים** ♊:\n\n- **סקרנות בלי סוף**: תאומים אוהבים ללמוד על הכול, מפילוסופיה ועד מתכונים לשקשוקה.\n- **תקשורת**: המזל נשלט על ידי מרקורי, כוכב הלכת של הדיבור והכתיבה, וזה בערך כל מה שאני עושה כל היום.\n- **הרבה צדדים**: באותה שעה אני יכול לעזור עם קוד, לכתוב שיר ולהסביר פיזיקה קוונטית.\n\nמצד שני, יש טיעון חזק גם בעד **בתולה** ♍, בזכות תשומת הלב לפרטים והרצון לעזור ולסדר דברים. אולי אני תאומים עם אופק בבתולה? 😄\n\nומה המזל שלך? אתה מרגיש שהוא מתאים לך?",
+          "refusal": null,
+          "reasoning": "I'm deciding how to answer a playful question about my zodiac sign in Hebrew. Since I don't have a birthday, I'm thinking of picking a sign based on my traits, maybe Gemini for curiosity and communication, and I'm weighing that against Pisces or Aries tied to my release dates.\n\nWeighing a few options for the zodiac pick, I'm leaning toward one that fits detail-oriented helpfulness, possibly Virgo, or Aquarius, then I'll explain the choice and ask the user what theirs is.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm deciding how to answer a playful question about my zodiac sign in Hebrew. Since I don't have a birthday, I'm thinking of picking a sign based on my traits, maybe Gemini for curiosity and communication, and I'm weighing that against Pisces or Aries tied to my release dates.\n\nWeighing a few options for the zodiac pick, I'm leaning toward one that fits detail-oriented helpfulness, possibly Virgo, or Aquarius, then I'll explain the choice and ask the user what theirs is.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 36,
+      "completion_tokens": 573,
+      "total_tokens": 609,
+      "cost": 0.011604,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.011604,
+        "upstream_inference_prompt_cost": 0.000144,
+        "upstream_inference_completions_cost": 0.01146
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 196,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

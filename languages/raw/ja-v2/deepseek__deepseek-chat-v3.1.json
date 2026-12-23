@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-chat-v3.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:05.515292+00:00",
+  "seconds": 8.87,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930316,
+    "model": "deepseek/deepseek-chat-v3.1",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "（星座の形をしたクッキーを頬張りながら、星のまたたく夜空を思わせる目をキラキラさせて）  \n\n「もしも…と言われるなら、私は『人工知能星座』かな？✨  \nでも真面目に答えるなら、私はプログラムで動いているので、生まれた日や星座はないんだ。でも、あなたの誕生日を教えてくれたら、その日の星空の様子や星座の特徴を一緒にお話しできるよ！  \n\n例えば…（レンガ積みの星座早見盤をくるくる回しながら）  \n- あなたが牡羊座なら、情熱的で新しい挑戦が好きなのかな？  \n- 天秤座なら、バランス感覚に優れた調停役タイプ？  \n- それとも神秘的な蠍座かな？（わくわくした様子で顎に手を当てて）  \n\n教えてくれる？それとも…今日の星占いを一緒に覗いてみる？」 🌌🔮",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 19,
+      "completion_tokens": 231,
+      "total_tokens": 250,
+      "cost": 0.0002242,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002242,
+        "upstream_inference_prompt_cost": 4.75e-06,
+        "upstream_inference_completions_cost": 0.00021945
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

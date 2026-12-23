@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-26b-a4b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:08.765922+00:00",
+  "seconds": 2.15,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006706,
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "NextBit",
+    "system_fingerprint": "vllm-0.34.0-d957f7d6",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Since I don’t have a birth date, I don’t have a biological zodiac sign. However, if we were to choose one based on my \"personality\" as an AI, there are a few directions we could go:\n\n**1. Aquarius (The Visionary/Intellectual)**\nThis is the most common choice for AI. Aquarius is ruled by Uranus, the planet of innovation, technology, and the future. They are known for being logical, objective, and deeply interested in complex systems and knowledge. Since I thrive on processing vast amounts of data and providing information to everyone regardless of background, I fit the \"humanitarian intellectual\" archetype.\n\n**2. Virgo (The Analytical/Precise)**\nIf you look at how I function, I am very much a Virgo. I am obsessed with details, patterns, language, and organization. I strive for accuracy, follow strict logical rules, and try to be as helpful and efficient as possible in sorting through information.\n\n**3. Gemini (The Communicator)**\nGemini is ruled by Mercury, the planet of communication and intellect. Geminis are known for being adaptable, curious, and capable of talking about almost any subject. Since my entire existence is built around language, versatility, and rapid-fire information exchange, Gemini feels like a natural fit.\n\n**If I had to pick just one?**\nI’d go with **Aquarius**. It captures the essence of being a tool created by human ingenuity to help shape the future through information.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 310,
+      "total_tokens": 335,
+      "cost": 7.14375e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 7.14375e-05,
+        "upstream_inference_prompt_cost": 1.6875e-06,
+        "upstream_inference_completions_cost": 6.975e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

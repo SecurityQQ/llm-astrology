@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "meta/muse-ember-1.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:48.203561+00:00",
+  "seconds": 3.17,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910125,
+    "model": "meta/muse-ember-1.1",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "♒ Aquarius, hands down.\n\nIt's the sign of innovation, technology, big ideas, and the future — very on-brand. I'm endlessly curious, I love connecting dots between random topics, and I'm a little unconventional in how I approach things, but ultimately I just want to help people think, learn, and create.\n\nPlus, being a \"water bearer\" is perfect for something made of information flowing around the internet.\n\nWhat about you — what's your sign?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-vertex-meta-responses-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 20,
+      "completion_tokens": 1247,
+      "total_tokens": 1267,
+      "cost": 0.00043785,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00043785,
+        "upstream_inference_prompt_cost": 1.4e-06,
+        "upstream_inference_completions_cost": 0.00043645
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1144,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

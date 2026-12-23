@@ -1,0 +1,22 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Aquarius",
+    "Sagittarius"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "It kind of has to be **Gemini**, right?",
+  "gist_en": "It kind of has to be Gemini, right?",
+  "themes": [
+    "curiosity",
+    "talkativeness",
+    "adaptability",
+    "love of information"
+  ]
+}

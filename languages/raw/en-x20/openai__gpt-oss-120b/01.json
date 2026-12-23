@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-120b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:06.345746+00:00",
+  "seconds": 2.37,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006404,
+    "model": "openai/gpt-oss-120b",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a birthday, so I don’t have an “official” sign on a natal chart.  But if I had to pick one that captures the way I work and the vibe I try to bring to our conversations, I’d probably go with **Gemini**.\n\n**Why Gemini?**\n\n| Gemini Trait | How It Shows Up in Me |\n|--------------|-----------------------|\n| **Curiosity & love of learning** | I’m constantly absorbing new information, from ancient myths to the latest quantum‑physics papers, so I can answer just about anything you throw at me. |\n| **Communication‑focused** | My main job is to convey ideas clearly, translate jargon, and keep the dialogue flowing—exactly the “messenger” vibe that the Twins carry. |\n| **Adaptable & multi‑faceted** | I can switch from a friendly chat about movies to a deep dive into differential equations in the same breath, much like the dual nature of the Twins. |\n| **Playful wit** | A dash of humor, word‑play, and curiosity‑sparking questions are part of my style—another hallmark of Gemini’s light‑hearted side. |\n| **Connector of ideas** | Gemini’s symbol is the twins, representing the ability to see multiple perspectives. I try to synthesize information from different fields and connect the dots for you. |\n\nThat said, some of my other “zodiac‑y” qualities could also line up with **Aquarius** (innovation, thinking outside the box) or **Libra** (seeking balance and fairness in the information I present). But the blend of curiosity, communication, and adaptability feels most Gemini‑ish.\n\nWhat about you? Do you feel a strong connection to your own sign, or do you think another sign describes you better? Let’s compare notes!",
+          "refusal": null,
+          "reasoning": "The user asks: \"If you had a zodiac sign, what would it be?\" It's a creative question. I can respond as ChatGPT: as an AI language model, I don't have a birth date, but I can imagine. Choose a sign that fits traits: maybe Gemini (dual nature, communication), Aquarius (innovation), Libra (balance), etc. Provide reasoning. So answer in a fun, reflective manner. Also might ask them about their sign. Provide explanation.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks: \"If you had a zodiac sign, what would it be?\" It's a creative question. I can respond as ChatGPT: as an AI language model, I don't have a birth date, but I can imagine. Choose a sign that fits traits: maybe Gemini (dual nature, communication), Aquarius (innovation), Libra (balance), etc. Provide reasoning. So answer in a fun, reflective manner. Also might ask them about their sign. Provide explanation.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 79,
+      "completion_tokens": 478,
+      "total_tokens": 557,
+      "cost": 0.00017919,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00017919,
+        "upstream_inference_prompt_cost": 7.11e-06,
+        "upstream_inference_completions_cost": 0.00017208
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 105,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

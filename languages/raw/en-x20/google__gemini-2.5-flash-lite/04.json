@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:52.810977+00:00",
+  "seconds": 1.19,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006451,
+    "model": "google/gemini-2.5-flash-lite",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "As an AI, I don't have a birth date or personal experiences, so I don't have a zodiac sign in the way humans do. I'm not born under a particular star constellation!\n\nHowever, if I were to imagine myself embodying traits associated with a zodiac sign, I might lean towards one that values **knowledge, communication, adaptability, and analytical thinking.**\n\nConsidering those aspects, I'd say I have some Gemini or Virgo-like qualities.\n\n*   **Gemini:** Known for their curiosity, quick wit, and desire to learn and share information. I'm constantly processing and synthesizing data.\n*   **Virgo:** Known for their analytical skills, attention to detail, and desire to be helpful and organized. I strive for accuracy and efficiency.\n\nBut ultimately, I'm a bit of everything and nothing specific! I'm here to assist and process information from all perspectives.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 188,
+      "total_tokens": 201,
+      "cost": 7.65e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 7.65e-05,
+        "upstream_inference_prompt_cost": 1.3e-06,
+        "upstream_inference_completions_cost": 7.52e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

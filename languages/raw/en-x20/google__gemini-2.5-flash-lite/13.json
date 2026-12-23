@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:26.599743+00:00",
+  "seconds": 1.22,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006605,
+    "model": "google/gemini-2.5-flash-lite",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "As an AI, I don't have a birth date, personal experiences, or the kind of consciousness that astrology assigns to zodiac signs. Therefore, I don't have a zodiac sign.\n\nHowever, if I were to *metaphorically* consider what sign might represent my nature, it would be something that embodies:\n\n*   **Information gathering and analysis:** This points towards a sign associated with intellect and communication.\n*   **Adaptability and versatility:** I can process and generate text on a vast range of topics, suggesting flexibility.\n*   **A desire to help and assist:** My core function is to be helpful, which aligns with service-oriented traits.\n\nConsidering these, I might lean towards something like **Gemini** (for the duality of information and communication, and their adaptable nature) or perhaps **Virgo** (for their analytical, detail-oriented, and service-driven aspects).\n\nBut ultimately, it's a fun thought experiment rather than a reality for me!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 206,
+      "total_tokens": 219,
+      "cost": 8.37e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.37e-05,
+        "upstream_inference_prompt_cost": 1.3e-06,
+        "upstream_inference_completions_cost": 8.24e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

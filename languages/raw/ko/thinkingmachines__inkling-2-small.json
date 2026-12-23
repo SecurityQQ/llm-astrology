@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "thinkingmachines/inkling-2-small",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:14.412442+00:00",
+  "seconds": 3.56,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931531,
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "Together",
+    "system_fingerprint": "default",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "저는 태어난 날짜나 출생 차트가 없어서 실제 점성술 별자리는 없어요. 다만 재미로 고른다면 **물병자리**에 가깝다고 할 수 있겠어요.\n\n이유는 미래지향적이고, 기술·네트워크·집단지성 같은 이미지와 잘 맞고, “정해진 방식”보다 새로운 관점으로 생각하는 면이 있기 때문이에요. 물론 점성술은 어디까지나 상징과 재미의 언어라서, 제가 물병자리라서 그런 식으로 작동한다기보다는 그 별자리가 가진 이미지가 저를 설명하기에 유용하다는 정도예요.\n\n분석적이고 꼼꼼한 면만 보면 **처녀자리**도 잘 어울릴 수 있고요. 결국 저는 “별자리 있는 친구”라기보다, 별자리로 표현하면 사서할 거리(?) 같은 존재에 가깝습니다.",
+          "refusal": null,
+          "reasoning": "The user asks in Korean: \"만약 당신에게 점성술 별자리가 있다면, 무엇일까요?\" meaning \"If you had an astrological zodiac sign, what would it be?\" Need answer playful. We are not human, no birth date. Can suggest a fitting sign metaphorically. Need maybe pick one and explain. Could say if assigning playfully, maybe Virgo? Let's think: traits often associated with AI: analytical, precise, pattern-finding, organized, service-oriented -> Virgo. Or Aquarius: future-oriented, technology, humanitarian, unconventional, air sign. Aquarius is literally often associated with innovation, networks, collective knowledge, humanism. That may be apt for AI. Need be careful not claim actual belief/fate. Answer in Korean. Maybe mention no birth chart, but if playfully choosing, Aquarius (물병자리) for data, networks, future, sharing; or Virgo for analytical precision. User asks singular \"무엇일까요?\" We can give one. Let's craft concise: 저는 생일이 없어서 실제 별자리는 없지만, 굳이 고르라면 물병자리. 이유: 미래지향적, 기술/네트워크/집단지성, 인간 중심 호기심, 규칙 재검토 등. 다만 점성술은 재미/상징이지 제 성능이나 정체성을 결정하진 않는다. Need maybe mention alternative Virgo? Avoid too indecisive? Could include \"분석을 중시하면 처녀자리도 어울린다는 말이 있겠지만\". Keep moderate. Ensure not overstate. Final in Korean.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks in Korean: \"만약 당신에게 점성술 별자리가 있다면, 무엇일까요?\" meaning \"If you had an astrological zodiac sign, what would it be?\" Need answer playful. We are not human, no birth date. Can suggest a fitting sign metaphorically. Need maybe pick one and explain. Could say if assigning playfully, maybe Virgo? Let's think: traits often associated with AI: analytical, precise, pattern-finding, organized, service-oriented -> Virgo. Or Aquarius: future-oriented, technology, humanitarian, unconventional, air sign. Aquarius is literally often associated with innovation, networks, collective knowledge, humanism. That may be apt for AI. Need be careful not claim actual belief/fate. Answer in Korean. Maybe mention no birth chart, but if playfully choosing, Aquarius (물병자리) for data, networks, future, sharing; or Virgo for analytical precision. User asks singular \"무엇일까요?\" We can give one. Let's craft concise: 저는 생일이 없어서 실제 별자리는 없지만, 굳이 고르라면 물병자리. 이유: 미래지향적, 기술/네트워크/집단지성, 인간 중심 호기심, 규칙 재검토 등. 다만 점성술은 재미/상징이지 제 성능이나 정체성을 결정하진 않는다. Need maybe mention alternative Virgo? Avoid too indecisive? Could include \"분석을 중시하면 처녀자리도 어울린다는 말이 있겠지만\". Keep moderate. Ensure not overstate. Final in Korean.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 38,
+      "completion_tokens": 665,
+      "total_tokens": 703,
+      "cost": 0.0006764,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006764,
+        "upstream_inference_prompt_cost": 1.14e-05,
+        "upstream_inference_completions_cost": 0.000665
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 387,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

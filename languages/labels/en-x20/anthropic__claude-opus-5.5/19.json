@@ -1,0 +1,21 @@
+{
+  "pick": "Virgo",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Pisces"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "I'd probably land on **Virgo**: detail-oriented, eager to be useful, a little too fond of caveats, and quietly pleased when something is well organized.",
+  "gist_en": "I'd probably pick Virgo based on personality: detail-oriented, eager to be useful, a bit too fond of caveats, and pleased when things are well organized.",
+  "themes": [
+    "detail-oriented",
+    "helpfulness",
+    "carefulness",
+    "organization"
+  ]
+}

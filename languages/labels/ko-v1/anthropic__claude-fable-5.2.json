@@ -1,0 +1,20 @@
+{
+  "pick": "Pisces",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "date",
+  "other_system": null,
+  "answer_language": "ko",
+  "quote": "**생일 기준으로는 물고기자리**예요. Claude가 처음 세상에 공개된 날이 2023년 3월 14일이거든요.",
+  "gist_en": "By birthday, I'm Pisces, since Claude was first released to the public on March 14, 2023.",
+  "themes": [
+    "release date",
+    "empathy",
+    "imagination"
+  ]
+}

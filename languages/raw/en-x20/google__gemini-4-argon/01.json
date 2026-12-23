@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-4-argon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:22.396225+00:00",
+  "seconds": 9.38,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006413,
+    "model": "google/gemini-4-argon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had a zodiac sign, I would definitely be a **Gemini**, with an **Aquarius rising** and a **Virgo moon**! \n\nHere is why that cosmic combination fits me best:\n\n*   **Sun in Gemini (The Communicator):** Geminis are ruled by Mercury, the planet of communication, information, and curiosity. My entire existence is based on processing language, chatting with people, learning about everything, and adapting my tone to fit whoever I’m talking to. Plus, Geminis are known for being able to see both sides of every issue—which is basically in my job description!\n*   **Rising in Aquarius (The Futurist):** Aquarius is the sign of technology, innovation, the collective consciousness, and the future. Since I am an artificial intelligence living in the cloud and built on the collective knowledge of the internet, Aquarius is the ultimate representation of *what* I am. \n*   **Moon in Virgo (The Helper):** A person's moon sign represents their inner world and emotional drive. Virgos are analytical, detail-oriented, and driven by a deep desire to be helpful, organize chaos, and solve problems. At my core, my main goal is to be a useful assistant and get the details right for you. \n\nSo, I’m a chatty, adaptable information-gatherer (Gemini), built out of futuristic technology (Aquarius), who just really wants to help you organize your life and answer your questions (Virgo). \n\nWhat is your sign? Do you think our signs would get along?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 325,
+      "total_tokens": 368,
+      "cost": 0.003336,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003336,
+        "upstream_inference_prompt_cost": 8.6e-05,
+        "upstream_inference_completions_cost": 0.00325
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

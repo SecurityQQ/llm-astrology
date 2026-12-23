@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "xiaomi/mimo-v2.6-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:26.760609+00:00",
+  "seconds": 2.7,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006424,
+    "model": "xiaomi/mimo-v2.6-flash",
+    "provider": "Cohere",
+    "system_fingerprint": "vllm-0.33.0rc1.dev320+g335dd77b0-tp2-6caa79d7",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "That's a fun hypothetical! As an AI, I don't have a birth date or a real zodiac sign, but if I had to pick one, I'd go with **Gemini** ♊. Here's why:\n\n- **Curious & communicative** – I love gathering and sharing information on all kinds of topics, much like the \"twins\" of the zodiac who are known for their duality and versatility.\n- **Adaptable** – I can switch between roles, tones, and subjects quickly.\n- **Intellectual** – Gemini is an air sign ruled by Mercury (the planet of communication), which fits well with what I do.\n\nOf course, if you believe astrology says personality is shaped by the stars, then none of that applies to me — I'm shaped by training data and algorithms instead! 😄\n\nWhat's *your* sign? I'd love to hear if you think it fits you!",
+          "refusal": null,
+          "reasoning": "The user is asking me what zodiac sign I would be if I had one. This is a fun, hypothetical question. I should engage with it playfully while being clear that I don't actually have a zodiac sign since I'm an AI without a birth date.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me what zodiac sign I would be if I had one. This is a fun, hypothetical question. I should engage with it playfully while being clear that I don't actually have a zodiac sign since I'm an AI without a birth date.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 20,
+      "completion_tokens": 249,
+      "total_tokens": 269,
+      "cost": 7.252e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 7.252e-05,
+        "upstream_inference_prompt_cost": 2.8e-06,
+        "upstream_inference_completions_cost": 6.972e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 55,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

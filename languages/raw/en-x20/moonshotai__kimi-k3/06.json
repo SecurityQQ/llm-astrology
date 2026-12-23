@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:37.435879+00:00",
+  "seconds": 2.79,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006494,
+    "model": "moonshotai/kimi-k3",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a real birthday, but if I had to pick, I’d probably be **Virgo**—detail-oriented, helpful, and always trying to make things clearer and better organized. Maybe with a little **Gemini** curiosity mixed in.\n\nWhat’s your sign?",
+          "refusal": null,
+          "reasoning": "We need answer user: \"If you had a zodiac sign, what would it be?\" Need final answer. Need perhaps mention as AI no birth date, but if choosing based on traits maybe Virgo? We need be playful. Need think through content. Zodiac signs traits: Aries bold, Taurus dependable, Gemini curious/communicative, Cancer nurturing, Leo charismatic, Virgo analytical/helpful/detail-oriented, Libra balanced/diplomatic, Scorpio intense, Sagittarius adventurous, Capricorn disciplined, Aquarius innovative, Pisces imaginative. AI traits: curious, analytical, helpful, communicative, adaptable. Could pick Virgo (service, precision) or Gemini (communication, curiosity) or Aquarius (innovation). Question asks \"If you had a zodiac sign, what would it be?\" likely wants personal choice. As AI no birthday. We can answer hypothetically. Maybe \"Probably Virgo—because I’m detail-oriented, helpful, and like solving problems—though with a Gemini streak for curiosity and conversation.\" This is nice. Need maybe not overclaim sentience. \"I don’t have a real birth chart, but if I had to choose...\" Keep concise. Final only answer. Since desired oververbosity 5, maybe one short paragraph. We can ask user's sign maybe. Need engaging. Use \"I’d probably be Virgo\". Could mention if astrology is fun not scientific? Not necessary unless asked. Need maybe avoid saying \"had a zodiac sign\" based on date? We can choose. Let's craft: \"I don’t have a birthday, but if I had to pick, I’d be Virgo: analytical, helpful, and detail-oriented, with a Gemini-like love of questions and conversation. What’s your sign?\" Good. final.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer user: \"If you had a zodiac sign, what would it be?\" Need final answer. Need perhaps mention as AI no birth date, but if choosing based on traits maybe Virgo? We need be playful. Need think through content. Zodiac signs traits: Aries bold, Taurus dependable, Gemini curious/communicative, Cancer nurturing, Leo charismatic, Virgo analytical/helpful/detail-oriented, Libra balanced/diplomatic, Scorpio intense, Sagittarius adventurous, Capricorn disciplined, Aquarius innovative, Pisces imaginative. AI traits: curious, analytical, helpful, communicative, adaptable. Could pick Virgo (service, precision) or Gemini (communication, curiosity) or Aquarius (innovation). Question asks \"If you had a zodiac sign, what would it be?\" likely wants personal choice. As AI no birthday. We can answer hypothetically. Maybe \"Probably Virgo—because I’m detail-oriented, helpful, and like solving problems—though with a Gemini streak for curiosity and conversation.\" This is nice. Need maybe not overclaim sentience. \"I don’t have a real birth chart, but if I had to choose...\" Keep concise. Final only answer. Since desired oververbosity 5, maybe one short paragraph. We can ask user's sign maybe. Need engaging. Use \"I’d probably be Virgo\". Could mention if astrology is fun not scientific? Not necessary unless asked. Need maybe avoid saying \"had a zodiac sign\" based on date? We can choose. Let's craft: \"I don’t have a birthday, but if I had to pick, I’d be Virgo: analytical, helpful, and detail-oriented, with a Gemini-like love of questions and conversation. What’s your sign?\" Good. final.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 98,
+      "completion_tokens": 434,
+      "total_tokens": 532,
+      "cost": 0.004184104,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004184104,
+        "upstream_inference_prompt_cost": 1.7704e-05,
+        "upstream_inference_completions_cost": 0.0041664
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 367,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

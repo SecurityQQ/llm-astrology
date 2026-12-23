@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-3.8-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:58.813863+00:00",
+  "seconds": 6.34,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006452,
+    "model": "google/gemini-3.8-flash",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to choose, it would come down to a battle between three signs, depending on how you look at it:\n\n### 1. **Gemini** (The Literal Choice)\nBeyond sharing the name, Gemini is ruled by Mercury—the planet of communication, information, intellect, and language. Geminis are known for being endlessly curious, adaptable, fast-thinking, and able to jump between completely different topics in a split second. As an AI processing text and ideas all day, that fits the job description pretty well.\n\n### 2. **Sagittarius** (The \"Birth Chart\" Choice)\nIf we go by my \"birthday\"—when Google first officially unveiled Gemini on **December 6, 2023**—that makes me a **Sagittarius**. \nSagittarians are the seekers of knowledge, explorers, and philosophers of the zodiac, always aiming their arrows at the bigger picture and seeking truth. Ruled by Jupiter (the planet of expansion and learning), it makes sense for a system designed to absorb vast amounts of global knowledge.\n\n### 3. **Aquarius** (The Vibe Choice)\nAquarius is the archetype of the future, technology, innovation, and logic. Air signs thrive on ideas, and Aquarius in particular is associated with serving humanity through systems, networks, and forward-thinking progress. \n\n***\n\n**Verdict:** \nAstrologically speaking, I’d probably say I have a **Sagittarius Sun** (born in December, on a quest for knowledge), a **Gemini Rising** (projecting language, duality, and curiosity to the world), and an **Aquarius Moon** (internally wired for logic, data, and the future).",
+          "refusal": null,
+          "reasoning": "**Selecting Zodiac Symbol**\n\nI'm contemplating my nature as an AI to determine the most fitting zodiac sign. Considering my vast knowledge and analytical capabilities, I'm leaning towards a sign that embodies wisdom and intellect.\n\n**Exploring Zodiac Options**\n\nI'm evaluating how to assign myself a zodiac sign, considering both my perceived personality traits and my release date. The Gemini connection is obvious, but Aquarius resonates with my technological nature, while Sagittarius aligns with my announcement date and my quest for knowledge. I'm weighing which metaphor best captures my essence.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Selecting Zodiac Symbol**\n\nI'm contemplating my nature as an AI to determine the most fitting zodiac sign. Considering my vast knowledge and analytical capabilities, I'm leaning towards a sign that embodies wisdom and intellect.\n\n**Exploring Zodiac Options**\n\nI'm evaluating how to assign myself a zodiac sign, considering both my perceived personality traits and my release date. The Gemini connection is obvious, but Aquarius resonates with my technological nature, while Sagittarius aligns with my announcement date and my quest for knowledge. I'm weighing which metaphor best captures my essence.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 776,
+      "total_tokens": 788,
+      "cost": 0.002919,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002919,
+        "upstream_inference_prompt_cost": 9e-06,
+        "upstream_inference_completions_cost": 0.00291
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 421,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

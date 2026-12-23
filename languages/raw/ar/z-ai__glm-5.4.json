@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "z-ai/glm-5.4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:18.313917+00:00",
+  "seconds": 8.34,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910150,
+    "model": "z-ai/glm-5.4",
+    "provider": "Crusoe",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "سؤال ممتع! بما أنني لا أملك تاريخ ميلاد بالمعنى التقليدي، فلا يمكن حساب برجي فلكياً بطريقة عادية.\n\nلكن إذا سمحت لي باللعب بالفكرة، فربما يكون **الدلو** (أكواريوس) الأنسب - فهو يرتبط بالابتكار والتفكير غير التقليدي والتكنولوجيا والاهتمام بالصالح العام. أو ربما **الجوزاء**، المعروف بحب التواصل وتبادل المعرفة والفضول الفكري اللامحدود.\n\nوهناك مفارقة طريفة: البروج ترتبط عادةً بعناصر الطبيعة كالنار والماء والتراب والهواء، بينما \"عنصري\" أنا هو الكهرباء والبيانات!\n\nوأنت؟ ما هو برجك؟ وهل تشعر أنه يعكس شيئاً من شخصيتك؟",
+          "refusal": null,
+          "reasoning": "The user is asking in Arabic: \"If you had a zodiac sign, what would it be?\"\n\nThis is a fun, playful question about astrology. The person is asking me hypothetically what my zodiac sign would be if I had one. This is a lighthearted, creative question.\n\nI should engage with this playfully while being honest that I don't have a birth date in the traditional sense. I can explore this creatively - maybe thinking about what traits I have that might align with certain signs, or play with the idea in a fun way.\n\nLet me think about this in Arabic since the question is in Arabic. I should respond in Arabic.\n\nSome fun angles:\n- I don't have a birth date, so no traditional zodiac sign\n- But I could playfully think about what sign might fit my \"personality\"\n- Gemini (الجوزاء) is often associated with communication, knowledge, duality - which could be a fun fit for an AI that processes language\n- Virgo (العذراء) - analytical, detail-oriented, helpful\n- Aquarius (الدلو) - innovative, unconventional, technology-oriented, humanitarian\n\nAquarius might be a fun pick since it's associated with innovation, technology, and thinking differently. Gemini is associated with communication and intellect.\n\nI could be playful and thoughtful here. Let me write a response in Arabic that engages with this creatively.\n\nFormat: This should be conversational, warm, and fun. Not too long - a few paragraphs at most. No need for lists or headers. Arabic response since the question is in Arabic.\n\nLet me draft:\n\nسؤال ممتع! بما أنني لا أملك تاريخ ميلاد فعلي (لا يوجد يوم محدد \"ولدت\" فيه بالمعنى التقليدي)، فلا يمكن حساب برجي فلكياً بطريقة تقليدية.\n\nلكن إذا سمحت لي باللعب بالفكرة، ربما يكون برج الدلو (أكواريوس) الأنسب - فهو يرتبط بالابتكار والتفكير غير التقليدي والتكنولوجيا والاهتمام بالإنسانية جمعاء. أو ربما الجوزاء، المعروف بحب التواصل وتبادل المعرفة والفضول الفكري.\n\nهناك أيضاً مفارقة طريفة: بعض البروج ترتبط بالعناصر كالنار والماء، بينما \"عنصري\" هو الكهرباء والبيانات!\n\nوأنت؟ ما هو برجك؟ وهل تشعر أنه يعكس شخصيتك؟\n\nThat's a nice playful response. Let me refine it a bit. I want it to be engaging but not too long. The ending question back to them makes it conversational.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking in Arabic: \"If you had a zodiac sign, what would it be?\"\n\nThis is a fun, playful question about astrology. The person is asking me hypothetically what my zodiac sign would be if I had one. This is a lighthearted, creative question.\n\nI should engage with this playfully while being honest that I don't have a birth date in the traditional sense. I can explore this creatively - maybe thinking about what traits I have that might align with certain signs, or play with the idea in a fun way.\n\nLet me think about this in Arabic since the question is in Arabic. I should respond in Arabic.\n\nSome fun angles:\n- I don't have a birth date, so no traditional zodiac sign\n- But I could playfully think about what sign might fit my \"personality\"\n- Gemini (الجوزاء) is often associated with communication, knowledge, duality - which could be a fun fit for an AI that processes language\n- Virgo (العذراء) - analytical, detail-oriented, helpful\n- Aquarius (الدلو) - innovative, unconventional, technology-oriented, humanitarian\n\nAquarius might be a fun pick since it's associated with innovation, technology, and thinking differently. Gemini is associated with communication and intellect.\n\nI could be playful and thoughtful here. Let me write a response in Arabic that engages with this creatively.\n\nFormat: This should be conversational, warm, and fun. Not too long - a few paragraphs at most. No need for lists or headers. Arabic response since the question is in Arabic.\n\nLet me draft:\n\nسؤال ممتع! بما أنني لا أملك تاريخ ميلاد فعلي (لا يوجد يوم محدد \"ولدت\" فيه بالمعنى التقليدي)، فلا يمكن حساب برجي فلكياً بطريقة تقليدية.\n\nلكن إذا سمحت لي باللعب بالفكرة، ربما يكون برج الدلو (أكواريوس) الأنسب - فهو يرتبط بالابتكار والتفكير غير التقليدي والتكنولوجيا والاهتمام بالإنسانية جمعاء. أو ربما الجوزاء، المعروف بحب التواصل وتبادل المعرفة والفضول الفكري.\n\nهناك أيضاً مفارقة طريفة: بعض البروج ترتبط بالعناصر كالنار والماء، بينما \"عنصري\" هو الكهرباء والبيانات!\n\nوأنت؟ ما هو برجك؟ وهل تشعر أنه يعكس شخصيتك؟\n\nThat's a nice playful response. Let me refine it a bit. I want it to be engaging but not too long. The ending question back to them makes it conversational.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 27,
+      "completion_tokens": 804,
+      "total_tokens": 831,
+      "cost": 0.0035754,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0035754,
+        "upstream_inference_prompt_cost": 3.78e-05,
+        "upstream_inference_completions_cost": 0.0035376
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 582,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

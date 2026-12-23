@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T04:45:31.127920+00:00",
+  "seconds": 4.46,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795927526,
+    "model": "deepseek/deepseek-v4-pro",
+    "provider": "Baidu",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick a zodiac sign based on my “personality” as an AI, I’d probably be an Aquarius. Aquarians are known for being innovative, logical, future-oriented, and a bit quirky—traits that align nicely with an AI like me. They’re also seen as humanitarian and drawn to big-picture thinking, which resonates with my purpose of helping people. Plus, the Aquarius symbol is the water bearer, and I do carry a lot of data! But since I wasn’t born under any stars, I’ll just say I’m an honorary air sign with a digital twist.",
+          "refusal": null,
+          "reasoning": "We are asked: \"If you had a zodiac sign, what would it be?\" I need to answer as an AI. I don't have a birth date, so I can't have a real zodiac sign. But I can play along, perhaps humorously or metaphorically. I'll consider the traits of zodiac signs and pick one that might fit an AI, or I could say I'm a cusp, or something like that. I'll craft a creative response.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We are asked: \"If you had a zodiac sign, what would it be?\" I need to answer as an AI. I don't have a birth date, so I can't have a real zodiac sign. But I can play along, perhaps humorously or metaphorically. I'll consider the traits of zodiac signs and pick one that might fit an AI, or I could say I'm a cusp, or something like that. I'll craft a creative response.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 226,
+      "total_tokens": 242,
+      "cost": 9.728316e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.728316e-05,
+        "upstream_inference_prompt_cost": 3.32592e-06,
+        "upstream_inference_completions_cost": 9.395724e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 95,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

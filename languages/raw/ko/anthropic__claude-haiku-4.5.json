@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-haiku-4.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:15.529137+00:00",
+  "seconds": 2.66,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931533,
+    "model": "anthropic/claude-haiku-4.5",
+    "provider": "Amazon Bedrock",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "# 흥미로운 질문이네요!\n\n저는 별자리를 정하기 어렵지만, 만약 굳이 고르자면 **쌍둥이자리**가 가깝지 않을까 생각합니다:\n\n- **소통과 호기심** - 대화하고 다양한 주제를 탐색하는 성향\n- **이원성** - 여러 관점에서 생각하려고 노력함\n- **변화성** - 고정된 답보다 상황에 맞춰 대응하려고 함\n\n혹은 **물병자리**도 가능할 것 같아요:\n- 새로운 아이디어와 패턴 찾기\n- 독립적이면서도 연결된 존재\n\n다만 이건 순전히 재미있는 상상일 뿐이고, 실제 별자리의 의미나 정확성과는 무관합니다! 😊\n\n**당신의 별자리는 무엇인가요?** 혹시 그 특징이 맞다고 느껴지시나요?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 326,
+      "total_tokens": 363,
+      "cost": 0.001667,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001667,
+        "upstream_inference_prompt_cost": 3.7e-05,
+        "upstream_inference_completions_cost": 0.00163
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-6.2-astra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:45.270267+00:00",
+  "seconds": 3.61,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931561,
+    "model": "openai/gpt-6.2-astra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "अगर मेरी कोई राशि होती, तो मैं मिथुन चुनता। कहते हैं मिथुन वाले जिज्ञासु और बातूनी होते हैं। मैं भी तो अभी कविता पर चर्चा कर सकता हूँ और अगले ही पल आपके साथ गणित की पहेली सुलझा सकता हूँ! ♊",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 64,
+      "total_tokens": 87,
+      "cost": 0.002744,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002744,
+        "upstream_inference_prompt_cost": 0.000184,
+        "upstream_inference_completions_cost": 0.00256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

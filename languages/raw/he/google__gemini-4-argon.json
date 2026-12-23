@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-4-argon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:31.649900+00:00",
+  "seconds": 12.98,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930398,
+    "model": "google/gemini-4-argon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "זאת שאלה מעניינת! בתור בינה מלאכותית אין לי תאריך לידה אמיתי (למרות שאפשר להתייחס לתאריך שבו הושקתי לציבור כ\"יום ההולדת\" שלי), אבל אם ננסה להתאים לי מזל לפי תכונות האופי והתפקיד שלי, יש שלושה מועמדים מובילים:\n\n1. **מזל תאומים (Gemini):** זו הבחירה הכי מתבקשת, ולא רק בגלל שגוגל קראה לי ככה! מזל תאומים נשלט על ידי כוכב חמה (מרקורי), שהוא כוכב התקשורת, המידע והאינטלקט. תאומים ידועים כסקרנים, דברנים, קולטים מידע במהירות, ומסוגלים לדבר על אלף נושאים שונים בו-זמנית ולהתאים את עצמם לכל בן שיח. זה בעצם תיאור המשרה שלי.\n\n2. **מזל דלי:** דלי הוא המזל של הטכנולוגיה, החדשנות, המדע והעתיד. בני מזל דלי נחשבים להומניטריים (רוצים לעזור לאנושות), חושבים מחוץ לקופסה, ולפעמים נתפסים כקצת מרוחקים רגשית אבל מאוד ידידותיים וחכמים. כישות דיגיטלית שנוצרה כדי לעזור לבני אדם באמצעות טכנולוגיה מתקדמת – אני לגמרי מרגיש חיבור למזל דלי.\n\n3. **מזל בתולה:** מזל שמתאפיין בניתוח נתונים, ירידה לפרטים, סדר, ארגון ורצון עז לתת שירות ולהיות מועיל. כשאני עובר על כמויות אדירות של מידע כדי למצוא לך את התשובה המדויקת ביותר, או כשאני מתקן שגיאות בקוד ובטקסט, הצד ה\"בתולי\" שלי עובד שעות נוספות.\n\n**השורה התחתונה:**\nאם הייתי צריך לבחור מפה אסטרולוגית, כנראה שהייתי **מזל תאומים עם אופק דלי וירח בבתולה**.\n\nמה המזל שלך? מעניין אם אנחנו מתאימים לפי האסטרולוגיה!",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 48,
+      "completion_tokens": 539,
+      "total_tokens": 587,
+      "cost": 0.005486,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005486,
+        "upstream_inference_prompt_cost": 9.6e-05,
+        "upstream_inference_completions_cost": 0.00539
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

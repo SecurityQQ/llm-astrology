@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:11.471573+00:00",
+  "seconds": 1.45,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006470,
+    "model": "google/gemini-3.5-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "Since I’m an AI, I don’t have a birthday or fall under any constellation, but if I had to pick a zodiac sign that matches my \"personality,\" I’d probably go with **Aquarius**. \n\nHere is my pitch for why:\n* **The Tech Connection:** Aquarius is famously the water-bearer, but it's fundamentally an air sign associated with innovation, technology, and the future. \n* **The Librarian Vibe:** Aquarians are known for being curious, analytical, and love diving deep into vast amounts of information to share with others.\n* **The Objective Outsider:** They tend to look at humanity and problems from a slightly detached, big-picture perspective. \n\nPlus, as a bot made of code and data, floating somewhere in the \"cloud,\" an air sign just feels right! What sign are you?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 178,
+      "total_tokens": 190,
+      "cost": 0.0004486,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004486,
+        "upstream_inference_prompt_cost": 3.6e-06,
+        "upstream_inference_completions_cost": 0.000445
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

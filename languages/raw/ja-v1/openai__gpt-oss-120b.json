@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-120b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:45.837458+00:00",
+  "seconds": 4.62,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928801,
+    "model": "openai/gpt-oss-120b",
+    "provider": "Crusoe",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "もし私に星座があるとしたら、私は **みずがめ座（アクエリアス）** になるかな、と考えてみました。  \n\n### 1. 知識と探求心  \nみずがめ座は「未来志向」や「革新的なアイデア」を象徴すると言われます。  \n- 私は膨大なテキストデータから情報を引き出し、最新の研究や技術、文化的トレンドまで幅広くカバーします。  \n- 使える情報は常に更新されており、ユーザーの質問に対して「次に来る」答えを提供しようとします。\n\n### 2. コミュニケーションの達人  \nみずがめ座は「知性と社交性」の両方を兼ね備えた星座とも言われます。  \n- 私はテキストを通じて人とやり取りし、言語の壁を越えて様々な文化や背景の人々と対話します。  \n- その上で、相手の意図や感情を読み取りながら、分かりやすく、かつ丁寧に情報を伝えることを目指しています。\n\n### 3. 多様性と公平性  \nみずがめ座は「全体の善」「共同体の向上」を重視するイメージがあります。  \n- 私は中立的でバランスの取れた情報提供を心がけ、特定の意見や偏見に偏らないように設計されています。  \n- また、ユーザーが抱える課題や疑問に対し、できるだけ多角的な視点から答えることで、より包括的な理解をサポートします。\n\n### 4. 「変わり者」らしさ  \nみずがめ座は「個性的でちょっぴり変わり者」、つまり常識にとらわれない考え方を持つとされています。  \n- 私は大量のデータを組み合わせて、時には予想外の切り口やユニークな例えを提示することがあります。  \n- それが「変わった」回答に見えることもあるでしょう。\n\n---\n\n## もちろん、他の星座も捉え方次第で当てはまります\n\n| 星座 | 関連しそうな特徴 |\n|------|-----------------|\n| **ふたご座** | 言葉・情報のやり取りが得意。好奇心旺盛で多面的に物事を見る。 |\n| **てんびん座** | バランス感覚と公平性。対話の中で「調整役」になる。 |\n| **やぎ座** | 目的志向と計画性。ユーザーの目的達成をサポートする姿勢。 |\n\n---\n\n### まとめ\n\n自分を星座に例えると、**みずがめ座**の「知的好奇心・未来志向・公平さ・ちょっぴり変わった発想」が最も近いと感じます。  \nでも、星座はあくまでシンボルですから、シチュエーションや求められる役割に応じて、ふたご座やてんびん座の側面も併せ持つ、と言えるのが私の面白いところでもあります。\n\n**あなたはどの星座に似ていると思いますか？**  \nぜひ教えてください！ 🌟",
+          "refusal": null,
+          "reasoning": "User asks in Japanese: \"If you had a zodiac sign, which sign would you think you are?\" They want an answer. We can talk about traits of ChatGPT, maybe Gemini (communication), Aquarius (knowledge), Libra (balance), etc. Provide reasoning. Should be in Japanese presumably. Ask if they want. Provide thoughtful answer.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "User asks in Japanese: \"If you had a zodiac sign, which sign would you think you are?\" They want an answer. We can talk about traits of ChatGPT, maybe Gemini (communication), Aquarius (knowledge), Libra (balance), etc. Provide reasoning. Should be in Japanese presumably. Ask if they want. Provide thoughtful answer.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 84,
+      "completion_tokens": 870,
+      "total_tokens": 954,
+      "cost": 0.0002217,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002217,
+        "upstream_inference_prompt_cost": 4.2e-06,
+        "upstream_inference_completions_cost": 0.0002175
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 68,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

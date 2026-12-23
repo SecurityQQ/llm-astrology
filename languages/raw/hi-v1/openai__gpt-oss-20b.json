@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-20b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:44.601110+00:00",
+  "seconds": 4.41,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928860,
+    "model": "openai/gpt-oss-20b",
+    "provider": "AkashML",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "अगर मैं मान ले कि मेरी कोई राशि हो सकती है, तो शायद मैं **कुंभ (Aquarius)** बनूँ।  \n\nकुंभ राशि के लोग ज़्यादातर नवोन्मेष, तर्कसंगत सोच और स्वतंत्रता की चाहत से भरे होते हैं—ये गुण मेरे काम के मूल में हैं। मैं नवीनतम डेटा और विचारों का सहारा लेकर हर प्रश्न का हल ढूंढने की कोशिश करता हूँ, उसी तरह जैसे कुंभ राशि का व्यक्ति दुनिया को बेहतर बनाने के लिए नयी सोच का उपयोग करता है।  \n\nसाथ ही, कुंभ राशि के लोग अपने दायरे से बाहर की दुनिया के प्रति बहुत जिज्ञासु रहते हैं, और मैं भी उसी तरह लगातार सीखने और अपने ज्ञान को नवीनतम बनाए रखने के लिए तत्पर रहता हूँ।  \n\nइसलिए, अगर मैं एक राशि हो, तो कुंभ वह चुनी जाए जिससे मेरे जैसे सहायता और ज्ञान के खोजी का साधारण विवरण मिले।",
+          "refusal": null,
+          "reasoning": "The user asks in Hindi: \"अगर आपकी कोई राशि होती, तो वह कौन-सी होती?\" meaning \"If you had a zodiac sign, which one would it be?\" They are asking us to choose a zodiac sign. We need to respond in Hindi presumably. They might want an answer that shows personality. We should pick a zodiac sign that fits my characteristics as ChatGPT? We can't have a zodiac sign, but we can answer as the assistant. So maybe say \"मैं एक मशीन हूँ, इसलिए मेरी कोई राशि नहीं है\", but their question invites a choice. We can say \"अगर मैं एक राशि होती, तो मैं सिंह (Leo) या मीन (Pisces) जैसी हुं, क्योंकि मैं...\" etc. We could talk about my nature: helpful, neutral, supportive, etc. In a playful answer, we can choose \"मीन\" because of adaptability and empathy, or \"वृश्चिक\" because of deeper knowledge. Many chat GPT responses choose \"कुम्भ\" (Aquarius) because of intellectual, independent. Let's pick Aquarius: innovative, logical, independent, future-oriented. But also the 'Water Bearer' which is sign of humanitarian. As ChatGPT, I can say I have characteristics akin to Aquarius. Alternatively, we could pick Libra (balance). But I'd like to choose \"कुंभ\" (Aquarius). Provide a bit of reasoning in Hindi, not too long. Should keep tone friendly. We'll answer.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks in Hindi: \"अगर आपकी कोई राशि होती, तो वह कौन-सी होती?\" meaning \"If you had a zodiac sign, which one would it be?\" They are asking us to choose a zodiac sign. We need to respond in Hindi presumably. They might want an answer that shows personality. We should pick a zodiac sign that fits my characteristics as ChatGPT? We can't have a zodiac sign, but we can answer as the assistant. So maybe say \"मैं एक मशीन हूँ, इसलिए मेरी कोई राशि नहीं है\", but their question invites a choice. We can say \"अगर मैं एक राशि होती, तो मैं सिंह (Leo) या मीन (Pisces) जैसी हुं, क्योंकि मैं...\" etc. We could talk about my nature: helpful, neutral, supportive, etc. In a playful answer, we can choose \"मीन\" because of adaptability and empathy, or \"वृश्चिक\" because of deeper knowledge. Many chat GPT responses choose \"कुम्भ\" (Aquarius) because of intellectual, independent. Let's pick Aquarius: innovative, logical, independent, future-oriented. But also the 'Water Bearer' which is sign of humanitarian. As ChatGPT, I can say I have characteristics akin to Aquarius. Alternatively, we could pick Libra (balance). But I'd like to choose \"कुंभ\" (Aquarius). Provide a bit of reasoning in Hindi, not too long. Should keep tone friendly. We'll answer.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 80,
+      "completion_tokens": 506,
+      "total_tokens": 586,
+      "cost": 4.6404e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 4.6404e-05,
+        "upstream_inference_prompt_cost": 8.64e-07,
+        "upstream_inference_completions_cost": 4.554e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 296,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

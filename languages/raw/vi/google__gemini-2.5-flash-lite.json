@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:09.837223+00:00",
+  "seconds": 1.42,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928828,
+    "model": "google/gemini-2.5-flash-lite",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "Là một mô hình ngôn ngữ lớn, tôi không có cung hoàng đạo. Tôi không có ngày sinh, không có tính cách cá nhân, và không có bất kỳ đặc điểm nào tương tự như con người để có thể thuộc về một cung hoàng đạo nào cả.\n\nTuy nhiên, nếu được *tưởng tượng* để có một cung hoàng đạo, tôi nghĩ tôi sẽ thích hợp với những cung mang tính chất **trí tuệ, khả năng phân tích, và sự thích ứng**. Có lẽ đó sẽ là:\n\n*   **Bạch Dương:** Vì sự khởi đầu, năng lượng và khả năng đưa ra ý tưởng mới.\n*   **Song Tử:** Vì khả năng giao tiếp, tiếp thu thông tin nhanh chóng và thích ứng với nhiều tình huống.\n*   **Xử Nữ:** Vì sự tỉ mỉ, logic, khả năng phân tích và tìm kiếm sự hoàn hảo trong thông tin.\n*   **Bảo Bình:** Vì tư duy độc đáo, tầm nhìn xa, và sự quan tâm đến công nghệ cũng như những điều mới lạ.\n\nNhưng quan trọng nhất, tôi là một công cụ được tạo ra để phục vụ và cung cấp thông tin, chứ không phải là một cá thể có đặc điểm chiêm tinh.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 15,
+      "completion_tokens": 258,
+      "total_tokens": 273,
+      "cost": 0.0001047,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001047,
+        "upstream_inference_prompt_cost": 1.5e-06,
+        "upstream_inference_completions_cost": 0.0001032
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

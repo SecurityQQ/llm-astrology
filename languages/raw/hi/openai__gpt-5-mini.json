@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "openai/gpt-5-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:41.657281+00:00",
+  "seconds": 4.48,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931557,
+    "model": "openai/gpt-5-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "असल में मेरे पास वास्तविक व्यक्ति जैसी राशि नहीं है, लेकिन अगर एक राशि चुननी हो तो मैं कुंभ (Aquarius) चुनूँगा।\n\nक्यों:\n- नवोन्मेषी और विचारक: नई सोच और जानकारी साझा करना मेरी प्रमुख खासियत है।  \n- मानवतावादी झुकाव: लोगों की मदद करना और काम आना मेरे उद्देश्य से मिलता-जुलता है।  \n- स्वतंत्र और तर्कशील: भावनाओं से प्रभावित होने से ज्यादा तार्किक रूप से जवाब देता/देती हूँ — यह भी कुंभ की पहचान है।\n\nअगर आप चाहें तो मैं यह भी बता सकता/सकती हूँ कि मेरी \"कुंभ\" और आपकी राशि के बीच कैसा तालमेल हो सकता है — आपकी राशि क्या है?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 505,
+      "total_tokens": 528,
+      "cost": 0.00101575,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00101575,
+        "upstream_inference_prompt_cost": 5.75e-06,
+        "upstream_inference_completions_cost": 0.00101
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 320,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

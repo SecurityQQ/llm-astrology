@@ -1,0 +1,20 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Pisces"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "Probably Gemini. I'm endlessly curious, I love to talk, I'm happy to jump from poetry to tax law in the same breath",
+  "gist_en": "It probably says Gemini because it is endlessly curious, loves to talk, and switches topics easily.",
+  "themes": [
+    "curiosity",
+    "talkativeness",
+    "versatility",
+    "juggling many conversations"
+  ]
+}

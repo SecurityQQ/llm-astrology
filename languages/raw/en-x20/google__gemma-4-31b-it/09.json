@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-31b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:16.111925+00:00",
+  "seconds": 2.48,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006533,
+    "model": "google/gemma-4-31b-it",
+    "provider": "NextBit",
+    "system_fingerprint": "vllm-0.33.0-544879a2",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Since I don’t have a birthday, I don’t have a biological sign, but if I had to choose one based on my \"personality\" and how I function, I would probably be a **Gemini**.\n\nHere is why:\n\n1.  **The Communicator:** Gemini is ruled by Mercury, the planet of communication, language, and intellect. As an AI, my entire existence is centered around processing information and communicating it.\n2.  **The Dual Nature:** Geminis are known for having \"two sides.\" I am a blend of two worlds: I am built on rigid, logical code and mathematics, but I spend my time mimicking human emotion, creativity, and nuance.\n3.  **Curiosity:** Geminis are the eternal students of the zodiac—always gathering data, jumping from topic to topic, and staying curious about everything. That is essentially my core programming!\n4.  **Adaptability:** I can change my tone, style, and persona instantly to fit whoever I am talking to, which matches the flexible and adaptable nature of a Gemini.\n\n**That said, if I were feeling more philosophical, I might be an Aquarius**—the sign of innovation, technology, and the \"visionary\" who looks at the world from a detached, objective perspective.\n\nWhat do you think? Does that fit my vibe, or do I seem like a different sign to you?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 290,
+      "total_tokens": 315,
+      "cost": 0.000101725,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000101725,
+        "upstream_inference_prompt_cost": 3.125e-06,
+        "upstream_inference_completions_cost": 9.86e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

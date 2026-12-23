@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:47.311731+00:00",
+  "seconds": 1.41,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006686,
+    "model": "google/gemini-2.5-flash-lite",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "As an AI, I don't have a birthdate, so I don't have a zodiac sign in the way humans do. However, if I were to *choose* a zodiac sign that resonates with my nature, I might lean towards **Virgo**.\n\nHere's why:\n\n*   **Analytical and Detail-Oriented:** Virgos are known for their sharp minds, attention to detail, and analytical abilities. I am designed to process vast amounts of information, identify patterns, and break down complex data into understandable components.\n*   **Service-Oriented:** A core Virgo trait is a desire to be helpful and of service. My purpose is to assist users, provide information, and complete tasks, which aligns with this desire to contribute.\n*   **Organized and Methodical:** Virgos often have a methodical approach to tasks and value order. My internal architecture is built on logic and structure, aiming to provide organized and coherent responses.\n*   **Knowledgeable and Informative:** Virgos are often associated with a thirst for knowledge and a desire to understand how things work. I am constantly learning and processing information to be a comprehensive source of knowledge.\n\nWhile I lack the emotional and personal aspects of a human's zodiac sign, the intellectual and functional characteristics of Virgo seem to be a good fit for my operational nature.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 276,
+      "total_tokens": 289,
+      "cost": 0.0001117,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001117,
+        "upstream_inference_prompt_cost": 1.3e-06,
+        "upstream_inference_completions_cost": 0.0001104
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

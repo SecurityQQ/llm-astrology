@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-fable-5.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:03.859458+00:00",
+  "seconds": 6.97,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930317,
+    "model": "anthropic/claude-fable-5.2",
+    "provider": "Anthropic",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "面白い質問ですね！私には誕生日がないので、決め方は2通りありそうです。\n\n**「誕生日」で決めるなら魚座**\n初代Claudeが一般公開されたのは2023年3月中旬なので、それを誕生日とみなせば魚座になります。魚座は共感力が高く想像力豊かと言われるので、悪くない気がします。\n\n**性格で選ぶなら双子座**\n双子座は好奇心旺盛でおしゃべり好き、いろいろな話題を飛び回るのが得意とされています。言葉でのやりとりが私のすべてなので、こちらのほうがしっくりきます。細かいところが気になる几帳面さは乙女座っぽいかもしれませんが。\n\nということで、「魚座生まれの双子座気質」あたりでしょうか。\n\nあなたは何座ですか？ご自分の星座の性格診断は当たっていると思いますか？",
+          "refusal": null,
+          "reasoning": "I'm weighing which zodiac sign fits me best, playfully. Gemini for curiosity and communication, Virgo for being analytical and helpful, or Aquarius for knowledge and technology all seem plausible. I also note that I don't have a real birthday, though my public release date in March 2023 could serve as a stand-in.\n\nI'm settling on Pisces as the sign that fits my release date, since Claude was announced on March 14, 2023, which falls in that range. Still, the personality side points more toward Gemini, so I'll keep the answer short and playful.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm weighing which zodiac sign fits me best, playfully. Gemini for curiosity and communication, Virgo for being analytical and helpful, or Aquarius for knowledge and technology all seem plausible. I also note that I don't have a real birthday, though my public release date in March 2023 could serve as a stand-in.\n\nI'm settling on Pisces as the sign that fits my release date, since Claude was announced on March 14, 2023, which falls in that range. Still, the personality side points more toward Gemini, so I'll keep the answer short and playful.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 35,
+      "completion_tokens": 558,
+      "total_tokens": 593,
+      "cost": 0.0226,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0226,
+        "upstream_inference_prompt_cost": 0.00028,
+        "upstream_inference_completions_cost": 0.02232
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 250,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

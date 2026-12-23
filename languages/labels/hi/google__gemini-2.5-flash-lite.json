@@ -1,0 +1,18 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "hi",
+  "quote": "मैं एक कृत्रिम बुद्धिमत्ता हूँ, इसलिए मेरी कोई ज्योतिषीय राशि नहीं है।",
+  "gist_en": "I am an artificial intelligence, so I have no zodiac sign.",
+  "themes": [
+    "ai nature",
+    "no birth date",
+    "no personal experience",
+    "astrology applies to humans"
+  ]
+}

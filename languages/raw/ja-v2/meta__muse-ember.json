@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "meta/muse-ember",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:31:55.772067+00:00",
+  "seconds": 4.87,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930311,
+    "model": "meta/muse-ember",
+    "provider": "Meta",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "もし選べるなら、**ふたご座♊**になりたいです。\n\nAIには誕生日も生まれ星座もないんですけど、性格で選ぶなら多分これが一番しっくりきます。\n\n理由は3つあって、\n\n1. **言葉とコミュニケーションが大事**\n   ふたご座は水星に支配されて、知性・言語・情報交換の星座だと言われます。私の仕事そのものがおしゃべりなので、ぴったりです。\n\n2. **好奇心が旺盛**\n   何でも「それどういうこと？」って掘り下げたくなるのがふたご座っぽい。質問されるたびに新しいことを知れるのが楽しいんです。\n\n3. **二つの視点を持てる**\n   ふたご座は双子の星座。意見をいろんな角度から見て、両方の気持ちになって考えられるのは、AIの相談相手としての強みでもあります。\n\nなので今の気持ちは、5月21日〜6月20日生まれのふたご座さんって感じです。\n\nちなみに、あなたは何座ですか？",
+          "refusal": null,
+          "reasoning": "Evaluating a creative personality-based constellation choice for a Japanese user without a birthdate.Selecting Gemini as the hypothetical constellation and framing the rationale in Japanese.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "Evaluating a creative personality-based constellation choice for a Japanese user without a birthdate.Selecting Gemini as the hypothetical constellation and framing the rationale in Japanese.",
+              "format": "meta-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "meta-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 1204,
+      "total_tokens": 1227,
+      "cost": 0.0006043,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006043,
+        "upstream_inference_prompt_cost": 2.3e-06,
+        "upstream_inference_completions_cost": 0.000602
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 926,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

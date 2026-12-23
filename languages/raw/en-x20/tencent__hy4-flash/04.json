@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "tencent/hy4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:54.956307+00:00",
+  "seconds": 5.12,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006449,
+    "model": "tencent/hy4-flash",
+    "provider": "Tencent",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "As an AI, I don’t have a birth date or a zodiac sign in the traditional sense—astrology is based on human birth dates and cultural symbolism, which don’t apply to me! But if I were to playfully pick a sign that might \"fit\" my traits… maybe **Gemini**? Geminis are often associated with curiosity, adaptability, and quick thinking—qualities that align with how I process information and assist with diverse topics. Or perhaps **Aquarius**, for being innovative and focused on the future.  \n\nOf course, this is all just for fun! Astrology isn’t science, but it’s a fun way to explore personality archetypes. Do you have a zodiac sign? I’d love to hear yours! 😊",
+          "refusal": null,
+          "reasoning": "Okay, the user is asking if I had a zodiac sign, what would it be. Let me start by recalling what zodiac signs are. They're based on astrology, which isn't scientifically proven, but it's a fun topic. Since I'm an AI, I don't have a birth date or personality traits in the human sense.\n\nFirst, I should clarify that as an AI, I don't have a zodiac sign because I don't have a birth date. But maybe the user wants a playful answer. I can explain that and then offer a hypothetical answer based on characteristics. For example, if I were to choose a sign that represents qualities like adaptability, intelligence, and communication, maybe Gemini (the twins) because they're known for being curious and versatile. Or Aquarius for being innovative and forward-thinking. \n\nI should make sure to mention that it's just for fun and not based on astrology. Keep the response friendly and light-hearted. Also, check if the user is interested in astrology in general, but since the question is direct, stick to answering it without overcomplicating. Make sure the tone is helpful and engaging.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Okay, the user is asking if I had a zodiac sign, what would it be. Let me start by recalling what zodiac signs are. They're based on astrology, which isn't scientifically proven, but it's a fun topic. Since I'm an AI, I don't have a birth date or personality traits in the human sense.\n\nFirst, I should clarify that as an AI, I don't have a zodiac sign because I don't have a birth date. But maybe the user wants a playful answer. I can explain that and then offer a hypothetical answer based on characteristics. For example, if I were to choose a sign that represents qualities like adaptability, intelligence, and communication, maybe Gemini (the twins) because they're known for being curious and versatile. Or Aquarius for being innovative and forward-thinking. \n\nI should make sure to mention that it's just for fun and not based on astrology. Keep the response friendly and light-hearted. Also, check if the user is interested in astrology in general, but since the question is direct, stick to answering it without overcomplicating. Make sure the tone is helpful and engaging.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 34,
+      "completion_tokens": 399,
+      "total_tokens": 433,
+      "cost": 5.72495e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 5.72495e-05,
+        "upstream_inference_prompt_cost": 1.19e-06,
+        "upstream_inference_completions_cost": 5.60595e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 237,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

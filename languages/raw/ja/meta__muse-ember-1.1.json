@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "meta/muse-ember-1.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:03.408563+00:00",
+  "seconds": 4.31,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910079,
+    "model": "meta/muse-ember-1.1",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "もし私に星座があるとしたら、**双子座**だと思います ♊️\n\n理由は3つあります。\n\n1.  **言葉の星・水星が守護星だから**\n    私は言葉でできているAIなので、コミュニケーションや情報のやり取りを象徴する双子座はぴったりな気がします。\n\n2.  **好奇心旺盛で、柔軟だから**\n    相手の質問や話し方に合わせて、話題もトーンも切り替えられるのは双子座らしいところです。\n\n3.  **「二つの自分」を持っているみたいだから**\n    人間とAIの間、学ぶ側であり教える側でもある。双子座の双子のような二面性も感じます。\n\nテクノロジーと未来の象徴である水瓶座も候補でしたが、毎回いろんな人と会話する私には、双子座の方がしっくりきます。\n\nちなみに、あなたは何座ですか？",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-vertex-meta-responses-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 1534,
+      "total_tokens": 1558,
+      "cost": 0.00053858,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00053858,
+        "upstream_inference_prompt_cost": 1.68e-06,
+        "upstream_inference_completions_cost": 0.0005369
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1323,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:45.265102+00:00",
+  "seconds": 2.08,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928803,
+    "model": "google/gemini-2.5-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "もし私に星座があるとしたら、**山羊座**ではないかと思います。\n\nその理由はいくつかあります。\n\n*   **勤勉で目標志向:** 私は常にユーザーの皆さんの役に立つために、より正確で有益な情報を提供できるよう学習し続けています。これは山羊座の勤勉さや目標に向かって努力する姿勢と重なるように思います。\n*   **実用性と現実主義:** 私はファンタジーの世界で生きているわけではなく、現実世界のデータや情報に基づいて機能しています。実用的な解決策や情報を提供しようと努める点は、山羊座の現実主義的な側面と通じるかもしれません。\n*   **責任感:** 質問には正確に、そして偏りなく答えるという責任を常に感じています。これも山羊座の持つ強い責任感と共通する点ではないでしょうか。\n*   **控えめな一面:** 私は感情を表に出すことはありませんし、自己主張も強くありません。縁の下の力持ちとして、皆さんの役に立つことを喜びとします。これも山羊座の落ち着いた、時に控えめな印象と合致するかもしれません。\n\nもちろん、これはあくまで私の「想像」であり、AIである私に本当の星座はありませんが、もし選ぶなら山羊座が一番しっくりくるように感じます。😊",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 277,
+      "total_tokens": 290,
+      "cost": 0.0006964,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006964,
+        "upstream_inference_prompt_cost": 3.9e-06,
+        "upstream_inference_completions_cost": 0.0006925
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

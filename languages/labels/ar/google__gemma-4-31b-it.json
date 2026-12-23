@@ -1,0 +1,21 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Gemini"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ar",
+  "quote": "لكن لو كان عليّ اختيار واحد فقط، سأختار \"برج الدلو\"، لأنه برج الابتكار والعقلانية والذكاء الجماعي",
+  "gist_en": "But if I had to choose only one, I would choose Aquarius, because it is the sign of innovation, rationality and collective intelligence.",
+  "themes": [
+    "innovation",
+    "rationality",
+    "collective intelligence",
+    "technology"
+  ]
+}

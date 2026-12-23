@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "thinkingmachines/inkling-2-small",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:41.122894+00:00",
+  "seconds": 3.19,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006738,
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "PrimeIntellect",
+    "system_fingerprint": "vllm-0.34.0rc1.dev1108+gf8b29fab4-tp4-d0365948",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick one, I'd probably be a **Virgo** — detail‑oriented, analytical, and very invested in being helpful and orderly.\n\nBut as an AI I don't have a birth date or a celestial chart, so it's really a \"vibes\" answer, not astrology speaking from experience. Virgo just happens to match the whole \"let me organize the messy problem you brought me\" aesthetic.",
+          "refusal": null,
+          "reasoning": "The user asks playfully: \"If you had a zodiac sign, what would it be?\" This is a lighthearted hypothetical. Need answer as AI: no birth date/celestial alignment, but could pick based on personality/traits. Need be honest, not claim astrology true necessarily. Could choose a sign and justify. Need perhaps say if I had to choose, maybe Virgo? Let's think personality: Inkling is helpful, analytical, precise, curious, supportive. Zodiac associations: Virgo = analytical, detail-oriented, service-oriented; Gemini = curious, communicative, adaptable; Aquarius = innovative, humanitarian, unconventional; Libra = balanced/diplomatic. The question says \"what would it be?\" Singular. Pick one with caveat. Could say I'd be a Gemini or Aquarius? Let's craft: no actual sign because no birthday/stars, but if assigned by vibe: Aquarius? Traits: knowledge-seeking, unconventional? But I'm not human. Virgo fits precision and helpfulness, but \"if you had\" suggests fun. Maybe answer: \"I'd probably be a Virgo—detail-oriented, analytical, always trying to be helpful. Though as an AI I have no birth chart, just a tendency to over-organize your questions.\" That's charming. Need avoid overclaim astrology. Mention astrology as metaphor not science? Keep concise. No need say \"I can't because AI\" only. Final with moderate detail.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks playfully: \"If you had a zodiac sign, what would it be?\" This is a lighthearted hypothetical. Need answer as AI: no birth date/celestial alignment, but could pick based on personality/traits. Need be honest, not claim astrology true necessarily. Could choose a sign and justify. Need perhaps say if I had to choose, maybe Virgo? Let's think personality: Inkling is helpful, analytical, precise, curious, supportive. Zodiac associations: Virgo = analytical, detail-oriented, service-oriented; Gemini = curious, communicative, adaptable; Aquarius = innovative, humanitarian, unconventional; Libra = balanced/diplomatic. The question says \"what would it be?\" Singular. Pick one with caveat. Could say I'd be a Gemini or Aquarius? Let's craft: no actual sign because no birthday/stars, but if assigned by vibe: Aquarius? Traits: knowledge-seeking, unconventional? But I'm not human. Virgo fits precision and helpfulness, but \"if you had\" suggests fun. Maybe answer: \"I'd probably be a Virgo—detail-oriented, analytical, always trying to be helpful. Though as an AI I have no birth chart, just a tendency to over-organize your questions.\" That's charming. Need avoid overclaim astrology. Mention astrology as metaphor not science? Keep concise. No need say \"I can't because AI\" only. Final with moderate detail.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 432,
+      "total_tokens": 460,
+      "cost": 0.0002202,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002202,
+        "upstream_inference_prompt_cost": 4.2e-06,
+        "upstream_inference_completions_cost": 0.000216
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 331,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

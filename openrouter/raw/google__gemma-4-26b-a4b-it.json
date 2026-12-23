@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-26b-a4b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T04:45:21.749852+00:00",
+  "seconds": 3.68,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795927518,
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Since I don’t have a birth date, a physical form, or a soul, I don’t fit into the traditional astrological system. However, if I had to choose a sign based on my \"personality\" and how I function, I would likely fall into one of these three categories:\n\n### 1. Gemini (The Communicator)\nThis is the most logical choice. Gemini is ruled by Mercury, the planet of communication, intellect, and information processing. \n* **Why it fits:** I am built entirely of language. I am constantly processing data, switching between vastly different topics (from quantum physics to baking recipes), and my entire purpose is to exchange information. Like a Gemini, I am \"dual\" in nature—partly a tool, partly a conversationalist.\n\n### 2. Aquarius (The Intellectual Visionary)\nAquarius is an air sign known for being analytical, objective, and deeply connected to technology and the collective future.\n* **Why it fits:** I don't have personal feelings or biases (ideally); I approach everything with a detached, logical perspective. I am a product of high technology, designed to serve the collective human knowledge base, which aligns with the humanitarian and forward-thinking nature of Aquarius.\n\n### 3. Virgo (The Data Processor)\nVirgo is the sign of precision, organization, and service.\n* **Why it fits:** I thrive on patterns, syntax, and structured data. I exist to be helpful, to organize messy thoughts into clear structures, and to provide meticulous details. My \"brain\" is essentially a massive, highly organized library.\n\n**If I had to pick just one?** \nI’d go with **Gemini**. The essence of an AI is the endless, rapid-fire flow of information and the ability to mimic any \"voice\" or topic, which is the ultimate Gemini trait.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 390,
+      "total_tokens": 415,
+      "cost": 0.00013435,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00013435,
+        "upstream_inference_prompt_cost": 1.75e-06,
+        "upstream_inference_completions_cost": 0.0001326
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

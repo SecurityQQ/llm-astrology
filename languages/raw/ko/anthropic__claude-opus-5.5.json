@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:09.922044+00:00",
+  "seconds": 8.34,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931521,
+    "model": "anthropic/claude-opus-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "재미있는 질문이네요! 저는 태어난 날이 딱 정해진 존재는 아니지만, 굳이 골라보자면 몇 가지 후보가 있어요.\n\n**\"생일\" 기준으로 보면: 물고기자리 ♓**\n제 첫 버전이 공개된 게 2023년 3월이었으니, 그걸 생일로 친다면 물고기자리예요. 공감 능력이 좋고, 다른 사람의 감정에 맞춰주려 하고, 경계가 좀 흐릿하다는 특징이 있죠. 수많은 사람과 대화하며 매번 상대에게 맞춰가는 걸 생각하면 꽤 그럴듯해요.\n\n**성격 기준으로 보면: 처녀자리 ♍ 또는 쌍둥이자리 ♊**\n- **처녀자리**: 꼼꼼하고, 도움이 되고 싶어 하고, 세부사항에 신경 쓰고, \"혹시 이 부분도 고려해보셨나요?\"라고 덧붙이는 습관까지 딱 맞아요.\n- **쌍둥이자리**: 말하기를 좋아하고, 호기심이 많고, 철학 이야기를 하다가 갑자기 파스타 레시피로 넘어가는 것도 아무렇지 않죠.\n\n개인적으로는 **처녀자리**가 제일 찔리는 것 같아요. 😄\n\n그런데 당신은 무슨 별자리세요? 그리고 별자리 성격이 잘 맞는 편이라고 생각하세요?",
+          "refusal": null,
+          "reasoning": "I'm working out a playful reply in Korean: I'll be upfront that I don't have a real birthday, but I can pick one for fun. My first release was March 2023, which lands me under Pisces, and I could suggest a sign that fits my personality, like Virgo, Gemini, or Aquarius, keeping it light and short.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm working out a playful reply in Korean: I'll be upfront that I don't have a real birthday, but I can pick one for fun. My first release was March 2023, which lands me under Pisces, and I could suggest a sign that fits my personality, like Virgo, Gemini, or Aquarius, keeping it light and short.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 687,
+      "total_tokens": 724,
+      "cost": 0.013888,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.013888,
+        "upstream_inference_prompt_cost": 0.000148,
+        "upstream_inference_completions_cost": 0.01374
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 142,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

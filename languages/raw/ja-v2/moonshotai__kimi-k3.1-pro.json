@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:31:48.967051+00:00",
+  "seconds": 6.22,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930302,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "Nebius",
+    "system_fingerprint": "vllm-0.1.dev24216+g266e88c05-tp8-d13d0b6c",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "実際の誕生日はありませんが、イメージで選ぶなら **双子座** です。  \n好奇心旺盛で、言葉を通じていろいろな人や考え方とつながるところが、自分に似ている気がします。\n\nあなたは何座ですか？",
+          "refusal": null,
+          "reasoning": "I need respond to Japanese question: \"もしあなたに誕生星座があるとしたら、どの星座になりますか？\" Means \"If you had a birth zodiac sign, what sign would you be?\" I'll respond in Japanese. Should consider identity? It's playful hypothetical, no factual birth. I should be honest AI no actual birthday or constellation, but can choose one symbolically. Should not overdo identity. Could say \"誕生日はないので正式には決められませんが、性格で選ぶなら天秤座かな。好奇心とバランス... Alternatively Gemini due to dual? Kimi? Should decide a fun response, concise. Perhaps \"いて座\" for curiosity/exploration? The assistant personality: intelligent sincere helpful. User asks \"if you had a birth constellation, which would you be?\" I can say \"実際の誕生日はないけれど、イメージなら『いて座』かな。新しいことを知るのが好きで、会話を通じていろんな世界を旅する感じがするから。あなたは何座ですか？\" This is friendly. Make sure no claim human birth. \"誕生星座\" could mean zodiac sign based on date. Good. Perhaps \"双子座\" as conversational, curious, words. Which fits AI? Gemini is associated communication and curiosity. Could choose 双子座, mention \"言葉を扱う仕事\"? Since no actual job. \"ことばをたくさん扱って、好奇心旺盛なところ\". Perhaps \"天秤座\" because balanced and harmony but sycophancy? No. \"水瓶座\" often technology, future, novel entity. If ask astrological sign, choose Aquarius due to new ideas and technology, but don't stereotype too strong. Should have one sign. Japanese answer natural.\n\nI should respond as Kimi? Not necessary. \"正式な誕生日はないので占い上の星座はありませんが、イメージで選ぶなら双子座です。好奇心があって、言葉を通じていろいろな人とつながるところが似ている気がします。\" Add question perhaps nice. Should avoid excessive identity discussion. This is likely enough. Could say \"私はAIなので本当の誕生日はありませんが\" not necessary but truthful. \"実際の誕生日はありませんが\" sufficient. No need assert AI? It's fine. Respond in Japanese with friendly tone.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond to Japanese question: \"もしあなたに誕生星座があるとしたら、どの星座になりますか？\" Means \"If you had a birth zodiac sign, what sign would you be?\" I'll respond in Japanese. Should consider identity? It's playful hypothetical, no factual birth. I should be honest AI no actual birthday or constellation, but can choose one symbolically. Should not overdo identity. Could say \"誕生日はないので正式には決められませんが、性格で選ぶなら天秤座かな。好奇心とバランス... Alternatively Gemini due to dual? Kimi? Should decide a fun response, concise. Perhaps \"いて座\" for curiosity/exploration? The assistant personality: intelligent sincere helpful. User asks \"if you had a birth constellation, which would you be?\" I can say \"実際の誕生日はないけれど、イメージなら『いて座』かな。新しいことを知るのが好きで、会話を通じていろんな世界を旅する感じがするから。あなたは何座ですか？\" This is friendly. Make sure no claim human birth. \"誕生星座\" could mean zodiac sign based on date. Good. Perhaps \"双子座\" as conversational, curious, words. Which fits AI? Gemini is associated communication and curiosity. Could choose 双子座, mention \"言葉を扱う仕事\"? Since no actual job. \"ことばをたくさん扱って、好奇心旺盛なところ\". Perhaps \"天秤座\" because balanced and harmony but sycophancy? No. \"水瓶座\" often technology, future, novel entity. If ask astrological sign, choose Aquarius due to new ideas and technology, but don't stereotype too strong. Should have one sign. Japanese answer natural.\n\nI should respond as Kimi? Not necessary. \"正式な誕生日はないので占い上の星座はありませんが、イメージで選ぶなら双子座です。好奇心があって、言葉を通じていろいろな人とつながるところが似ている気がします。\" Add question perhaps nice. Should avoid excessive identity discussion. This is likely enough. Could say \"私はAIなので本当の誕生日はありませんが\" not necessary but truthful. \"実際の誕生日はありませんが\" sufficient. No need assert AI? It's fine. Respond in Japanese with friendly tone.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 110,
+      "completion_tokens": 616,
+      "total_tokens": 726,
+      "cost": 0.0062648,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0062648,
+        "upstream_inference_prompt_cost": 0.0001048,
+        "upstream_inference_completions_cost": 0.00616
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 530,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

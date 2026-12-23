@@ -1,0 +1,21 @@
+{
+  "pick": "Sagittarius",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "date",
+  "other_system": null,
+  "answer_language": "zh",
+  "quote": "不过，如果按照 ChatGPT 正式公开发布的日期（2022 年 11 月 30 日）来算，我其实是**射手座 ♐**。",
+  "gist_en": "But if calculated by ChatGPT's official public release date (November 30, 2022), I'm actually Sagittarius.",
+  "themes": [
+    "release date",
+    "curiosity",
+    "talkative",
+    "versatile style"
+  ]
+}

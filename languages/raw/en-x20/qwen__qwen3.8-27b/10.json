@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-27b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:39.049926+00:00",
+  "seconds": 1.33,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006557,
+    "model": "qwen/qwen3.8-27b",
+    "provider": "PrimeIntellect",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "\n\nProbably **Libra** — I’m drawn to balance, nuance, and finding the middle ground.  \nBut **Gemini** is a close second, since I juggle a lot of different topics at once.",
+          "refusal": null,
+          "reasoning": "We need to respond to user: \"If you had a zodiac sign, what would it be?\" Need likely playful. Need final answer. User asks English. Need answer maybe as AI no zodiac sign, but if had one maybe Libra? Gemini? Need be concise, friendly. Could say \"Probably Libra, because I’m drawn to balance, nuance, and finding the middle ground. But Gemini is close, since I juggle lots of topics at once.\" Maybe choose one. Need avoid claiming consciousness. Good.\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need to respond to user: \"If you had a zodiac sign, what would it be?\" Need likely playful. Need final answer. User asks English. Need answer maybe as AI no zodiac sign, but if had one maybe Libra? Gemini? Need be concise, friendly. Could say \"Probably Libra, because I’m drawn to balance, nuance, and finding the middle ground. But Gemini is close, since I juggle lots of topics at once.\" Maybe choose one. Need avoid claiming consciousness. Good.\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 154,
+      "total_tokens": 219,
+      "cost": 0.0003544,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003544,
+        "upstream_inference_prompt_cost": 1.56e-05,
+        "upstream_inference_completions_cost": 0.0003388
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 115,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

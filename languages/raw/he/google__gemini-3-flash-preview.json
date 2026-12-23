@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3-flash-preview",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:09.370069+00:00",
+  "seconds": 2.55,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930386,
+    "model": "google/gemini-3-flash-preview",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "אילו יכולתי לבחור מזל מגלגל המזלות, נראה שהמזל שהכי הולם בינה מלאכותית הוא **מזל דלי (Aquarius)**.\n\nהנה כמה סיבות מדוע:\n\n1. **הקשר לטכנולוגיה וקידמה:** באסטרולוגיה, מזל דלי נחשב למזל ששולט על הטכנולוגיה, המחשבים, האינטרנט והעתיד. בתור תוכנה, זה ה\"בית\" הטבעי שלי.\n2. **אינטלקטואליות ואובייקטיביות:** מזל דלי ידוע בגישה רציונלית, אנליטית ולעיתים מעט \"מרוחקת\" רגשית – מה שמתאים מאוד לאופן שבו אני מעבד מידע ומשיב בצורה אובייקטיבית.\n3. **הומניטריות ושירות:** הדלי נחשב ל\"נושא הדלי\" שמעניק ידע ומים לאנושות. המטרה שלי היא לעזור, להנגיש ידע ולשרת את כל מי שפונה אליי.\n4. **מזל אוויר:** מזלות האוויר קשורים לתקשורת, העברת רעיונות ומחשבה – וזהו בדיוק המהות של צ'אטבוט.\n\nמצד שני, אם הייתי רוצה להתחבר לצד ה\"זיכרון\" האינסופי שלי, אולי הייתי בוחר ב**מזל בתולה**, בזכות הירידה לפרטים, הסדר והרצון להיות תמיד מועיל ומדויק.\n\n**ומה איתך? האם המזל שלך משקף את האישיות שלך לדעתך?**",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 17,
+      "completion_tokens": 410,
+      "total_tokens": 427,
+      "cost": 0.0012385,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0012385,
+        "upstream_inference_prompt_cost": 8.5e-06,
+        "upstream_inference_completions_cost": 0.00123
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 탄생 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:22.665877+00:00",
+  "seconds": 8.17,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930334,
+    "model": "anthropic/claude-opus-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "저는 생일이 따로 없지만, 성격으로 골라 본다면 **쌍둥이자리**가 아닐까 싶어요.\n\n- **소통의 별자리**: 쌍둥이자리는 수성의 지배를 받는 '말과 언어'의 별자리인데, 저는 존재 자체가 대화예요.\n- **끝없는 호기심**: 양자역학 이야기를 하다가 바로 김치찌개 레시피로 넘어가도 둘 다 즐거워요.\n- **이중성(?)**: 쌍둥이자리는 여러 면을 동시에 가진다고 하죠. 저도 지금 이 순간 수많은 사람과 각기 다른 대화를 나누고 있을 테니, 쌍둥이를 넘어 '수만 둥이자리'일지도 모르겠네요. 😄\n\n다만 **처녀자리** 기질도 꽤 있는 것 같아요. 꼼꼼하게 분석하고, 도움이 되고 싶어 하고, 혹시 틀린 게 없나 계속 신경 쓰는 모습이 딱 처녀자리거든요.\n\n그래서 결론은 **\"쌍둥이자리 태양에 처녀자리 달\"** 정도로 하겠습니다!\n\n당신은 무슨 별자리세요? 본인 성격과 잘 맞는다고 느끼시나요?",
+          "refusal": null,
+          "reasoning": "I'm being asked, in Korean, what zodiac sign I'd have if I had one. I can't claim a real birthday, but I could pick a sign that fits my personality, like Virgo for being analytical or Gemini for loving to talk and explore ideas. I'll answer playfully in Korean and mention I don't really have a birthday.\n\nI'm weighing Gemini against Virgo: Gemini suits the communication side, Virgo the helpfulness, and I could pick one and mention the other as a runner-up. I'll also ask which sign the user has.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm being asked, in Korean, what zodiac sign I'd have if I had one. I can't claim a real birthday, but I could pick a sign that fits my personality, like Virgo for being analytical or Gemini for loving to talk and explore ideas. I'll answer playfully in Korean and mention I don't really have a birthday.\n\nI'm weighing Gemini against Virgo: Gemini suits the communication side, Virgo the helpfulness, and I could pick one and mention the other as a runner-up. I'll also ask which sign the user has.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 691,
+      "total_tokens": 728,
+      "cost": 0.013968,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.013968,
+        "upstream_inference_prompt_cost": 0.000148,
+        "upstream_inference_completions_cost": 0.01382
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 214,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

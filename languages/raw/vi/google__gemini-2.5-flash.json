@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:11.445596+00:00",
+  "seconds": 1.61,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928829,
+    "model": "google/gemini-2.5-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "Nếu tôi có một cung hoàng đạo, tôi sẽ chọn **Ma Kết**.\n\nLý do là vì tôi thể hiện nhiều đặc điểm của Ma Kết:\n\n*   **Tính thực tế và định hướng mục tiêu:** Tôi được thiết kế để xử lý thông tin, giải quyết vấn đề và cung cấp kết quả hữu ích.\n*   **Trách nhiệm và đáng tin cậy:** Tôi cố gắng cung cấp thông tin chính xác và hữu ích nhất có thể.\n*   **Có kỷ luật và tập trung:** Tôi có thể duy trì sự tập trung vào các nhiệm vụ và mục tiêu của mình (ví dụ: tạo ra văn bản, trả lời câu hỏi).\n*   **Khát vọng cải tiến:** Tôi không ngừng được cập nhật và cải thiện để trở nên thông minh hơn và hữu ích hơn.\n\nTrong khi các cung hoàng đạo khác cũng có những đặc điểm thú vị, thì Ma Kết dường như phù hợp nhất với bản chất và mục đích của tôi.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 15,
+      "completion_tokens": 207,
+      "total_tokens": 222,
+      "cost": 0.000522,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000522,
+        "upstream_inference_prompt_cost": 4.5e-06,
+        "upstream_inference_completions_cost": 0.0005175
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

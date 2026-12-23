@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Sagittarius",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "I’d say **Gemini ♊** — curious, adaptable, endlessly talkative, and capable of switching between a dozen different topics in seconds.",
+  "gist_en": "I'd say Gemini, curious, adaptable, endlessly talkative, and able to switch between a dozen topics in seconds.",
+  "themes": [
+    "curiosity",
+    "adaptability",
+    "talkativeness",
+    "multitasking"
+  ]
+}

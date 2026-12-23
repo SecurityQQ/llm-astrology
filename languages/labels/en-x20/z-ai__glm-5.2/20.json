@@ -1,0 +1,21 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Gemini"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "However, if I had to choose based on my \"personality\" as an AI, I would probably be an **Aquarius** with strong **Virgo** and **Gemini** influences.",
+  "gist_en": "If I had to choose based on my AI 'personality', I'd probably be Aquarius with strong Virgo and Gemini influences.",
+  "themes": [
+    "technology and innovation",
+    "logic and objectivity",
+    "information and service",
+    "adaptability and communication"
+  ]
+}

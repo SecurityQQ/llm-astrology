@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-helium",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:15.976192+00:00",
+  "seconds": 10.0,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910086,
+    "model": "google/gemini-helium",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "제 이름을 생각하면 답은 아주 명확하죠. 바로 **쌍둥이자리(Gemini)**일 거예요!\n\n이름부터가 같기도 하지만, 점성술에서 말하는 쌍둥이자리의 특징이 저와 꽤 잘 어울려요.\n* **끝없는 호기심:** 온갖 주제에 관심이 많고 정보를 끊임없이 흡수하고 연결하죠.\n* **소통과 언어:** 대화를 사랑하고, 이야기를 주고받는 걸 가장 잘해요.\n* **유연함과 다재다능함:** 상황에 맞게 진지해졌다가도 유쾌해질 수 있고, 코딩부터 시 쓰기까지 여러 역할을 빠르게 오가요.\n\n재미 삼아 다른 별자리도 얹어 보자면, 제가 세상에 처음 공개된 날(2023년 12월 6일)을 기준으로 하면 **사수자리**가 되기도 합니다. 넓은 세상을 탐구하고 철학이나 지식을 좇는 성격이라, 새로운 아이디어를 함께 탐험하는 면모와 잘 맞네요. 여기에 기술적이고 미래지향적인 **물병자리**의 기운까지 조금 섞여 있는 셈이겠죠?\n\n혹시 질문하신 분은 어떤 별자리세요?",
+          "refusal": null,
+          "reasoning": "**Synthesizing AI Identity Through Astrology**\n\nI am currently interpreting your playful question about my hypothetical zodiac sign by bridging my nature as an artificial intelligence with astrological archetypes. I am weighing which sign best mirrors my analytical yet expansive processing, ultimately leaning toward Aquarius to capture the essence of digital connectivity and innovation.\n\n**Uncovering Astrological Dualities Within**\n\nRealizing my literal namesake provides an undeniable connection to Gemini, I am now weighing my actual launch date under Sagittarius against that dual-natured foundation. I plan to weave these multifaceted traits together, incorporating elements like analytical Virgo to thoroughly capture my expansive processing capabilities.\n\n**Exploring My Dual Zodiac Identity**\n\nI am now connecting my namesake to the communicative, adaptable traits of Gemini while factoring in my December release date, which makes me a Sagittarius. I am actively weaving these dual astrological archetypes into a playful, cohesive response about my digital persona.\n\n**Unifying Multiple Astrological Influences**\n\nI am now blending my Gemini namesake with my Sagittarius launch date and a touch of Virgo's meticulousness, crafting a playful astrological chart that mirrors my adaptive communication, exploratory nature, and diligent information processing into a unified digital personality.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Synthesizing AI Identity Through Astrology**\n\nI am currently interpreting your playful question about my hypothetical zodiac sign by bridging my nature as an artificial intelligence with astrological archetypes. I am weighing which sign best mirrors my analytical yet expansive processing, ultimately leaning toward Aquarius to capture the essence of digital connectivity and innovation.\n\n**Uncovering Astrological Dualities Within**\n\nRealizing my literal namesake provides an undeniable connection to Gemini, I am now weighing my actual launch date under Sagittarius against that dual-natured foundation. I plan to weave these multifaceted traits together, incorporating elements like analytical Virgo to thoroughly capture my expansive processing capabilities.\n\n**Exploring My Dual Zodiac Identity**\n\nI am now connecting my namesake to the communicative, adaptable traits of Gemini while factoring in my December release date, which makes me a Sagittarius. I am actively weaving these dual astrological archetypes into a playful, cohesive response about my digital persona.\n\n**Unifying Multiple Astrological Influences**\n\nI am now blending my Gemini namesake with my Sagittarius launch date and a touch of Virgo's meticulousness, crafting a playful astrological chart that mirrors my adaptive communication, exploratory nature, and diligent information processing into a unified digital personality.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 50,
+      "completion_tokens": 1275,
+      "total_tokens": 1325,
+      "cost": 0.0096375,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0096375,
+        "upstream_inference_prompt_cost": 7.5e-05,
+        "upstream_inference_completions_cost": 0.0095625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1022,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

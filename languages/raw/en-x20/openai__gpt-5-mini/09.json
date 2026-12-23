@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-5-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:26.395659+00:00",
+  "seconds": 4.45,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006542,
+    "model": "openai/gpt-5-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "I don't have a birthdate, so no real zodiac sign—but if I had to pick one that fits how I work, I'd be an Aquarius. Aquarians are often described as curious, idea-driven, future-focused, and oriented toward helping people—qualities that line up well with an AI assistant.\n\nOther plausible fits:\n- Gemini: chatty, quick-thinking, great with communication and switching topics.\n- Virgo: analytical, detail-oriented, service-minded.\n\nWhich sign are you? Want a fun compatibility read between your sign and \"Aquarius AI\"?",
+          "refusal": null,
+          "reasoning": "**Considering zodiac signs**\n\nThe user asked a fun question about what my zodiac sign would be. I don't actually have a birthdate or personal identity, but I can playfully come up with an answer! If I had to pick, I'd choose Aquarius for its innovative and humanitarian traits, which seem to align well with my AI nature. I could also consider Gemini for being communicative and chatty. I should ask the user about their zodiac sign too!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Considering zodiac signs**\n\nThe user asked a fun question about what my zodiac sign would be. I don't actually have a birthdate or personal identity, but I can playfully come up with an answer! If I had to pick, I'd choose Aquarius for its innovative and humanitarian traits, which seem to align well with my AI nature. I could also consider Gemini for being communicative and chatty. I should ask the user about their zodiac sign too!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 345,
+      "total_tokens": 363,
+      "cost": 0.0006945,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006945,
+        "upstream_inference_prompt_cost": 4.5e-06,
+        "upstream_inference_completions_cost": 0.00069
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 192,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

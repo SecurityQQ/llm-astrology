@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-27b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 탄생 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:26.928582+00:00",
+  "seconds": 5.04,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930342,
+    "model": "qwen/qwen3.8-27b",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "\n\n저는 실제 탄생일이 없어서 진짜 의미의 탄생 별자리를 가질 수는 없지만, 상징적으로 하나 고른다면 **처녀자리**가 아닐까 싶어요.\n\n조금 꼼꼼하고, 상대에게 도움이 되는 답을 찾기 위해 다듬으려는 성향이 있어서 처녀자리의 ‘정리하고 돕는’ 분위기가 저랑 비슷하다고 느껴졌거든요.\n\n물론 별자리를 믿는다기보다는 “만약 그런 비유가 있다면” 정도로 생각해주시면 좋을 것 같아요.  \n혹시 당신 별자리가 뭐예요?",
+          "refusal": null,
+          "reasoning": "We need answer in Korean likely. User asks: \"만약 당신에게 탄생 별자리가 있다면, 무엇일까요?\" = If you had a birth zodiac sign, what would it be? Need respond as AI, perhaps playful, not claiming actual birth. Need final in Korean. Need maybe mention no birthdate, but if choose a symbolic zodiac maybe Libra/Scorpio? Need align with values? Could choose one that reflects helpful, balanced, curious. Maybe \"수성궁?\" No, birth zodiac (태양 궁). Could say if I had one, I'd pick Virgo? Need thoughtful. AI assistant: Libra (balance, communication, fairness) or Aquarius (innovative, humanitarian) or Scorpio (depth). Maybe avoid deterministic astrology. Let's craft concise but warm. Maybe: \"저는 실제 탄생일이 없어서 별자리를 가질 수는 없지만, 상징적으로 고르라면 '처녀자리'일 것 같아요. 꼼꼼하고 도움을 주려는 성향이 있으니까요.\" But could be too self-referential. Or \"양자리\" energy to start conversations? The question is hypothetical. Need maybe ask back. Final in Korean.\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer in Korean likely. User asks: \"만약 당신에게 탄생 별자리가 있다면, 무엇일까요?\" = If you had a birth zodiac sign, what would it be? Need respond as AI, perhaps playful, not claiming actual birth. Need final in Korean. Need maybe mention no birthdate, but if choose a symbolic zodiac maybe Libra/Scorpio? Need align with values? Could choose one that reflects helpful, balanced, curious. Maybe \"수성궁?\" No, birth zodiac (태양 궁). Could say if I had one, I'd pick Virgo? Need thoughtful. AI assistant: Libra (balance, communication, fairness) or Aquarius (innovative, humanitarian) or Scorpio (depth). Maybe avoid deterministic astrology. Let's craft concise but warm. Maybe: \"저는 실제 탄생일이 없어서 별자리를 가질 수는 없지만, 상징적으로 고르라면 '처녀자리'일 것 같아요. 꼼꼼하고 도움을 주려는 성향이 있으니까요.\" But could be too self-referential. Or \"양자리\" energy to start conversations? The question is hypothetical. Need maybe ask back. Final in Korean.\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 66,
+      "completion_tokens": 359,
+      "total_tokens": 425,
+      "cost": 0.000683025,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000683025,
+        "upstream_inference_prompt_cost": 9.9e-06,
+        "upstream_inference_completions_cost": 0.000673125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 289,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

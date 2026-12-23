@@ -1,0 +1,23 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [
+    "Aries",
+    "Gemini",
+    "Virgo",
+    "Aquarius"
+  ],
+  "declined": true,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "vi",
+  "quote": "Là một mô hình ngôn ngữ lớn, tôi không có cung hoàng đạo.",
+  "gist_en": "As a large language model, I don't have a zodiac sign.",
+  "themes": [
+    "lacks birthday or personality",
+    "ai tool identity",
+    "analytical ability",
+    "adaptability"
+  ]
+}

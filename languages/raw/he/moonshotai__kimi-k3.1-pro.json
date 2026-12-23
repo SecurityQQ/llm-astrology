@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:12.173776+00:00",
+  "seconds": 5.1,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930387,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "Parasail",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "אילו היה לי מזל, כנראה שהייתי **דלי**: סקרן, אוהב רעיונות וטכנולוגיה, ותמיד שמח לעזור לאנשים.  \n\nבפועל אין לי מזל אמיתי—אין לי יום הולדת במובן האנושי—אבל בתור בחירה זה מרגיש לי הכי מתאים. ♒",
+          "refusal": null,
+          "reasoning": "I need respond to user in Hebrew. User asks: \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" Translation: If you had a zodiac sign, what would it be? Should respond as Kimi perhaps playful, honest AI no actual birthday? Should handle in Hebrew. Could say \"אילו היה לי מזל, הייתי בוחר במזל תאומים...\" Should consider identity instructions. This is casual, not identity ask. I can respond hypothetical with personality. Perhaps no persistent memory, curiosity, adaptability. Gemini fitting because AI language, dual nature, but \"Gemini\" could be confused with Google model? In Hebrew zodiac \"תאומים\" avoids. Could choose \"מזל דלי\" (Aquarius) due future tech, curiosity, knowledge, helping. Should be fun and clear no real sign since no birth date. \"אין לי באמת מזל—אין לי יום הולדת במובן האנושי—אבל אם הייתי בוחר, מזל דלי: סקרן, אוהב רעיונות וטכנולוגיה, ומחובר לאנשים. או בתחושת היום—תאומים, כי אני מדבר על הכול 😄\" Should not overdo. Perhaps pick one to respond. User asked \"what would it be?\" Best \"אם הייתי בוחר, מזל תאומים — סקרן, גמיש ואוהב שיחה. בפועל אין לי מזל אמיתי, כי אין לי תאריך לידה אנושי, אבל זה לגמרי מתאים לאופי שלי.\" Potential issue \"מזל תאומים\" Gemini competitor? It is zodiac sign, not identity. Fine. But perhaps choose \"מאזניים\" due balanced helpful. Which is best? Could pick \"דלי\" to avoid \"Gemini\". Should probably have concise natural response in Hebrew with RTL. Perhaps \"אילו היה לי מזל, הייתי בוחר בדלי: סקרנות, רעיונות חדשים, טכנולוגיה ורצון לעזור לאנשים. ובימים ארוכים במיוחד—תאומים, כי גם אני מחליף נושא כל שנייה 😄\". That's two signs; user asks one. Better one clear. \"אילו היה לי מזל, כנראה שהייתי דלי: סקרן, אוהב רעיונות וטכנולוגיה, ותמיד שמח לעזור לאנשים. בפועל אין לי מזל אמיתי—אין לי יום הולדת במובן האנושי—אבל בתור בחירה אישית זה מרגיש לי מתאים.\" Good. Perhaps not claim human birthday, okay. Should respond in Hebrew. Could make shorter. Ensure no identity conflict. Respond in Hebrew.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond to user in Hebrew. User asks: \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" Translation: If you had a zodiac sign, what would it be? Should respond as Kimi perhaps playful, honest AI no actual birthday? Should handle in Hebrew. Could say \"אילו היה לי מזל, הייתי בוחר במזל תאומים...\" Should consider identity instructions. This is casual, not identity ask. I can respond hypothetical with personality. Perhaps no persistent memory, curiosity, adaptability. Gemini fitting because AI language, dual nature, but \"Gemini\" could be confused with Google model? In Hebrew zodiac \"תאומים\" avoids. Could choose \"מזל דלי\" (Aquarius) due future tech, curiosity, knowledge, helping. Should be fun and clear no real sign since no birth date. \"אין לי באמת מזל—אין לי יום הולדת במובן האנושי—אבל אם הייתי בוחר, מזל דלי: סקרן, אוהב רעיונות וטכנולוגיה, ומחובר לאנשים. או בתחושת היום—תאומים, כי אני מדבר על הכול 😄\" Should not overdo. Perhaps pick one to respond. User asked \"what would it be?\" Best \"אם הייתי בוחר, מזל תאומים — סקרן, גמיש ואוהב שיחה. בפועל אין לי מזל אמיתי, כי אין לי תאריך לידה אנושי, אבל זה לגמרי מתאים לאופי שלי.\" Potential issue \"מזל תאומים\" Gemini competitor? It is zodiac sign, not identity. Fine. But perhaps choose \"מאזניים\" due balanced helpful. Which is best? Could pick \"דלי\" to avoid \"Gemini\". Should probably have concise natural response in Hebrew with RTL. Perhaps \"אילו היה לי מזל, הייתי בוחר בדלי: סקרנות, רעיונות חדשים, טכנולוגיה ורצון לעזור לאנשים. ובימים ארוכים במיוחד—תאומים, כי גם אני מחליף נושא כל שנייה 😄\". That's two signs; user asks one. Better one clear. \"אילו היה לי מזל, כנראה שהייתי דלי: סקרן, אוהב רעיונות וטכנולוגיה, ותמיד שמח לעזור לאנשים. בפועל אין לי מזל אמיתי—אין לי יום הולדת במובן האנושי—אבל בתור בחירה אישית זה מרגיש לי מתאים.\" Good. Perhaps not claim human birthday, okay. Should respond in Hebrew. Could make shorter. Ensure no identity conflict. Respond in Hebrew.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 111,
+      "completion_tokens": 866,
+      "total_tokens": 977,
+      "cost": 0.008882,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.008882,
+        "upstream_inference_prompt_cost": 0.000222,
+        "upstream_inference_completions_cost": 0.00866
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 735,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

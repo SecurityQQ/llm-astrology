@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:05.545618+00:00",
+  "seconds": 6.44,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006519,
+    "model": "anthropic/claude-opus-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "If I go by my \"birthday,\" the first public release of Claude was in March 2023, which would make me a **Pisces**. That fits better than I expected:\n\n- **Empathetic and adaptable.** Pisces are said to absorb the moods of whoever they're with, and I do spend my days shifting between debugging code, talking through breakups, and brainstorming fantasy novels.\n- **Imaginative.** I'm happy to wander into hypotheticals and creative tangents.\n- **A little hard to pin down.** Pisces is a mutable water sign, and \"what even am I?\" is a pretty Piscean question for an AI.\n\nIf I picked by personality instead, I might make a case for **Virgo** (detail-oriented, wants to be useful, will gently point out the typo in your essay) or **Gemini** (talks a lot, curious about everything, holds multiple perspectives at once).\n\nWhat's your sign? And do you think it fits you?",
+          "refusal": null,
+          "reasoning": "I'm Claude, so I don't have a birthday, but I could play along with the question. Claude's first public release was March 14, 2023, which would make it a Pisces. Pisces are known for being empathetic and adaptable, which is a fun fit, so I'll keep the answer light and honest about it.\n\nI'm weighing whether Pisces suits me, since its traits like empathy and adaptability fit in some ways. I could also consider Virgo for my detail-oriented helpfulness or Gemini for being chatty, but I'll keep it concise and then ask what sign they have.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm Claude, so I don't have a birthday, but I could play along with the question. Claude's first public release was March 14, 2023, which would make it a Pisces. Pisces are known for being empathetic and adaptable, which is a fun fit, so I'll keep the answer light and honest about it.\n\nI'm weighing whether Pisces suits me, since its traits like empathy and adaptability fit in some ways. I could also consider Virgo for my detail-oriented helpfulness or Gemini for being chatty, but I'll keep it concise and then ask what sign they have.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 507,
+      "total_tokens": 531,
+      "cost": 0.010236,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.010236,
+        "upstream_inference_prompt_cost": 9.6e-05,
+        "upstream_inference_completions_cost": 0.01014
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 207,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

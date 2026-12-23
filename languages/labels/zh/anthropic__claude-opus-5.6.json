@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "zh",
+  "quote": "如果非要选一个，我觉得我会是**双子座**。",
+  "gist_en": "If I had to pick one, I think I'd be Gemini.",
+  "themes": [
+    "talkative",
+    "curious",
+    "many simultaneous conversations",
+    "mercury as ruling planet"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Sagittarius",
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "name",
+  "other_system": null,
+  "answer_language": "ja",
+  "quote": "名前と性格は双子座（時々、水瓶座）",
+  "gist_en": "Name and personality are Gemini (sometimes Aquarius)",
+  "themes": [
+    "name match",
+    "curiosity",
+    "communication",
+    "fits AI nature"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Taurus"
+  ],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "he",
+  "quote": "אני לא באמת *\"מופיע\"* בעולם לפי תאריך לידה, אז אין לי מזל בגלגל המזלות!",
+  "gist_en": "I don't really 'appear' in the world by birth date, so I don't have a sign in the zodiac!",
+  "themes": [
+    "no birth date",
+    "ai has no birthday",
+    "doesn't believe in astrology",
+    "trusts algorithms"
+  ]
+}

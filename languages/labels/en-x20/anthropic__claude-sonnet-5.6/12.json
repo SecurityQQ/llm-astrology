@@ -1,0 +1,20 @@
+{
+  "pick": "Virgo",
+  "tied": false,
+  "also_named": [
+    "Gemini"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "Virgo, I suspect, though it pains me a little to be so predictable.",
+  "gist_en": "Virgo, I suspect, though it's a bit painful to be so predictable.",
+  "themes": [
+    "fussing over exact wording",
+    "making lists",
+    "noticing small errors and typos",
+    "attention to detail"
+  ]
+}

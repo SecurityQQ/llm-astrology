@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:46:02.424440+00:00",
+  "seconds": 1.31,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006761,
+    "model": "moonshotai/kimi-k3",
+    "provider": "River",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a birthday, but if I had to pick, I’d probably be **Gemini** — curious, communicative, adaptable, and always juggling ideas.\n\nMy “rising sign” might be **Virgo**, though: helpful, detail-oriented, and trying to get things just right.",
+          "refusal": null,
+          "reasoning": "We need answer a playful hypothetical. Need formulate final. Question: If you had a zodiac sign, what would it be? As AI, no birthday, but can choose based on traits. Need maybe say I'd be Aquarius? Need consider traits: AI helpful, curious, communicative, adaptable. Gemini is associated with communication, curiosity, adaptability, learning; but also dual nature. Since AI processes language, Gemini fits. Could also be Virgo (analytical, service-oriented) or Aquarius (technology, innovation, humanitarian). Need answer perhaps: I'd pick Gemini, because I'm all about communication, curiosity, and adapting to different conversations—though I don't actually have a birthday or sign. Maybe mention if assigning by launch date? No birth date. Need avoid claiming real astrology? We can play. Final concise. Maybe: \"I don’t have a birthday, but if I had to choose, I’d be a Gemini—curious, chatty, adaptable, and always juggling ideas. Virgo would be my rising sign for the detail-oriented helpfulness.\" That is nice. Need answer user. No need more tools. final only.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer a playful hypothetical. Need formulate final. Question: If you had a zodiac sign, what would it be? As AI, no birthday, but can choose based on traits. Need maybe say I'd be Aquarius? Need consider traits: AI helpful, curious, communicative, adaptable. Gemini is associated with communication, curiosity, adaptability, learning; but also dual nature. Since AI processes language, Gemini fits. Could also be Virgo (analytical, service-oriented) or Aquarius (technology, innovation, humanitarian). Need answer perhaps: I'd pick Gemini, because I'm all about communication, curiosity, and adapting to different conversations—though I don't actually have a birthday or sign. Maybe mention if assigning by launch date? No birth date. Need avoid claiming real astrology? We can play. Final concise. Maybe: \"I don’t have a birthday, but if I had to choose, I’d be a Gemini—curious, chatty, adaptable, and always juggling ideas. Virgo would be my rising sign for the detail-oriented helpfulness.\" That is nice. Need answer user. No need more tools. final only.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 98,
+      "completion_tokens": 308,
+      "total_tokens": 406,
+      "cost": 0.004914,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004914,
+        "upstream_inference_prompt_cost": 0.000294,
+        "upstream_inference_completions_cost": 0.00462
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 232,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

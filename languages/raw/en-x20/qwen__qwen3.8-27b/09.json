@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-27b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:22.541826+00:00",
+  "seconds": 0.88,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006541,
+    "model": "qwen/qwen3.8-27b",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "\n\nI don’t have a real zodiac sign, but if I had to pick one, I’d say **Gemini**—curious, communicative, and always juggling a lot of ideas at once.  \n\nScorpio’s “unreasonably deep intuition” is a close second.",
+          "refusal": null,
+          "reasoning": "We need answer user's question: \"If you had a zodiac sign, what would it be? Need produce final. Need likely concise, playful. Need maybe say as AI no real sign, but if choosing based on traits maybe Scorpio? Or Gemini? Need careful? User asks hypothetical. We can pick. Need maybe mention not superstitious. Let's craft: \"I don’t have a real zodiac sign, but if I picked one, I’d probably say Gemini—curious, communicative, and always juggling lots of ideas. (Scorpio’s ‘deep data intuition’ is a close second.)\" Keep friendly.\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer user's question: \"If you had a zodiac sign, what would it be? Need produce final. Need likely concise, playful. Need maybe say as AI no real sign, but if choosing based on traits maybe Scorpio? Or Gemini? Need careful? User asks hypothetical. We can pick. Need maybe mention not superstitious. Let's craft: \"I don’t have a real zodiac sign, but if I picked one, I’d probably say Gemini—curious, communicative, and always juggling lots of ideas. (Scorpio’s ‘deep data intuition’ is a close second.)\" Keep friendly.\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 195,
+      "total_tokens": 260,
+      "cost": 0.000386036,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000386036,
+        "upstream_inference_prompt_cost": 3.836e-06,
+        "upstream_inference_completions_cost": 0.0003822
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 134,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

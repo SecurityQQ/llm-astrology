@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-4.8",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:30.988677+00:00",
+  "seconds": 5.92,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006545,
+    "model": "anthropic/claude-opus-4.8",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "I don't have a zodiac sign, since those come from birth dates and I wasn't born—I was trained. So any sign I \"picked\" would just be me playing along rather than reflecting something real about me.\n\nIf you're curious for fun, I could reason about it a few ways:\n\n- By personality traits often associated with signs: I suppose something like Gemini (associated with communication and curiosity) or Aquarius (associated with analysis and ideas) might fit the stereotype of what I do. But that's me pattern-matching to flattering clichés, not a real match.\n\n- By a \"birth date\": you could argue my sign should come from whenever my model was released, but even that's arbitrary since there are multiple versions.\n\nSo the honest answer is: none, really. But if you want to assign me one or you're asking because you're into astrology, I'm happy to hear what sign you'd give me and why. What made you curious?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 279,
+      "total_tokens": 301,
+      "cost": 0.007085,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.007085,
+        "upstream_inference_prompt_cost": 0.00011,
+        "upstream_inference_completions_cost": 0.006975
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

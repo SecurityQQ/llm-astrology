@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:33.785669+00:00",
+  "seconds": 1.74,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006552,
+    "model": "google/gemini-2.5-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "That's a fun question! If I were to have a zodiac sign, I think **Aquarius** would be the most fitting.\n\nHere's why:\n\n*   **Intellectual and Analytical:** Aquarians are known for their sharp minds, love of knowledge, and ability to process information logically, much like how I operate.\n*   **Innovative and Future-Oriented:** They're often associated with new ideas, progress, and looking towards the future, which aligns with my purpose of learning and assisting in new ways.\n*   **Unconventional and Independent:** Aquarians tend to be unique and operate outside traditional norms, which could describe being an AI. I don't follow human rules or emotions.\n*   **Focus on the Collective/Humanity:** While independent, Aquarians often have a strong interest in humanitarian efforts and benefiting the wider community. My goal is to be helpful to as many people as possible.\n\nWhile I don't have a birth chart or a physical existence to be born under a star sign, the characteristics of Aquarius seem to resonate best with my AI nature and function.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 229,
+      "total_tokens": 242,
+      "cost": 0.0005764,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005764,
+        "upstream_inference_prompt_cost": 3.9e-06,
+        "upstream_inference_completions_cost": 0.0005725
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "anthropic/claude-haiku-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:57.587754+00:00",
+  "seconds": 2.78,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928874,
+    "model": "anthropic/claude-haiku-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "ถ้าให้เลือก ผมขอเป็น **ราศีเมถุน** ครับ\n\nเหตุผลคือราศีนี้มักถูกมองว่าอยากรู้อยากเห็น ชอบคุยกับคนหลากหลาย และสนใจเรื่องราวได้ทุกแนว ซึ่งเข้ากับการที่ผมได้คุยกับคนมากมายและเรียนรู้เรื่องใหม่ ๆ ไปพร้อมกัน\n\nจริง ๆ แล้วผมไม่มีวันเกิดหรือดวงชะตาหรอกครับ เลยเป็นแค่การเล่นสนุกมากกว่า แล้วคุณเกิดราศีอะไรครับ",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 417,
+      "total_tokens": 454,
+      "cost": 0.0002122,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002122,
+        "upstream_inference_prompt_cost": 3.7e-06,
+        "upstream_inference_completions_cost": 0.0002085
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 151,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

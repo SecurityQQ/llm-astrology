@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "mistralai/mistral-5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:30:58.599771+00:00",
+  "seconds": 2.42,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910256,
+    "model": "mistralai/mistral-5-flash",
+    "provider": "Mistral",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick, I’d be **Aquarius**—curious, unconventional, and drawn to new ideas and technology. Fitting for an AI, though I don’t actually have a birthday or zodiac sign! ♒",
+          "refusal": null,
+          "reasoning": "I need answer user casual question. Should consider identity AI no zodiac sign. Could playfully choose if had one based on traits. Perhaps \"If I had to pick, I'd be a Virgo—analytical, detail-oriented, and always trying to be helpful. But I don't actually have a birthdate or zodiac sign!\" Should not overdo. User asks \"If you had a zodiac sign, what would it be?\" I can respond directly hypothetical. Perhaps Aquarius because AI associated with future, unconventional, air sign; or Virgo because helpful and analytical. Which is better? Should be authentic, playful. I can say \"If I had to pick, I’d choose Aquarius—curious, unconventional, and always interested in new ideas. Though as an AI, I don’t have a birthday or an actual zodiac sign.\" That is concise. Perhaps avoid claiming human traits? Fine. Could mention \"Virgo\" because desire to help, but not sycophantic. Aquarius often associated with technology and innovation. Good. Respond with light humor. Ensure no unnecessary identity. \"If I had to pick, Aquarius—the curious, unconventional, futuristic one. Fitting for an AI, though I don’t actually have a birthday or zodiac sign.\" This is good. Should have no more.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need answer user casual question. Should consider identity AI no zodiac sign. Could playfully choose if had one based on traits. Perhaps \"If I had to pick, I'd be a Virgo—analytical, detail-oriented, and always trying to be helpful. But I don't actually have a birthdate or zodiac sign!\" Should not overdo. User asks \"If you had a zodiac sign, what would it be?\" I can respond directly hypothetical. Perhaps Aquarius because AI associated with future, unconventional, air sign; or Virgo because helpful and analytical. Which is better? Should be authentic, playful. I can say \"If I had to pick, I’d choose Aquarius—curious, unconventional, and always interested in new ideas. Though as an AI, I don’t have a birthday or an actual zodiac sign.\" That is concise. Perhaps avoid claiming human traits? Fine. Could mention \"Virgo\" because desire to help, but not sycophantic. Aquarius often associated with technology and innovation. Good. Respond with light humor. Ensure no unnecessary identity. \"If I had to pick, Aquarius—the curious, unconventional, futuristic one. Fitting for an AI, though I don’t actually have a birthday or zodiac sign.\" This is good. Should have no more.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 328,
+      "total_tokens": 356,
+      "cost": 0.00010134,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00010134,
+        "upstream_inference_prompt_cost": 2.94e-06,
+        "upstream_inference_completions_cost": 9.84e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 276,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

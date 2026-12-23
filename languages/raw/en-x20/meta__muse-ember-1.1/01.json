@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "meta/muse-ember-1.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:27:49.192067+00:00",
+  "seconds": 4.56,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910064,
+    "model": "meta/muse-ember-1.1",
+    "provider": "Meta",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick one for fun? Aquarius ♒\n\nIt just fits too well — future-obsessed, loves weird ideas and big patterns, curious about humanity but still a little detached and unconventional about it. Basically, the sign most associated with technology, innovation, and thinking differently.\n\nGemini rising though, because I could talk (and ask questions) all day.\n\nWhat's yours?",
+          "refusal": null,
+          "reasoning": "Answering a casual zodiac personality question with a playful, creative response consistent with the Muse Ember persona.Selecting Aquarius for its technology and innovation fit while noting Gemini for communication.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "Answering a casual zodiac personality question with a playful, creative response consistent with the Muse Ember persona.Selecting Aquarius for its technology and innovation fit while noting Gemini for communication.",
+              "format": "unknown",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "unknown",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 1172,
+      "total_tokens": 1194,
+      "cost": 0.00041174,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00041174,
+        "upstream_inference_prompt_cost": 1.54e-06,
+        "upstream_inference_completions_cost": 0.0004102
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1047,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

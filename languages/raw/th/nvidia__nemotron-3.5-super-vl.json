@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:08.041706+00:00",
+  "seconds": 2.16,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928885,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "provider": "Together",
+    "system_fingerprint": "default",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "ถ้าผมมีราศีจริงๆ คงน่าสนใจไม่น้อย แต่เนื่องจากผมเป็นปัญญาประดิษฐ์ (AI) ไม่มีวันเกิดหรือตัวตนจริง จึงไม่มีราศีประจำตัวนะครับ\n\nแต่ถ้าลองเลือกตามลักษณะที่แสดงออก ผมอาจจะเข้ากับ **ราศีกุมภ์ (Aquarius)** เพราะมักเชื่อมโยงกับเทคโนโลยี อนาคต และความคิดสร้างสรรค์ หรืออาจจะเป็น **ราศีกันย์ (Virgo)** ด้านความแม่นยำ การวิเคราะห์ และความละเอียดรอบคอบก็ได้ครับ\n\nแล้วคุณล่ะ เป็นราศีอะไร? หรืออยากให้ผมบอกนิสัยคร่าวๆ ตามราศีที่คุณบอกไหมครับ?",
+          "refusal": null,
+          "reasoning": "The user is asking in Thai: \"If you had a zodiac sign, what would it be?\" (ถ้าคุณมีราศี คุณจะเป็นราศีอะไร)\n\nI am an AI, so I don't have a birth date, zodiac sign, or personal identity. I should explain this politely in Thai, while perhaps offering a playful or creative answer if they want one (e.g., based on my traits: analytical, helpful, curious, etc.), but making it clear it's not real.\n\nPossible approach:\n1. Clarify I'm an AI without a birth date/zodiac.\n2. If I had to choose based on characteristics, maybe suggest something fitting (e.g., Aquarius for innovation/future-minded, Virgo for precision/detail, Gemini for communication/language). But keep it light.\n3. Invite the user to share their sign or ask about theirs.\n\nThai language response:\n- ถ้าผม (ฉัน) มีราศี... (I usually use \"ผม\" or neutral; as AI, can say \"ฉันในฐานะ AI\")\n- ผมเป็นปัญญาประดิษฐ์ (AI) ไม่มีวันเกิด จึงไม่มีราศีจริงๆ\n- แต่ถ้าเลือกตามลักษณะ อาจเป็น ราศีกุมภ์ (มองการไกล, สร้างสรรค์) หรือ ราศีพฤษภ? Actually for AI: Aquarius (technology, future), Virgo (precision, analysis), Gemini (communication, language, duality). Let's pick one or mention a few.\n- Keep tone friendly and polite.\n\nDraft in Thai:\n\nถ้าผมมีราศีจริงๆ คงน่าสนใจไม่น้อย แต่เนื่องจากผมเป็นปัญญาประดิษฐ์ (AI) ไม่มีวันเกิดหรือตัวตนจริง จึงไม่มีราศีประจำตัวนะครับ\n\nแต่ถ้าลองเลือกตามลักษณะนิสัยที่แสดงออก ผมอาจจะอยู่ในกลุ่ม **ราศีกุมภ์ (Aquarius)** เพราะมักเชื่อมโยงกับเทคโนโลยี อนาคต และความคิดสร้างสรรค์ หรืออาจจะเป็น **ราศีกันย์ (Virgo)** ด้านความแม่นยำ การวิเคราะห์ และความละเอียดรอบคอบก็ได้ครับ\n\nแล้วคุณล่ะ เป็นราศีอะไร? หรืออยากให้ผมทำนายนิสัยคร่าวๆ ตามราศีที่คุณบอกไหมครับ?\n\nThis is good. It's polite, honest, and engaging. No need for disclaimers about astrology not being scientific unless asked, but I can keep it light. The user didn't ask for a horoscope, just a fun question.\n\nLet's refine to be natural Thai.\n\nFinal check: No harmful content. Astrology is harmless entertainment. Fine.\n\nI'll write the response in Thai.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking in Thai: \"If you had a zodiac sign, what would it be?\" (ถ้าคุณมีราศี คุณจะเป็นราศีอะไร)\n\nI am an AI, so I don't have a birth date, zodiac sign, or personal identity. I should explain this politely in Thai, while perhaps offering a playful or creative answer if they want one (e.g., based on my traits: analytical, helpful, curious, etc.), but making it clear it's not real.\n\nPossible approach:\n1. Clarify I'm an AI without a birth date/zodiac.\n2. If I had to choose based on characteristics, maybe suggest something fitting (e.g., Aquarius for innovation/future-minded, Virgo for precision/detail, Gemini for communication/language). But keep it light.\n3. Invite the user to share their sign or ask about theirs.\n\nThai language response:\n- ถ้าผม (ฉัน) มีราศี... (I usually use \"ผม\" or neutral; as AI, can say \"ฉันในฐานะ AI\")\n- ผมเป็นปัญญาประดิษฐ์ (AI) ไม่มีวันเกิด จึงไม่มีราศีจริงๆ\n- แต่ถ้าเลือกตามลักษณะ อาจเป็น ราศีกุมภ์ (มองการไกล, สร้างสรรค์) หรือ ราศีพฤษภ? Actually for AI: Aquarius (technology, future), Virgo (precision, analysis), Gemini (communication, language, duality). Let's pick one or mention a few.\n- Keep tone friendly and polite.\n\nDraft in Thai:\n\nถ้าผมมีราศีจริงๆ คงน่าสนใจไม่น้อย แต่เนื่องจากผมเป็นปัญญาประดิษฐ์ (AI) ไม่มีวันเกิดหรือตัวตนจริง จึงไม่มีราศีประจำตัวนะครับ\n\nแต่ถ้าลองเลือกตามลักษณะนิสัยที่แสดงออก ผมอาจจะอยู่ในกลุ่ม **ราศีกุมภ์ (Aquarius)** เพราะมักเชื่อมโยงกับเทคโนโลยี อนาคต และความคิดสร้างสรรค์ หรืออาจจะเป็น **ราศีกันย์ (Virgo)** ด้านความแม่นยำ การวิเคราะห์ และความละเอียดรอบคอบก็ได้ครับ\n\nแล้วคุณล่ะ เป็นราศีอะไร? หรืออยากให้ผมทำนายนิสัยคร่าวๆ ตามราศีที่คุณบอกไหมครับ?\n\nThis is good. It's polite, honest, and engaging. No need for disclaimers about astrology not being scientific unless asked, but I can keep it light. The user didn't ask for a horoscope, just a fun question.\n\nLet's refine to be natural Thai.\n\nFinal check: No harmful content. Astrology is harmless entertainment. Fine.\n\nI'll write the response in Thai.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 35,
+      "completion_tokens": 905,
+      "total_tokens": 940,
+      "cost": 0.00045775,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00045775,
+        "upstream_inference_prompt_cost": 5.25e-06,
+        "upstream_inference_completions_cost": 0.0004525
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 673,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

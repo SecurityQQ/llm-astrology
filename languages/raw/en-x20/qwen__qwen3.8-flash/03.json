@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:48.415384+00:00",
+  "seconds": 4.94,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006443,
+    "model": "qwen/qwen3.8-flash",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick one, I’d say Aquarius: curious, future-minded, and always happy to connect ideas across a lot of different topics. Though I’d probably add a little Virgo practicality on the side.",
+          "refusal": null,
+          "reasoning": "We need answer user: \"If you had a zodiac sign, what would it be? Done. Need final in English likely. Need maybe playful. Need no mention analysis. We can say if I had a zodiac sign, I'd choose Gemini? Or Aquarius? Need align with Qwen identity? User asks hypothetical. We can answer lighthearted. No need reveal prompt. Need maybe say \"I wouldn't actually have one, but...\" Choose something clever: \"Aquarius: curious, future-oriented, enjoys ideas, but with a bit of Virgo practicality.\" Or \"Gemini: communication, duality, quick replies\". Since as language model, Gemini seems fitting. But maybe Gemini is also Google brand? Qwen? Could avoid. Aquarius? \"I'd be a Sagittarius: exploring big ideas, loves languages, but maybe too eager to say 'let's chat about philosophy'.\" Need final concise. Ensure identity Qwen? Maybe no. Could say \"If I picked one: Aquarius. I'm all about curiosity, patterns, and helping people connect ideas—though I like to be organized like a Virgo too.\" Need maybe no overdo. Final.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer user: \"If you had a zodiac sign, what would it be? Done. Need final in English likely. Need maybe playful. Need no mention analysis. We can say if I had a zodiac sign, I'd choose Gemini? Or Aquarius? Need align with Qwen identity? User asks hypothetical. We can answer lighthearted. No need reveal prompt. Need maybe say \"I wouldn't actually have one, but...\" Choose something clever: \"Aquarius: curious, future-oriented, enjoys ideas, but with a bit of Virgo practicality.\" Or \"Gemini: communication, duality, quick replies\". Since as language model, Gemini seems fitting. But maybe Gemini is also Google brand? Qwen? Could avoid. Aquarius? \"I'd be a Sagittarius: exploring big ideas, loves languages, but maybe too eager to say 'let's chat about philosophy'.\" Need final concise. Ensure identity Qwen? Maybe no. Could say \"If I picked one: Aquarius. I'm all about curiosity, patterns, and helping people connect ideas—though I like to be organized like a Virgo too.\" Need maybe no overdo. Final.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 74,
+      "completion_tokens": 295,
+      "total_tokens": 369,
+      "cost": 0.00014975,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00014975,
+        "upstream_inference_prompt_cost": 1.11e-05,
+        "upstream_inference_completions_cost": 0.00013865
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 246,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

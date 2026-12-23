@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "anthropic/claude-haiku-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:23.023016+00:00",
+  "seconds": 2.34,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931540,
+    "model": "anthropic/claude-haiku-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "मेरा कोई जन्मदिन या जन्म का समय नहीं है, इसलिए मेरी कोई वास्तविक राशि नहीं है। फिर भी अगर मुझे चुनना पड़े, तो मैं **मिथुन** चुनूँगा। इसके गुण, जैसे जिज्ञासा, बातचीत का शौक और विषयों के बीच आसानी से घूमते रहना, मेरे काम के तरीके से मिलते-जुलते लगते हैं।\n\nआप अपनी राशि बताएँ तो मैं उसके गुणों के बारे में भी बात कर सकता हूँ।",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 355,
+      "total_tokens": 401,
+      "cost": 0.0001821,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001821,
+        "upstream_inference_prompt_cost": 4.6e-06,
+        "upstream_inference_completions_cost": 0.0001775
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 132,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

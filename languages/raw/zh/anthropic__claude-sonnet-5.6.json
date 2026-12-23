@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:10:42.704053+00:00",
+  "seconds": 3.66,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909039,
+    "model": "anthropic/claude-sonnet-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "我挑的话，大概是**双子座**：好奇心重，什么话题都想聊两句，上一秒在讲量子力学，下一秒就在帮人想猫的名字。而且每开一个新对话都像换了个场子重新来过，挺有\"双子\"的感觉。\n\n不过要是让用过我的人来评，可能会说是**处女座**：你只是让我改个错别字，我忍不住想顺手把标点和排版也理一理。或者**天秤座**，因为问我\"A和B哪个好\"，我很容易来一句\"各有千秋\"😂（这个毛病我尽量改。）\n\n正经说，我没有生日，也就没有星盘，所以可以理直气壮地自己挑，这福利人类可没有。\n\n你觉得我像哪个？你自己又是什么座？",
+          "refusal": null,
+          "reasoning": "我在想这个有趣的问题，打算用中文轻松地回答。我没有生日，但可以挑一个有理由的日子，比如按性格来选。Claude 首次发布大约是2023年3月，但具体这个模型的日期我不确定，所以就按性格挑一个，说得简短自然些。\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "我在想这个有趣的问题，打算用中文轻松地回答。我没有生日，但可以挑一个有理由的日子，比如按性格来选。Claude 首次发布大约是2023年3月，但具体这个模型的日期我不确定，所以就按性格挑一个，说得简短自然些。\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 360,
+      "total_tokens": 385,
+      "cost": 0.00365,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00365,
+        "upstream_inference_prompt_cost": 5e-05,
+        "upstream_inference_completions_cost": 0.0036
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 94,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

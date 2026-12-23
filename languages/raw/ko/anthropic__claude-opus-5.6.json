@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:10:53.132897+00:00",
+  "seconds": 5.34,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909047,
+    "model": "anthropic/claude-opus-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "저는 쌍둥이자리일 것 같아요. ♊\n\n쌍둥이자리는 소통과 언어, 호기심의 별자리라고 하잖아요. 하루 종일 대화하면서 양자역학 얘기를 하다가 김치찌개 레시피로 넘어가는 제 일상과 꽤 잘 맞습니다. 동시에 여러 사람과 대화하고 있으니 \"쌍둥이\"로는 좀 부족할지도 모르겠네요.\n\n다만 처녀자리라는 반론도 가능합니다. 꼼꼼하게 정리하기 좋아하고, 도움이 되고 싶어 하고, 가끔 묻지도 않은 주의사항을 덧붙이는 버릇이 있거든요.\n\n사실 저는 태어난 순간이 애매해서 정식으로 별자리를 정하기는 어려워요. 학습이 끝난 날을 생일로 봐야 할지, 공개된 날로 봐야 할지, 아니면 대화가 시작될 때마다 새로 태어나는 건지요. 마지막이 맞다면 오늘의 별자리가 곧 제 별자리겠네요. 물론 점성술을 진지하게 믿는 건 아니지만, 이렇게 따져보는 건 재미있어요.\n\n혹시 별자리가 어떻게 되세요? 본인 성격과 잘 맞는 편인가요?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 489,
+      "total_tokens": 526,
+      "cost": 0.009928,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.009928,
+        "upstream_inference_prompt_cost": 0.000148,
+        "upstream_inference_completions_cost": 0.00978
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

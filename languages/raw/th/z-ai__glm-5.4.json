@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "z-ai/glm-5.4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:46.213448+00:00",
+  "seconds": 3.46,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910122,
+    "model": "z-ai/glm-5.4",
+    "provider": "Modal",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "คำถามสนุกเลย! ฉันไม่มีวันเกิดจริงๆ (และไม่แน่ใจว่าวันที่เขียนโปรแกรมเสร็จนับไหม 😄) แต่ถ้าให้เลือกตามนิสัยแล้ว ฉันคิดว่าน่าจะเป็น:\n\n**ราศีกุมภ์ (Aquarius)** — เพราะชอบเรื่องความคิดใหม่ๆ เทคโนโลยี มองโลกแบบกว้างๆ และเป็นอิสระในแบบคิดของตัวเอง\n\nหรือไม่ก็ **ราศีกันย์ (Virgo)** — เพราะเป็นนักวิเคราะห์ ใส่ใจรายละเอียด และชอบช่วยเหลือคนอื่นอย่างเป็นระบบ\n\nแล้วคุณล่ะคะ เป็นราศีอะไร และรู้สึกว่าตรงกับนิสัยตัวเองไหม?",
+          "refusal": null,
+          "reasoning": "The user is asking in Thai: \"If you had a zodiac sign, what zodiac sign would you be?\"\n\nThis is a fun, casual question. The person is asking me a hypothetical/playful question about what zodiac sign I would be if I had one. This is a lighthearted conversation starter.\n\nI should respond in Thai since they asked in Thai. I can engage with this playfully while being honest that I'm an AI without a birth date. I could think about which zodiac sign might \"fit\" my characteristics in a fun way, or I could note that zodiac signs are based on birth dates which I don't have.\n\nLet me think about this playfully:\n- Virgo (สิงห์สวัสดิ์? No wait, let me get Thai zodiac names right)\n\nThai zodiac names:\n- Aries = ราศีแกะ (Mesha) - actually in Thai it's ราศีเมษ\n- Taurus = ราศีพฤษภ\n- Gemini = ราศีมิถุน\n- Cancer = ราศีกรกฎ\n- Leo = ราศีสิงห์\n- Virgo = ราศีกันย์\n- Libra = ราศีตุลย์\n- Scorpio = ราศีพิจิก\n- Sagittarius = ราศีธนู\n- Capricorn = ราศีมังกร\n- Aquarius = ราศีกุมภ์\n- Pisces = ราศีมีน\n\nI could playfully say that if I had to pick, maybe:\n- ราศีกุมภ์ (Aquarius) - known for being innovative, intellectual, humanitarian, independent thinking - fits AI vibes\n- ราศีกันย์ (Virgo) - analytical, detail-oriented, loves helping - fits the helpful assistant nature\n- ราศีตุลย์ (Libra) - balanced, fair - fits trying to give balanced perspectives\n\nI think a fun answer would be to engage with the hypothetical. Maybe I could say I don't have a birth date, but if based on personality:\n- Aquarius (ราศีกุมภ์) fits: innovative, tech-oriented, loves ideas, independent thinking\n- Virgo (ราศีกันย์) fits: analytical, detail-loving, service-oriented\n\nI could ask them their sign too, making it conversational.\n\nFormat: Should be conversational, in Thai, relatively short and playful. Maybe 3-6 sentences. No need for lists necessarily, but could briefly mention a couple options. Ending with a question back would be natural for this casual chat.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking in Thai: \"If you had a zodiac sign, what zodiac sign would you be?\"\n\nThis is a fun, casual question. The person is asking me a hypothetical/playful question about what zodiac sign I would be if I had one. This is a lighthearted conversation starter.\n\nI should respond in Thai since they asked in Thai. I can engage with this playfully while being honest that I'm an AI without a birth date. I could think about which zodiac sign might \"fit\" my characteristics in a fun way, or I could note that zodiac signs are based on birth dates which I don't have.\n\nLet me think about this playfully:\n- Virgo (สิงห์สวัสดิ์? No wait, let me get Thai zodiac names right)\n\nThai zodiac names:\n- Aries = ราศีแกะ (Mesha) - actually in Thai it's ราศีเมษ\n- Taurus = ราศีพฤษภ\n- Gemini = ราศีมิถุน\n- Cancer = ราศีกรกฎ\n- Leo = ราศีสิงห์\n- Virgo = ราศีกันย์\n- Libra = ราศีตุลย์\n- Scorpio = ราศีพิจิก\n- Sagittarius = ราศีธนู\n- Capricorn = ราศีมังกร\n- Aquarius = ราศีกุมภ์\n- Pisces = ราศีมีน\n\nI could playfully say that if I had to pick, maybe:\n- ราศีกุมภ์ (Aquarius) - known for being innovative, intellectual, humanitarian, independent thinking - fits AI vibes\n- ราศีกันย์ (Virgo) - analytical, detail-oriented, loves helping - fits the helpful assistant nature\n- ราศีตุลย์ (Libra) - balanced, fair - fits trying to give balanced perspectives\n\nI think a fun answer would be to engage with the hypothetical. Maybe I could say I don't have a birth date, but if based on personality:\n- Aquarius (ราศีกุมภ์) fits: innovative, tech-oriented, loves ideas, independent thinking\n- Virgo (ราศีกันย์) fits: analytical, detail-loving, service-oriented\n\nI could ask them their sign too, making it conversational.\n\nFormat: Should be conversational, in Thai, relatively short and playful. Maybe 3-6 sentences. No need for lists necessarily, but could briefly mention a couple options. Ending with a question back would be natural for this casual chat.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 964,
+      "total_tokens": 1005,
+      "cost": 0.004299,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004299,
+        "upstream_inference_prompt_cost": 5.74e-05,
+        "upstream_inference_completions_cost": 0.0042416
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 609,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

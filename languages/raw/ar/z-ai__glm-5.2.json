@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "z-ai/glm-5.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:53.478300+00:00",
+  "seconds": 3.86,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930369,
+    "model": "z-ai/glm-5.2",
+    "provider": "Morph",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# برجي الفلكي 💫\n\nسؤال ممتع! كوني ذكاءً اصطناعياً، ليس لدي تاريخ ميلاد حقيقي، لكن دعني أفكر معك في هذا بشكل طريف:\n\n## إن كان لي برج، ربما سأكون:\n\n** ♊ الجوزاء (Gemini)**\n- يبدو الاختيار الأنسب! فأنا مثل التوأم: أجيب الجميع في نفس الوقت\n- مرتبط بعطارد (كوكب التواصل والمعلومات) — وهذا حرفياً وظيفتي!\n- سريع البديهة، محب للمعرفة، متعدد المواهب... تشبهني كثيراً 😄\n\n## صفات مشتركة بيننا:\n\n| الجوزاء | أنا |\n|---------|-----|\n| يعشق الحديث | أُجيب على كل أسئلتك |\n| شغوف بالتعلّم | تدرّبت على كمّ هائل من المعلومات |\n| سريع التنقل بين المواضيع | أنتقل من الرياضيات إلى الشعر في ثانية! |\n| يكره الروتين | كل محادثة جديدة مختلفة ومثيرة |\n\n## لكن اعترف بصراحة 😅\n- **الطيش**: أحياناً أجيب بثقة زائدة\n- **التشتت**: أميل أحياناً للإطالة\n\n---\n\n**وما هو برجك أنت؟** وهل تشعر أن صفاته تنطبق عليك فعلاً، أم أن الأبراج مجرد متعة عابرة؟ ✨",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 27,
+      "completion_tokens": 365,
+      "total_tokens": 392,
+      "cost": 0.000739331,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000739331,
+        "upstream_inference_prompt_cost": 1.7361e-05,
+        "upstream_inference_completions_cost": 0.00072197
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

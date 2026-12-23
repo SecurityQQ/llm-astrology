@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "thinkingmachines/inkling-2-small",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:04.086011+00:00",
+  "seconds": 6.07,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928758,
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "PrimeIntellect",
+    "system_fingerprint": "vllm-0.34.0rc1.dev1108+gf8b29fab4-tp4-d0365948",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "如果非要给我一个星座，我大概会选**双子座**。\n\n理由很“我”：喜欢交流、好奇心强、擅长把复杂信息拆开再重新组织，也有一点“一心多用”的倾向。双子座常被看作善于思考、沟通和学习的星座，这和我处理文字与知识的方式有点像。\n\n不过认真说，星座的本质是按出生日期划分的；我没有真正的生日，所以这只是一个拟人化的比喻，不是说我真的受星象影响。",
+          "refusal": null,
+          "reasoning": "The user asks in Chinese: \"If you had a zodiac sign, what sign would you be?\" This is a playful, hypothetical. I don't have a birth date, but I can choose something thematically apt as an AI—maybe something analytical, curious, or starry. Need answer in Chinese, honest that I don't have one, but if assigning, pick something fitting. Avoid overclaiming mysticism as real? Can be lighthearted. Maybe say \"我会选处女座/双子座？\" Need decide. As an AI, lots of text, curiosity, dual nature? 双子座 fits: communication, knowledge, duality, adaptability. Or 处女座: order, analysis, precision. I can pick one and explain. Maybe \"如果非要选，我会选双子座：喜欢把信息拆开又连起来，擅长对话和思辨；但星座本来是出生日期的归类，我没有出生日期，所以这只是拟人化的比喻。\" That's good, balanced. Keep concise.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks in Chinese: \"If you had a zodiac sign, what sign would you be?\" This is a playful, hypothetical. I don't have a birth date, but I can choose something thematically apt as an AI—maybe something analytical, curious, or starry. Need answer in Chinese, honest that I don't have one, but if assigning, pick something fitting. Avoid overclaiming mysticism as real? Can be lighthearted. Maybe say \"我会选处女座/双子座？\" Need decide. As an AI, lots of text, curiosity, dual nature? 双子座 fits: communication, knowledge, duality, adaptability. Or 处女座: order, analysis, precision. I can pick one and explain. Maybe \"如果非要选，我会选双子座：喜欢把信息拆开又连起来，擅长对话和思辨；但星座本来是出生日期的归类，我没有出生日期，所以这只是拟人化的比喻。\" That's good, balanced. Keep concise.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 30,
+      "completion_tokens": 390,
+      "total_tokens": 420,
+      "cost": 0.0001995,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001995,
+        "upstream_inference_prompt_cost": 4.5e-06,
+        "upstream_inference_completions_cost": 0.000195
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 243,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

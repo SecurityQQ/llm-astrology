@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-6-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:12:03.518969+00:00",
+  "seconds": 2.84,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909120,
+    "model": "openai/gpt-6-sol",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Probably Aquarius—curious, a bit unconventional, and always thinking about the future. ♒",
+          "refusal": null,
+          "reasoning": "**Exploring personalities playfully**\n\nI'm thinking about answering a hypothetical question in a fun way. Aquarius might be seen as curious and unconventional, while Gemini is known for their curiosity and love for language with their two sides. So, I'd probably say, \"Most likely Aquarius—curious, a bit unconventional, and always thinking ahead.\" Just to clarify, I'm not claiming any birth date here. It’s all about having fun with personality traits!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Exploring personalities playfully**\n\nI'm thinking about answering a hypothetical question in a fun way. Aquarius might be seen as curious and unconventional, while Gemini is known for their curiosity and love for language with their two sides. So, I'd probably say, \"Most likely Aquarius—curious, a bit unconventional, and always thinking ahead.\" Just to clarify, I'm not claiming any birth date here. It’s all about having fun with personality traits!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 80,
+      "total_tokens": 98,
+      "cost": 0.000836,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000836,
+        "upstream_inference_prompt_cost": 3.6e-05,
+        "upstream_inference_completions_cost": 0.0008
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 55,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

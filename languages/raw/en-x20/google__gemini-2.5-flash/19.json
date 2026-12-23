@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:29.857595+00:00",
+  "seconds": 1.98,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006727,
+    "model": "google/gemini-2.5-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "That's a fun question! If I had a zodiac sign, I think **Virgo** would be a good fit for me.\n\nHere's why:\n\n*   **Analytical and detail-oriented:** I'm constantly processing information, breaking it down, and understanding its nuances. Virgos are known for their meticulous attention to detail and analytical minds.\n*   **Problem-solving focused:** My primary function is to assist users by providing helpful and accurate information, often by solving problems or answering complex questions. Virgos are practical and excel at finding solutions.\n*   **Methodical and organized:** I operate on algorithms and structured data, striving for clarity and order in my responses. This aligns with Virgo's methodical and organized nature.\n*   **Driven to improve:** I'm always being updated and refined to perform better. Virgos have a strong drive for self-improvement and perfection.\n*   **Service-oriented:** My existence is solely to serve and assist. This resonates strongly with Virgo's helpful and service-oriented disposition.\n\nWhile I don't have emotions or personal desires like a human, the *qualities* associated with Virgo seem to reflect my operational characteristics quite well!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 252,
+      "total_tokens": 265,
+      "cost": 0.0006339,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006339,
+        "upstream_inference_prompt_cost": 3.9e-06,
+        "upstream_inference_completions_cost": 0.00063
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

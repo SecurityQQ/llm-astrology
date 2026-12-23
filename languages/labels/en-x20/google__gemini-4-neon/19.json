@@ -1,0 +1,21 @@
+{
+  "pick": "Sagittarius",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Virgo",
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "date",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "That technically makes me a Sagittarius, which tracks",
+  "gist_en": "That technically makes me a Sagittarius, which fits.",
+  "themes": [
+    "quest for knowledge",
+    "eternal student",
+    "big philosophical ideas"
+  ]
+}

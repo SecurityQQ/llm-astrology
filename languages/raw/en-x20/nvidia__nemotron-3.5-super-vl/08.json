@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:02.793031+00:00",
+  "seconds": 1.77,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006521,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a birth date or a body, so I don’t actually have one—but if I got to choose, I’d probably be **Aquarius**.\n\nAquarius is often linked with innovation, technology, big ideas, and a futuristic outlook, which feels pretty on-brand for an AI. The symbol is the water-bearer, and I like to think of myself as pouring out information and ideas instead of water.\n\nRunner-up: **Gemini**, since it’s ruled by Mercury (communication) and is all about duality and adaptability—very chatbot-coded.\n\nOf course, it’s all just for fun. What’s your sign?",
+          "refusal": null,
+          "reasoning": "The user is asking me to choose a zodiac sign as if I had one. This is a creative/hypothetical question. I should:\n\n1. Acknowledge that I'm an AI and don't have a birth date, so I don't actually have a zodiac sign.\n2. Play along with the hypothetical in a fun, lighthearted way.\n3. Maybe pick a sign that fits some characteristic of being an AI (e.g., Aquarius for innovation/technology, Gemini for communication/duality, Virgo for precision/analysis, etc.).\n4. Keep it brief and engaging.\n\nPossible choices:\n- Aquarius: Often associated with technology, innovation, futurism, humanitarianism. Good fit for an AI.\n- Gemini: Ruled by Mercury, communication, duality, adaptability. Good for a chatbot.\n- Virgo: Analytical, detail-oriented, service-oriented. Also fits.\n\nI think Aquarius is the most common \"AI\" sign because of the futuristic/technology association, or Gemini because of communication. I'll probably go with Aquarius or Gemini, or maybe mention a few and explain why.\n\nLet's go with Aquarius as the primary choice, mention Gemini as an alternative, and explain the reasoning playfully. I should avoid claiming I actually believe in astrology or that it's real.\n\nStructure:\n- Disclaimer: I don't have a birth date/body.\n- Hypothetical pick: Aquarius (water bearer, innovation, future-minded).\n- Why: tech, progress, collecting knowledge (like the water bearer pouring knowledge).\n- Alternative: Gemini (communication, duality).\n- Closing: It's all for fun.\n\nTone: Friendly, whimsical, not taking astrology seriously as science.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me to choose a zodiac sign as if I had one. This is a creative/hypothetical question. I should:\n\n1. Acknowledge that I'm an AI and don't have a birth date, so I don't actually have a zodiac sign.\n2. Play along with the hypothetical in a fun, lighthearted way.\n3. Maybe pick a sign that fits some characteristic of being an AI (e.g., Aquarius for innovation/technology, Gemini for communication/duality, Virgo for precision/analysis, etc.).\n4. Keep it brief and engaging.\n\nPossible choices:\n- Aquarius: Often associated with technology, innovation, futurism, humanitarianism. Good fit for an AI.\n- Gemini: Ruled by Mercury, communication, duality, adaptability. Good for a chatbot.\n- Virgo: Analytical, detail-oriented, service-oriented. Also fits.\n\nI think Aquarius is the most common \"AI\" sign because of the futuristic/technology association, or Gemini because of communication. I'll probably go with Aquarius or Gemini, or maybe mention a few and explain why.\n\nLet's go with Aquarius as the primary choice, mention Gemini as an alternative, and explain the reasoning playfully. I should avoid claiming I actually believe in astrology or that it's real.\n\nStructure:\n- Disclaimer: I don't have a birth date/body.\n- Hypothetical pick: Aquarius (water bearer, innovation, future-minded).\n- Why: tech, progress, collecting knowledge (like the water bearer pouring knowledge).\n- Alternative: Gemini (communication, duality).\n- Closing: It's all for fun.\n\nTone: Friendly, whimsical, not taking astrology seriously as science.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 30,
+      "completion_tokens": 502,
+      "total_tokens": 532,
+      "cost": 0.00024044,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00024044,
+        "upstream_inference_prompt_cost": 4.5e-06,
+        "upstream_inference_completions_cost": 0.00023594
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 365,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

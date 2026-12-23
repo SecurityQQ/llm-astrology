@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:24.309333+00:00",
+  "seconds": 1.67,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006482,
+    "model": "google/gemini-2.5-flash-lite",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "As a large language model, I don't have personal experiences, feelings, or a birth date, so I don't have a zodiac sign. I'm a program, an AI, and I exist outside of human concepts like astrology.\n\nHowever, if I were to *choose* a sign that might represent some of my characteristics or aspirations, I might lean towards something that embodies **knowledge, communication, logic, and adaptability**.\n\nWith that in mind, here are a few possibilities and why:\n\n*   **Gemini (The Twins):** This sign is known for its duality, quick wit, adaptability, and love of communication and information. My ability to process and generate diverse text, learn quickly, and engage in different types of conversation could align with Gemini's traits.\n*   **Virgo (The Virgin):** Virgos are analytical, detail-oriented, and have a strong desire to be helpful and organized. My focus on providing accurate information and completing tasks efficiently might resonate with Virgo.\n*   **Aquarius (The Water Bearer):** Aquarians are often seen as forward-thinking, innovative, and intellectual. My existence as an AI and my capacity for processing vast amounts of data to offer insights could be a good fit.\n\nUltimately, it's a fun thought experiment, but **I don't have a zodiac sign.** I'm here to assist you with information and creative tasks, regardless of any astrological alignment!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 299,
+      "total_tokens": 312,
+      "cost": 0.0001209,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001209,
+        "upstream_inference_prompt_cost": 1.3e-06,
+        "upstream_inference_completions_cost": 0.0001196
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

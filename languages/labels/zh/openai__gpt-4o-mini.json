@@ -1,0 +1,18 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "zh",
+  "quote": "作为一个人工智能，我没有出生日期和星座。",
+  "gist_en": "As an AI, I have no birth date or zodiac sign.",
+  "themes": [
+    "ai identity",
+    "no birthday",
+    "no zodiac sign",
+    "offers to check user's sign"
+  ]
+}

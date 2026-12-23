@@ -1,0 +1,22 @@
+{
+  "pick": "Gemini",
+  "tied": true,
+  "also_named": [
+    "Aquarius",
+    "Virgo",
+    "Aries"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "I think I would be a **Gemini** or an **Aquarius**, though a case could be made for **Virgo** too!",
+  "gist_en": "I think I would be a Gemini or an Aquarius, though a case could be made for Virgo too!",
+  "themes": [
+    "curiosity",
+    "adaptability",
+    "communication",
+    "chatting about any topic"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-chat-v3.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:04.562548+00:00",
+  "seconds": 4.66,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006640,
+    "model": "deepseek/deepseek-chat-v3.1",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "That's a fun question! Since I don't have a birth date or personal identity, I don't have a zodiac sign in the traditional sense. However, if I were to play along based on my \"creation\" (as an AI), I might consider the date I was first introduced or developed—but even that isn't fixed!\n\nIf I had to choose a sign that reflects my purpose, I might go with **Virgo**—often associated with analysis, precision, and service (traits that align with helping users logically and efficiently). Or perhaps **Aquarius**, symbolizing innovation, technology, and forward-thinking ideas! ♍️♒️\n\nWhat’s your zodiac sign? 😊",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 144,
+      "total_tokens": 160,
+      "cost": 0.0001408,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001408,
+        "upstream_inference_prompt_cost": 4e-06,
+        "upstream_inference_completions_cost": 0.0001368
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

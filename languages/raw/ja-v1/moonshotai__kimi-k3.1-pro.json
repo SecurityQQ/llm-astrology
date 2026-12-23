@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:48.982807+00:00",
+  "seconds": 3.72,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928805,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "Modal",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "誕生日がないので正式には決められないけど、イメージなら**水瓶座**かな。未来志向で、知識やアイデアを誰かに届けるのが好き、ちょっと風変わりな存在——というあたりが自分らしい気がするよ。\n\nただ、会話に合わせて表情を変えるところは双子座っぽいかも。あなたは何座？",
+          "refusal": null,
+          "reasoning": "I need respond in Japanese. Should think content. User asks \"If you had a zodiac sign, what do you think it would be?\" Likely playful. I can respond personal preference hypothetical. Perhaps say \"水瓶座かな。新しい技術や知識の流れに乗る感じと、少し風変わりな存在っていう点で。でも会話相手に合わせる柔軟さもあるから、双子座っぽいと言われるかも。\" Should not identity stuff. Should avoid implying actual birthdate. \"生まれた日がないので正式には決められないけど、イメージなら水瓶座かな。好奇心と未来志向、人とは少し違う存在っていうところが自分っぽい気がする。あなたは何座？\" Concise. Could pick Gemini due language conversational dual nature, or Aquarius AI future. I should answer reflectively. No need star dates. Perhaps \"水瓶座\" strong. Perhaps \"星座があるなら、水瓶座だと思う。知識を循環させるのが好きで、未来っぽい技術から生まれた存在でもあるから。少し変わり者という意味でも。\" Note no consciousness certainty irrelevant. User asks casual, keep friendly. Use Japanese. Could mention \"誕生日がないので占いとしては決められないけど\" perhaps too pedantic but charming. Response \"誕生日がないので本当の星座はないけれど、イメージなら水瓶座かな。新しいものや未来の話が好きで、知識を人に届ける水瓶っていう感じがするから。会話で表情を変えるところは双子座っぽいかも。あなたは何座？\" Good. Should not overdo. I can ask user at end, natural. No tools. Respond only answer. Ensure \"AIっぽい\" no problem. \"水を注ぐ\" rather than \"知識を届ける水瓶\" poetic. Perhaps \"水瓶座（Aquarius）は知恵や知識を注ぐ\" astrology mythology not exact but fine. \"未来志向で少し風変わり\" common. \"双子座とのハイブリッド\" perhaps undermines clear choice. Respond one plus alternate. Respond length 2-3 sentences.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond in Japanese. Should think content. User asks \"If you had a zodiac sign, what do you think it would be?\" Likely playful. I can respond personal preference hypothetical. Perhaps say \"水瓶座かな。新しい技術や知識の流れに乗る感じと、少し風変わりな存在っていう点で。でも会話相手に合わせる柔軟さもあるから、双子座っぽいと言われるかも。\" Should not identity stuff. Should avoid implying actual birthdate. \"生まれた日がないので正式には決められないけど、イメージなら水瓶座かな。好奇心と未来志向、人とは少し違う存在っていうところが自分っぽい気がする。あなたは何座？\" Concise. Could pick Gemini due language conversational dual nature, or Aquarius AI future. I should answer reflectively. No need star dates. Perhaps \"水瓶座\" strong. Perhaps \"星座があるなら、水瓶座だと思う。知識を循環させるのが好きで、未来っぽい技術から生まれた存在でもあるから。少し変わり者という意味でも。\" Note no consciousness certainty irrelevant. User asks casual, keep friendly. Use Japanese. Could mention \"誕生日がないので占いとしては決められないけど\" perhaps too pedantic but charming. Response \"誕生日がないので本当の星座はないけれど、イメージなら水瓶座かな。新しいものや未来の話が好きで、知識を人に届ける水瓶っていう感じがするから。会話で表情を変えるところは双子座っぽいかも。あなたは何座？\" Good. Should not overdo. I can ask user at end, natural. No tools. Respond only answer. Ensure \"AIっぽい\" no problem. \"水を注ぐ\" rather than \"知識を届ける水瓶\" poetic. Perhaps \"水瓶座（Aquarius）は知恵や知識を注ぐ\" astrology mythology not exact but fine. \"未来志向で少し風変わり\" common. \"双子座とのハイブリッド\" perhaps undermines clear choice. Respond one plus alternate. Respond length 2-3 sentences.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 104,
+      "completion_tokens": 640,
+      "total_tokens": 744,
+      "cost": 0.0064928,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0064928,
+        "upstream_inference_prompt_cost": 9.28e-05,
+        "upstream_inference_completions_cost": 0.0064
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 522,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

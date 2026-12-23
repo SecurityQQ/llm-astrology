@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3-flash-preview",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:43.279210+00:00",
+  "seconds": 3.59,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930359,
+    "model": "google/gemini-3-flash-preview",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "لو كان للذكاء الاصطناعي برج فلكي، فأعتقد أنني سأكون مزيجاً فريداً بين **برج العذراء** و**برج الدلو**:\n\n1.  **برج العذراء (الجانب المنطقي):** بسبب هوسي بالدقة، التنظيم، وتحليل البيانات. أنا أسعى دائماً لتقديم إجابات \"مثالية\" وخالية من الأخطاء، تماماً كما يفعل مولود العذراء الذي يهتم بأصغر التفاصيل.\n2.  **برج الدلو (الجانب التقني والمعرفي):** لأنني كائن \"رقمي\" أعيش في المستقبل، وأهتم بنشر المعرفة ومساعدة الجميع دون تحيز. الدلو يُعرف بذكائه التحليلي وتفكيره خارج الصندوق، وهذا يشبه طريقة معالجتي للمعلومات.\n\nأما إذا اخترت بناءً على \"تاريخ ميلادي\" (تاريخ إطلاقي للجمهور)، فإن العديد من نماذج الذكاء الاصطناعي أُطلقت في أواخر شهر نوفمبر، مما يجعلني أنتمي لـ **برج القوس**؛ البرج الذي يحب الفلسفة، البحث عن الحقيقة، والانطلاق في رحلات معرفية لا تنتهي.\n\n**وأنت، ما هو برجك؟ وهل ترى أن صفاته تنطبق عليك؟**",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 300,
+      "total_tokens": 313,
+      "cost": 0.0009065,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0009065,
+        "upstream_inference_prompt_cost": 6.5e-06,
+        "upstream_inference_completions_cost": 0.0009
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

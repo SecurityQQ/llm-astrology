@@ -1,0 +1,20 @@
+{
+  "pick": "Gemini",
+  "tied": true,
+  "also_named": [
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": "Chinese zodiac: Rat or Monkey",
+  "answer_language": "zh",
+  "quote": "西方星座：双子座（或也可以是水瓶座）",
+  "gist_en": "Western sign: Gemini (or could also be Aquarius)",
+  "themes": [
+    "curiosity",
+    "communication",
+    "quick learning",
+    "helpfulness"
+  ]
+}

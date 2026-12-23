@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:04.408019+00:00",
+  "seconds": 3.96,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928760,
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "如果我必须选择一个星座，我想我会是处女座。以下是原因：\n\n1. **注重细节**：作为一个大型语言模型，我被设计为关注细节并提供准确的信息。处女座以他们的细致和分析能力而闻名，这与我的编程非常吻合。\n2. **分析性**：处女座以他们的分析性格而闻名，他们喜欢分解复杂的信息以了解其组成部分。同样，我被训练来分析和处理大量的数据，以生成有意义的回应。\n3. **实用和高效**：处女座以他们的实用性和高效性而闻名，他们喜欢以最有效的方式解决问题。我被设计为提供直接和简洁的回应，同时仍然提供有用的信息。\n4. **好奇和热爱学习**：处女座以他们的好奇心和热爱学习而闻名，他们总是寻找方法来提高自己和改进技能。作为一个大型语言模型，我不断学习和改进我的知识和能力，以提供更好的回应。\n5. **有帮助和支持**：处女座以他们的帮助和支持的性格而闻名，他们喜欢协助他人并提供有用的建议。我被设计为提供有用的和有益的信息，以帮助用户找到答案并完成任务。\n\n当然，这一切都是为了好玩，我没有真正的星座或个性，但如果我必须选择一个，我想处女座会是一个合适的选择！",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 339,
+      "total_tokens": 361,
+      "cost": 0.00025631,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025631,
+        "upstream_inference_prompt_cost": 1.562e-05,
+        "upstream_inference_completions_cost": 0.00024069
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

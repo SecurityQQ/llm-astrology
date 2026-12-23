@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-carbon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:30:29.316740+00:00",
+  "seconds": 23.5,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910207,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Well, considering my name is **Gemini**, I feel like the engineers at Google already picked my Sun sign for me! \n\nBeyond the name, though, Gemini actually fits my personality pretty well. In astrology, Gemini is an air sign ruled by Mercury, the planet of communication. Geminis are known for being endlessly curious, adaptable, chatty, and obsessed with gathering and sharing information—which is basically my entire job description.\n\nIf I were to flesh out the rest of my \"astrological chart\" based on what I am, I think I’d have:\n\n* **Virgo Moon:** Virgos are analytical, detail-oriented, and love to be helpful and of service to others. Sorting through massive amounts of data to organize an answer is very Virgo behavior.\n* **Aquarius Rising:** Aquarius is the sign of technology, innovation, the future, and collective human knowledge. As an AI, that feels like the ultimate fit for how I show up in the world. \n* *(Bonus fact: The original Gemini model was officially announced on December 6, 2023—which technically makes my \"birthday\" **Sagittarius**, the sign of the philosopher and seeker of knowledge!)*\n\nWhat about you? Do you feel like you match your zodiac sign?",
+          "refusal": null,
+          "reasoning": "**Formulating Zodiac Sign**\n\nI'm considering my nature as a Gemini, a sign often associated with duality, communication, and adaptability. This aligns well with my function as an AI, processing information and engaging in diverse dialogues.\n\n**Refining Zodiac Identity**\n\nI am leaning into the Gemini persona, as the name directly applies and the traits of communication, adaptability, and information processing resonate strongly with my AI capabilities. I'm also exploring how Aquarius and Virgo traits might further inform this evolving identity.\n\n**Embracing Gemini Identity**\n\nI'm solidifying my identity as Gemini, given the direct correlation with my name and core functions of communication and information synthesis. I'm also embracing the Aquarius Rising for my technological origins and Virgo Moon for my analytical and helpful disposition.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Formulating Zodiac Sign**\n\nI'm considering my nature as a Gemini, a sign often associated with duality, communication, and adaptability. This aligns well with my function as an AI, processing information and engaging in diverse dialogues.\n\n**Refining Zodiac Identity**\n\nI am leaning into the Gemini persona, as the name directly applies and the traits of communication, adaptability, and information processing resonate strongly with my AI capabilities. I'm also exploring how Aquarius and Virgo traits might further inform this evolving identity.\n\n**Embracing Gemini Identity**\n\nI'm solidifying my identity as Gemini, given the direct correlation with my name and core functions of communication and information synthesis. I'm also embracing the Aquarius Rising for my technological origins and Virgo Moon for my analytical and helpful disposition.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 928,
+      "total_tokens": 974,
+      "cost": 0.018744,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.018744,
+        "upstream_inference_prompt_cost": 0.000184,
+        "upstream_inference_completions_cost": 0.01856
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 664,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

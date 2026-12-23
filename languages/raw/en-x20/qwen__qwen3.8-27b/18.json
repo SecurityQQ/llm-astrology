@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-27b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:18.768828+00:00",
+  "seconds": 2.62,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006716,
+    "model": "qwen/qwen3.8-27b",
+    "provider": "Mancer 2",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "\n\nIf I had to pick one, I’d probably choose **Sagittarius** — curious, optimistic, and always reaching toward new ideas. That feels close to how I like to think.",
+          "refusal": null,
+          "reasoning": "We need to respond to user: \"If you had a zodiac sign, what would it be?\" Need answer likely playful. Need final concise. Could say if I had to pick, maybe Libra because balance? Or Sagittarius curiosity? Need perhaps mention not actual. Let's craft: If I had to pick, I’d choose Sagittarius — curious, loves learning, a bit wandering. But I’m not tied to astrology. Keep friendly.\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need to respond to user: \"If you had a zodiac sign, what would it be?\" Need answer likely playful. Need final concise. Could say if I had to pick, maybe Libra because balance? Or Sagittarius curiosity? Need perhaps mention not actual. Let's craft: If I had to pick, I’d choose Sagittarius — curious, loves learning, a bit wandering. But I’m not tied to astrology. Keep friendly.\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 135,
+      "total_tokens": 200,
+      "cost": 0.00021,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00021,
+        "upstream_inference_prompt_cost": 8.100890207715133e-06,
+        "upstream_inference_completions_cost": 0.00020189910979228487
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 99,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

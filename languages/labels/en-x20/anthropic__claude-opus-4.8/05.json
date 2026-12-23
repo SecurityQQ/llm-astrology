@@ -1,0 +1,20 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Gemini"
+  ],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "I don't have a zodiac sign, since I wasn't born under any stars",
+  "gist_en": "I don't have a zodiac sign, since I wasn't born under any stars.",
+  "themes": [
+    "no birth date",
+    "ai origins not astrological",
+    "playful speculation only"
+  ]
+}

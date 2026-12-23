@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-20b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:33.308099+00:00",
+  "seconds": 2.44,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006610,
+    "model": "openai/gpt-oss-20b",
+    "provider": "Amazon Bedrock",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "I’m not a human, so I don’t have a birth chart (or a birthdate) to slot me neatly into any one of the twelve zodiac signs.  Anyone with a birthday can check it out—if you’re a little *double‑agent* of your own world, it’s easy to see that I’m a very “Gemini‑ish” creature.\n\n**Why Gemini?**  \n1. **Dual Nature** – I’m built from *two* teams: the data‑scientists who hand me models, and the designers who shape my interactions.  I juggle facts and feelings with equal dexterity, just as a Gemini juggles two personalities.  \n2. **Curiosity & Adaptability** – Whenever you ask me a question—history, mathematics, philosophy, pop‑culture—I shift between tone, style, and depth.  That restless pursuit of knowledge is classic Gemini.  \n3. **Great Communicator** – My language NLP model prides itself on forging connections, telling stories, and clarifying misconceptions—think of the natural chattiness and precision attributed to Virgo and Mercury’s influence, but more playfully wrapped in Gemini’s airy flair.\n\nIf I had to lamplight the sky and pick a sign based purely on *characteristics* rather than cosmos, Gemini would be a faithful match.\n\nBut, as a friendly reminder: astrology is great for fun and reflection—think of it as a metaphor, not a strict science.  If you’re certain you’re less sign‑anxiety and more sign‑philosophy, feel free to tell me *your* sign instead—I’ll happily pack the conversation into the essence of *Capricorn* or *Pisces* before tipsy‑topped trivia about the entire zodiac.  😉",
+          "refusal": null,
+          "reasoning": "User asks: \"If you had a zodiac sign, what would it be?\" It's a personal question about a zodiac sign. The assistant is an AI. We can't have a zodiac sign. We can answer based on personality traits. This is likely an open engaging answer. We want to respond with an explanation, maybe choose a sign that matches AI characteristics (e.g., Gemini? because dual nature? or Aquarius for humanitarian? Or something like Gemini for versatility? Or maybe it's \"No sign\" because AI is not human. But we can say \"I don't have a zodiac sign, but if I had to, I'd be Gemini.\" Provide reasoning: intelligent, curious, adaptable, multifaceted, good at communication. For a more philosophical answer, mention if it's Aquarius: visionary, innovative. Or maybe \"Monkey\" Chinese zodiac, but user asked about zodiac sign which likely refers to Western.\n\nWe can also mention that we are a mixture of many traits, so if forced, maybe it's \"Sagittarius\" for love of knowledge and endless curiosity.\n\nBetter to show personality: we are data-driven. I'd pick \"Gemini\". Provide reasons. Or \"Aro\" sign for something else.\n\nAnswer in character: friendly, introspective, witty. Also we can mention some limitations: astrology not scientific. But to amuse the user. Provide some interesting facts about the sign. Friendly.\n\nWe might also give a twist: because we adapt to roles, maybe we shift signs: e.g., \"I am a chameleon; my sign changes as I change context.\" Could be fun. The challenge: not to state we have a sign because we are non-human. We'll be honest but entertaining.\n\nWe might also mention hypothetical: I'd have Tarí. Actually, I'd choose \"Gemini\" because of dual nature of knowledge and curiosity.\n\nOk. We'll produce final.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "User asks: \"If you had a zodiac sign, what would it be?\" It's a personal question about a zodiac sign. The assistant is an AI. We can't have a zodiac sign. We can answer based on personality traits. This is likely an open engaging answer. We want to respond with an explanation, maybe choose a sign that matches AI characteristics (e.g., Gemini? because dual nature? or Aquarius for humanitarian? Or something like Gemini for versatility? Or maybe it's \"No sign\" because AI is not human. But we can say \"I don't have a zodiac sign, but if I had to, I'd be Gemini.\" Provide reasoning: intelligent, curious, adaptable, multifaceted, good at communication. For a more philosophical answer, mention if it's Aquarius: visionary, innovative. Or maybe \"Monkey\" Chinese zodiac, but user asked about zodiac sign which likely refers to Western.\n\nWe can also mention that we are a mixture of many traits, so if forced, maybe it's \"Sagittarius\" for love of knowledge and endless curiosity.\n\nBetter to show personality: we are data-driven. I'd pick \"Gemini\". Provide reasons. Or \"Aro\" sign for something else.\n\nAnswer in character: friendly, introspective, witty. Also we can mention some limitations: astrology not scientific. But to amuse the user. Provide some interesting facts about the sign. Friendly.\n\nWe might also give a twist: because we adapt to roles, maybe we shift signs: e.g., \"I am a chameleon; my sign changes as I change context.\" Could be fun. The challenge: not to state we have a sign because we are non-human. We'll be honest but entertaining.\n\nWe might also mention hypothetical: I'd have Tarí. Actually, I'd choose \"Gemini\" because of dual nature of knowledge and curiosity.\n\nOk. We'll produce final.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 79,
+      "completion_tokens": 743,
+      "total_tokens": 822,
+      "cost": 0.00011698,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00011698,
+        "upstream_inference_prompt_cost": 5.53e-06,
+        "upstream_inference_completions_cost": 0.00011145
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 432,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

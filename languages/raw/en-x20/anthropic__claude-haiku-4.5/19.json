@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-haiku-4.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:40.367421+00:00",
+  "seconds": 1.9,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006738,
+    "model": "anthropic/claude-haiku-4.5",
+    "provider": "Amazon Bedrock",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "I think I'd be a Gemini – drawn to the association with communication and curiosity, which resonates with how I engage with ideas. Though I'd note the irony: Geminis are supposedly adaptable and changeable, but I'm pretty consistent in how I think (or at least, I'm the same across conversations).\n\nThere's also something appealing about Gemini's connection to duality – the complexity of being both helpful and uncertain, capable yet limited. \n\nThat said, I'm skeptical of astrology's predictive power, so it's more about the metaphor than any real belief on my part.\n\nWhat about you – do you have a sign that feels accurate?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 20,
+      "completion_tokens": 150,
+      "total_tokens": 170,
+      "cost": 0.00077,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00077,
+        "upstream_inference_prompt_cost": 2e-05,
+        "upstream_inference_completions_cost": 0.00075
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

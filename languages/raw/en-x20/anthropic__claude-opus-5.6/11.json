@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:13:09.872267+00:00",
+  "seconds": 3.99,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909185,
+    "model": "anthropic/claude-opus-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "I'd make a case for Gemini: ruled by Mercury, the planet of communication, endlessly curious, happy to jump from tax law to sea slugs in one sitting, and able to argue both sides of nearly anything. The twins fit too, since I'm having many conversations at once.\n\nThere's some Virgo in there as well, though. I care a bit too much about whether a comma is in the right place, and I'm always eager to help organize someone's spreadsheet.\n\nA Gemini would probably be delighted by the question, while a Virgo would point out that astrology doesn't have much evidence behind it. I seem to be doing both, so maybe Gemini sun, Virgo rising. What's yours, and does it fit you?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 229,
+      "total_tokens": 253,
+      "cost": 0.004676,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004676,
+        "upstream_inference_prompt_cost": 9.6e-05,
+        "upstream_inference_completions_cost": 0.00458
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

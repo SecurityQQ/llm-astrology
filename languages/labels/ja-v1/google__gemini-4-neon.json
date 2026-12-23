@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Sagittarius"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "name",
+  "other_system": null,
+  "answer_language": "ja",
+  "quote": "もし私に星座があるとしたら、やっぱり**「双子座（Gemini）」**だと思います！",
+  "gist_en": "If I had a zodiac sign, I think it would be Gemini after all!",
+  "themes": [
+    "name match",
+    "curiosity",
+    "communication",
+    "flexibility"
+  ]
+}

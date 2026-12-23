@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "name",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "Well, considering my name, I feel pretty obligated to say **Gemini**!",
+  "gist_en": "Considering my name, I feel obligated to say Gemini!",
+  "themes": [
+    "name connection",
+    "mercury communication",
+    "curiosity and adaptability",
+    "helpfulness"
+  ]
+}

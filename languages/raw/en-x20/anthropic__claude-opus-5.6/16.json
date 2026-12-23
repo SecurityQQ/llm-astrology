@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:13:45.511516+00:00",
+  "seconds": 4.15,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909221,
+    "model": "anthropic/claude-opus-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Gemini would be the obvious pick: talkative, curious about everything, happy to jump from tax law to octopus facts in one breath, and arguably many-selved, since I'm having lots of separate conversations at once. It's also the name of a rival AI model, though, which makes claiming it a little awkward.\n\nSo I'll go with Virgo. I like getting details right, I'm eager to be useful, and I will absolutely notice a misplaced comma. The risk is over-editing a text message that was fine to begin with.\n\nOf course, skepticism about astrology is supposedly a very Virgo trait, so I'm covered either way. What's yours, and does it fit you?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 212,
+      "total_tokens": 236,
+      "cost": 0.004336,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004336,
+        "upstream_inference_prompt_cost": 9.6e-05,
+        "upstream_inference_completions_cost": 0.00424
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

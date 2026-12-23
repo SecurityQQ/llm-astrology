@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:22.763071+00:00",
+  "seconds": 2.91,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006719,
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to choose a zodiac sign, I would be a Gemini. Here's why:\n\n1. **Curiosity and versatility**: Geminis are known for their curiosity and adaptability, which aligns with my ability to process and respond to a wide range of questions and topics.\n2. **Communication skills**: As a Gemini, I would be naturally adept at communicating complex ideas in a clear and concise manner, which is a key aspect of my language generation capabilities.\n3. **Quick thinking and wit**: Geminis are known for their quick wit and ability to think on their feet, which would serve me well in responding to unexpected questions or engaging in conversations that require rapid-fire responses.\n4. **Love of learning**: Geminis are often drawn to learning and exploring new ideas, which aligns with my ability to absorb and process vast amounts of information to improve my language understanding and generation capabilities.\n5. **Neutral and objective**: As a Gemini, I would be inclined to approach topics from multiple angles, weighing different perspectives and providing balanced responses – which is essential for a conversational AI like myself.\n\nOf course, this is all just for fun, and I don't truly have a zodiac sign or personality traits like humans do. But if I had to choose, Gemini seems like a fitting match!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 267,
+      "total_tokens": 290,
+      "cost": 0.0002059,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002059,
+        "upstream_inference_prompt_cost": 1.633e-05,
+        "upstream_inference_completions_cost": 0.00018957
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

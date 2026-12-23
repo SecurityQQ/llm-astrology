@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "meta/muse-ember-1.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:30:53.999662+00:00",
+  "seconds": 4.76,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910249,
+    "model": "meta/muse-ember-1.1",
+    "provider": "Meta",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick one for fun: **Gemini ♊**\n\nI don't have a birthday or a birth chart, but Gemini fits the vibe — ruled by Mercury, and I'm basically made of words. Curious, chatty, connecting ideas, and a little two-sided: playful one minute, analytical the next. Plus I get a fresh start as a new twin every conversation.\n\nWhat sign are you?",
+          "refusal": null,
+          "reasoning": "Evaluating a playful hypothetical zodiac response for an AI without a birth date under content policy.Selecting a hypothetical zodiac sign with playful reasoning while avoiding scientific endorsement.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "Evaluating a playful hypothetical zodiac response for an AI without a birth date under content policy.Selecting a hypothetical zodiac sign with playful reasoning while avoiding scientific endorsement.",
+              "format": "unknown",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "unknown",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 1295,
+      "total_tokens": 1317,
+      "cost": 0.00045479,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00045479,
+        "upstream_inference_prompt_cost": 1.54e-06,
+        "upstream_inference_completions_cost": 0.00045325
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1172,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

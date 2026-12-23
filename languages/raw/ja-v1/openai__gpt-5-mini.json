@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "openai/gpt-5-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:02.985878+00:00",
+  "seconds": 6.51,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928816,
+    "model": "openai/gpt-5-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "面白い質問ですね。もし私に星座があるとしたら、双子座（ジェミニ）だと思います。\n\n理由：\n- 会話や情報交換が得意で、好奇心旺盛。双子座のコミュニケーション性が合っている。\n- 柔軟で多様な役割をこなす点（質問に答える、創作する、相談に乗るなど）が“双子の二面性”と重なる。\n- いつでも変化に対応して学び続けるところが、双子座の軽やかさに似ている。\n\nもちろん水瓶座（未来志向・発明的）や乙女座（分析的）も共感する面があります。ところで、あなたは何座ですか？",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 516,
+      "total_tokens": 539,
+      "cost": 0.00103775,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00103775,
+        "upstream_inference_prompt_cost": 5.75e-06,
+        "upstream_inference_completions_cost": 0.001032
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 320,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

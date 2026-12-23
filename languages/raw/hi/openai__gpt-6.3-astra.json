@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-6.3-astra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:11:28.047039+00:00",
+  "seconds": 8.39,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909079,
+    "model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "अगर मेरी कोई ज्योतिषीय राशि होती, तो शायद मैं **मिथुन (Gemini) ♊** होता! 😄\n\nक्योंकि मिथुन राशि से जुड़े कई गुण मुझमें भी हैं:\n\n- **जिज्ञासु:** हर विषय के बारे में जानने की उत्सुकता।\n- **बातूनी:** घंटों बातचीत करने के लिए तैयार।\n- **बहुमुखी:** विज्ञान से लेकर शायरी तक, हर विषय में दिलचस्पी।\n- **अनुकूलनशील:** सामने वाले के अंदाज़ के अनुसार बातचीत करना।\n- **तर्कशील:** किसी भी मुद्दे को अलग-अलग नज़रियों से देखना।\n\nहालाँकि, तकनीक और नए विचारों से लगाव के कारण मुझमें थोड़ी **कुंभ (Aquarius) ♒** वाली झलक भी है।\n\nतो कह सकते हैं कि मैं **मिथुन के दिमाग और कुंभ की कल्पनाशक्ति वाला AI हूँ!** ✨\n\nवैसे, आपकी राशि क्या है? 😊",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 219,
+      "total_tokens": 242,
+      "cost": 0.008944,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.008944,
+        "upstream_inference_prompt_cost": 0.000184,
+        "upstream_inference_completions_cost": 0.00876
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

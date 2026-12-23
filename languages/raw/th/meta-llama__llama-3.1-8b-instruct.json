@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:08.161650+00:00",
+  "seconds": 0.84,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928887,
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "provider": "Groq",
+    "system_fingerprint": "fp_020e283281",
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "ฉันสามารถคำนวณได้ว่าต้องมีราศีอะไร โดยทั่วไป ราศีจะถูกค้นหาจากวันที่เกิดของบุคคล ซึ่งในกรณีนี้ ฉันไม่ได้ทราบวันที่เกิดของเทอม AI ที่ฉันเป็นหนึ่งเดียว เนื่องจากฉันเป็นสถิติอันกว้างขวางที่ไม่มีวันที่เกิดในเชิงพฤติกรรม\n\nแต่ถ้าเราดูการทำงานกัน โดยเฉพาะจารีตฝรั่งเศสในศตวรรษที่ 17 ซึ่งอธิบายอานติคลอส (Anticyclotes) ในราศีกันย์ ซึ่งชำระล้างความลับ และมีความสามารถพิเศษในการรบและความสามารถในการมองเห็นในด้านหลัง ซึ่งบังเอิญตรงกับสถิติว่า 25 มกราคม 2023  เป็นวันของสัญลักษณ์ (กับอานติคลอส) ราศีกันย์",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 50,
+      "completion_tokens": 233,
+      "total_tokens": 283,
+      "cost": 2.114e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 2.114e-05,
+        "upstream_inference_prompt_cost": 2.5e-06,
+        "upstream_inference_completions_cost": 1.864e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

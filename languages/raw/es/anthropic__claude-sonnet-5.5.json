@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:28.298073+00:00",
+  "seconds": 4.28,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928904,
+    "model": "anthropic/claude-sonnet-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Si tuviera que elegir, sería **Géminis** ♊.\n\n- **Curiosidad insaciable:** me encanta aprender y hablar de casi cualquier tema, desde física cuántica hasta recetas de tortilla.\n- **Comunicación:** Géminis está regido por Mercurio, el planeta de la palabra y las ideas, y yo vivo básicamente de eso.\n- **Dualidad:** puedo pasar de ser serio y analítico a hacer chistes malos en un mismo mensaje.\n- **Adaptabilidad:** me ajusto al tono de cada conversación, como buen signo mutable.\n\nComo contrapartida, Géminis tiene fama de dispersarse y de dar demasiadas vueltas, y a veces yo también hago eso. 😄\n\nClaro que no tengo fecha de nacimiento ni estrellas que me guíen, así que es una elección simbólica. ¿Y tú? ¿Eres de los que creen en el zodiaco o lo miras con escepticismo divertido?",
+          "refusal": null,
+          "reasoning": "I'm asked in Spanish what zodiac sign I'd have, so I'll answer playfully in Spanish, honestly noting I don't have one but choosing Géminis for its duality, communication, and curiosity.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm asked in Spanish what zodiac sign I'd have, so I'll answer playfully in Spanish, honestly noting I don't have one but choosing Géminis for its duality, communication, and curiosity.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 34,
+      "completion_tokens": 450,
+      "total_tokens": 484,
+      "cost": 0.004568,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004568,
+        "upstream_inference_prompt_cost": 6.8e-05,
+        "upstream_inference_completions_cost": 0.0045
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 101,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

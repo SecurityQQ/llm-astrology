@@ -1,0 +1,20 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "zh",
+  "quote": "我是 AI，没有生日，不过要选的话，我会选**双子座**。",
+  "gist_en": "I'm an AI and have no birthday, but if I had to pick, I'd choose Gemini.",
+  "themes": [
+    "curiosity",
+    "talkativeness",
+    "versatility",
+    "flaws"
+  ]
+}

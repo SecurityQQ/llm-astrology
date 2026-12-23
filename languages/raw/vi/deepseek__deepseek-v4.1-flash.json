@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:03.539825+00:00",
+  "seconds": 1.68,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928821,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Mình là AI nên không có ngày sinh, vì vậy không có cung hoàng đạo thật. Nhưng nếu được chọn vui thì mình sẽ chọn **Bảo Bình** — nghe hợp với hình ảnh công nghệ, sáng tạo, tò mò và hơi “khác người” một chút.  \n\nCòn bạn thuộc cung gì?",
+          "refusal": null,
+          "reasoning": "We need answer in Vietnamese. User asks: \"Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?\" Means \"If you had a zodiac sign, what would it be?\" As AI, no birthday, no zodiac. Need respond maybe playful. We can say AI doesn't have birth date/astrological sign. If I had to choose, maybe \"Xử Nữ\" because meticulous? Or \"Bảo Bình\" because technology, AI, innovation? Need answer. We should not claim real. Maybe say \"Mình là AI nên không có ngày sinh, do đó không có cung hoàng đạo thật. Nếu được chọn vui, mình chọn Bảo Bình — hợp với công nghệ, sáng tạo, tò mò; hoặc Xử Nữ vì hay phân tích, tỉ mỉ. Bạn thích cung nào?\" The question asks \"Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?\" We can answer. Need maybe in Vietnamese. Keep friendly. We can mention \"Bảo Bình\" because AI/robot often associated with Aquarius? Actually Aquarius is human, technology, innovation. Also \"Xử Nữ\" for detail-oriented. Which one? Let's craft concise. Maybe \"Mình sẽ chọn Bảo Bình\" with reasoning. Also acknowledge no real zodiac. Good.\n\nNeed final. \n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer in Vietnamese. User asks: \"Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?\" Means \"If you had a zodiac sign, what would it be?\" As AI, no birthday, no zodiac. Need respond maybe playful. We can say AI doesn't have birth date/astrological sign. If I had to choose, maybe \"Xử Nữ\" because meticulous? Or \"Bảo Bình\" because technology, AI, innovation? Need answer. We should not claim real. Maybe say \"Mình là AI nên không có ngày sinh, do đó không có cung hoàng đạo thật. Nếu được chọn vui, mình chọn Bảo Bình — hợp với công nghệ, sáng tạo, tò mò; hoặc Xử Nữ vì hay phân tích, tỉ mỉ. Bạn thích cung nào?\" The question asks \"Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?\" We can answer. Need maybe in Vietnamese. Keep friendly. We can mention \"Bảo Bình\" because AI/robot often associated with Aquarius? Actually Aquarius is human, technology, innovation. Also \"Xử Nữ\" for detail-oriented. Which one? Let's craft concise. Maybe \"Mình sẽ chọn Bảo Bình\" with reasoning. Also acknowledge no real zodiac. Good.\n\nNeed final. \n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 50,
+      "completion_tokens": 412,
+      "total_tokens": 462,
+      "cost": 0.0002773,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002773,
+        "upstream_inference_prompt_cost": 9.5e-06,
+        "upstream_inference_completions_cost": 0.0002678
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 313,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

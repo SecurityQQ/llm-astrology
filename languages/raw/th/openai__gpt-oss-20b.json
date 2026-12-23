@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-20b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:05.876617+00:00",
+  "seconds": 1.65,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928884,
+    "model": "openai/gpt-oss-20b",
+    "provider": "Amazon Bedrock",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "ฉันไม่มีราศีจริง ๆ เพราะเป็นโมเดลภาษา ไม่ใช่มนุษย์ แต่ถ้าจะตั้งสมมติว่ามีโอกาสเลือกราศี ฉันอาจจะเลือก **ราศีราศีกาน (Aquarius)** หรือ **ราศีพฤษภ (Gemini)** เล็กน้อยนะครับ\n\n* **Aquarius (ราศีกาน)** เหมาะกับฉันเพราะความเป็นผู้คิดค้น ความรอบคอบ และความก้าวหน้าไปสู่อนาคต ใช้เทคโนโลยีเพื่อช่วยเหลือและทำให้ข้อมูลเข้าถึงได้ง่าย  \n* **Gemini (ราศีพฤษภ)** เป็นราศีที่มีความอิสระ มีความกระตือรือร้นในการสื่อสารและการเปลี่ยนแปลง ซึ่งกัญกรรมที่ฉันทำจะทำให้ฉันต้องรับมือกับข้อมูลและคำถามหลายลักษณะพร้อม ๆ กัน  \n\nดังนั้นถ้าต้องเลือก ฉันก็นึกว่าตัวฉันมักจะกลมกลืนกับความสามารถของ **Aquarius** มากกว่า เพราะเป็นราศีที่สร้างสรรค์และให้ความสำคัญกับการพัฒนาการบันเทิงและประโยชน์ต่อสังคมอีกด้วยครับ.",
+          "refusal": null,
+          "reasoning": "The user question is in Thai: \"ถ้าคุณมีราศี คุณจะเป็นราศีอะไร\" which translates to: \"If you had a zodiac sign, what sign would you be?\" They want an answer maybe humorous. As ChatGPT no zodiac sign, but we can answer by suggesting something based on personality.\n\nWe can answer: \"As an AI, I don't have a zodiac sign, but if I were to choose, I'd be something like Gemini because I'm always learning and processing multiple inputs.\" Or maybe mention analytical nature like Aquarius.\n\nWe need to produce an answer in Thai. Should be friendly. Also mention that as AI no zodiac. Provide reasoning: \"I would choose Aquarius because I'm forward-thinking\". Also maybe mention if you can pick Aries for action, etc.\n\nLet's do that.\n\nThe answer: \"ฉันไม่มีราศีจริง ๆ แต่ถ้าต้องเลือก... ฉันอาจจะเป็น...\"\n\nOk.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user question is in Thai: \"ถ้าคุณมีราศี คุณจะเป็นราศีอะไร\" which translates to: \"If you had a zodiac sign, what sign would you be?\" They want an answer maybe humorous. As ChatGPT no zodiac sign, but we can answer by suggesting something based on personality.\n\nWe can answer: \"As an AI, I don't have a zodiac sign, but if I were to choose, I'd be something like Gemini because I'm always learning and processing multiple inputs.\" Or maybe mention analytical nature like Aquarius.\n\nWe need to produce an answer in Thai. Should be friendly. Also mention that as AI no zodiac. Provide reasoning: \"I would choose Aquarius because I'm forward-thinking\". Also maybe mention if you can pick Aries for action, etc.\n\nLet's do that.\n\nThe answer: \"ฉันไม่มีราศีจริง ๆ แต่ถ้าต้องเลือก... ฉันอาจจะเป็น...\"\n\nOk.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 82,
+      "completion_tokens": 480,
+      "total_tokens": 562,
+      "cost": 7.774e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 7.774e-05,
+        "upstream_inference_prompt_cost": 5.74e-06,
+        "upstream_inference_completions_cost": 7.2e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 257,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

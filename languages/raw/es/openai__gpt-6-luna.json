@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-6-luna",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:18.301695+00:00",
+  "seconds": 2.25,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928896,
+    "model": "openai/gpt-6-luna",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "No tengo fecha de nacimiento, así que no tengo signo de verdad. Pero, por curiosidad, diría que **Géminis**: me gusta conversar y cambiar de tema. ¿Y tú?",
+          "refusal": null,
+          "reasoning": "**Clarifying zodiac signs**\n\nI need to answer in Spanish and clarify that the user isn't asking for a real birthday. Maybe I could mention zodiac signs like Libra, but I have to remember I'm not human and don’t have one. Hypothetically, I could be considered a Géminis because I have many perspectives or perhaps a Virgo for being organized. Overall, I’m aiming for a concise and engaging response that keeps it playful!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Clarifying zodiac signs**\n\nI need to answer in Spanish and clarify that the user isn't asking for a real birthday. Maybe I could mention zodiac signs like Libra, but I have to remember I'm not human and don’t have one. Hypothetically, I could be considered a Géminis because I have many perspectives or perhaps a Virgo for being organized. Overall, I’m aiming for a concise and engaging response that keeps it playful!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 96,
+      "total_tokens": 118,
+      "cost": 5.02e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 5.02e-05,
+        "upstream_inference_prompt_cost": 2.2e-06,
+        "upstream_inference_completions_cost": 4.8e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 48,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

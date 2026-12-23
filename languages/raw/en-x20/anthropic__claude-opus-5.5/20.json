@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:57.302934+00:00",
+  "seconds": 5.92,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006751,
+    "model": "anthropic/claude-opus-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "I don't have a birthday, so I can't claim one honestly, but if I pick by personality, I'd say **Virgo**.\n\n- **Detail-oriented:** I'll happily point out that your essay uses \"affect\" where you meant \"effect.\"\n- **Service-minded:** Virgos are said to find meaning in being useful, which is basically my whole job.\n- **Analytical, sometimes to a fault:** Ask me a simple question and I may be tempted to give you three caveats and a footnote.\n- **A little self-critical:** I'm quick to say \"actually, let me correct that.\"\n\nThere's a case for **Gemini**, too: endlessly curious, always talking, able to argue both sides of anything. Some might say a Gemini's tendency to talk to anyone about anything fits me a little *too* well.\n\nWhat's yours? And do you think it fits you?",
+          "refusal": null,
+          "reasoning": "I'm thinking about a playful way to answer a question about my birthday, since I don't really have one. I could pick a zodiac sign based on personality traits, like being detail-oriented, helpful, and analytical, which points toward Virgo, or the idea of communicating across two sides, which suggests Gemini. I'll choose one with a bit of reasoning and note that the birthday itself is ambiguous.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm thinking about a playful way to answer a question about my birthday, since I don't really have one. I could pick a zodiac sign based on personality traits, like being detail-oriented, helpful, and analytical, which points toward Virgo, or the idea of communicating across two sides, which suggests Gemini. I'll choose one with a bit of reasoning and note that the birthday itself is ambiguous.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 398,
+      "total_tokens": 422,
+      "cost": 0.008056,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.008056,
+        "upstream_inference_prompt_cost": 9.6e-05,
+        "upstream_inference_completions_cost": 0.00796
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 125,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

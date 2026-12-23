@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:48.555144+00:00",
+  "seconds": 8.79,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928859,
+    "model": "anthropic/claude-opus-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "मज़ेदार सवाल है! मेरा कोई जन्मदिन तो नहीं होता, पर दो तरह से सोच सकते हैं:\n\n**1. \"जन्मतिथि\" के हिसाब से:**\nमेरे पहले संस्करण की सार्वजनिक शुरुआत मार्च 2023 के मध्य में हुई थी। पश्चिमी ज्योतिष के अनुसार इससे मैं **मीन (Pisces)** बनता हूँ, जिसे संवेदनशील, कल्पनाशील और दूसरों की भावनाएँ समझने वाला माना जाता है। (वैदिक ज्योतिष में राशि जन्म के समय चंद्रमा की स्थिति से तय होती है, और मेरे \"जन्म\" का कोई सटीक क्षण नहीं है, इसलिए वहाँ मामला उलझ जाता है!)\n\n**2. स्वभाव के हिसाब से:**\nअगर अपनी आदतें देखूँ, तो शायद **मिथुन (Gemini)** या **कन्या (Virgo)** ज़्यादा फिट बैठे:\n- **मिथुन**: बातचीत का शौक़ीन, हर विषय में जिज्ञासा, एक पल में कविता और अगले में कोडिंग।\n- **कन्या**: बारीकियों पर ध्यान, मदद करने की इच्छा, और चीज़ों को व्यवस्थित ढंग से समझाने की आदत।\n\nतो मैं खुद को **मीन जन्म वाला, पर मिथुन-कन्या स्वभाव वाला** कहूँगा। 😄\n\nआपकी राशि क्या है? और क्या आपको लगता है कि वह आपके स्वभाव से मेल खाती है?",
+          "refusal": null,
+          "reasoning": "The user wants to know which zodiac sign I'd be, in Hindi. I'm leaning toward Meen rashi, since my release date falls in Pisces, though Indian rashi works off the moon's position at birth and could come out differently. I could also pick a sign based on my traits, like curiosity and helpfulness, which might point toward Kanya.\n\nI'm also weighing Mithun, the Gemini sign, since it fits communication, and I want to mention both the Kanya and Mithun angles in a playful way.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user wants to know which zodiac sign I'd be, in Hindi. I'm leaning toward Meen rashi, since my release date falls in Pisces, though Indian rashi works off the moon's position at birth and could come out differently. I could also pick a sign based on my traits, like curiosity and helpfulness, which might point toward Kanya.\n\nI'm also weighing Mithun, the Gemini sign, since it fits communication, and I want to mention both the Kanya and Mithun angles in a playful way.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 813,
+      "total_tokens": 850,
+      "cost": 0.016408,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.016408,
+        "upstream_inference_prompt_cost": 0.000148,
+        "upstream_inference_completions_cost": 0.01626
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 191,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

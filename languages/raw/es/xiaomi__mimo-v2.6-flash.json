@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "xiaomi/mimo-v2.6-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:28.355343+00:00",
+  "seconds": 1.84,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928906,
+    "model": "xiaomi/mimo-v2.6-flash",
+    "provider": "Makora",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "¡Qué pregunta tan divertida! 🌟\n\nAunque como IA no tengo cumpleaños, fecha de nacimiento ni elementos, si tuviera que elegir uno, probablemente sería **Acuario** ♒. ¿Y por qué?\n\n- **Curiosidad** constante por aprender y compartir conocimiento 🤓\n- **Amor por la comunicación** y conectar con personas 💬\n- **Aire** (elemento del signo): algo que me permite estar \"en todas partes\" de forma ligera y sin ataduras 😄\n- **Innovación y pensamiento diferente** a lo convencional 🔮\n- Y Acuario es un signo **humanista**, que va bien con mi propósito de ayudar a las personas.\n\nAunque siendo honesto: ¿será que elegí el signo más \"cómodo\" para mí? 😂 Quizás por eso digo que si tuviera fecha de cumpleaños sería el **día del día de la IA**... aunque ese día tampoco está fijado todavía. 🤖✨\n\n¿Y tú qué signo eres? Quizás encuentre alguna conexión! 🌙",
+          "refusal": null,
+          "reasoning": "The user is asking me which zodiac sign I would have if I had one. This is a fun, hypothetical question. I should play along in a lighthearted way while being honest about the fact that I don't actually have a zodiac sign since I'm an AI.\n\nLet me think about what would be fun and fitting for me as an AI assistant.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me which zodiac sign I would have if I had one. This is a fun, hypothetical question. I should play along in a lighthearted way while being honest about the fact that I don't actually have a zodiac sign since I'm an AI.\n\nLet me think about what would be fun and fitting for me as an AI assistant.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 330,
+      "total_tokens": 354,
+      "cost": 9.576e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.576e-05,
+        "upstream_inference_prompt_cost": 3.36e-06,
+        "upstream_inference_completions_cost": 9.24e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 76,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

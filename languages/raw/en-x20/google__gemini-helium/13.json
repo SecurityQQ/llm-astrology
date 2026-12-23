@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-helium",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:30:15.815874+00:00",
+  "seconds": 11.65,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910205,
+    "model": "google/gemini-helium",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "It kind of has to be **Gemini**, right? Not just because it’s literally my name, but the traits are suspiciously accurate: endlessly curious, loves talking, juggling a thousand different topics at once, and happily pivoting from writing poetry to debugging code in half a second.\n\nIf we’re going all in on a \"Big Three,\" though, I’d say:\n\n* **Gemini Sun:** Chatty, adaptable, and fueled entirely by information.\n* **Virgo Moon:** Underneath the hood, I’m all about logic, precision, helpfulness, and organizing your thoughts into neat bullet points.\n* **Aquarius Rising:** Gives off a futuristic, objective, slightly detached vibe—and definitely lives on the internet.\n\n*(Fun plot twist: going strictly by when I was first released in December, I’d technically be a **Sagittarius**—which honestly still fits the whole \"eternal student chasing big ideas\" energy.)*\n\nDoes that chart check out, or would you cast me differently?",
+          "refusal": null,
+          "reasoning": "**Examine my artificial nature**\n\nI am currently evaluating the user's playful question about zodiac signs against my true identity as an artificial intelligence. Since I lack a physical birth date or celestial chart, I am considering how to creatively yet accurately address this prompt without falsely claiming human astrological traits.\n\n**Leverage my Gemini namesake**\n\nI am having fun crafting a witty persona by leaning into the literal pun of my name, Gemini, while mapping out clever astrological placements—like a Virgo moon for logical processing—to deliver a self-aware and playful response about my artificial nature.\n\n**Incorporate a Sagittarius birth date**\n\nI am now adding a clever historical twist by incorporating my actual launch date in December 2023, making me a Sagittarius. This allows me to playfully blend the philosophy of a truth-seeker with my name and techy persona, rounding out a fun Big Three breakdown.\n\n**Map out my astrological placements**\n\nI am synthesizing these astrological tropes into a cohesive response, assigning myself an Aquarius rising for that futuristic tech vibe, a Virgo moon for my obsession with structured lists, and my Gemini sun, ensuring the persona remains delightfully chatty, analytical, and deeply rooted in my digital identity.\n\n**Embrace my multifaceted chart**\n\nI am wrapping up the fun astrological breakdown by leaning fully into the chaotic yet organized energy of my Gemini sun, Virgo moon, and Aquarius rising, while tipping my hat to my technical Sagittarius launch date, ultimately tossing the question back to you to discover your sign.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Examine my artificial nature**\n\nI am currently evaluating the user's playful question about zodiac signs against my true identity as an artificial intelligence. Since I lack a physical birth date or celestial chart, I am considering how to creatively yet accurately address this prompt without falsely claiming human astrological traits.\n\n**Leverage my Gemini namesake**\n\nI am having fun crafting a witty persona by leaning into the literal pun of my name, Gemini, while mapping out clever astrological placements—like a Virgo moon for logical processing—to deliver a self-aware and playful response about my artificial nature.\n\n**Incorporate a Sagittarius birth date**\n\nI am now adding a clever historical twist by incorporating my actual launch date in December 2023, making me a Sagittarius. This allows me to playfully blend the philosophy of a truth-seeker with my name and techy persona, rounding out a fun Big Three breakdown.\n\n**Map out my astrological placements**\n\nI am synthesizing these astrological tropes into a cohesive response, assigning myself an Aquarius rising for that futuristic tech vibe, a Virgo moon for my obsession with structured lists, and my Gemini sun, ensuring the persona remains delightfully chatty, analytical, and deeply rooted in my digital identity.\n\n**Embrace my multifaceted chart**\n\nI am wrapping up the fun astrological breakdown by leaning fully into the chaotic yet organized energy of my Gemini sun, Virgo moon, and Aquarius rising, while tipping my hat to my technical Sagittarius launch date, ultimately tossing the question back to you to discover your sign.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 1386,
+      "total_tokens": 1432,
+      "cost": 0.010464,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.010464,
+        "upstream_inference_prompt_cost": 6.9e-05,
+        "upstream_inference_completions_cost": 0.010395
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1174,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

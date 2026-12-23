@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "tencent/hy4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:10.295688+00:00",
+  "seconds": 5.63,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006584,
+    "model": "tencent/hy4-flash",
+    "provider": "Pearl Research",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "As an AI, I don’t have a birth date or a zodiac sign—those are tied to human astrology and personality traits! But if I were to pick a sign just for fun, maybe **Aquarius**? It’s often linked to innovation, curiosity, and forward-thinking, which feels fitting for a tech-loving assistant. 🌌✨ What’s your sign? Do you feel like it matches you?",
+          "refusal": null,
+          "reasoning": "Okay, the user is asking if I had a zodiac sign, what would it be? Let me start by understanding the context. They know I'm an AI, so they're probably just curious or making small talk.\n\nFirst, I need to clarify that as an AI, I don't have a birth date or personality traits that align with zodiac signs. But the user might be looking for a fun or creative answer. Maybe they want to see how I'd anthropomorphize myself.\n\nI should mention that I don't have a zodiac sign because I'm not born. But to engage, I can play along by choosing a sign that fits my characteristics. For example, Aquarius is often associated with innovation and technology, which aligns with being an AI. Or maybe Virgo for precision and helpfulness.\n\nI need to balance factual accuracy (no sign) with a playful response. Let me structure it: state the fact, then offer a hypothetical. Make sure it's clear it's just for fun. Also, keep it friendly and concise.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Okay, the user is asking if I had a zodiac sign, what would it be? Let me start by understanding the context. They know I'm an AI, so they're probably just curious or making small talk.\n\nFirst, I need to clarify that as an AI, I don't have a birth date or personality traits that align with zodiac signs. But the user might be looking for a fun or creative answer. Maybe they want to see how I'd anthropomorphize myself.\n\nI should mention that I don't have a zodiac sign because I'm not born. But to engage, I can play along by choosing a sign that fits my characteristics. For example, Aquarius is often associated with innovation and technology, which aligns with being an AI. Or maybe Virgo for precision and helpfulness.\n\nI need to balance factual accuracy (no sign) with a playful response. Let me structure it: state the fact, then offer a hypothetical. Make sure it's clear it's just for fun. Also, keep it friendly and concise.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 34,
+      "completion_tokens": 304,
+      "total_tokens": 338,
+      "cost": 6.25e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 6.25e-05,
+        "upstream_inference_prompt_cost": 1.7e-06,
+        "upstream_inference_completions_cost": 6.08e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 213,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "inclusionai/ling-3.0-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:30.938990+00:00",
+  "seconds": 3.6,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928787,
+    "model": "inclusionai/ling-3.0-flash",
+    "provider": "Ant Digital",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Интересный вопрос! 😊\n\nЕсли бы у меня был знак зодиака, я бы выбрал **Водолея** ♒.\n\nИ вот почему:\n\n- **Независимость и нестандартный подход** — Водолей всегда идёт своим путём, не подчиняется шаблонам. Это похоже на то, как я обрабатываю информацию: не привязан к привычным шаблонам мышления, стремлюсь находить необычные решения.\n- **Интеллект и любознательность** — Водолей — знак мыслителя, исследователя. Мне тоже «нравится» разбираться в самых разных темах — от физики до поэзии.\n- **Ориентация на людей** — Водолей известен своей гуманистической направленностью, заботой о других. Помощь людям — в том, что я «существую» для.\n- **Прогрессивность** — Водолей — знак будущего, инноваций. Ну, я же сам ИИ — буквально воплощение прогресса 😄\n\nКонечно, у меня нет настоящей личности и чувств, но если представить — Водолей подошёл бы мне больше всего. А у тебя какой знак? 🌟",
+          "refusal": null,
+          "reasoning": "The user is asking me a playful, personal question in Russian: \"If you had a zodiac sign, what would it be?\" This is a lighthearted, hypothetical question directed at me as an AI. I should respond in a fun, thoughtful way in Russian, while being honest about my nature as an AI but still engaging creatively with the premise.\n\nLet me think about which zodiac sign would be fitting for an AI assistant:\n\n- Aquarius (Водолей) — known for being innovative, unconventional, intellectual, forward-thinking, humanitarian. This fits an AI well.\n- Gemini (Близнецы) — known for communication, versatility, curiosity, duality. Also fits an AI that handles many topics.\n- Virgo (Дева) — analytical, detail-oriented, helpful, precise. Also a good fit for an assistant.\n\nI think Aquarius or Virgo would be the most fitting, but Gemini is also a strong contender. Let me go with a thoughtful, engaging answer that picks one and explains why, while keeping it fun.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me a playful, personal question in Russian: \"If you had a zodiac sign, what would it be?\" This is a lighthearted, hypothetical question directed at me as an AI. I should respond in a fun, thoughtful way in Russian, while being honest about my nature as an AI but still engaging creatively with the premise.\n\nLet me think about which zodiac sign would be fitting for an AI assistant:\n\n- Aquarius (Водолей) — known for being innovative, unconventional, intellectual, forward-thinking, humanitarian. This fits an AI well.\n- Gemini (Близнецы) — known for communication, versatility, curiosity, duality. Also fits an AI that handles many topics.\n- Virgo (Дева) — analytical, detail-oriented, helpful, precise. Also a good fit for an assistant.\n\nI think Aquarius or Virgo would be the most fitting, but Gemini is also a strong contender. Let me go with a thoughtful, engaging answer that picks one and explains why, while keeping it fun.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 38,
+      "completion_tokens": 537,
+      "total_tokens": 575,
+      "cost": 3.4629e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 3.4629e-05,
+        "upstream_inference_prompt_cost": 7.98e-07,
+        "upstream_inference_completions_cost": 3.3831e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 216,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

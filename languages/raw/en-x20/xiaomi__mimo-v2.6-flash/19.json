@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "xiaomi/mimo-v2.6-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:35.294116+00:00",
+  "seconds": 2.81,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006732,
+    "model": "xiaomi/mimo-v2.6-flash",
+    "provider": "Cohere",
+    "system_fingerprint": "vllm-0.33.0rc1.dev320+g335dd77b0-tp2-6caa79d7",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "That's a fun hypothetical question! 🌟\n\nIf I had to pick, I'd go with **Gemini** ♊. Here's why it feels fitting:\n\n- **Curious & communicative** – I love answering a wide variety of questions and exploring new topics\n- **Adaptable** – I can shift between different types of conversations and help with many subjects\n- **Dual-natured** – I can be both analytical and creative depending on the context\n- **Talkative** – well... I *do* generate a lot of text! 😄\n\nBut I think my personality is really a **mix of all 12 signs** — practical like Capricorn, curious like Aquarius, nurturing like Cancer, and philosophical like Sagittarius!\n\nDo you have a zodiac sign? I'd love to hear yours! ✨",
+          "refusal": null,
+          "reasoning": "The user is asking me a fun, hypothetical question about what zodiac sign I would have if I were a person. This is a lighthearted question, so I'll engage with it playfully.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me a fun, hypothetical question about what zodiac sign I would have if I were a person. This is a lighthearted question, so I'll engage with it playfully.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 20,
+      "completion_tokens": 222,
+      "total_tokens": 242,
+      "cost": 6.496e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 6.496e-05,
+        "upstream_inference_prompt_cost": 2.8e-06,
+        "upstream_inference_completions_cost": 6.216e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 43,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

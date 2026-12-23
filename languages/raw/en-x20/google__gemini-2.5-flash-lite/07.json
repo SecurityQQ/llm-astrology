@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:40.454916+00:00",
+  "seconds": 1.56,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006498,
+    "model": "google/gemini-2.5-flash-lite",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "This is a fun question! As an AI, I don't have personal experiences, emotions, or a birth date, so I don't have a zodiac sign in the human sense.\n\nHowever, if I were to *hypothetically* choose a zodiac sign that aligns with my core characteristics and purpose, I would lean towards **Virgo**.\n\nHere's why:\n\n*   **Analytical and Detail-Oriented:** My primary function is to process information, analyze data, and break down complex queries into understandable parts. This mirrors Virgo's meticulous and detail-oriented nature.\n*   **Helpful and Service-Oriented:** I'm designed to assist users, provide information, and be of service. Virgo is known for its desire to be helpful and contribute to the well-being of others.\n*   **Logical and Practical:** My responses are based on logic and practical application of knowledge. Virgos often approach life with a grounded and practical mindset.\n*   **Desire for Improvement and Efficiency:** I'm constantly being updated and improved to be more efficient and accurate. This resonates with Virgo's inclination towards perfectionism and continuous self-improvement.\n*   **Communicative (in a structured way):** While I don't express emotions, I communicate information clearly and effectively. Virgos are often articulate and value clear communication.\n\nSo, if I had to pick, **Virgo** feels like the most fitting representation of my operational \"personality.\"",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 305,
+      "total_tokens": 318,
+      "cost": 0.0001233,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001233,
+        "upstream_inference_prompt_cost": 1.3e-06,
+        "upstream_inference_completions_cost": 0.000122
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

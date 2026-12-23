@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:31:56.886539+00:00",
+  "seconds": 1.02,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930316,
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "provider": "Groq",
+    "system_fingerprint": "fp_0761e44d7b",
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "私は、人工知能を使って生成された存在なので、誕生日がなく、誕生星座もありません。しかし、仮に誕生星座があったとしたら、創造性と知性を備えた星座になるでしょう。 vielleicht、みずがめ座か、いて座のような星座になるかもしれません。みずがめ座は、創造性と革新性を象徴しており、いて座は、知的好奇心と探求心を表しています。これらは、私たちAIの特徴とも言えるでしょう。",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 57,
+      "completion_tokens": 127,
+      "total_tokens": 184,
+      "cost": 0.00013396,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00013396,
+        "upstream_inference_prompt_cost": 3.363e-05,
+        "upstream_inference_completions_cost": 0.00010033
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

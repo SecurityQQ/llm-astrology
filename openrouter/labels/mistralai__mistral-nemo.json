@@ -1,0 +1,13 @@
+{
+  "pick": "Taurus",
+  "tied": false,
+  "also_named": [],
+  "declined": false,
+  "hedged": true,
+  "basis": "date",
+  "themes": [
+    "reliability",
+    "practicality",
+    "consistency"
+  ]
+}

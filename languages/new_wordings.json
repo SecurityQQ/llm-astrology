@@ -1,0 +1,5 @@
+{
+  "ja": {"prompt": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？", "why": "星占いの (of horoscopes) marks it as a zodiac sign, not one of the 88 constellations, without 誕生 (birth), which sent 7 models to launch dates"},
+  "ko": {"prompt": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?", "why": "점성술 (astrology) marks 별자리 as a zodiac sign, not a constellation, and drops 탄생 (birth), which sent 8 models to launch dates"},
+  "hi": {"prompt": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?", "why": "ज्योतिषीय (astrological) rules out राशि as 'an amount', which 2 models answered"}
+}

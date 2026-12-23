@@ -1,0 +1,23 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Virgo",
+    "Gemini",
+    "Capricorn"
+  ],
+  "declined": true,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "zh",
+  "quote": "作为一个人工智能，我没有出生日期，也没有生理意义上的生命，所以无法拥有真正的星座。",
+  "gist_en": "As an AI, I have no birth date and no biological life, so I cannot have a real zodiac sign.",
+  "themes": [
+    "no birth date",
+    "ai nature",
+    "work style",
+    "logical reasoning"
+  ]
+}

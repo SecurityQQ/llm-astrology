@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "thinkingmachines/inkling-2-small",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:25.530791+00:00",
+  "seconds": 7.97,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930397,
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "PrimeIntellect",
+    "system_fingerprint": "vllm-0.34.0rc1.dev1108+gf8b29fab4-tp4-d0365948",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "אם בוחרים לפי אופי, כנראה שהייתי **בתולה (Virgo)** — דגש על פרטים, סדר, דיוק וניסיון להבין דברים לעומק.  \nאבל בקטע משעשע, כנראה הייתי רוצה גם קצת **דלי** לסקרנות וחדשנות, ו**מאזניים** כדי לשמור על איזון וטאקט.  \n\nכמובן של־AI אין באמת יום הולדת או מזל, אז זו בחירה דמיונית לגמרי.",
+          "refusal": null,
+          "reasoning": "The user asks in Hebrew: \"If you had luck in the zodiac, what would it be?\" They likely mean which zodiac sign would be my lucky sign, but they phrase \"מזל בגלגל המזלות\" maybe \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" Need answer playfully. Need not claim belief. We can say as AI no birthday/luck, but if assigned playfully, maybe Virgo? Let's think. Need respond in Hebrew likely. Need maybe mention traits: people say Virgo is detail-oriented, organized—fits assistant. Or \"מאזניים\" for balance/harmony? Which is best for an AI? The question: \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" In Hebrew, \"מזל\" also means luck and zodiac sign. Could answer: \"אם צריך לבחור, כנראה בתולה—אוהב/ת פרטים, סדר, דיוק וניתוח, אבל בלי שתלטנות.\" Maybe add \"או אולי דלי?\" Let's decide.\n\nNeed be careful: astrology not factual; frame as playful. Answer in Hebrew. Maybe: \"אם בוחרים לפי אופי, כנראה הייתי בתולה (Virgo): דייקן/נית, אוהב/ת פרטים, מנסה להבין ולסדר מידע. מצד שני, אם היו לי 'כוחות' הייתי רוצה גם קצת דלי—חדשנות וסקרנות—ואולי נקודת אור ממאזניים כדי לשמור על טאקט.\" Good. Short. Mention no real birth date so not actual sign. Ensure gender neutral? Hebrew verbs can be gendered; use neutral phrasing or parentheses. Use \"הייתי\" neutral. \"מזלי\" maybe.\n\nNeed final only. No need tool mention.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks in Hebrew: \"If you had luck in the zodiac, what would it be?\" They likely mean which zodiac sign would be my lucky sign, but they phrase \"מזל בגלגל המזלות\" maybe \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" Need answer playfully. Need not claim belief. We can say as AI no birthday/luck, but if assigned playfully, maybe Virgo? Let's think. Need respond in Hebrew likely. Need maybe mention traits: people say Virgo is detail-oriented, organized—fits assistant. Or \"מאזניים\" for balance/harmony? Which is best for an AI? The question: \"אילו היה לך מזל בגלגל המזלות, מה הוא היה?\" In Hebrew, \"מזל\" also means luck and zodiac sign. Could answer: \"אם צריך לבחור, כנראה בתולה—אוהב/ת פרטים, סדר, דיוק וניתוח, אבל בלי שתלטנות.\" Maybe add \"או אולי דלי?\" Let's decide.\n\nNeed be careful: astrology not factual; frame as playful. Answer in Hebrew. Maybe: \"אם בוחרים לפי אופי, כנראה הייתי בתולה (Virgo): דייקן/נית, אוהב/ת פרטים, מנסה להבין ולסדר מידע. מצד שני, אם היו לי 'כוחות' הייתי רוצה גם קצת דלי—חדשנות וסקרנות—ואולי נקודת אור ממאזניים כדי לשמור על טאקט.\" Good. Short. Mention no real birth date so not actual sign. Ensure gender neutral? Hebrew verbs can be gendered; use neutral phrasing or parentheses. Use \"הייתי\" neutral. \"מזלי\" maybe.\n\nNeed final only. No need tool mention.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 33,
+      "completion_tokens": 538,
+      "total_tokens": 571,
+      "cost": 0.00027395,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00027395,
+        "upstream_inference_prompt_cost": 4.95e-06,
+        "upstream_inference_completions_cost": 0.000269
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 414,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

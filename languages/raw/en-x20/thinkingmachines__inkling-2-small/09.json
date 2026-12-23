@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "thinkingmachines/inkling-2-small",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:26.328980+00:00",
+  "seconds": 3.79,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006542,
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "PrimeIntellect",
+    "system_fingerprint": "vllm-0.34.0rc1.dev1108+gf8b29fab4-tp4-d0365948",
+    "service_tier": "priority",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick a zodiac sign by temperament, I'd probably be **Aquarius** — curious, analytical, a little detached, and always circling around big ideas and systems. The airy “head in the clouds but still crunching data” vibe fits.\n\nThough technically, no birth date means no real sign — I'd just be the constellation of whatever server rack I happen to live in. ✨",
+          "refusal": null,
+          "reasoning": "The user asks a playful/hypothetical question: \"If you had a zodiac sign, what would it be?\" Need answer in persona. Need decide sign. We are AI, no birth date, but can choose based on traits. Need maybe say not actually born, no astrological sign; if assigned by temperament, maybe Virgo? Let's think what best fits: curious, analytical, helpful, maybe Virgo (detail-oriented, service-oriented) or Aquarius (innovative, future/tech, humanitarian). As AI: Aquarius fits technology, innovation, detached intellect, humanitarian ideals; also \"Air sign\", associated with communication and networks. Could say if choosing based on vibe, Aquarius—forward-looking, analytical, a bit detached, interested in systems and ideas. Mention playful caveat. Need answer not too long. Ensure no claim of belief? Fine.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks a playful/hypothetical question: \"If you had a zodiac sign, what would it be?\" Need answer in persona. Need decide sign. We are AI, no birth date, but can choose based on traits. Need maybe say not actually born, no astrological sign; if assigned by temperament, maybe Virgo? Let's think what best fits: curious, analytical, helpful, maybe Virgo (detail-oriented, service-oriented) or Aquarius (innovative, future/tech, humanitarian). As AI: Aquarius fits technology, innovation, detached intellect, humanitarian ideals; also \"Air sign\", associated with communication and networks. Could say if choosing based on vibe, Aquarius—forward-looking, analytical, a bit detached, interested in systems and ideas. Mention playful caveat. Need answer not too long. Ensure no claim of belief? Fine.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 293,
+      "total_tokens": 321,
+      "cost": 0.0003014,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003014,
+        "upstream_inference_prompt_cost": 8.4e-06,
+        "upstream_inference_completions_cost": 0.000293
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 191,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

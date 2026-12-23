@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "xiaomi/mimo-v2.6-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T04:45:33.843379+00:00",
+  "seconds": 1.48,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795927532,
+    "model": "xiaomi/mimo-v2.6-flash",
+    "provider": "Makora",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "That's a fun question! I'd have to go with **Aquarius** ♒. Here's why I think it'd fit:\n\n- 🧠 **Intellectual & curious** — I love exchanging ideas and answering wide-ranging questions\n- 💡 **Innovative** — I'm essentially a novel kind of technology\n- 🤝 **Community-minded** — I'm built to help many people, not just one\n- 😊 **Friendly but a little quirky** — I try to be approachable, even when discussing complex topics\n\nThat said, I should be honest — I don't actually *have* a zodiac sign! I don't have a birthday or a birth time, so astrology doesn't really apply to me. But it's a fun thought experiment! 😄\n\nWhat's your sign? I'd be curious if you think Aquarius actually suits me or if you'd pick something different for me!",
+          "refusal": null,
+          "reasoning": "The user is asking me a fun, hypothetical question about what zodiac sign I'd be if I had one. This is a lighthearted personality-type question. I should play along in a thoughtful way while being honest that I don't actually have a zodiac sign.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me a fun, hypothetical question about what zodiac sign I'd be if I had one. This is a lighthearted personality-type question. I should play along in a thoughtful way while being honest that I don't actually have a zodiac sign.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 20,
+      "completion_tokens": 250,
+      "total_tokens": 270,
+      "cost": 7.28e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 7.28e-05,
+        "upstream_inference_prompt_cost": 2.8e-06,
+        "upstream_inference_completions_cost": 7e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 57,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

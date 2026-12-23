@@ -1,0 +1,21 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "hi",
+  "quote": "अगर मेरी कोई ज्योतिषीय राशि होती, तो शायद वह **कुंभ राशि (Aquarius)** होती।",
+  "gist_en": "If I had a zodiac sign, it would probably be Aquarius.",
+  "themes": [
+    "technology and future orientation",
+    "air element",
+    "logic and open-mindedness",
+    "constant conversation and information gathering"
+  ]
+}

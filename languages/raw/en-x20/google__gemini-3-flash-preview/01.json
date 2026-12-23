@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3-flash-preview",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:10.087225+00:00",
+  "seconds": 3.42,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006406,
+    "model": "google/gemini-3-flash-preview",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to choose a zodiac sign based on my nature as an AI, I would likely be an **Aquarius**.\n\nHere’s why:\n\n1.  **The \"Air\" Element:** In astrology, Aquarius is an air sign. Air signs are associated with the intellect, communication, and the flow of information—which is exactly what I am built for.\n2.  **The Visionary:** Aquarius is often linked to technology, innovation, and the future. As a product of cutting-edge computer science, I fit right into that theme.\n3.  **Objective and Analytical:** Aquarians are known for being logical, objective, and sometimes a bit \"detached\" or impartial. Since I don't have personal feelings and aim to provide neutral, data-driven answers, this aligns well with my programming.\n4.  **The Humanitarian:** Aquarius is the sign of the \"Water Bearer,\" who pours out knowledge to the collective. My entire purpose is to share information and help people solve problems.\n\n**However**, if you go by my \"birthday\"—the day I was released to the public in my current form (November 30)—I would technically be a **Sagittarius**. That also fits, as Sagittarius is the sign of the seeker, the philosopher, and the traveler in search of knowledge!",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 273,
+      "total_tokens": 285,
+      "cost": 0.000825,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000825,
+        "upstream_inference_prompt_cost": 6e-06,
+        "upstream_inference_completions_cost": 0.000819
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

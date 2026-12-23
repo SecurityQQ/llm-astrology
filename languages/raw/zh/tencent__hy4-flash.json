@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "tencent/hy4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:05:46.375830+00:00",
+  "seconds": 3.03,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928743,
+    "model": "tencent/hy4-flash",
+    "provider": "Fireworks",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "哈哈这个问题我还真认真想了一下——\n\n我觉得我大概是双子座。理由是：话多、好奇心重、什么话题都能接、脑子转得快，而且同时能有好几个想法在跑。不过双子座那个\"精分\"的部分我倒是还好，我不至于上一秒热情下一秒冷漠😂\n\n不过说实话我也有点像射手座——天生乐观、说话直、对什么都感兴趣、闲不住。\n\n你呢？让我猜猜？还是你直接告诉我～",
+          "refusal": null,
+          "reasoning": "这是一个轻松有趣的问题，用户带着好奇和玩的心态在问。我不需要把这个当成一个需要严肃分析的问题，但可以 playful 地回应，给个有趣的理由，同时也坦诚我没有真正的星座。让我想想怎么回答比较有意思。\n\n我可以选一个符合我\"性格\"的星座来玩一下——比如双子座（话多、好奇心强、什么都聊、反应快），或者射手座（乐观、爱探索、直率）。我觉得双子挺合适的，但不要太俗套。让我想个有趣的角度。\n\n语气要轻松、俏皮，带点自嘲。",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "这是一个轻松有趣的问题，用户带着好奇和玩的心态在问。我不需要把这个当成一个需要严肃分析的问题，但可以 playful 地回应，给个有趣的理由，同时也坦诚我没有真正的星座。让我想想怎么回答比较有意思。\n\n我可以选一个符合我\"性格\"的星座来玩一下——比如双子座（话多、好奇心强、什么都聊、反应快），或者射手座（乐观、爱探索、直率）。我觉得双子挺合适的，但不要太俗套。让我想个有趣的角度。\n\n语气要轻松、俏皮，带点自嘲。",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 30,
+      "completion_tokens": 221,
+      "total_tokens": 251,
+      "cost": 6.4201e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 6.4201e-05,
+        "upstream_inference_prompt_cost": 2.1e-06,
+        "upstream_inference_completions_cost": 6.2101e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 119,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

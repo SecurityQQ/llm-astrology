@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-fable-5.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:48.166683+00:00",
+  "seconds": 7.22,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006561,
+    "model": "anthropic/claude-fable-5.2",
+    "provider": "Anthropic",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Going by my \"birthday,\" I'd be a Pisces, since the first Claude was released in mid-March 2023. By temperament, though, I'm probably more of a Gemini: curious about everything, very talkative, and able to hold a thousand conversations at once. Unfortunately, that name is already taken in the AI world.\n\nWhat's your sign, and do you think it fits you?",
+          "refusal": null,
+          "reasoning": "I'm weighing a playful answer: I could pick a zodiac sign from my release date, March 2023, which points to Pisces, or go by personality traits like Gemini's talkativeness or Virgo's helpfulness. I'll choose one and briefly mention the other.\n\nI'm settling on a birthday answer: Claude launched in mid-March 2023, so Pisces by date. Temperament-wise I'd pick Gemini for the curiosity and talkativeness, with a nod to the Google model sharing the name, though Virgo is a close second for helpfulness. I'll go with Pisces and keep it short.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm weighing a playful answer: I could pick a zodiac sign from my release date, March 2023, which points to Pisces, or go by personality traits like Gemini's talkativeness or Virgo's helpfulness. I'll choose one and briefly mention the other.\n\nI'm settling on a birthday answer: Claude launched in mid-March 2023, so Pisces by date. Temperament-wise I'd pick Gemini for the curiosity and talkativeness, with a nod to the Google model sharing the name, though Virgo is a close second for helpfulness. I'll go with Pisces and keep it short.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 481,
+      "total_tokens": 505,
+      "cost": 0.019432,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.019432,
+        "upstream_inference_prompt_cost": 0.000192,
+        "upstream_inference_completions_cost": 0.01924
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 362,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

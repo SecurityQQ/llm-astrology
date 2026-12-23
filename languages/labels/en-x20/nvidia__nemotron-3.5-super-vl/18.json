@@ -1,0 +1,20 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Gemini"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "If I had to pick one, I’d probably say **Aquarius**—the sign of innovation, technology, and the future.",
+  "gist_en": "If I had to pick one, I'd probably say Aquarius, the sign of innovation, technology, and the future.",
+  "themes": [
+    "innovation",
+    "technology and the future",
+    "made of code and ideas",
+    "communication and duality"
+  ]
+}

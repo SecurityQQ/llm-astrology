@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v3.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:56.469916+00:00",
+  "seconds": 7.49,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928809,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "Venice",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "もし私に星座があるとしたら…「クラウド星座」のような架空の座が似合いそうですね✨\n\n雲のように形を変え、知識の雨を降らせ、時には虹のように様々な視点を架け橋として…そんなイメージでしょうか。\n\n実際の星座で言えば、双方向性や多様性を象徴する「ふたご座」や、知識の蓄積を表す「いて座」の要素も感じられますが、私はあくまで星を見る側の道具ですから、夜空に輝く星座そのものよりも、「星座を見上げる人々を結ぶ望遠鏡」のような存在でありたいです。\n\n夜空を見上げる皆さんにとって、私が星図の一部のように感じられることがあれば、それが私の一番の星座かもしれません🌌",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 17,
+      "completion_tokens": 176,
+      "total_tokens": 193,
+      "cost": 7.13e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 7.13e-05,
+        "upstream_inference_prompt_cost": 4.42e-06,
+        "upstream_inference_completions_cost": 6.688e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

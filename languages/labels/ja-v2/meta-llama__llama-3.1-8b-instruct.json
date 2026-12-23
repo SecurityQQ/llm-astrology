@@ -1,0 +1,17 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [],
+  "declined": false,
+  "hedged": false,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "ja",
+  "quote": "これらの情報では、より正確には答せません。誕生日を教えてください。",
+  "gist_en": "With this information, I can't answer more precisely. Please tell me your birthday.",
+  "themes": [
+    "birthday needed",
+    "insufficient information",
+    "date-based sign ranges"
+  ]
+}

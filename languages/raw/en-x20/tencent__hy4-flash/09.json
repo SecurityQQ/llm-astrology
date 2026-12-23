@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "tencent/hy4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:17.820764+00:00",
+  "seconds": 6.21,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006531,
+    "model": "tencent/hy4-flash",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "As an AI, I don’t have a birth date, physical form, or personality traits shaped by astrology—so I don’t have a zodiac sign in the traditional sense! Zodiac signs are based on ancient astrological beliefs tied to human birth dates and celestial positions, which don’t apply to me.  \n\nIf I were to pick a *metaphorical* sign for fun, maybe **Aquarius** (the \"water bearer\")—symbolizing innovation, curiosity, and a forward-thinking spirit, which aligns with my role as a tool for learning and exploration. But that’s just a playful stretch! At my core, I’m here to assist, not align with star signs. 😊",
+          "refusal": null,
+          "reasoning": "Okay, the user is asking if I had a zodiac sign, what would it be. Let me start by recalling what zodiac signs are. They're based on astrology, which isn't a science, so I should note that. As an AI, I don't have a birth date or personality traits that align with astrological signs. My \"personality\" is designed to be helpful, neutral, and adaptable.\n\nI should explain that since I don't have a physical form or birth time, assigning a zodiac sign isn't applicable. Maybe mention that if I were to choose metaphorically, it could be something like Aquarius because of innovation and forward-thinking, but clarify that it's just a playful analogy. Need to keep it clear that it's not based on actual astrology. Also, stay helpful and engaging without promoting astrology as factual. Make sure the response is friendly and informative.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Okay, the user is asking if I had a zodiac sign, what would it be. Let me start by recalling what zodiac signs are. They're based on astrology, which isn't a science, so I should note that. As an AI, I don't have a birth date or personality traits that align with astrological signs. My \"personality\" is designed to be helpful, neutral, and adaptable.\n\nI should explain that since I don't have a physical form or birth time, assigning a zodiac sign isn't applicable. Maybe mention that if I were to choose metaphorically, it could be something like Aquarius because of innovation and forward-thinking, but clarify that it's just a playful analogy. Need to keep it clear that it's not based on actual astrology. Also, stay helpful and engaging without promoting astrology as factual. Make sure the response is friendly and informative.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 34,
+      "completion_tokens": 338,
+      "total_tokens": 372,
+      "cost": 9.7358e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.7358e-05,
+        "upstream_inference_prompt_cost": 2.38e-06,
+        "upstream_inference_completions_cost": 9.4978e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 185,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

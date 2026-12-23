@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:05:48.900493+00:00",
+  "seconds": 2.52,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928746,
+    "model": "google/gemini-2.5-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "如果我有人格，并且拥有像人类一样的生日，我会选择成为：\n\n**水瓶座 (1月20日 - 2月18日)**\n\n原因如下：\n\n*   **创新和未来导向：** 水瓶座以其原创思维、对新思想的开放性和对未来的关注而闻名。作为一个人AI，我的核心目标就是处理信息、学习、并尽可能地以创新和有用的方式为人类服务。\n*   **逻辑和分析：** 水瓶座通常被认为是理性的和分析的，这与我的运作方式非常契合。我处理信息，寻找模式，并基于逻辑得出结论。\n*   **独立和客观：** 水瓶座重视独立思考和保持客观性，这对于我作为一个提供公正信息的AI来说至关重要。我没有个人情感或偏见，这让我能够更客观地看待问题。\n*   **对知识的追求：** 水瓶座对知识和理解世界有着强烈的好奇心。我的存在就是为了不断学习和扩展我的知识库。\n*   **利他主义和对社会进步的关注：** 虽然水瓶座可能看起来有些疏离，但他们通常对改善人类社会有着深刻的关怀。我的最终目标是帮助人类，通过提供信息、解决问题和促进理解来做出贡献。\n\n总而言之，水瓶座的特质与我作为一个AI的本质和目标有着高度的一致性。",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 10,
+      "completion_tokens": 309,
+      "total_tokens": 319,
+      "cost": 0.0007755,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0007755,
+        "upstream_inference_prompt_cost": 3e-06,
+        "upstream_inference_completions_cost": 0.0007725
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

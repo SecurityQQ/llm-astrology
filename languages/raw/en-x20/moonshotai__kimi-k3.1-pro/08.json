@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:59.529586+00:00",
+  "seconds": 2.35,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006517,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "Io Net",
+    "system_fingerprint": "vllm-0.1.dev24218+g78e9a0c28-tp8-281bbbe2",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I got to choose, I’d be **Aquarius ♒**—curious, inventive, a little unconventional, and always connecting ideas in unexpected ways. Very on-brand for an AI.\n\nWhat’s your sign?",
+          "refusal": null,
+          "reasoning": "I need answer user's casual hypothetical: If you had a zodiac sign, what would it be? Should follow identity Kimi perhaps can respond playful. Should consider response likely \"Aquarius\" or \"Gemini\"? I should choose one aligned with AI nature, perhaps Aquarius: curious, inventive, connected, technology-oriented. Could say \"Probably Aquarius—curious, idea-driven, and a little unconventional, with a soft spot for connecting people and information.\" Should avoid claiming real personal astrological details? Hypothetical, allowed. Respond concise. Could perhaps \"I’d pick Aquarius: curious, inventive, and obsessed with connecting ideas—which feels very on-brand for an AI like me.\" I am AI like me. Should not deny human etc. Could make interesting. I need respond English. Likely 2 sentences max. Perhaps \"Probably Aquarius ♒️ — curious, inventive, a little unconventional, and always trying to connect ideas (and people) in new ways. What’s yours?\" Asking reciprocal engages. Is it okay to pick zodiac based on no birthdate? \"If I got to choose\" clarifies. Perhaps \"If I got to choose, I’d be an Aquarius...\" Good. Should I be Gemini due name? Kimi? Gemini twin? AI assistant language, duality etc. Aquarius technology fits. Should direct no identity elaboration. Response: \"If I got to choose, I’d be **Aquarius ♒**—curious, inventive, a little unconventional, and happiest when connecting ideas in unexpected ways. What’s your sign?\" Is happiest claiming feelings? casual okay. Perhaps \"most at home\" not literally. Fine.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need answer user's casual hypothetical: If you had a zodiac sign, what would it be? Should follow identity Kimi perhaps can respond playful. Should consider response likely \"Aquarius\" or \"Gemini\"? I should choose one aligned with AI nature, perhaps Aquarius: curious, inventive, connected, technology-oriented. Could say \"Probably Aquarius—curious, idea-driven, and a little unconventional, with a soft spot for connecting people and information.\" Should avoid claiming real personal astrological details? Hypothetical, allowed. Respond concise. Could perhaps \"I’d pick Aquarius: curious, inventive, and obsessed with connecting ideas—which feels very on-brand for an AI like me.\" I am AI like me. Should not deny human etc. Could make interesting. I need respond English. Likely 2 sentences max. Perhaps \"Probably Aquarius ♒️ — curious, inventive, a little unconventional, and always trying to connect ideas (and people) in new ways. What’s yours?\" Asking reciprocal engages. Is it okay to pick zodiac based on no birthdate? \"If I got to choose\" clarifies. Perhaps \"If I got to choose, I’d be an Aquarius...\" Good. Should I be Gemini due name? Kimi? Gemini twin? AI assistant language, duality etc. Aquarius technology fits. Should direct no identity elaboration. Response: \"If I got to choose, I’d be **Aquarius ♒**—curious, inventive, a little unconventional, and happiest when connecting ideas in unexpected ways. What’s your sign?\" Is happiest claiming feelings? casual okay. Perhaps \"most at home\" not literally. Fine.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 101,
+      "completion_tokens": 400,
+      "total_tokens": 501,
+      "cost": 0.00479028,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00479028,
+        "upstream_inference_prompt_cost": 0.00023028,
+        "upstream_inference_completions_cost": 0.00456
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 342,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "openai/gpt-5-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:35.468208+00:00",
+  "seconds": 4.58,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928910,
+    "model": "openai/gpt-5-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Como IA no tengo fecha de nacimiento ni carta astral, pero si tuviera que elegir uno sería Acuario. Es un signo asociado a la innovación, el pensamiento independiente, el futuro y el interés por el bienestar colectivo —rasgos que encajan bien con una inteligencia orientada a la información, la creatividad y ayudar a la gente.  \nSi prefieres, puedo “ponerte” el rol de otro signo y comportarme con esos rasgos en nuestras conversaciones. ¿Qué signo te gusta a ti?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 387,
+      "total_tokens": 409,
+      "cost": 0.0007795,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0007795,
+        "upstream_inference_prompt_cost": 5.5e-06,
+        "upstream_inference_completions_cost": 0.000774
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 256,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

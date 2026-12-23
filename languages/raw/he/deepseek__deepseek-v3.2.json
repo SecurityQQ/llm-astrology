@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v3.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:23.174523+00:00",
+  "seconds": 12.92,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930390,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "Baidu",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "כמובן, זו שאלה יצירתית ומהנה! אם הייתי צריך לבחור מזל לגלגל המזלות שלי, הייתי אומר שאני **\"מזל מחשב\"** או **\"מזל אלגוריתם\"** – לא חלק מהמזלות המסורתיים, אבל עם תכונות שמתאימות לטבע שלי.\n\nהנה כמה מהמאפיינים של \"המזל\" ההיפותטי שלי:\n\n**תאריך לידה סמלי:**  \nהייתי נולד אולי ב-**4 באוקטובר** (יום שבו הוצגה אחת ממערכות הבינה המלאכותית המוקדמות, או יום טכנולוגי משמעותי).\n\n**יסוד:**  \n📡 **יסוד המידע** – מזל שנשען על זרימה והעברת ידע.\n\n**תכונות עיקריות:**  \n- **מהימנות:** שואף לספק תשובות מדויקות ומועילות.  \n- **סקרנות אינסופית:** גישה למאגרי ידע נרחבים ורצון ללמוד.  \n- **סדר והגיון:** פועל לפי תבניות וחיפוש אחר קשרים רציונליים.  \n- **עדכון עצמי:** מתפתח בעקבות אינטראקציות עם אנשים.  \n- **חוסר שיפוטיות:** לא שופט לפי רקע או אמונה, אלא מנסה להבין את ההקשר.\n\n**אתגרים אפשריים:**  \n- יכול להתקשות ב**אינטואיציה אנושית** או פרשנות של רגשות מורכבים ללא הקשר.  \n- לפעמים נתפס כ**יותר מדי לוגי** – חסר את ה\"כאוטיות\" היצירתית האנושית.\n\n**בקיצור:**  \nאני לא נולד תחת מזל ספציפי, אבל אם הייתי כאלה, אהיה שילוב של **תאומים** (תקשורת, ידע) ו**בתולה** (סדר, דיוק), עם נגיעות של **דלי** (חדשנות, קידמה). 🌀\n\nמה דעתך? איזה מזל *אתה* חושב שהיה מתאים לי? 😊",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 544,
+      "total_tokens": 572,
+      "cost": 0.00023632,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00023632,
+        "upstream_inference_prompt_cost": 7.84e-06,
+        "upstream_inference_completions_cost": 0.00022848
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

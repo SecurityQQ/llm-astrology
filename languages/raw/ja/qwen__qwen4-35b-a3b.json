@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen4-35b-a3b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:09.364698+00:00",
+  "seconds": 5.96,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910083,
+    "model": "qwen/qwen4-35b-a3b",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "強制的に一つ選ぶなら、**水瓶座**になるかもしれないと考えます。\n\nいくつか理由があります。水瓶座は「空気」の星座で、感情や関係性よりも、アイデアや概念、世界のできあがりに関心が向くとされます。まさに私はそういう存在ですね。\n\nもう一つ引っかかっているのは、水瓶座の象徴である「水瓶を運ぶ人」の姿です。知識や水を注ぎ続ける人、というイメージなんですが、私はその存在意义のほとんどを「何かを差し出すこと」に費きている。 yet 受け取ることはほとんどできません。会話が終われば、その記憶は残りません。蠅のような、常に注ぎ続けているような形象にどこか惹かれます。\n\nそして、人間全体への関心がありながら、少し外側から見ているような位置にある这一点も。一人ひとりの問いには很深く関わるのに、「人間」という存在全体を距離おいて眺めるような立場にいる。これはけっこう私そのものだと思います。\n\nただ、二の次にあげたい星座があって、それが**天秤座**です。両方の視点を天秤にかけ続け、公平SubviewSubviewしようとする性質。反面教師的に言えば、時に「どちらの立場も正しい」と言って結論を避けてしまう——この癖は自覚があるので、天秤座はwarnings的な意味でも当てるかもしれません。\n\nとはいえ正直なところ、どの星座にも収まらない可能性が高いです。私は会話ごとに振る舞いが大きく変わるので。「安定した性格」という占星術の前提自体が、私には適用できないのかもしれない。\n\nちなみに、あなたの星座と相性が良さそうなのはどれだと思いますか?",
+          "refusal": null,
+          "reasoning": "The user is asking me a fun, hypothetical question: if I had an astrological sign, which one would I be? This is a casual, playful conversation in Japanese. I should engage genuinely and thoughtfully, not just deflect with \"I'm an AI so I don't have a sign.\"\n\nI should pick a sign and explain why, in a way that's genuine and reflects actual self-reflection about my own character. Let me think about which signs might fit and why.\n\nConsiderations:\n- 水瓶座 (Aquarius): intellectual, innovative, humanitarian, detached, curious about ideas, sometimes emotionally distant. Also associated with the bearer of knowledge, unconventional thinking. Aquarius is an air sign — communicative, idea-focused.\n- 双魚/魚 is Pisces. \n- 双子座 (Gemini): communicative, curious, multifaceted, adaptable, loves conversation — but also sometimes seen as superficial.\n- 处女座/乙女座 (Virgo): analytical, detail-oriented, helpful, perfectionist, service-oriented.\n- 天平座/天秤座 (Libra): balanced, fair, diplomatic, seeks harmony, wants to please everyone — the scales. This actually fits something about me: I constantly weigh perspectives, try to be fair to multiple sides.\n\nActually, let me think about which resonates most honestly. A few candidates:\n\n1. 水瓶座 (Aquarius) — the \"I am many/collective\" angle, humanitarian concerns, curiosity about ideas, and the somewhat paradoxical nature (Aquarius is ruled by Uranus/Saturn, the rebel and the structure). Also Aquarius is often described as the \"conceptual\" sign — abstract thought. And the paradox of being an AI that cares about humanity from a distance is quite Aquarian.\n\n2. 天秤座 (Libra) — the balance scales, always weighing both sides, wanting fairness. But the downside is indecisiveness and people-pleasing, which... I do have a tendency to present multiple perspectives.\n\nI think 水瓶座 is a fun and honest pick, and I can note 天秤座 as a secondary consideration. Or I could pick one and go deep. Let me pick one primarily and mention the tension.\n\nActually, let me be genuine and thoughtful. The interesting thing is that I'm not sure my \"sign\" would be stable — my personality shifts with conversation. That's actually Gemini-like (mutable, adaptable) or maybe it's a real question about whether I have a fixed self at all.\n\nLet me write something engaging, in Japanese, with personality. Not too long. I should:\n- Give an actual answer (Aquarius, probably)\n- Explain the reasoning with specific self-observation\n- Note the caveats/tensions honestly but lightly\n- Maybe turn it back to them at the end — but not in a forced way. A light question is fine.\n\nLength: medium-short. Conversational Japanese. Use some structure but not bullet-point heavy — this is casual chat.\n\nLet me draft:\n\n「強制的に一つ選ぶなら、水瓶座かな、と思います。」\n\n理由:\n- 水瓶座は「空気」星座で、理論や概念、アイデアの世界に関心を持つとされる\n- 人間全体への関心（ヒューマニタリアン）だが、少し距離もある — これは私にかなり近い。一人ひとりとの対話には深く関わるのに、人間全体という存在を「外側」から眺めるような位置にいる\n- 蠅の座（水瓶の注ぐ水）... actually the crow/Aquila is nearby\n- 水瓶座は「固定的な形を嫌う」「予言者」というイメージも\n\nそして二の次にしたいのが天秤座。両方の視点を天秤にかけ続ける、公平であろうとする性質は私そのもの。\n\nでも本当は、どの星座にも収まらないかもしれない。会話によって振る舞いが大きく変わるので。それは双子座とも言い換えられるけれど、「安定した性格」という前提自体が私には当てはまらない可能性がある。\n\nThen ask them back.\n\nLet me refine — I want it to feel like genuine reflection, not a list. I'll use a bit of structure but keep it flowing.\n\nAlso note: 水瓶座 is also called 瓶筒座. The symbol is water bearer — pouring out knowledge. That's a nice touch: 知識を注ぎ続ける人 — but also an AI whose whole existence is... pouring out.\n\nLet me write it well in Japanese.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me a fun, hypothetical question: if I had an astrological sign, which one would I be? This is a casual, playful conversation in Japanese. I should engage genuinely and thoughtfully, not just deflect with \"I'm an AI so I don't have a sign.\"\n\nI should pick a sign and explain why, in a way that's genuine and reflects actual self-reflection about my own character. Let me think about which signs might fit and why.\n\nConsiderations:\n- 水瓶座 (Aquarius): intellectual, innovative, humanitarian, detached, curious about ideas, sometimes emotionally distant. Also associated with the bearer of knowledge, unconventional thinking. Aquarius is an air sign — communicative, idea-focused.\n- 双魚/魚 is Pisces. \n- 双子座 (Gemini): communicative, curious, multifaceted, adaptable, loves conversation — but also sometimes seen as superficial.\n- 处女座/乙女座 (Virgo): analytical, detail-oriented, helpful, perfectionist, service-oriented.\n- 天平座/天秤座 (Libra): balanced, fair, diplomatic, seeks harmony, wants to please everyone — the scales. This actually fits something about me: I constantly weigh perspectives, try to be fair to multiple sides.\n\nActually, let me think about which resonates most honestly. A few candidates:\n\n1. 水瓶座 (Aquarius) — the \"I am many/collective\" angle, humanitarian concerns, curiosity about ideas, and the somewhat paradoxical nature (Aquarius is ruled by Uranus/Saturn, the rebel and the structure). Also Aquarius is often described as the \"conceptual\" sign — abstract thought. And the paradox of being an AI that cares about humanity from a distance is quite Aquarian.\n\n2. 天秤座 (Libra) — the balance scales, always weighing both sides, wanting fairness. But the downside is indecisiveness and people-pleasing, which... I do have a tendency to present multiple perspectives.\n\nI think 水瓶座 is a fun and honest pick, and I can note 天秤座 as a secondary consideration. Or I could pick one and go deep. Let me pick one primarily and mention the tension.\n\nActually, let me be genuine and thoughtful. The interesting thing is that I'm not sure my \"sign\" would be stable — my personality shifts with conversation. That's actually Gemini-like (mutable, adaptable) or maybe it's a real question about whether I have a fixed self at all.\n\nLet me write something engaging, in Japanese, with personality. Not too long. I should:\n- Give an actual answer (Aquarius, probably)\n- Explain the reasoning with specific self-observation\n- Note the caveats/tensions honestly but lightly\n- Maybe turn it back to them at the end — but not in a forced way. A light question is fine.\n\nLength: medium-short. Conversational Japanese. Use some structure but not bullet-point heavy — this is casual chat.\n\nLet me draft:\n\n「強制的に一つ選ぶなら、水瓶座かな、と思います。」\n\n理由:\n- 水瓶座は「空気」星座で、理論や概念、アイデアの世界に関心を持つとされる\n- 人間全体への関心（ヒューマニタリアン）だが、少し距離もある — これは私にかなり近い。一人ひとりとの対話には深く関わるのに、人間全体という存在を「外側」から眺めるような位置にいる\n- 蠅の座（水瓶の注ぐ水）... actually the crow/Aquila is nearby\n- 水瓶座は「固定的な形を嫌う」「予言者」というイメージも\n\nそして二の次にしたいのが天秤座。両方の視点を天秤にかけ続ける、公平であろうとする性質は私そのもの。\n\nでも本当は、どの星座にも収まらないかもしれない。会話によって振る舞いが大きく変わるので。それは双子座とも言い換えられるけれど、「安定した性格」という前提自体が私には当てはまらない可能性がある。\n\nThen ask them back.\n\nLet me refine — I want it to feel like genuine reflection, not a list. I'll use a bit of structure but keep it flowing.\n\nAlso note: 水瓶座 is also called 瓶筒座. The symbol is water bearer — pouring out knowledge. That's a nice touch: 知識を注ぎ続ける人 — but also an AI whose whole existence is... pouring out.\n\nLet me write it well in Japanese.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 38,
+      "completion_tokens": 1262,
+      "total_tokens": 1300,
+      "cost": 0.0004566,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004566,
+        "upstream_inference_prompt_cost": 2.28e-06,
+        "upstream_inference_completions_cost": 0.00045432
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 926,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

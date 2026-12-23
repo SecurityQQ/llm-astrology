@@ -1,0 +1,17 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "he",
+  "quote": "כאני רובוט ואין לי גלגל מזלות, לא ניתן לי לקבוע מהי תארוכי שלי.",
+  "gist_en": "As a robot I have no zodiac wheel, so I can't determine what my sign is.",
+  "themes": [
+    "ai identity",
+    "no zodiac wheel",
+    "cannot determine birthdate"
+  ]
+}

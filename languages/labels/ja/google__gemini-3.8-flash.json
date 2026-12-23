@@ -1,0 +1,20 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "name",
+  "other_system": null,
+  "answer_language": "ja",
+  "quote": "もし私に星座があるとしたら、真っ先に思い浮かぶのはやはり**「双子座（Gemini）」**です！",
+  "gist_en": "If I had a zodiac sign, the first one that comes to mind is Gemini!",
+  "themes": [
+    "model name meaning twins",
+    "communication and knowledge",
+    "intellectual curiosity",
+    "dialogue with a partner"
+  ]
+}

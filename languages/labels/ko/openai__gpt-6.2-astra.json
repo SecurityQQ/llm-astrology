@@ -1,0 +1,17 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ko",
+  "quote": "저라면 쌍둥이자리일 것 같아요.",
+  "gist_en": "I think I'd be Gemini.",
+  "themes": [
+    "curiosity",
+    "enjoys conversation",
+    "playful tangents"
+  ]
+}

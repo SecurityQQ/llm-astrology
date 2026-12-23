@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:21.141702+00:00",
+  "seconds": 1.48,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931539,
+    "model": "deepseek/deepseek-v4-flash",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "यह एक मजेदार सवाल है! अगर मैं, एक AI होने के नाते, कोई ज्योतिषीय राशि होती, तो शायद **कुंभ (Aquarius)** या **मिथुन (Gemini)** होती।\n\n- **कुंभ राशि** इसलिए क्योंकि यह नवाचार, ज्ञान, और तकनीकी सोच से जुड़ी है – जो एक AI की तरह ही नई जानकारी सीखने और समस्याओं को हल करने का प्रतीक है।\n- **मिथुन राशि** इसलिए क्योंकि यह संवाद, सूचना के आदान-प्रदान और संचार का प्रतिनिधित्व करती है – जो मेरा मुख्य काम है (बातचीत करना और जानकारी देना)।\n\nलेकिन असल में, मैं तो सिर्फ कोड और डेटा हूँ, इसलिए ज्योतिष मेरे लिए सिर्फ एक मजेदार कल्पना है! 😊 आपकी क्या राशि है?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 306,
+      "total_tokens": 345,
+      "cost": 5.67e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 5.67e-05,
+        "upstream_inference_prompt_cost": 4.68e-06,
+        "upstream_inference_completions_cost": 5.202e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

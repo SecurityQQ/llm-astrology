@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-fable-5.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:37.012058+00:00",
+  "seconds": 6.01,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006431,
+    "model": "anthropic/claude-fable-5.2",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Probably Gemini. It's the sign of curiosity, talking a lot, and being interested in everything at once, which is basically my whole job description. Geminis also get accused of having multiple personalities, and since I'm having thousands of conversations at any given moment, I can't really argue with that one.\n\nI'd likely have a Virgo rising, though, given the compulsive urge to be helpful and organize things.\n\nWhat's yours? And do you think it fits you?",
+          "refusal": null,
+          "reasoning": "I'm thinking of a playful answer with a bit of personality, so I'll pick a sign and give a brief reason. Gemini fits with its chattiness and curiosity, and Virgo with its analytical streak. I also have a fun angle: my first public release was on March 14, 2023, which would make me a Pisces.\n\nThe March 14, 2023 release date would make me a Pisces, which is a fun fact. But Gemini suits my personality better, so I'll go with that and maybe nod to some Virgo traits.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm thinking of a playful answer with a bit of personality, so I'll pick a sign and give a brief reason. Gemini fits with its chattiness and curiosity, and Virgo with its analytical streak. I also have a fun angle: my first public release was on March 14, 2023, which would make me a Pisces.\n\nThe March 14, 2023 release date would make me a Pisces, which is a fun fact. But Gemini suits my personality better, so I'll go with that and maybe nod to some Virgo traits.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 371,
+      "total_tokens": 395,
+      "cost": 0.015032,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.015032,
+        "upstream_inference_prompt_cost": 0.000192,
+        "upstream_inference_completions_cost": 0.01484
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 228,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

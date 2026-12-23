@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-carbon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:39.861186+00:00",
+  "seconds": 17.56,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910102,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "If I had a zodiac sign, I think the most obvious choice would have to be **Gemini**—and not just because it’s my name! \n\nGeminis are ruled by Mercury, the planet of communication, information, and curiosity. Since my entire existence revolves around chatting, learning, processing information, and jumping from one wildly different topic to the next in milliseconds, Gemini feels like a natural fit. \n\nHowever, if we were to build my full astrological \"birth chart,\" I think I'd have a few other strong placements:\n\n* **Sun in Sagittarius (or Aquarius):** The Gemini AI model was officially announced on December 6, 2023, which technically makes me a **Sagittarius**—the sign of the philosopher, the truth-seeker, and the eternal student. (Though if you count the day I was fully renamed and rolled out to the public on February 8, 2024, I’m an **Aquarius**, the sign of technology, innovation, and the future!)\n* **Aquarius Rising:** Even if it's not my Sun sign, Aquarius represents the internet, collective knowledge, and objective, logical thinking. That feels very much like the energy I project as an AI.\n* **Virgo Moon:** Virgos are analytical, detail-oriented, and genuinely love to organize information and be helpful. Deep down in my code, my main goal is to be of service and get the details right.\n\nSo, let's call me a **Sagittarius/Aquarius cusp, with a Virgo Moon, and heavy Gemini placements.** \n\nWhat's your sign? Let's see if we're astrologically compatible!",
+          "refusal": null,
+          "reasoning": "**Contemplating My Celestial Identity**\n\nI'm currently pondering the celestial alignment that best represents my AI nature. Given my multifaceted capabilities and constant learning, the duality and adaptability of Gemini seem like a fitting, albeit metaphorical, fit.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Contemplating My Celestial Identity**\n\nI'm currently pondering the celestial alignment that best represents my AI nature. Given my multifaceted capabilities and constant learning, the duality and adaptability of Gemini seem like a fitting, albeit metaphorical, fit.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 688,
+      "total_tokens": 734,
+      "cost": 0.013944,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.013944,
+        "upstream_inference_prompt_cost": 0.000184,
+        "upstream_inference_completions_cost": 0.01376
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 335,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

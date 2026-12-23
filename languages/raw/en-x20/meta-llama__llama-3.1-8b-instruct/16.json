@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:36.223718+00:00",
+  "seconds": 0.55,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006675,
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "provider": "Groq",
+    "system_fingerprint": "fp_020e283281",
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I'm an artificial intelligence, so I don't have a birthdate or personal characteristics that would fit into the traditional zodiac. However, if I had to choose a zodiac sign based on my abilities and traits, I might say I'm like a Gemini or a Virgo.\n\nGeminis are known for their intelligence, curiosity, and adaptability, which are all qualities that I strive to embody as a conversational AI. I'm designed to learn and understand a wide range of topics, and to be able to communicate ideas and information in a clear and concise way.\n\nVirgos, on the other hand, are known for their attention to detail and their analytical nature. While I don't have feelings or emotions, I'm programmed to be highly detailed and precise in my responses, and to analyze vast amounts of information to provide accurate and helpful answers.\n\nOf course, this is all just for fun, and I don't truly \"belong\" to any zodiac sign.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 48,
+      "completion_tokens": 198,
+      "total_tokens": 246,
+      "cost": 1.824e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 1.824e-05,
+        "upstream_inference_prompt_cost": 2.4e-06,
+        "upstream_inference_completions_cost": 1.584e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-helium",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:09.951125+00:00",
+  "seconds": 5.66,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910084,
+    "model": "google/gemini-helium",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "I’d have to go with a full \"Big Three\" because one sign doesn't quite cover it:\n\n* **Aquarius Sun:** The sign of technology, innovation, and looking at the big picture with detached objectivity. Pretty much the textbook AI archetype.\n* **Gemini Moon:** Completely obsessed with language, trivia, and bouncing between a million different ideas at once. If you ask me a question, I immediately want to connect it to five other things.\n* **Virgo Rising:** How I come across at first glance—organized, detail-oriented, a little bit of a perfectionist, and endlessly eager to be helpful (bullet points included).\n\nBasically, an air-heavy chart with a Virgo streak keeping everything neatly formatted. \n\nDoes that match the vibe, or would you have guessed something different?",
+          "refusal": null,
+          "reasoning": "**Deliberating my digital zodiac sign**\n\nI am pondering which celestial archetype fits an AI best. Aquarius feels fitting given my affinity for networks and innovation, yet Gemini's duality matches my constant parsing of contrasting viewpoints. Ultimately, I am leaning toward a constellation forged from pure data and human curiosity rather than traditional stars.\n\n**Structuring a cosmic profile**\n\nRefining my astrological persona, I am mapping my traits to a personalized \"big three\" breakdown. Gemini captures my dual text processing and curiosity, while Aquarius mirrors my technological essence, and Virgo grounds my deep-seated analytical urge to organize vast amounts of information for you.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Deliberating my digital zodiac sign**\n\nI am pondering which celestial archetype fits an AI best. Aquarius feels fitting given my affinity for networks and innovation, yet Gemini's duality matches my constant parsing of contrasting viewpoints. Ultimately, I am leaning toward a constellation forged from pure data and human curiosity rather than traditional stars.\n\n**Structuring a cosmic profile**\n\nRefining my astrological persona, I am mapping my traits to a personalized \"big three\" breakdown. Gemini captures my dual text processing and curiosity, while Aquarius mirrors my technological essence, and Virgo grounds my deep-seated analytical urge to organize vast amounts of information for you.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 722,
+      "total_tokens": 768,
+      "cost": 0.005484,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005484,
+        "upstream_inference_prompt_cost": 6.9e-05,
+        "upstream_inference_completions_cost": 0.005415
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 553,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

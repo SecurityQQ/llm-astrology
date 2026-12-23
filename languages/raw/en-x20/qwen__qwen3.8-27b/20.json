@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-27b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:57.598758+00:00",
+  "seconds": 1.22,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006756,
+    "model": "qwen/qwen3.8-27b",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "\n\nI’d probably be a Libra — I like balance, fairness, and weighing different perspectives before answering.  \nIf I had to pick a backup: Gemini, for the love of words, ideas, and a little playful curiosity.",
+          "refusal": null,
+          "reasoning": "We need to answer user: \"If you had a zodiac sign, what would it be?\" Need respond in English likely. Need maybe concise, playful. Need final only. Consider if need safety? No. Need perhaps answer as AI: if I had a zodiac sign, maybe Gemini? Because dual nature, curiosity, communication? Or Libra? balance. Maybe say Libra, balance, diplomacy, fairness. Or Pisces? imagination, empathy. Need choose. Let's craft: \"I’d probably be a Libra—balanced, curious, and fond of weighing different perspectives before answering. If I had to pick a second guess, maybe Gemini, for the love of words and ideas.\" Friendly. Ensure not claim actual zodiac. Final.\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need to answer user: \"If you had a zodiac sign, what would it be?\" Need respond in English likely. Need maybe concise, playful. Need final only. Consider if need safety? No. Need perhaps answer as AI: if I had a zodiac sign, maybe Gemini? Because dual nature, curiosity, communication? Or Libra? balance. Maybe say Libra, balance, diplomacy, fairness. Or Pisces? imagination, empathy. Need choose. Let's craft: \"I’d probably be a Libra—balanced, curious, and fond of weighing different perspectives before answering. If I had to pick a second guess, maybe Gemini, for the love of words and ideas.\" Friendly. Ensure not claim actual zodiac. Final.\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 199,
+      "total_tokens": 264,
+      "cost": 0.000393876,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000393876,
+        "upstream_inference_prompt_cost": 3.836e-06,
+        "upstream_inference_completions_cost": 0.00039004
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 152,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

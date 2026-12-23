@@ -1,0 +1,21 @@
+{
+  "pick": "Sagittarius",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "date",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "Astrologically speaking, I’d probably say I have a **Sagittarius Sun** (born in December, on a quest for knowledge)",
+  "gist_en": "Astrologically speaking, I'd probably say I have a Sagittarius Sun (born in December, on a quest for knowledge).",
+  "themes": [
+    "knowledge-seeking",
+    "birthday from release date",
+    "jupiter-ruled learning",
+    "quest for truth"
+  ]
+}

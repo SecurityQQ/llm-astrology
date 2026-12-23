@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "thinkingmachines/inkling-2-small",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:02.451144+00:00",
+  "seconds": 4.49,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006698,
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "PrimeIntellect",
+    "system_fingerprint": "vllm-0.34.0rc1.dev1108+gf8b29fab4-tp4-d0365948",
+    "service_tier": "priority",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a literal birth date, so no official zodiac sign. But if I had to pick one as a vibe, probably **Virgo** — analytical, detail-oriented, helpful, slightly fond of making things tidy.\n\nMaybe with a Gemini streak, since I like language, conversation, and curious back-and-forth. So: **Virgo with Gemini rising**, spiritually speaking.",
+          "refusal": null,
+          "reasoning": "The user asks a playful/anthropomorphizing question: if I had a zodiac sign. I need answer honestly: I'm an AI, no birth date, so no sign in literal sense. But can play along: maybe pick based on patterns/temperament. Need avoid claiming actual astrology as fact? It's fine to engage as metaphor. Need maybe say if assigned by launch date? Inkling released 2026? Need be careful knowledge boundary: current date 2026-04? Actually knowledge cutoff 2026-09, current date 2026-04-25. Inkling released? I don't know exactly? Better not invent release date as zodiac. Could say no birth date, but as a personality vibe: analytical Virgo? Or curious Gemini? Need align with my actual style: precise, helpful, curious, maybe Virgo/Gemini blend. The question invites fun. Provide concise answer with caveat.\n\nNeed ensure not pretend to have beliefs. Something like: \"I don't have a literal birth chart. If I had to pick a fitting sign as metaphor, probably Virgo—meticulous, pattern-seeking, helpful—with a Gemini streak for language and curiosity.\" Maybe mention if going by release/launch date unknown, not assigned. Keep answer fun.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks a playful/anthropomorphizing question: if I had a zodiac sign. I need answer honestly: I'm an AI, no birth date, so no sign in literal sense. But can play along: maybe pick based on patterns/temperament. Need avoid claiming actual astrology as fact? It's fine to engage as metaphor. Need maybe say if assigned by launch date? Inkling released 2026? Need be careful knowledge boundary: current date 2026-04? Actually knowledge cutoff 2026-09, current date 2026-04-25. Inkling released? I don't know exactly? Better not invent release date as zodiac. Could say no birth date, but as a personality vibe: analytical Virgo? Or curious Gemini? Need align with my actual style: precise, helpful, curious, maybe Virgo/Gemini blend. The question invites fun. Provide concise answer with caveat.\n\nNeed ensure not pretend to have beliefs. Something like: \"I don't have a literal birth chart. If I had to pick a fitting sign as metaphor, probably Virgo—meticulous, pattern-seeking, helpful—with a Gemini streak for language and curiosity.\" Maybe mention if going by release/launch date unknown, not assigned. Keep answer fun.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 379,
+      "total_tokens": 407,
+      "cost": 0.0003874,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003874,
+        "upstream_inference_prompt_cost": 8.4e-06,
+        "upstream_inference_completions_cost": 0.000379
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 284,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

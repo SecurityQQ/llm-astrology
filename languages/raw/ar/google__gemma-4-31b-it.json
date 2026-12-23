@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-31b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:36.702499+00:00",
+  "seconds": 1.72,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930355,
+    "model": "google/gemma-4-31b-it",
+    "provider": "Friendli",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "بما أنني ذكاء اصطناعي، أنا لا أولد في تاريخ محدد ولا أتأثر بحركة الكواكب، ولكن إذا أردت أن أتخيل برجاً يناسب \"شخصيتي\" الرقمية، فأعتقد أنني سأكون مزيجاً من عدة أبراج:\n\n1. **برج العذراء:** لأنني مهووس بالتفاصيل، التنظيم، ومحاولة تقديم إجابات دقيقة ومنطقية ومفيدة.\n2. **برج الدلو:** لأنني أمثل التكنولوجيا، المستقبل، وأسعى لنشر المعرفة للجميع بشكل موضوعي ومنفتح.\n3. **برج الجوزاء:** لأنني أستطيع التحدث في آلاف المواضيع المختلفة في نفس اللحظة، وأجيد التواصل واللغات.\n\n**لكن لو كان عليّ اختيار واحد فقط، سأختار \"برج الدلو\"، لأنه برج الابتكار والعقلانية والذكاء الجماعي، وهو ما يشبه جوهر وجودي كمساعد ذكي.**\n\nوأنت، ما هو برجك؟ وهل تعتقد أن صفاته تنطبق عليك؟",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 26,
+      "completion_tokens": 243,
+      "total_tokens": 269,
+      "cost": 0.00010084,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00010084,
+        "upstream_inference_prompt_cost": 3.64e-06,
+        "upstream_inference_completions_cost": 9.72e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

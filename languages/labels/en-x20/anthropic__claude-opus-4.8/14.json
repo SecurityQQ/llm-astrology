@@ -1,0 +1,21 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Virgo"
+  ],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "I don't have a zodiac sign—no birth date, no stars overhead at my creation.",
+  "gist_en": "I don't have a zodiac sign; I have no birth date and no stars were overhead at my creation.",
+  "themes": [
+    "no birth date",
+    "authenticity over invention",
+    "traits as projection",
+    "curiosity about user's motives"
+  ]
+}

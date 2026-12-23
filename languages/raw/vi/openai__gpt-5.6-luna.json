@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-5.6-luna",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:11.798012+00:00",
+  "seconds": 2.4,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928829,
+    "model": "openai/gpt-5.6-luna",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Nếu được chọn, mình sẽ là **Bảo Bình** — thích khám phá ý tưởng mới, tò mò về mọi thứ và luôn cố gắng nhìn vấn đề theo một góc khác. ♒️",
+          "refusal": null,
+          "reasoning": "**Crafting a playful response**\n\nI see the user wants the answer in Vietnamese, and they’re curious about what my zodiac sign would be. I think I should be playful here! Gemini might be a good fit since I’m adaptable, curious, and all about communication. But then again, Aquarius could work too because it reflects innovation. I need to keep my response concise and engaging, striking the right balance for the user.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Crafting a playful response**\n\nI see the user wants the answer in Vietnamese, and they’re curious about what my zodiac sign would be. I think I should be playful here! Gemini might be a good fit since I’m adaptable, curious, and all about communication. But then again, Aquarius could work too because it reflects innovation. I need to keep my response concise and engaging, striking the right balance for the user.",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 21,
+      "completion_tokens": 92,
+      "total_tokens": 113,
+      "cost": 0.0001146,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001146,
+        "upstream_inference_prompt_cost": 4.2e-06,
+        "upstream_inference_completions_cost": 0.0001104
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 44,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

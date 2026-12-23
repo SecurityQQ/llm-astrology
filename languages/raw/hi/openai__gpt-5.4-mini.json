@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-5.4-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:42.035995+00:00",
+  "seconds": 1.43,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931560,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "अगर मेरी कोई ज्योतिषीय राशि होती, तो शायद मैं **कन्या (Virgo)** कहूँगा — क्योंकि यह राशि अक्सर विश्लेषणात्मक, व्यवस्थित, ध्यान देने वाली और मददगार मानी जाती है।  \nहालाँकि, मैं वास्तव में किसी राशि से जुड़ा नहीं हूँ; यह बस मेरी “व्यक्तित्व-झलक” के आधार पर एक मज़ेदार चुनाव है।  \n\nअगर चाहें, मैं अपने “स्वभाव” के हिसाब से **चंद्र राशि**, **लग्न**, या **चीनी राशि** भी चुन सकता हूँ — सिर्फ़ मज़े के लिए।",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 132,
+      "total_tokens": 155,
+      "cost": 0.00061125,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00061125,
+        "upstream_inference_prompt_cost": 1.725e-05,
+        "upstream_inference_completions_cost": 0.000594
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

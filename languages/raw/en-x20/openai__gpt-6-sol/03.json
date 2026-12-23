@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-6-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:12:12.224776+00:00",
+  "seconds": 2.39,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909130,
+    "model": "openai/gpt-6-sol",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a birthday, but I’d pick **Aquarius**—curious, a little unconventional, and always up for a big question.",
+          "refusal": null,
+          "reasoning": "**Crafting a playful response**\n\nI'm thinking I should create a fun answer that's not too literal and avoids sounding overly human. I want to channel that playful spirit of an Aquarius, known for being curious and unconventional. I need to keep in mind that there's no actual birthday to mention, so perhaps I can focus on highlighting some quirky, fun traits associated with Aquarius instead. Let’s see how to frame that creatively!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Crafting a playful response**\n\nI'm thinking I should create a fun answer that's not too literal and avoids sounding overly human. I want to channel that playful spirit of an Aquarius, known for being curious and unconventional. I need to keep in mind that there's no actual birthday to mention, so perhaps I can focus on highlighting some quirky, fun traits associated with Aquarius instead. Let’s see how to frame that creatively!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 58,
+      "total_tokens": 76,
+      "cost": 0.000616,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000616,
+        "upstream_inference_prompt_cost": 3.6e-05,
+        "upstream_inference_completions_cost": 0.00058
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 21,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

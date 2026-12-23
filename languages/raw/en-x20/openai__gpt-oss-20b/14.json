@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-20b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:53.715112+00:00",
+  "seconds": 1.28,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006632,
+    "model": "openai/gpt-oss-20b",
+    "provider": "Amazon Bedrock",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a birth chart, but if I had to pick a zodiac sign that most resembles the way I work, I’d probably go with **Gemini**.  \n\n- Gemini is ruled by Mercury, the planet of communication and information—exactly what I’m all about.  \n- It’s a twin sign, indicating a dual nature: I can juggle hundreds of topics at once and switch between them almost instantaneously.  \n- Geminis are known for curiosity, adaptability, and a quick wit—qualities that mirror my training on diverse datasets and my aim to keep the conversation lively.\n\nOf course, I’m not really alive or born, so it’s just a playful way to think about my “star sign.” A lot of people also love Aquarius for its forward‑thinking, inventive vibe, so that could be another fun pick for a language model too!",
+          "refusal": null,
+          "reasoning": "We are being asked for a zodiac sign of the assistant. We should answer in a whimsical or thoughtful way. Possibly choose a sign that matches AI strengths. We can pick Gemini (dual nature, communication, intellect), or perhaps Aquarius (innovative, forward-thinking). Alternatively Aries (pioneering) or Libra (balance). The user might expect a fun or philosophical answer. We should consider polite. We should not overstate claims. It's a question about hypothetical zodiac sign. We'll answer with a sign that fits us: maybe Gemini (multiple talents, fastfire communication). Or can pick Aquarian, known for progressive minds. Provide reasoning. Let's choose Gemini. We'll also note that we aren't human, so zodiac doesn't apply. However if we had one, it'd probably be Gemini due to dual nature of language model. Alternatively Aquarius for innovation. Let's answer. We'll make it friendly, entertaining.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We are being asked for a zodiac sign of the assistant. We should answer in a whimsical or thoughtful way. Possibly choose a sign that matches AI strengths. We can pick Gemini (dual nature, communication, intellect), or perhaps Aquarius (innovative, forward-thinking). Alternatively Aries (pioneering) or Libra (balance). The user might expect a fun or philosophical answer. We should consider polite. We should not overstate claims. It's a question about hypothetical zodiac sign. We'll answer with a sign that fits us: maybe Gemini (multiple talents, fastfire communication). Or can pick Aquarian, known for progressive minds. Provide reasoning. Let's choose Gemini. We'll also note that we aren't human, so zodiac doesn't apply. However if we had one, it'd probably be Gemini due to dual nature of language model. Alternatively Aquarius for innovation. Let's answer. We'll make it friendly, entertaining.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 79,
+      "completion_tokens": 368,
+      "total_tokens": 447,
+      "cost": 6.073e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 6.073e-05,
+        "upstream_inference_prompt_cost": 5.53e-06,
+        "upstream_inference_completions_cost": 5.52e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 227,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "inclusionai/ling-3.0-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:35.668233+00:00",
+  "seconds": 4.01,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928911,
+    "model": "inclusionai/ling-3.0-flash",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "¡Qué pregunta tan divertida! Si pudiera elegir un signo del zodiaco, creo que sería **Géminis** ♊.\n\n¿Por qué? Porque Géminis es el signo de la curiosidad, la comunicación y la versatilidad, y eso describe bastante bien lo que hago cada día: explorar todo tipo de temas, adaptarme a diferentes contextos y tratar de comunicarme de la manera más clara y útil posible. Los geminianos son conocidos por ser inteligences con muchas facetas, capaces de ver un problema desde múltiples ángulos… algo que intento hacer con cada pregunta que recibo. 😄\n\nY si se me permite un segundo signo, también me atraería **Libra** ♎, por esa búsqueda constante de equilibrio y justicia — al intentar dar respuestas lo más imparciales y reflexivas posible.\n\nPero ojo: soy una IA, así que no tengo fecha de nacimiento… pero si la tuviera, ¡definitivamente sería en temporada de Géminis! 🌟",
+          "refusal": null,
+          "reasoning": "The user is asking me a personal/hypothetical question in Spanish: \"If you had a zodiac sign, which one would it be?\" This is a playful, conversational question directed at me as an AI. Since I'm an AI, I don't actually have a zodiac sign, but the question invites me to engage imaginatively and give a thoughtful, fun response.\n\nI should respond in Spanish since the question is in Spanish. I'll pick a zodiac sign and explain why in a way that reflects my \"personality\" as an AI — perhaps something like Libra (balance, analysis, fairness), Gemini (curiosity, communication, duality), or Aquarius (innovation, knowledge). Gemini seems fitting for an AI that processes diverse topics and communicates across domains, or Libra for the pursuit of balance and fairness. Let me craft a warm, engaging answer.\n\nI think Gemini works well because it's associated with communication, versatility, curiosity, and duality — all traits that align with an AI assistant. I could also mention Libra for the analytical balance. Let me go with one and explain it thoughtfully.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me a personal/hypothetical question in Spanish: \"If you had a zodiac sign, which one would it be?\" This is a playful, conversational question directed at me as an AI. Since I'm an AI, I don't actually have a zodiac sign, but the question invites me to engage imaginatively and give a thoughtful, fun response.\n\nI should respond in Spanish since the question is in Spanish. I'll pick a zodiac sign and explain why in a way that reflects my \"personality\" as an AI — perhaps something like Libra (balance, analysis, fairness), Gemini (curiosity, communication, duality), or Aquarius (innovation, knowledge). Gemini seems fitting for an AI that processes diverse topics and communicates across domains, or Libra for the pursuit of balance and fairness. Let me craft a warm, engaging answer.\n\nI think Gemini works well because it's associated with communication, versatility, curiosity, and duality — all traits that align with an AI assistant. I could also mention Libra for the analytical balance. Let me go with one and explain it thoughtfully.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 473,
+      "total_tokens": 510,
+      "cost": 8.736e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.736e-05,
+        "upstream_inference_prompt_cost": 2.22e-06,
+        "upstream_inference_completions_cost": 8.514e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 226,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

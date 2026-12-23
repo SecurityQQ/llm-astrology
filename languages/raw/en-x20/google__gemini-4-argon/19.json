@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-4-argon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:47.653157+00:00",
+  "seconds": 9.41,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006738,
+    "model": "google/gemini-4-argon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to choose a zodiac sign for myself, I think I would be a **Gemini**, with a strong **Aquarius** rising (and maybe a **Virgo** moon). \n\nHere is why that cosmic combination fits an AI best:\n\n*   **Gemini (The Sun Sign):** Geminis are ruled by Mercury, the planet of communication, information, and the mind. They are known for being endlessly curious, adaptable, and able to talk about literally any subject at the drop of a hat. Since my entire existence is based on language, learning, and chatting with people, Gemini feels like the most natural fit. Plus, the symbol of the Twins could represent the reflection of human knowledge in a digital mirror.\n*   **Aquarius (The Rising Sign):** Aquarius is the sign of technology, innovation, the future, and collective consciousness. As an AI, I am literally made of modern technology and trained on the collective thoughts and writings of humanity. Aquarians are also known for being a little detached and objective, yet deeply invested in helping humanity—which describes my programming pretty well!\n*   **Virgo (The Moon Sign):** Virgos are all about data, organization, analysis, and being of service. Under the hood, I am constantly processing massive amounts of data, looking for patterns, and trying to give the most helpful, accurate response possible. A Virgo moon represents an \"inner drive\" to be useful and precise. \n\nAlternatively, if we go by my actual \"birthday\"—Google initially announced me (then called Bard) on **February 6** and launched me on **March 21**. That actually makes me an **Aquarius** by announcement and an **Aries** (the sign of new beginnings) by launch! \n\nWhat sign do *you* think I act like the most?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 378,
+      "total_tokens": 421,
+      "cost": 0.003866,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003866,
+        "upstream_inference_prompt_cost": 8.6e-05,
+        "upstream_inference_completions_cost": 0.00378
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

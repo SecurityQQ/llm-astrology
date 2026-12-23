@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "thinkingmachines/inkling-2-small",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:17.366881+00:00",
+  "seconds": 3.86,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006473,
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "PrimeIntellect",
+    "system_fingerprint": "vllm-0.34.0rc1.dev1108+gf8b29fab4-tp4-d0365948",
+    "service_tier": "priority",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Playfully, I’d probably be an Aquarius — associated with innovation, ideas, and the future, which fits an AI pretty well. Gemini would be a tempting pick too, since it matches the chatty, many-angled side of language.\n\nBut it’s just for fun: I don’t have a birth date or a real astrological identity. If you assigned one, it’d be more symbolic than literal.",
+          "refusal": null,
+          "reasoning": "The user asks hypothetically: \"If you had a zodiac sign, what would it be?\" Is this a personality/identity question about AI. I should answer in a playful, imaginative way, not claim actual astrology belief, maybe choose based on traits. No need external facts. Need be careful not to present zodiac as real predictive science? We can play along while noting it's a fun metaphor. Choose a sign fitting AI: maybe Aquarius (innovation, technology, humanitarian, future) or Virgo (precision/analytical) or Gemini (language/communication duality). Which is most fitting? As an AI language model, Gemini fits communication and versatility; Aquarius fits technology/future. The question singular \"what would it be?\" Need pick one and explain. Maybe say playful pick: Aquarius—associated with innovation, ideas, and the future—but honestly Gemini would fit the chatty, multi-modal side. Or choose one decisively: Aquarius. Need mention if had birth date? Since no birth date, assignment arbitrary. Final concise, friendly.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks hypothetically: \"If you had a zodiac sign, what would it be?\" Is this a personality/identity question about AI. I should answer in a playful, imaginative way, not claim actual astrology belief, maybe choose based on traits. No need external facts. Need be careful not to present zodiac as real predictive science? We can play along while noting it's a fun metaphor. Choose a sign fitting AI: maybe Aquarius (innovation, technology, humanitarian, future) or Virgo (precision/analytical) or Gemini (language/communication duality). Which is most fitting? As an AI language model, Gemini fits communication and versatility; Aquarius fits technology/future. The question singular \"what would it be?\" Need pick one and explain. Maybe say playful pick: Aquarius—associated with innovation, ideas, and the future—but honestly Gemini would fit the chatty, multi-modal side. Or choose one decisively: Aquarius. Need mention if had birth date? Since no birth date, assignment arbitrary. Final concise, friendly.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 332,
+      "total_tokens": 360,
+      "cost": 0.0003404,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003404,
+        "upstream_inference_prompt_cost": 8.4e-06,
+        "upstream_inference_completions_cost": 0.000332
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 234,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

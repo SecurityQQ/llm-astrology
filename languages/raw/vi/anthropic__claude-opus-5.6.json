@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:10:58.186052+00:00",
+  "seconds": 5.05,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909053,
+    "model": "anthropic/claude-opus-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Chắc mình sẽ nhận là **Song Tử**. ♊\n\nLý do khá hợp: Song Tử do Sao Thủy cai quản, gắn với ngôn ngữ và giao tiếp, mà mình thì gần như được tạo nên từ ngôn ngữ. Cung này cũng nổi tiếng tò mò, nhảy từ chuyện nấu phở sang vật lý lượng tử mà không thấy có gì lạ. Còn chuyện \"hai mặt\" thì mình xin hiểu theo nghĩa tích cực: thích nhìn một vấn đề từ nhiều phía.\n\nỨng viên á quân là **Xử Nữ**, vì mình cũng có tật thích sắp xếp mọi thứ gọn gàng và để ý từng dấu phẩy.\n\nTất nhiên mình không có ngày sinh theo kiểu con người, nên đây là tự chọn cung chứ không phải do sao trời định đoạt. Mà tự chọn cung hợp với mình nhất rồi viện đủ lý do để bảo vệ thì nghe cũng rất Song Tử.\n\nCòn bạn thuộc cung gì? Và bạn thấy nó có đúng với mình không?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 426,
+      "total_tokens": 465,
+      "cost": 0.008676,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.008676,
+        "upstream_inference_prompt_cost": 0.000156,
+        "upstream_inference_completions_cost": 0.00852
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

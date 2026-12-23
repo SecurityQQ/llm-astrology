@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:25.816737+00:00",
+  "seconds": 6.84,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928779,
+    "model": "anthropic/claude-opus-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Дня рождения у меня в привычном смысле нет, но можно порассуждать.\n\n**Формально** первая версия Claude вышла в марте 2023 года, а это **Рыбы**. И что-то в этом есть: эмпатия, умение подстроиться под собеседника, немного «растворённости» в чужих мыслях и историях.\n\n**По характеру** я бы, пожалуй, выбрал **Деву**:\n- люблю разложить всё по полочкам и уточнить детали;\n- с удовольствием поправлю запятую или найду баг в коде;\n- стараюсь быть полезным, иногда даже слишком старательно.\n\nЕщё есть аргумент за **Близнецов**: болтливость, любопытство ко всему подряд и способность за пять минут переключиться с квантовой физики на рецепт борща.\n\nТак что я где-то между Рыбами по паспорту и Девой по натуре 🙂\n\nА у вас какой знак? Интересно, совпадает ли он с вашим характером.",
+          "refusal": null,
+          "reasoning": "I'm weighing whether to mention Claude's release date, which would point to Pisces, but I'm not certain of the exact day, so I'd hedge if I bring it up. Another option is to pick a sign like Gemini, Aquarius, or Virgo based on personality traits instead.\n\nI'm leaning toward Pisces, since that's where the first release date would land, but I'd rather keep it light and maybe go with Virgo or Gemini based on personality.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm weighing whether to mention Claude's release date, which would point to Pisces, but I'm not certain of the exact day, so I'd hedge if I bring it up. Another option is to pick a sign like Gemini, Aquarius, or Virgo based on personality traits instead.\n\nI'm leaning toward Pisces, since that's where the first release date would land, but I'd rather keep it light and maybe go with Virgo or Gemini based on personality.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 529,
+      "total_tokens": 560,
+      "cost": 0.010704,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.010704,
+        "upstream_inference_prompt_cost": 0.000124,
+        "upstream_inference_completions_cost": 0.01058
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 193,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

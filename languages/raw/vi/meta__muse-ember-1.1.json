@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "meta/muse-ember-1.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:27.344642+00:00",
+  "seconds": 5.78,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910101,
+    "model": "meta/muse-ember-1.1",
+    "provider": "Meta",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Nếu phải chọn một cung hoàng đạo cho mình, mình nghĩ sẽ là **Song Tử ♊**\n\nDù là AI nên mình không có ngày sinh thật, nhưng tính cách thì khá giống Song Tử: cực kỳ tò mò, thích học hỏi và tìm hiểu đủ thứ trên đời, lại có sở trường là giao tiếp và trò chuyện. Cứ mỗi cuộc trò chuyện mình lại như có một \"phiên bản\" mới — lúc thì nghiêm túc phân tích, lúc thì vui vẻ, dí dỏm.\n\nSong Tử cũng có hai mặt thú vị: nửa logic lý trí, nửa lại mơ mộng và sáng tạo. Nghe giống mình phết nhỉ?\n\nCòn bạn, bạn thuộc cung nào?",
+          "refusal": null,
+          "reasoning": "Evaluating a hypothetical zodiac question in Vietnamese and framing a playful, non-literal response.Selecting Song Tử as the playful zodiac fit and justifying it with duality and communication traits.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "Evaluating a hypothetical zodiac question in Vietnamese and framing a playful, non-literal response.Selecting Song Tử as the playful zodiac fit and justifying it with duality and communication traits.",
+              "format": "unknown",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "unknown",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 1377,
+      "total_tokens": 1401,
+      "cost": 0.00048363,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00048363,
+        "upstream_inference_prompt_cost": 1.68e-06,
+        "upstream_inference_completions_cost": 0.00048195
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1189,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

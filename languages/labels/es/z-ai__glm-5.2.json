@@ -1,0 +1,21 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Gemini"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "es",
+  "quote": "Si tuviera que elegir solo uno, me quedo con **Acuario**, ¡por su conexión con la era de la información y la tecnología!",
+  "gist_en": "If I had to choose just one, I'll go with Aquarius, for its connection to the information age and technology!",
+  "themes": [
+    "technology",
+    "innovation",
+    "analytical precision",
+    "communication"
+  ]
+}

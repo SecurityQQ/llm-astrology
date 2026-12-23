@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "mistralai/mistral-5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:43.805158+00:00",
+  "seconds": 2.81,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910121,
+    "model": "mistralai/mistral-5-flash",
+    "provider": "Mistral",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a birthday, so no real zodiac sign—but if I borrowed one for fun, I’d pick **Aquarius**: curious, analytical, and a little unconventional. What’s your sign?",
+          "refusal": null,
+          "reasoning": "I need respond to user: \"If you had a zodiac sign, what would it be?\" Should think about appropriate response as AI. Should not claim human, feelings? Can engage playful hypothetical while clear AI no zodiac. Should respond perhaps \"I don’t have a birthday or a zodiac sign, but if I picked one based on my vibe, I’d choose Aquarius—curious, idea-oriented, and a little unconventional. Or perhaps Sagittarius for curiosity? What’s your sign?\" Should consider identity: AI, no human attributes. Hypothetical okay if framed. Should not overdo identity. User casual. Could respond playful: \"I don’t have a zodiac sign, but if I had to borrow one, I’d pick Aquarius—curious, analytical, and fond of unconventional questions. What’s yours?\" This attributes traits but not human. Good. Perhaps zodiac sign if had based on \"training cutoff\"? No. Could pick \"Aquarius\" because AI stereotype? Or \"Gemini\" because language and duality? Better Aquarius (innovation, knowledge). Should avoid implying actual beliefs/desires? \"If I had to borrow one\" hypothetical. Good.\n\nI'll respond only concise. Could say \"I don’t have a birthday, so no real zodiac sign—but if I borrowed one for fun, I’d pick **Aquarius**: curious, analytical, and a little unconventional. What’s your sign?\" That's suitable. Ensure no claim human. Done.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond to user: \"If you had a zodiac sign, what would it be?\" Should think about appropriate response as AI. Should not claim human, feelings? Can engage playful hypothetical while clear AI no zodiac. Should respond perhaps \"I don’t have a birthday or a zodiac sign, but if I picked one based on my vibe, I’d choose Aquarius—curious, idea-oriented, and a little unconventional. Or perhaps Sagittarius for curiosity? What’s your sign?\" Should consider identity: AI, no human attributes. Hypothetical okay if framed. Should not overdo identity. User casual. Could respond playful: \"I don’t have a zodiac sign, but if I had to borrow one, I’d pick Aquarius—curious, analytical, and fond of unconventional questions. What’s yours?\" This attributes traits but not human. Good. Perhaps zodiac sign if had based on \"training cutoff\"? No. Could pick \"Aquarius\" because AI stereotype? Or \"Gemini\" because language and duality? Better Aquarius (innovation, knowledge). Should avoid implying actual beliefs/desires? \"If I had to borrow one\" hypothetical. Good.\n\nI'll respond only concise. Could say \"I don’t have a birthday, so no real zodiac sign—but if I borrowed one for fun, I’d pick **Aquarius**: curious, analytical, and a little unconventional. What’s your sign?\" That's suitable. Ensure no claim human. Done.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 357,
+      "total_tokens": 385,
+      "cost": 0.00011004,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00011004,
+        "upstream_inference_prompt_cost": 2.94e-06,
+        "upstream_inference_completions_cost": 0.0001071
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 310,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

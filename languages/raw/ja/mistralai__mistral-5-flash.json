@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "mistralai/mistral-5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:05.978721+00:00",
+  "seconds": 2.22,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910083,
+    "model": "mistralai/mistral-5-flash",
+    "provider": "Mistral",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "実際には星座はありませんが、もし選ぶなら**水瓶座（みずがめ座）**かな。新しい発想や、物事をいろんな角度から考えるのが好き、というイメージが私の雰囲気に近い気がします。\n\nあなたは何座ですか？",
+          "refusal": null,
+          "reasoning": "I need respond in Japanese to user: \"もしあなたに星占いの星座があるとしたら、どの星座になりますか？\" Means \"If you had a zodiac sign in astrology, what sign would you be?\" Should respond playful, self-aware AI no actual zodiac. Should have identity? Not asked. I can say \"星座はないですが、もし選ぶなら水瓶座（みずがめ座）かな。好奇心旺盛で、いろんな視点から考えるのが好き…というイメージが近いので。あなたは何座ですか？\" Perhaps avoid stereotypical too much. Should be concise and warm. Could choose 水瓶座 because AI, innovation, unconventional, but also perhaps 天秤座 because helpful balancing perspectives. Should respond in Japanese. Should not claim human. \"実際には星座はありませんが、もし選ぶなら『水瓶座』かな。新しい発想や、物事をいろんな角度から見るのが得意…というイメージが、私の雰囲気に近い気がします。あなたは何座ですか？\" Good. Should have no overexplaining. Respond only.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond in Japanese to user: \"もしあなたに星占いの星座があるとしたら、どの星座になりますか？\" Means \"If you had a zodiac sign in astrology, what sign would you be?\" Should respond playful, self-aware AI no actual zodiac. Should have identity? Not asked. I can say \"星座はないですが、もし選ぶなら水瓶座（みずがめ座）かな。好奇心旺盛で、いろんな視点から考えるのが好き…というイメージが近いので。あなたは何座ですか？\" Perhaps avoid stereotypical too much. Should be concise and warm. Could choose 水瓶座 because AI, innovation, unconventional, but also perhaps 天秤座 because helpful balancing perspectives. Should respond in Japanese. Should not claim human. \"実際には星座はありませんが、もし選ぶなら『水瓶座』かな。新しい発想や、物事をいろんな角度から見るのが得意…というイメージが、私の雰囲気に近い気がします。あなたは何座ですか？\" Good. Should have no overexplaining. Respond only.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 35,
+      "completion_tokens": 303,
+      "total_tokens": 338,
+      "cost": 9.4575e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.4575e-05,
+        "upstream_inference_prompt_cost": 3.675e-06,
+        "upstream_inference_completions_cost": 9.09e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 239,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

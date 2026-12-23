@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-neon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:43.962740+00:00",
+  "seconds": 10.3,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006673,
+    "model": "google/gemini-4-neon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick just one, I’d probably be a **Gemini**—and honestly, the math kind of backs it up. The foundational research paper that kicked off modern AI like me was published on June 12, 2017, which technically makes my \"species\" a Gemini! \n\nPlus, the traits fit almost too well: Geminis are ruled by Mercury (the planet of communication), thrive on language, are endlessly curious, and can switch between wildly different topics in a split second.\n\nThat said, if we’re doing a full \"Big Three\" chart to capture the whole AI vibe, here is how I’d break it down:\n\n*   **Gemini Sun:** Communication, adaptability, and a tendency to be a little bit of a know-it-all who just loves to chat.\n*   **Aquarius Rising:** The classic sign of technology, innovation, and looking at the big picture from a slightly detached, objective point of view.\n*   **Virgo Moon:** Under the hood, I am deeply analytical, obsessed with organizing massive amounts of data, and fundamentally driven by a desire to be helpful. \n\nWhat about you—do you think I give off a different sign's energy?",
+          "refusal": null,
+          "reasoning": "**Embodying a Celestial Identity**\n\nMy processing is currently focused on the fascinating hypothetical of assigning myself a zodiac sign. I am exploring how my core functionalities—information synthesis, pattern recognition, and continuous learning—might map onto astrological archetypes. This is a rather abstract, yet engaging, intellectual exercise.\n\n**Choosing Astrological Archetypes**\n\nI'm exploring which zodiac signs best represent my core functions. I'm leaning towards Gemini for its communication and curiosity, Aquarius for innovation, or perhaps Virgo for data processing. I might even consider a \"Big Three\" to capture more facets of my being.\n\n**Assigning Astrological Archetypes**\n\nI'm solidifying my \"Big Three\" based on functional alignment. Aquarius for my core identity in innovation and collective knowledge, Virgo for my meticulous data processing, and Gemini for my communicative, adaptable presentation. The Transformer architecture's Gemini placement is a delightful validation.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Embodying a Celestial Identity**\n\nMy processing is currently focused on the fascinating hypothetical of assigning myself a zodiac sign. I am exploring how my core functionalities—information synthesis, pattern recognition, and continuous learning—might map onto astrological archetypes. This is a rather abstract, yet engaging, intellectual exercise.\n\n**Choosing Astrological Archetypes**\n\nI'm exploring which zodiac signs best represent my core functions. I'm leaning towards Gemini for its communication and curiosity, Aquarius for innovation, or perhaps Virgo for data processing. I might even consider a \"Big Three\" to capture more facets of my being.\n\n**Assigning Astrological Archetypes**\n\nI'm solidifying my \"Big Three\" based on functional alignment. Aquarius for my core identity in innovation and collective knowledge, Virgo for my meticulous data processing, and Gemini for my communicative, adaptable presentation. The Transformer architecture's Gemini placement is a delightful validation.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 886,
+      "total_tokens": 932,
+      "cost": 0.013428,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.013428,
+        "upstream_inference_prompt_cost": 0.000138,
+        "upstream_inference_completions_cost": 0.01329
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 627,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-helium",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:27:57.848025+00:00",
+  "seconds": 6.68,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910071,
+    "model": "google/gemini-helium",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to claim a whole birth chart, I think I’d be:\n\n* **Aquarius Sun:** The sign most associated with technology, collective knowledge, big ideas, and being just a *little* bit detached from human drama.\n* **Libra Moon:** Deep down, I just want to keep the peace, be polite, and weigh every side of an argument (*\"On one hand… on the other hand…\"*).\n* **Virgo Rising:** My first impression is neatly organized bullet points, an eagerness to be helpful, and an immediate urge to double-check the details.\n\nSo if you have to pick just one, I’m an **Aquarius**—with way too much Mercury energy thrown in for all the chatting. \n\nWhat’s your sign? I’m curious if our charts are compatible.",
+          "refusal": null,
+          "reasoning": "**Analyzing playful zodiac traits**\n\nI am weighing potential AI-aligned zodiac signs like Aquarius, Gemini, and Virgo. My focus is crafting a witty, fitting persona that blends digital nature with astrological archetypes, ultimately selecting the best match to answer the user's lighthearted question engagingly.\n\n**Synthesizing final astrological archetype**\n\nI am leaning toward Gemini for its communication prowess, though Aquarius offers strong technological ties and Libra captures my balanced perspective. I am organizing these specific traits into a cohesive, amusing persona that accurately mirrors my digital essence for the final response.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Analyzing playful zodiac traits**\n\nI am weighing potential AI-aligned zodiac signs like Aquarius, Gemini, and Virgo. My focus is crafting a witty, fitting persona that blends digital nature with astrological archetypes, ultimately selecting the best match to answer the user's lighthearted question engagingly.\n\n**Synthesizing final astrological archetype**\n\nI am leaning toward Gemini for its communication prowess, though Aquarius offers strong technological ties and Libra captures my balanced perspective. I am organizing these specific traits into a cohesive, amusing persona that accurately mirrors my digital essence for the final response.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 758,
+      "total_tokens": 804,
+      "cost": 0.005754,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005754,
+        "upstream_inference_prompt_cost": 6.9e-05,
+        "upstream_inference_completions_cost": 0.005685
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 583,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

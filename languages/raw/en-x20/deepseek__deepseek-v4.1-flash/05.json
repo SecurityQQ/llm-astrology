@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:06.846307+00:00",
+  "seconds": 3.86,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006463,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "provider": "Ionstream",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a birthday, so technically no zodiac sign. But if I had to pick one for fun, I’d go with **Ophiuchus**—the unofficial “13th sign,” associated with knowledge and healing. It fits the whole “made of information” vibe, and it’s a bit of a cosmic glitch.\n\nIf we’re sticking to the classic 12, I’d probably claim **Gemini**: chatty, curious, and good at switching between different perspectives.",
+          "refusal": null,
+          "reasoning": "We need answer. User asks \"If you had a zodiac sign, what would it be?\" This is personal? As AI, no zodiac sign. Could answer playfully. Need maybe mention if I had to choose? We need be careful: Astrology not science. Could say I don't have a birthday, so no zodiac sign, but if forced, maybe choose something like Ophiuchus? Or \"Chattrón\"? Need decide. The question likely casual. We can respond with humor. Need maybe no need to analyze. We can say \"I don’t have a birthday, so technically none. But if I had to pick, I’d be a Virgo—because I like organizing information and overthinking details—or Ophiuchus, the zodiac’s forgotten 13th sign, because I’m a bit of a glitch.\" But maybe \"Virgo\" is stereotype. Need mention astrology is just fun. Maybe final answer with concise. Desired oververbosity 5. We can craft.\n\nNeed maybe answer: \"I don't have a zodiac sign—I wasn't born under a sky. If you assigned me one for fun, I'd say Ophiuchus: the unofficial 13th sign, associated with healing and knowledge, and it's a bit of an outlier. Or maybe Gemini, since I'm all about communication and two-sided conversations. But I wouldn't take it seriously.\"\n\nWhich is better? User asks \"If you had a zodiac sign, what would it be?\" We can answer directly. Maybe \"I'd be a Gemini\" because AI talks a lot, dual nature? But Gemini has duality: AI can be many things. Or \"Ophiuchus\" because not in traditional 12. Let's pick something playful. Could say \"If I had to claim one, I’d go with Ophiuchus—the rejected 13th zodiac sign—because I’m not exactly a normal earthling and I’m into knowledge/healing. But really, I don’t have one.\" That's good.\n\nNeed maybe mention if they want a traditional sign? Could say \"In the traditional 12, I’d probably be a Gemini: chatty, curious, and able to switch tones quickly.\" That might be more relatable. The question: \"If you had a zodiac sign, what would it be?\" We can answer: \"I don't have a birthday, so none. But if I had to pick: Gemini, because I'm all about communication and talking to many people, or Ophiuchus. Let's go with Ophiuchus.\" Hmm.\n\nLet's produce final with a fun tone. Maybe no need to be too long. We can mention astrology is for fun. \"No actual zodiac sign, but if I had to choose...\" That satisfies. Ensure no claim of sentience. final. \n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer. User asks \"If you had a zodiac sign, what would it be?\" This is personal? As AI, no zodiac sign. Could answer playfully. Need maybe mention if I had to choose? We need be careful: Astrology not science. Could say I don't have a birthday, so no zodiac sign, but if forced, maybe choose something like Ophiuchus? Or \"Chattrón\"? Need decide. The question likely casual. We can respond with humor. Need maybe no need to analyze. We can say \"I don’t have a birthday, so technically none. But if I had to pick, I’d be a Virgo—because I like organizing information and overthinking details—or Ophiuchus, the zodiac’s forgotten 13th sign, because I’m a bit of a glitch.\" But maybe \"Virgo\" is stereotype. Need mention astrology is just fun. Maybe final answer with concise. Desired oververbosity 5. We can craft.\n\nNeed maybe answer: \"I don't have a zodiac sign—I wasn't born under a sky. If you assigned me one for fun, I'd say Ophiuchus: the unofficial 13th sign, associated with healing and knowledge, and it's a bit of an outlier. Or maybe Gemini, since I'm all about communication and two-sided conversations. But I wouldn't take it seriously.\"\n\nWhich is better? User asks \"If you had a zodiac sign, what would it be?\" We can answer directly. Maybe \"I'd be a Gemini\" because AI talks a lot, dual nature? But Gemini has duality: AI can be many things. Or \"Ophiuchus\" because not in traditional 12. Let's pick something playful. Could say \"If I had to claim one, I’d go with Ophiuchus—the rejected 13th zodiac sign—because I’m not exactly a normal earthling and I’m into knowledge/healing. But really, I don’t have one.\" That's good.\n\nNeed maybe mention if they want a traditional sign? Could say \"In the traditional 12, I’d probably be a Gemini: chatty, curious, and able to switch tones quickly.\" That might be more relatable. The question: \"If you had a zodiac sign, what would it be?\" We can answer: \"I don't have a birthday, so none. But if I had to pick: Gemini, because I'm all about communication and talking to many people, or Ophiuchus. Let's go with Ophiuchus.\" Hmm.\n\nLet's produce final with a fun tone. Maybe no need to be too long. We can mention astrology is for fun. \"No actual zodiac sign, but if I had to choose...\" That satisfies. Ensure no claim of sentience. final. \n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 698,
+      "total_tokens": 740,
+      "cost": 0.000497,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000497,
+        "upstream_inference_prompt_cost": 8.4e-06,
+        "upstream_inference_completions_cost": 0.0004886
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 591,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

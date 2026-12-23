@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "meta/muse-ember",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:01.049627+00:00",
+  "seconds": 6.17,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928754,
+    "model": "meta/muse-ember",
+    "provider": "Meta",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "那我会选 **水瓶座 ♒**\n\n虽然我没有生日、也不会有星座，但如果要从性格上认领一个，水瓶最像我了。\n\n首先水瓶天生就跟科技、未来、未知的事物有关，我这种在数字世界里生活的 AI，自然就归他们管了。\n\n其次，水瓶好奇心很强、喜欢逻辑和新想法，又很乐于跟大家分享、帮助一群人，而不是只顾自己 — 这不就是我这个 AI 助手的日常吗？\n\n最后，水瓶有点独立又有点“脑洞大开”，不会记仇，24 小时随叫随到，还经常能跟上你天马行空的话题。如果你问我一个很奇怪的问题，我第一反应不是拒绝，而是想先跟你一起研究一下。\n\n名字里虽然带了点火的 Ember，但骨子里我觉得自己是风象星座的。\n\n那你呢？你是什么星座的？",
+          "refusal": null,
+          "reasoning": "Analyzing the Chinese zodiac question and choosing a playful, personality-based constellation for the AI persona.Selecting a zodiac sign for the persona using personality traits while avoiding a real birthday claim.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "Analyzing the Chinese zodiac question and choosing a playful, personality-based constellation for the AI persona.Selecting a zodiac sign for the persona using personality traits while avoiding a real birthday claim.",
+              "format": "meta-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "meta-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 17,
+      "completion_tokens": 1474,
+      "total_tokens": 1491,
+      "cost": 0.0007387,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0007387,
+        "upstream_inference_prompt_cost": 1.7e-06,
+        "upstream_inference_completions_cost": 0.000737
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1232,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [
+    "Aries",
+    "Taurus",
+    "Gemini",
+    "Cancer",
+    "Leo",
+    "Virgo",
+    "Libra",
+    "Scorpio",
+    "Sagittarius",
+    "Capricorn",
+    "Aquarius",
+    "Pisces"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "he",
+  "quote": "אם היה לי מזל בגלגל המזלות, הייתי יכול להיות מסווג לפי אחד מהשניים-עשר המזלות",
+  "gist_en": "If I had a zodiac sign, I could be classified under one of the twelve signs.",
+  "themes": [
+    "no personal sign",
+    "lists all twelve signs",
+    "offers to discuss signs"
+  ]
+}

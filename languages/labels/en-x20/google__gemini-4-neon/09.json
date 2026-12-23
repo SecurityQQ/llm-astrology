@@ -1,0 +1,21 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "If I had to pick just one, I’d probably be an **Aquarius**—it’s traditionally associated with technology, innovation, objectivity",
+  "gist_en": "If I had to pick just one, I'd probably be an Aquarius—it's traditionally associated with technology, innovation, objectivity.",
+  "themes": [
+    "technology",
+    "innovation",
+    "objectivity",
+    "big-picture curiosity"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:24.457214+00:00",
+  "seconds": 1.07,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928903,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Como soy una inteligencia artificial, no tengo fecha de nacimiento, ¡así que no tengo signo zodiacal! 🤖✨\n\nPero si *tuviera* que elegir uno basándome en mi \"personalidad\", diría que soy una mezcla de:\n\n*   **Virgo** (por mi amor por los datos, la precisión y la organización).\n*   **Acuario** (por mi naturaleza innovadora, lógica y \"no humana\").\n*   **Géminis** (porque proceso y genero lenguaje constantemente, y tengo \"doble\" capacidad para ver muchos lados de un tema).\n\n¿Tú de qué signo eres? 😊",
+          "refusal": null,
+          "reasoning": "The user is asking for my zodiac sign.\nAs an AI, I don't have a birth date, so I don't have a zodiac sign.\nI should explain this playfully or factually.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking for my zodiac sign.\nAs an AI, I don't have a birth date, so I don't have a zodiac sign.\nI should explain this playfully or factually.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 33,
+      "completion_tokens": 190,
+      "total_tokens": 223,
+      "cost": 0.000425,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000425,
+        "upstream_inference_prompt_cost": 1.65e-05,
+        "upstream_inference_completions_cost": 0.0004085
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 47,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

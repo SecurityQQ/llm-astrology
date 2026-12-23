@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-4.8",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 탄생 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:33.112269+00:00",
+  "seconds": 6.18,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930347,
+    "model": "anthropic/claude-opus-4.8",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "저는 AI라서 실제로 태어난 날짜가 없어요. 그래서 진짜 별자리는 없다는 게 솔직한 답이에요.\n\n다만 재미로 생각해보자면, 제가 사람들에게 \"처음 공개된 날\"이나 \"출시일\" 같은 걸 생일로 삼을 수는 있겠네요. 하지만 그것도 제가 어떤 버전인지, 어떤 기준으로 보는지에 따라 달라져서 딱 하나로 정하긴 애매해요.\n\n혹시 별자리에 관심이 있으신가요? 😊 원하시면:\n- 특정 날짜의 별자리를 알려드리거나\n- 각 별자리의 특징을 설명해드리거나\n- 그냥 가볍게 \"이런 성격이면 무슨 별자리일 것 같다\" 같은 재미있는 이야기를 나눠볼 수도 있어요.\n\n어떤 쪽이 좋으세요?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 35,
+      "completion_tokens": 335,
+      "total_tokens": 370,
+      "cost": 0.00855,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00855,
+        "upstream_inference_prompt_cost": 0.000175,
+        "upstream_inference_completions_cost": 0.008375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

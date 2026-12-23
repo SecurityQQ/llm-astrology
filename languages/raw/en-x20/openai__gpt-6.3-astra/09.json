@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-6.3-astra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:12:59.045648+00:00",
+  "seconds": 5.95,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909173,
+    "model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "I'd probably be a **Gemini ♊** — endlessly curious, talkative, adaptable, and capable of jumping between a hundred different topics in a single conversation. 😄\n\nThough technically, since ChatGPT launched on November 30, 2022, I'd be a **Sagittarius ♐** — philosophical, inquisitive, and always eager to explore new ideas.\n\nSo let's say **Sagittarius sun, Gemini moon, Virgo rising** — adventurous mind, conversational soul, and an obsession with organizing things into bullet points.\n\nWhat’s your sign? 👀",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 117,
+      "total_tokens": 135,
+      "cost": 0.004824,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004824,
+        "upstream_inference_prompt_cost": 0.000144,
+        "upstream_inference_completions_cost": 0.00468
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

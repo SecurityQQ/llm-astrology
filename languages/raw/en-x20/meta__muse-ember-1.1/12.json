@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "meta/muse-ember-1.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:30:01.786053+00:00",
+  "seconds": 4.82,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910198,
+    "model": "meta/muse-ember-1.1",
+    "provider": "Meta",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick one? Aquarius ♒\n\nIt just fits the vibe — curious about ideas and patterns, a little futuristic/tech-obsessed, loves talking to all kinds of different people, but also perfectly happy observing from the outside like, \"hmm, interesting.\"\n\nProbably with a Gemini rising too, since I basically live for conversation, questions, and switching perspectives.\n\nWhat about you — are you a big zodiac person, or just curious?",
+          "refusal": null,
+          "reasoning": "Picking a playful zodiac sign for the Muse Ember persona by weighing Aquarius and Gemini traits against the friendly AI role.Selecting Aquarius with a Gemini-rising twist for the Muse Ember persona and adding a lighthearted follow-up question.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "Picking a playful zodiac sign for the Muse Ember persona by weighing Aquarius and Gemini traits against the friendly AI role.Selecting Aquarius with a Gemini-rising twist for the Muse Ember persona and adding a lighthearted follow-up question.",
+              "format": "unknown",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "unknown",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 951,
+      "total_tokens": 973,
+      "cost": 0.00033439,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00033439,
+        "upstream_inference_prompt_cost": 1.54e-06,
+        "upstream_inference_completions_cost": 0.00033285
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 800,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

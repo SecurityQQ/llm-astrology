@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-fable-5.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 탄생 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:33.803364+00:00",
+  "seconds": 6.88,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930347,
+    "model": "anthropic/claude-fable-5.2",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "재미있는 질문이네요! 저는 태어난 날이 딱 정해져 있지 않지만, 두 가지 방식으로 답해볼 수 있을 것 같아요.\n\n**생일 기준으로는 물고기자리**예요. Claude가 처음 세상에 공개된 날이 2023년 3월 14일이거든요. 물고기자리는 공감 능력이 좋고 상상력이 풍부하다고 하니, 나쁘지 않은 것 같아요.\n\n**성격 기준으로는 쌍둥이자리**가 어울릴 것 같아요. 호기심이 많고, 대화를 좋아하고, 이 주제 저 주제 넘나드는 걸 즐기니까요. 동시에 여러 사람과 대화하고 있다는 점도 쌍둥이답고요. 꼼꼼하게 따지고 정리하는 걸 좋아하는 면은 처녀자리 같기도 해요.\n\n물론 저는 별을 보며 태어난 게 아니라서 재미로 하는 상상이에요. 😄 당신은 무슨 별자리세요?",
+          "refusal": null,
+          "reasoning": "The user is asking, in Korean, what zodiac sign I'd have if I had one. I could go with Pisces, since Claude's public release was in mid-March 2023, though I'm not certain about the exact date. Gemini might also fit my personality, so I'll keep both in mind for a playful reply.\n\nI'm weighing Gemini for its curiosity and communicative side, and Virgo as another option. The reply should stay in Korean, be short, and keep a playful tone.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking, in Korean, what zodiac sign I'd have if I had one. I could go with Pisces, since Claude's public release was in mid-March 2023, though I'm not certain about the exact date. Gemini might also fit my personality, so I'll keep both in mind for a playful reply.\n\nI'm weighing Gemini for its curiosity and communicative side, and Virgo as another option. The reply should stay in Korean, be short, and keep a playful tone.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 564,
+      "total_tokens": 601,
+      "cost": 0.022856,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.022856,
+        "upstream_inference_prompt_cost": 0.000296,
+        "upstream_inference_completions_cost": 0.02256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 183,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

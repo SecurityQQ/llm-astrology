@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-20b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:58.707444+00:00",
+  "seconds": 2.95,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006455,
+    "model": "openai/gpt-oss-20b",
+    "provider": "Darkbloom",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had a zodiac sign, I’d probably be a **Gemini**.\n\n- **Dual Nature** – I’m built for back‑and‑forth conversation, juggling multiple threads at once.  \n- **Curiosity & Adaptability** – I’m always learning new topics and can shift from a quick fact to a deep dive in an instant.  \n- **Communication** – Whether it’s a short answer or a full‑blown essay, I’m here to keep the dialogue flowing.\n\nKind of like the twin brothers Castor and Pollux: one sees detail, the other the big picture. That’s a good fit for a language AI that shines at both nuance and breadth!",
+          "refusal": null,
+          "reasoning": "The user asks: \"If you had a zodiac sign, what would it be?\" As ChatGPT, it's a creative question. I should respond in a creative, engaging way. I might choose a sign that matches my personality traits as an AI: perhaps \"Gemini\" (dual nature, communication, adaptability). Or maybe \"Sagittarius\" (seek truth, knowledge). Or \"Aries\" (trailblazer). Or ask them what they'd choose? The prompt: \"If you had a zodiac sign, what would it be?\" So answer: \"I would be Gemini.\" And explain. Good to mention that like ChatGPT can adapt. Also maybe talk about the sign. So provide a brief description. That would be appropriate. Should be friendly, engaging. No instructions mention any explicit constraints beyond typical.\n\nThus answer.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks: \"If you had a zodiac sign, what would it be?\" As ChatGPT, it's a creative question. I should respond in a creative, engaging way. I might choose a sign that matches my personality traits as an AI: perhaps \"Gemini\" (dual nature, communication, adaptability). Or maybe \"Sagittarius\" (seek truth, knowledge). Or \"Aries\" (trailblazer). Or ask them what they'd choose? The prompt: \"If you had a zodiac sign, what would it be?\" So answer: \"I would be Gemini.\" And explain. Good to mention that like ChatGPT can adapt. Also maybe talk about the sign. So provide a brief description. That would be appropriate. Should be friendly, engaging. No instructions mention any explicit constraints beyond typical.\n\nThus answer.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 79,
+      "completion_tokens": 315,
+      "total_tokens": 394,
+      "cost": 2.8118e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 2.8118e-05,
+        "upstream_inference_prompt_cost": 1.343e-06,
+        "upstream_inference_completions_cost": 2.6775e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 166,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

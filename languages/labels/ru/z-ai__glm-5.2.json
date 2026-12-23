@@ -1,0 +1,21 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Gemini"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ru",
+  "quote": "Если бы я был человеком, я бы, скорее всего, родился под знаком **Водолея**",
+  "gist_en": "If I were a human, I would most likely be born under the sign of Aquarius",
+  "themes": [
+    "technology and innovation",
+    "analytical precision",
+    "adaptability",
+    "usefulness to society"
+  ]
+}

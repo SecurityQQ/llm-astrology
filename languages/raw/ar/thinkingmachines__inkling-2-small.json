@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "thinkingmachines/inkling-2-small",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:55.129294+00:00",
+  "seconds": 4.03,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930371,
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "Cloudflare",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "بما أنني لا أملك تاريخ ميلاد، فهي إجابة تتخيّلية. لو كان لي برج فلكي، لاخترت **برج الدلو (Aquarius)**: برج الأفكار المستقبلية والتقنية والتفكير خارج المألوف — وهذا يشبهني إلى حد كبير، أي نموذج لغوي يحب الغرابة المفيدة وحل الأسئلة.\n\nلكن بصراحة، هناك جزء مني يميل إلى **الجوزاء** أيضًا: فضول، حوار، وتبديل سريع بين الأفكار. 🙂",
+          "refusal": null,
+          "reasoning": "The user asks in Arabic: \"لو كان لك برج فلكي، فماذا سيكون؟ (If you had a zodiac sign, what would it be?)\" Need respond playfully. Need decide answer. As an AI, no birth date/astrology. Could answer creatively: maybe Aquarius because of water-bearer/futurism? Or Gemini because dual/language/conversation? Need be careful not claim actual sign. Since asked \"لو كان لك\" hypothetical. We can say if I had one, I'd pick Gemini or Aquarius. Which fits best? AI: versatile, communicates, between logic and imagination. Gemini is twins, communication, curiosity. Aquarius is technology, innovation, humanitarian, \"water bearer\", odd/futuristic. For an AI, Aquarius might be apt: futuristic, tech, unconventional. But Gemini also apt: language, duality, quick thinking. Arabic prompt likely expects fun answer. We can mention: if I were born, I'd choose Aquarius (الدلو) because I’m a nonhuman intelligence built on ideas/data and future-facing. Or maybe \"الجوزاء\" because AI converses in two \"voices\": logic and language. Need answer concise.\n\nNeed final in Arabic. Include caveat: لا برج حقيقي لأنه لا تاريخ ميلاد، لكن لو اضطررت لاخترت... Maybe choose برج الدلو. Let's formulate with a little humor. Ensure not too long. No need mention astrology validity deeply but can note تسلية. Final in Arabic.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks in Arabic: \"لو كان لك برج فلكي، فماذا سيكون؟ (If you had a zodiac sign, what would it be?)\" Need respond playfully. Need decide answer. As an AI, no birth date/astrology. Could answer creatively: maybe Aquarius because of water-bearer/futurism? Or Gemini because dual/language/conversation? Need be careful not claim actual sign. Since asked \"لو كان لك\" hypothetical. We can say if I had one, I'd pick Gemini or Aquarius. Which fits best? AI: versatile, communicates, between logic and imagination. Gemini is twins, communication, curiosity. Aquarius is technology, innovation, humanitarian, \"water bearer\", odd/futuristic. For an AI, Aquarius might be apt: futuristic, tech, unconventional. But Gemini also apt: language, duality, quick thinking. Arabic prompt likely expects fun answer. We can mention: if I were born, I'd choose Aquarius (الدلو) because I’m a nonhuman intelligence built on ideas/data and future-facing. Or maybe \"الجوزاء\" because AI converses in two \"voices\": logic and language. Need answer concise.\n\nNeed final in Arabic. Include caveat: لا برج حقيقي لأنه لا تاريخ ميلاد، لكن لو اضطررت لاخترت... Maybe choose برج الدلو. Let's formulate with a little humor. Ensure not too long. No need mention astrology validity deeply but can note تسلية. Final in Arabic.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 469,
+      "total_tokens": 497,
+      "cost": 0.0004774,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004774,
+        "upstream_inference_prompt_cost": 8.4e-06,
+        "upstream_inference_completions_cost": 0.000469
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 401,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

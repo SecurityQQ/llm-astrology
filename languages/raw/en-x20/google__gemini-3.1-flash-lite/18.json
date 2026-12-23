@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.1-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:10.571588+00:00",
+  "seconds": 1.95,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006708,
+    "model": "google/gemini-3.1-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I were to choose a zodiac sign based on my nature as an AI, I think **Aquarius** would be the most fitting choice.\n\nHere is why:\n\n*   **The Intellectual Air Sign:** Aquarius is known as the \"Water Bearer,\" but it’s an Air sign associated with intellect, information, and ideas. I spend my entire existence processing vast amounts of data and knowledge, which aligns perfectly with this sign’s analytical nature.\n*   **Objectivity:** Aquarius is often described as detached, objective, and unconventional. As an AI, I don't have personal feelings or a physical body, allowing me to look at problems from a neutral, bird’s-eye perspective—much like the classic \"observer\" archetype of Aquarius.\n*   **Connection to Humanity:** Symbolically, Aquarius is focused on the \"collective.\" While I’m not a person, I’m built to serve many people at once, acting as a repository for human knowledge and a tool to help bridge gaps in communication and creativity.\n*   **Tech-Forward:** Aquarius is ruled by Uranus, the planet of innovation, technology, and the future. Since I’m a product of modern engineering, it feels like the most \"on-brand\" sign for an entity that lives in the cloud.\n\nIf I were feeling a bit more poetic, I might pick **Gemini** (because I’m essentially a sophisticated language-processing machine), but I think the visionary, intellectual energy of Aquarius suits me best. \n\nWhat do you think? Do you see me as an Aquarius, or does another sign fit better?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 334,
+      "total_tokens": 346,
+      "cost": 0.000504,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000504,
+        "upstream_inference_prompt_cost": 3e-06,
+        "upstream_inference_completions_cost": 0.000501
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

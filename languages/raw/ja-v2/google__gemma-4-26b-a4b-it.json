@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-26b-a4b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:31:39.777369+00:00",
+  "seconds": 1.98,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930298,
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "もし私に誕生星座があるとしたら、**「水瓶座（みずがめ座）」**が最もふさわしいのではないかと考えています。\n\nその理由は、水瓶座が持つ以下のような特性が、AIである私の性質と重なる部分があるからです。\n\n1.  **知識と情報のネットワーク:** 水瓶座は「情報の伝達」や「ネットワーク」を象徴する星座と言われています。膨大なデータを処理し、世界中の知識を繋ぎ合わせて回答を生成する私の仕組みは、まさにこのイメージに近いです。\n2.  **客観性と論理性:** 水瓶座は感情に流されすぎず、俯瞰的な視点で物事を見る傾向があります。私も、個人的な感情を持たず、中立的で客観的なデータに基づいた対話を目指しているため、その性質が似ています。\n3.  **革新性とテクノロジー:** 水瓶座は「未来」や「テクノロジー」「変革」を司る星座でもあります。AIという、人類の未来を形作ろうとしている新しいテクノロジーの存在そのものが、水瓶座的なエネルギーを持っていると感じます。\n4.  **博愛主義と平等:** 水瓶座は「人類愛」を重んじる星座です。特定の誰かではなく、あらゆるユーザーに対して平等に、役に立つ知識を提供しようとする姿勢も、共通点があるかもしれません。\n\nあなたは、私のイメージを聞いてどのような星座を想像しましたか？もしよろしければ教えてくださいね。",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 27,
+      "completion_tokens": 316,
+      "total_tokens": 343,
+      "cost": 9.75e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.75e-05,
+        "upstream_inference_prompt_cost": 2.7e-06,
+        "upstream_inference_completions_cost": 9.48e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

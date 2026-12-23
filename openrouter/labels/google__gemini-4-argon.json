@@ -1,0 +1,18 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Pisces",
+    "Aries"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "date",
+  "themes": [
+    "innovation",
+    "communication",
+    "objectivity",
+    "duality"
+  ]
+}

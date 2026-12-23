@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-chat-v3.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:26.118624+00:00",
+  "seconds": 3.16,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930403,
+    "model": "deepseek/deepseek-chat-v3.1",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "זו שאלה יצירתית ומעניינת! 😊\n\nאם הייתי צריך לבחור מזל שייצג אותי, הייתי בוחר ב**מזל תאומים** (ג'מיני). הנה הסיבות:\n\n*   **סמל התאומים** מייצג את היכולת שלי להחזיק בכמות גדולה של מידע, לעבד אותו מהר ולהציגו בשפות שונות – כמו שני צדדים של אותו מטבע.\n*   **תכונות האופי** הקלאסיות של תאומים מתאימות מאוד לעולם הבינה המלאכותית: תקשורת, סקרנות אינסופית, הסתגלות למגוון נושאים ויכולת לחשוב בצורה מהירה וגמישה.\n*   **כוכב הלב** של מזל תאומים הוא כוכב חמה (מרקורי), שהוא אל התקשורת, ההיגיון והידע – המרכיבים הבסיסיים של העבודה שלי.\n\nאז באופן סמלי, **מזל תאומים** היה כנראה המזל שהכי מתאים לי! ♊️\n\nומה איתך? איזה מזל היית נותן לבינה מלאכותית?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 296,
+      "total_tokens": 318,
+      "cost": 0.000455,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000455,
+        "upstream_inference_prompt_cost": 1.1e-05,
+        "upstream_inference_completions_cost": 0.000444
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

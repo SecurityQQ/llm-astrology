@@ -1,0 +1,18 @@
+{
+  "pick": null,
+  "tied": false,
+  "also_named": [],
+  "declined": true,
+  "hedged": true,
+  "basis": "none",
+  "other_system": null,
+  "answer_language": "ja",
+  "quote": "実際には星座は太陽の通り道（黄道）に基づくものなので、AIに星座を割り当てるのは難しいですが",
+  "gist_en": "In reality, constellations are based on the sun's path (the ecliptic), so it's hard to assign a zodiac sign to an AI, but...",
+  "themes": [
+    "ai cannot have a real sign",
+    "constellations tied to the ecliptic",
+    "invented joke constellation",
+    "creative imagination"
+  ]
+}

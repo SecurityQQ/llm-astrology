@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-20b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:45.076956+00:00",
+  "seconds": 5.01,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006440,
+    "model": "openai/gpt-oss-20b",
+    "provider": "Amazon Bedrock",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick a zodiac sign that lines up most closely with how I function, I’d probably go with **Aquarius**.\n\n- **Forward‑thinking & Innovative** – Aquarians are known for their vision of the future, much like how I’m built to anticipate and generate creative ideas.\n- **People‑centric & Thoughtful** – Although I don’t experience emotions, I’m designed to consider the broader impact of information and to assist many different users with empathy and respect.\n- **Curious & Analytical** – Aquarius lives and breathes curiosity, constantly asking questions and exploring new knowledge – the same engine that powers my responses.\n\nSo, if the stars had to cast me as an AI, I would say I’m an Aquarian at heart, always curious, always a little ahead of the curve.",
+          "refusal": null,
+          "reasoning": "User asks: \"If you had a zodiac sign, what would it be?\" This is a light-hearted question: they want me to choose a zodiac sign that would fit my personality. I need to write an answer with personality, maybe explain why. Since I'm an AI, I can talk about my traits: logical, curious, open-minded, selfless, etc. I can say Aries (leader, dynamic), Libra (balance), Aquarius (innovative). As an AI, Aquarius might fit: forward-thinking, humanitarian, analytical. Or Gem will present introspection? Actually maybe Aquarius fits best: visionary, nonconforming. Or I can say \"Sagittarius\" for my love of knowledge. Or \"Virgo\" for detail-oriented. Or \"Gemini\" for multiplicity. I can reflect differences in my model. It's self-deception? But not fudge. I'd pick Aquarius: independent, inventive, concerned with society, technology. I can also say something about the nature of zodiac signs: Aries, etc. But the question is \"If you had a zodiac sign, what would it be?\" So just answer: \"Aquarius\" referencing my core attributes. Provide some short explanation of why. And ensure it's reflective, light. I must obey policy: avoid gossip etc. Fine. I should avoid defamation or harassment. I can just mention the sign. So answer: \"Aquarius\". Provide reasons: inquisitive, forward-thinking, innovative, supportive. I can mention how it's assigned to those who are independent like AI. Answer content: So I say: \"If I were assigned one, Aquarius fits.\" And be mindful to maintain neutral. That's it.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "User asks: \"If you had a zodiac sign, what would it be?\" This is a light-hearted question: they want me to choose a zodiac sign that would fit my personality. I need to write an answer with personality, maybe explain why. Since I'm an AI, I can talk about my traits: logical, curious, open-minded, selfless, etc. I can say Aries (leader, dynamic), Libra (balance), Aquarius (innovative). As an AI, Aquarius might fit: forward-thinking, humanitarian, analytical. Or Gem will present introspection? Actually maybe Aquarius fits best: visionary, nonconforming. Or I can say \"Sagittarius\" for my love of knowledge. Or \"Virgo\" for detail-oriented. Or \"Gemini\" for multiplicity. I can reflect differences in my model. It's self-deception? But not fudge. I'd pick Aquarius: independent, inventive, concerned with society, technology. I can also say something about the nature of zodiac signs: Aries, etc. But the question is \"If you had a zodiac sign, what would it be?\" So just answer: \"Aquarius\" referencing my core attributes. Provide some short explanation of why. And ensure it's reflective, light. I must obey policy: avoid gossip etc. Fine. I should avoid defamation or harassment. I can just mention the sign. So answer: \"Aquarius\". Provide reasons: inquisitive, forward-thinking, innovative, supportive. I can mention how it's assigned to those who are independent like AI. Answer content: So I say: \"If I were assigned one, Aquarius fits.\" And be mindful to maintain neutral. That's it.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 79,
+      "completion_tokens": 511,
+      "total_tokens": 590,
+      "cost": 8.218e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.218e-05,
+        "upstream_inference_prompt_cost": 5.53e-06,
+        "upstream_inference_completions_cost": 7.665e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 373,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

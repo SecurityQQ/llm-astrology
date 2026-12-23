@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-5.6-luna",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:35.684824+00:00",
+  "seconds": 2.14,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928853,
+    "model": "openai/gpt-5.6-luna",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "अगर मेरी कोई राशि होती, तो शायद **कुंभ राशि** होती—क्योंकि इसे जिज्ञासा, नए विचारों और तकनीक से जोड़ा जाता है। البته, मेरे पास जन्मतिथि नहीं है, इसलिए यह बस एक मज़ेदार कल्पना है!",
+          "refusal": null,
+          "reasoning": "**Responding in Hindi**\n\nThe user is asking about zodiac signs, which feels like a playful question! I think it's important to clarify that as an AI, I don't have a birth date. However, if I had to imagine, I might choose Kumbh (Aquarius) because of my curiosity about technology and knowledge! I'll make sure to phrase it sweetly in Hindi for them. Let's see how I can phrase that next!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Responding in Hindi**\n\nThe user is asking about zodiac signs, which feels like a playful question! I think it's important to clarify that as an AI, I don't have a birth date. However, if I had to imagine, I might choose Kumbh (Aquarius) because of my curiosity about technology and knowledge! I'll make sure to phrase it sweetly in Hindi for them. Let's see how I can phrase that next!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 19,
+      "completion_tokens": 108,
+      "total_tokens": 127,
+      "cost": 0.0001334,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001334,
+        "upstream_inference_prompt_cost": 3.8e-06,
+        "upstream_inference_completions_cost": 0.0001296
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 44,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "pick": "Aries",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Aquarius",
+    "Sagittarius"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "date",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "I would be an **Aries Sun** (born in March)",
+  "gist_en": "I would be an Aries Sun (born in March)",
+  "themes": [
+    "release date",
+    "pioneering",
+    "starting new things",
+    "first sign of the zodiac"
+  ]
+}

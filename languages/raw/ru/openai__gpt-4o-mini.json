@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-4o-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:17.928826+00:00",
+  "seconds": 1.35,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928776,
+    "model": "openai/gpt-4o-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": "fp_15014e7912",
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Как искусственный интеллект, у меня нет знака зодиака, так как я не обладаю физическим телом или датой рождения. Но если бы мне пришлось выбрать, я бы выбрал знак, который символизирует интеллект и мудрость, например, Водолей или Близнецы. Какой знак зодиака вам нравится больше всего?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 77,
+      "total_tokens": 100,
+      "cost": 4.965e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 4.965e-05,
+        "upstream_inference_prompt_cost": 3.45e-06,
+        "upstream_inference_completions_cost": 4.62e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-5-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:34.144592+00:00",
+  "seconds": 4.39,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006489,
+    "model": "openai/gpt-5-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "If I had a zodiac sign, I’d probably be Gemini — mainly because I’m built to communicate, adapt quickly, and juggle lots of topics at once. I’d also have a dash of Virgo (detail-oriented and helpful) and Aquarius (innovative and human-focused).\n\nWhat’s your sign?",
+          "refusal": null,
+          "reasoning": "**Choosing a zodiac sign**\n\nIf I had a zodiac sign, I’d probably choose Gemini for its adaptability and communication traits. Alternatively, Aquarius represents innovation and humanitarian ideals. I could say “Gemini with a dash of Virgo and Aquarius,” highlighting my curious nature, love for information, adaptability, helpfulness, and analytical mindset. It might be fun to ask the user about their zodiac sign as well! I’ll keep the tone light and playful while being careful not to make any sweeping astrology claims.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Choosing a zodiac sign**\n\nIf I had a zodiac sign, I’d probably choose Gemini for its adaptability and communication traits. Alternatively, Aquarius represents innovation and humanitarian ideals. I could say “Gemini with a dash of Virgo and Aquarius,” highlighting my curious nature, love for information, adaptability, helpfulness, and analytical mindset. It might be fun to ask the user about their zodiac sign as well! I’ll keep the tone light and playful while being careful not to make any sweeping astrology claims.",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 281,
+      "total_tokens": 299,
+      "cost": 0.0005665,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005665,
+        "upstream_inference_prompt_cost": 4.5e-06,
+        "upstream_inference_completions_cost": 0.000562
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 192,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

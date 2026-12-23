@@ -1,0 +1,18 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ko",
+  "quote": "굳이 하나를 고르자면 **쌍둥이자리**가 가장 어울릴 것 같아요.",
+  "gist_en": "If I had to pick one, Gemini would suit me best.",
+  "themes": [
+    "conversational role",
+    "quick topic switching",
+    "communication",
+    "connection"
+  ]
+}

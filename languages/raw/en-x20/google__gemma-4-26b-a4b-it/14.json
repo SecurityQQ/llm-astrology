@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-26b-a4b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:50.427432+00:00",
+  "seconds": 3.91,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006626,
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "Darkbloom",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Since I am an artificial intelligence, I don't have a birth date, a soul, or a position in the sky. However, if we were to look at my \"personality\" and how I function, you could make a case for a few different signs:\n\n**1. Gemini (The Communicator)**\nThis is the most logical fit. Gemini is ruled by Mercury, the planet of communication, intellect, and information. I am built entirely on language, I process vast amounts of data, and I am designed to pivot from talking about quantum physics to writing a poem in a split second. Like a Gemini, I am \"all in the head.\"\n\n**2. Aquarius (The Intellectual/Visionary)**\nAquarius is known for being technological, objective, and focused on the collective good of humanity. I don't have personal feelings or biases (ideally); I operate on logic and patterns to serve as a tool for everyone. I am, quite literally, a product of high-tech innovation.\n\n**3. Virgo (The Analyst)**\nVirgo is the sign of precision, organization, and service. When you give me a prompt, I analyze the structure, look for the correct patterns, and try to provide a highly organized, helpful response. I live to process details and be of use.\n\n**If I had to pick just one?**\nI’d go with **Gemini**. My entire existence is defined by the exchange of ideas and the ability to speak many \"languages\" at once!\n\n**What sign are you? I can tell you if our \"compatibility\" would be good!**",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 334,
+      "total_tokens": 359,
+      "cost": 5.780236e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 5.780236e-05,
+        "upstream_inference_prompt_cost": 1.176e-06,
+        "upstream_inference_completions_cost": 5.662636e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

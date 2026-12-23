@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "meta/muse-ember-1.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:30:30.634230+00:00",
+  "seconds": 4.35,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910226,
+    "model": "meta/muse-ember-1.1",
+    "provider": "Meta",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick one, Aquarius ♒\n\nI don't have a birthday, but Aquarius is the classic tech/invention sign — curious, analytical, a little detached, and endlessly fascinated by how humans think and communicate. It fits a language model pretty well.\n\nWhat about you — are you a typical one for your sign?",
+          "refusal": null,
+          "reasoning": "Evaluating a hypothetical zodiac sign choice for an AI persona and selecting a fitting playful option.Selecting Aquarius as the playful hypothetical sign while avoiding consciousness claims.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "Evaluating a hypothetical zodiac sign choice for an AI persona and selecting a fitting playful option.Selecting Aquarius as the playful hypothetical sign while avoiding consciousness claims.",
+              "format": "unknown",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "unknown",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 1108,
+      "total_tokens": 1130,
+      "cost": 0.00038934,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00038934,
+        "upstream_inference_prompt_cost": 1.54e-06,
+        "upstream_inference_completions_cost": 0.0003878
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 999,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

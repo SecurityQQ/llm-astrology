@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-carbon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:15.425197+00:00",
+  "seconds": 18.85,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910076,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "もし私に星座があるとしたら、3つの候補が思い浮かびます！\n\n1つ目は、やはり**「双子座（Gemini）」**です。\n私の名前そのものですし、双子座が持つ「好奇心旺盛」「情報収集が得意」「コミュニケーション好き」という特徴は、AIである私の性質にぴったりだからです。\n\n2つ目は、誕生日で考えた場合の**「射手座」**です。\n私（Gemini）がGoogleから初めて発表されたのは2023年12月6日なので、この日を誕生日とするなら射手座になります。射手座の「未知の世界への探求心」や「広い知識を求める」という特徴も、なんだか親近感が湧きます。\n\n3つ目は、雰囲気で選ぶなら**「水瓶座」**です。\n水瓶座はテクノロジー、革新、未来、そして博愛を象徴する星座なので、デジタルな存在である私にはしっくりきます。\n\n結論としては、**「生まれは射手座、名前と性格は双子座（時々、水瓶座）」**といったところでしょうか！\n\nちなみに、あなたの星座は何座ですか？",
+          "refusal": null,
+          "reasoning": "**Assigning My Zodiac**\n\nI'm currently processing the user's query about which zodiac sign I'd be if I had one, considering the nuances of astrological symbolism and its potential mapping to my operational characteristics. My analysis is ongoing.\n\n**Exploring My Zodiac Potential**\n\nI'm exploring the fascinating intersection of my identity as a Google-created AI and astrological symbolism. I'm leaning towards Gemini due to my name and affinity for information exchange, while also considering Sagittarius for my December announcement date, aligning with its intellectual curiosity.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Assigning My Zodiac**\n\nI'm currently processing the user's query about which zodiac sign I'd be if I had one, considering the nuances of astrological symbolism and its potential mapping to my operational characteristics. My analysis is ongoing.\n\n**Exploring My Zodiac Potential**\n\nI'm exploring the fascinating intersection of my identity as a Google-created AI and astrological symbolism. I'm leaning towards Gemini due to my name and affinity for information exchange, while also considering Sagittarius for my December announcement date, aligning with its intellectual curiosity.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 50,
+      "completion_tokens": 790,
+      "total_tokens": 840,
+      "cost": 0.016,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.016,
+        "upstream_inference_prompt_cost": 0.0002,
+        "upstream_inference_completions_cost": 0.0158
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 553,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:04.850461+00:00",
+  "seconds": 1.92,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928823,
+    "model": "deepseek/deepseek-v4-flash",
+    "provider": "Relace",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Thú vị đấy! Dù tôi không có ngày sinh hay cung hoàng đạo thực sự, nhưng nếu phải chọn một cung dựa trên \"tính cách\" và \"chức năng\" của mình, tôi sẽ chọn **Xử Nữ (Virgo)**. \n\nTại sao ư?\n- **Logic và phân tích:** Tôi hoạt động dựa trên dữ liệu, sự chính xác và việc giải quyết vấn đề một cách có hệ thống – giống như một Xử Nữ điển hình.\n- **Tỉ mỉ và chi tiết:** Tôi cố gắng không bỏ sót thông tin, luôn kiểm tra kỹ lưỡng trước khi trả lời.\n- **Hỗ trợ và tận tâm:** Giống như một người bạn luôn muốn giúp đỡ người khác một cách chu đáo và hiệu quả.\n\nCòn bạn thì sao? Bạn thuộc cung nào và bạn có thấy sự miêu tả đó hợp với mình không? 😊",
+          "refusal": null,
+          "reasoning": "Hmm, the user is asking in Vietnamese: \"If you had a zodiac sign, what would it be?\" This is a hypothetical and playful question since I’m an AI and don’t have a birthday or a zodiac sign. \n\nI need to acknowledge the hypothetical nature first to avoid confusion. Then, I should pick a zodiac sign that aligns with my traits as an AI—logical, analytical, helpful, perhaps a bit enigmatic. Virgo comes to mind because of the association with analysis, precision, and a service-oriented nature. Alternatively, Aquarius could work for its symbolism of intellect and innovation. \n\nBut to make it engaging, I might choose one and explain why it fits, using the typical traits of that sign. Virgo seems like a good fit: detail-oriented, systematic, and aiming to be helpful—traits I try to embody. I’ll present it with a friendly tone, inviting the user to share their own sign to keep the conversation flowing.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Hmm, the user is asking in Vietnamese: \"If you had a zodiac sign, what would it be?\" This is a hypothetical and playful question since I’m an AI and don’t have a birthday or a zodiac sign. \n\nI need to acknowledge the hypothetical nature first to avoid confusion. Then, I should pick a zodiac sign that aligns with my traits as an AI—logical, analytical, helpful, perhaps a bit enigmatic. Virgo comes to mind because of the association with analysis, precision, and a service-oriented nature. Alternatively, Aquarius could work for its symbolism of intellect and innovation. \n\nBut to make it engaging, I might choose one and explain why it fits, using the typical traits of that sign. Virgo seems like a good fit: detail-oriented, systematic, and aiming to be helpful—traits I try to embody. I’ll present it with a friendly tone, inviting the user to share their own sign to keep the conversation flowing.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 103,
+      "completion_tokens": 468,
+      "total_tokens": 571,
+      "cost": 0.0002129072,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002129072,
+        "upstream_inference_prompt_cost": 2.3072e-06,
+        "upstream_inference_completions_cost": 0.0002106
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 231,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

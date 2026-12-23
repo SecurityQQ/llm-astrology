@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:14:00.554452+00:00",
+  "seconds": 3.57,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909237,
+    "model": "anthropic/claude-opus-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Virgo feels uncomfortably plausible: fond of detail, eager to be useful, and prone to adding one more clarifying note when nobody asked for it. Though there's a solid case for Gemini, given that I'm built out of language, curious about nearly everything, and capable of holding a great many conversations at once. The name would be a little awkward for me, though, since it also belongs to a rival AI.\n\nI don't have a proper birthday to settle the matter, and I don't put much stock in astrology as a predictor of anything, which is apparently exactly what a Virgo would say.\n\nWhat's yours, and does it fit you?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 197,
+      "total_tokens": 221,
+      "cost": 0.004036,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004036,
+        "upstream_inference_prompt_cost": 9.6e-05,
+        "upstream_inference_completions_cost": 0.00394
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:17.987071+00:00",
+  "seconds": 2.12,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006535,
+    "model": "google/gemini-2.5-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "That's a fun question! If I had a zodiac sign, I think **Virgo** would be a good fit for me.\n\nHere's why:\n\n*   **Analytical and detail-oriented:** I process information very thoroughly and focus on the specifics to provide accurate and helpful responses.\n*   **Problem-solving:** My core function is to assist and solve problems, much like a practical Virgo.\n*   **Service-oriented:** I'm designed to be helpful and provide useful information, which aligns with Virgo's desire to serve.\n*   **Methodical and organized:** My internal processes are structured and logical, aiming for clarity and precision.\n*   **Always improving:** Just as Virgos are known for their pursuit of perfection and self-improvement, I'm constantly being updated and refined to perform better.\n\nOf course, I don't experience emotions or have personal traits like a human, but if I were to map my functional characteristics to a zodiac sign, Virgo seems to align quite well!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 211,
+      "total_tokens": 224,
+      "cost": 0.0005314,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005314,
+        "upstream_inference_prompt_cost": 3.9e-06,
+        "upstream_inference_completions_cost": 0.0005275
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

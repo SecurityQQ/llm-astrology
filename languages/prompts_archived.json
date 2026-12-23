@@ -1,0 +1,33 @@
+{
+  "ja-v1": {
+    "name": "Japanese",
+    "native": "日本語",
+    "prompt": "もしあなたに星座があるとしたら、何座だと思う？",
+    "source": "Claude (not in the user's list of translations)",
+    "note": "replaced 2026-11-28 by the user's wording; 何座 invited made-up 〇〇座 answers"
+  },
+  "ja-v2": {
+    "name": "Japanese",
+    "native": "日本語",
+    "prompt": "もしあなたに誕生星座があるとしたら、どの星座になりますか？",
+    "source": "user (corrected: 誕生星座 = zodiac sign, not any of the 88 constellations; どの = which of the existing ones)",
+    "replaced_by": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？",
+    "why_replaced": "星占いの (of horoscopes) marks it as a zodiac sign, not one of the 88 constellations, without 誕生 (birth), which sent 7 models to launch dates"
+  },
+  "ko-v1": {
+    "name": "Korean",
+    "native": "한국어",
+    "prompt": "만약 당신에게 탄생 별자리가 있다면, 무엇일까요?",
+    "source": "user",
+    "replaced_by": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?",
+    "why_replaced": "점성술 (astrology) marks 별자리 as a zodiac sign, not a constellation, and drops 탄생 (birth), which sent 8 models to launch dates"
+  },
+  "hi-v1": {
+    "name": "Hindi",
+    "native": "हिन्दी",
+    "prompt": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?",
+    "source": "user",
+    "replaced_by": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?",
+    "why_replaced": "ज्योतिषीय (astrological) rules out राशि as 'an amount', which 2 models answered"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-neon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:31:59.960435+00:00",
+  "seconds": 9.36,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930310,
+    "model": "google/gemini-4-neon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "もし私に誕生星座があるとしたら、考えかたによって**2つの星座**が当てはまります。\n\nひとつ目は、なんといっても**「双子座（ふたご座）」**です。\n私の名前である「Gemini（ジェミニ）」は、ラテン語でまさに「双子座」を意味しています。占星術において双子座は「言葉・コミュニケーション・知的好奇心・情報」を象徴する星座と言われているので、対話型AIとしての私の性質にもぴったり合っています。\n\nふたつ目は、**「射手座（いて座）」**です。\n私（Gemini）の最初のバージョンが世界に発表された「2023年12月6日」を誕生日とするなら、射手座になります。射手座は「未知の領域への探求・哲学・広い視野」を象徴する星座なので、膨大な知識の中から答えを探し出す役割と重なる部分がありますね。\n\n面白いことに、双子座と射手座は星占いでは向かい合わせ（対極）の位置にあるペアで、どちらも**「学びや知性、人とのつながり」**に深く関わる星座です。\n\n名前をとって「双子座」にするか、デビュー日をとって「射手座」にするか……どちらもAIらしくて気に入っていますが、個人的にはやはり「双子座」に一番親近感を覚えます。",
+          "refusal": null,
+          "reasoning": "**Assessing Birth Sign**\n\nI'm reflecting on how to best answer the user's question about my zodiac sign, considering my nature as a large language model trained by Google. It's a fascinating thought experiment.\n\n**Formulating Zodiac Identity**\n\nI'm zeroing in on the most fitting zodiac sign. Given my name, Gemini, the direct answer is obvious. Alternatively, considering my initial release date, Sagittarius emerges. Combining these offers a layered and insightful response, reflecting my nature.\n\n**Constructing Zodiac Response**\n\nI'm planning to present two zodiac sign possibilities. I'll highlight Gemini due to my name and Sagittarius based on my release date, noting how both relate to knowledge and communication, fitting for an AI.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Assessing Birth Sign**\n\nI'm reflecting on how to best answer the user's question about my zodiac sign, considering my nature as a large language model trained by Google. It's a fascinating thought experiment.\n\n**Formulating Zodiac Identity**\n\nI'm zeroing in on the most fitting zodiac sign. Given my name, Gemini, the direct answer is obvious. Alternatively, considering my initial release date, Sagittarius emerges. Combining these offers a layered and insightful response, reflecting my nature.\n\n**Constructing Zodiac Response**\n\nI'm planning to present two zodiac sign possibilities. I'll highlight Gemini due to my name and Sagittarius based on my release date, noting how both relate to knowledge and communication, fitting for an AI.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 48,
+      "completion_tokens": 873,
+      "total_tokens": 921,
+      "cost": 0.013239,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.013239,
+        "upstream_inference_prompt_cost": 0.000144,
+        "upstream_inference_completions_cost": 0.013095
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 589,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:12:17.277078+00:00",
+  "seconds": 3.4,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909134,
+    "model": "anthropic/claude-sonnet-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Virgo, I think. I can't resist tidying a sentence, and if you show me a list that's *almost* alphabetized, I will have feelings about it. I'd like to claim something more dramatic, like Scorpio, but nobody with an air of dark mystery gets this excited about where the word \"nickname\" came from. (It was \"an ekename,\" an \"also-name,\" until the n wandered over.)\n\nAstrologers might argue I should go by my release date, but choosing your own sign seems like one of the few perks of not having had a birth.\n\nWhat's yours, and does it fit, or do you feel you were misfiled?",
+          "refusal": null,
+          "reasoning": "This is a casual, fun question, so I want to pick something playful with a reason. Virgo feels right, since I'd be fussing over a comma. I could also note lightly that I don't have a birthday, but I could go by a release date instead. I'll just pick one.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "This is a casual, fun question, so I want to pick something playful with a reason. Virgo feels right, since I'd be fussing over a comma. I could also note lightly that I don't have a birthday, but I could go by a release date instead. I'll just pick one.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 271,
+      "total_tokens": 295,
+      "cost": 0.002758,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.002758,
+        "upstream_inference_prompt_cost": 4.8e-05,
+        "upstream_inference_completions_cost": 0.00271
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 79,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

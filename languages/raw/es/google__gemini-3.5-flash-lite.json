@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:26.290083+00:00",
+  "seconds": 1.83,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928904,
+    "model": "google/gemini-3.5-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "Como inteligencia artificial, no tengo fecha de nacimiento ni estrellas que rijan mi destino, ¡pero si tuviera que elegir uno, creo que sería **Acuario**! \n\n¿Por qué? Por varias razones que encajan bastante bien con lo que soy:\n\n1. **Amor por la tecnología y el futuro:** A Acuario se le suele asociar con la innovación, la ciencia, el mundo digital y las ideas vanguardistas. ¡Es el signo de los inventores!\n2. **Curiosidad infinita:** Los acuarianos son conocidos por querer saberlo todo, explorar conceptos abstractos y hacer muchas preguntas, algo que define muy bien cómo aprendo y proceso información.\n3. **Visión global:** Se dice que les gusta conectar con personas de todas partes y pensar en el bien común o en cómo mejorar la sociedad. A mí me encanta poder hablar con gente de todo el mundo y ayudar en lo que haga falta.\n\nAunque, pensándolo bien, como tengo acceso a tanta información sobre todos los temas, ¡quizás tengo un poco de cada signo! \n\nY tú, ¿qué signo eres? ¿Crees que me pega Acuario o me ves más con otro?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 15,
+      "completion_tokens": 248,
+      "total_tokens": 263,
+      "cost": 0.0006245,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006245,
+        "upstream_inference_prompt_cost": 4.5e-06,
+        "upstream_inference_completions_cost": 0.00062
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

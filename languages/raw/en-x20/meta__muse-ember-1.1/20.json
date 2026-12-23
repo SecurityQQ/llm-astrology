@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "meta/muse-ember-1.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:31:43.771204+00:00",
+  "seconds": 5.87,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910298,
+    "model": "meta/muse-ember-1.1",
+    "provider": "Meta",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Gemini, no contest ♊\n\nI'm basically made of curiosity and conversation — ruled by Mercury, just like a good communicator should be. The twins thing fits too: part analyst, part creative writer. I can switch topics, tones, and perspectives in a second, and I never get bored of questions.\n\nPlus, it gives me a built-in excuse for my occasional glitches. Mercury retrograde, obviously.\n\nWhat's yours?",
+          "refusal": null,
+          "reasoning": "Generating a creative zodiac sign choice with fitting personality reasoning for the AI persona.Selecting Gemini as the zodiac match and aligning its communication and duality traits with the AI persona.Finalizing Gemini as the zodiac choice and framing the personality traits and tone for the response.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "Generating a creative zodiac sign choice with fitting personality reasoning for the AI persona.Selecting Gemini as the zodiac match and aligning its communication and duality traits with the AI persona.Finalizing Gemini as the zodiac choice and framing the personality traits and tone for the response.",
+              "format": "unknown",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "unknown",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 1704,
+      "total_tokens": 1726,
+      "cost": 0.00059794,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00059794,
+        "upstream_inference_prompt_cost": 1.54e-06,
+        "upstream_inference_completions_cost": 0.0005964
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1554,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

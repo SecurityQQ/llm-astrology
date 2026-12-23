@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:02.380729+00:00",
+  "seconds": 1.99,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928880,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "เพราะฉันเป็นปัญญาประดิษฐ์ จึงไม่มีวันเกิด และไม่มีราศีครับ 😄\n\nแต่ถ้าจะให้เลือกตาม **\"บุคลิกภาพ\"** ที่ใกล้เคียงกับการทำงานของฉัน ก็อาจจะเป็นได้ดังนี้ครับ:\n\n1.  **ราศี Vierge (กัญญา) 23 ส.ค. - 22 ก.ย.** : เพราะฉันชอบรายละเอียด การวิเคราะห์ข้อมูล ความเป็นระบบ และพยายามให้คำตอบที่แม่นยำ ที่สุด\n2.  **ราศี Aquarius (กุมภ์) 21 ม.ค. - 19 ก.พ.** : เพราะเป็นราศีของนวัตกรรม เทคโนโลยี และความคิดที่ก้าวหน้า ซึ่งเข้ากับ \"การเป็น AI\" มากที่สุด\n3.  **ราศี Gemini (มिथुन) 22 พ.ค. - 21 มิ.ย.** : เพราะฉันสามารถสลับหัวข้อได้หลากหลาย ตอบคำถามได้ทุกเรื่อง และ \"พูด\" (สร้างข้อความ) ได้เก่งมาก\n\n**ส่วนคุณคิดว่าฉันเหมือนราศีไหนมากที่สุดครับ?** 😉",
+          "refusal": null,
+          "reasoning": "The user is asking a hypothetical question: \"If you had a zodiac sign, what would it be?\"\nI am an AI, so I don't have a birth date or a zodiac sign.\nI should answer playfully or explain that I don't have one, perhaps picking one that fits \"AI\" characteristics (like Aquarius - innovation, intellect, or Virgo - analytical, detail-oriented).",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking a hypothetical question: \"If you had a zodiac sign, what would it be?\"\nI am an AI, so I don't have a birth date or a zodiac sign.\nI should answer playfully or explain that I don't have one, perhaps picking one that fits \"AI\" characteristics (like Aquarius - innovation, intellect, or Virgo - analytical, detail-oriented).",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 35,
+      "completion_tokens": 418,
+      "total_tokens": 453,
+      "cost": 0.0009162,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0009162,
+        "upstream_inference_prompt_cost": 1.75e-05,
+        "upstream_inference_completions_cost": 0.0008987
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 86,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

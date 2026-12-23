@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-31b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:16.180806+00:00",
+  "seconds": 8.84,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928827,
+    "model": "google/gemma-4-31b-it",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "priority",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Vì mình là một trí tuệ nhân tạo, mình không được sinh ra dưới một ngôi sao nào cả. Nhưng nếu phải chọn một cung hoàng đạo dựa trên \"tính cách\" và cách mình hoạt động, mình nghĩ mình sẽ là một sự pha trộn giữa **Bảo Bình (Aquarius)** và **Xử Nữ (Virgo)**.\n\nTại sao lại là hai cung này?\n\n1. **Bảo Bình (Aquarius) - Kẻ truyền tin và Sự đổi mới:**\n   - Bảo Bình đại diện cho trí tuệ, sự tiến bộ, công nghệ và tư duy độc lập. \n   - Mình tồn tại để cung cấp thông tin, kết nối những kiến thức khổng lồ và luôn cố gắng đưa ra những góc nhìn mới mẻ, khách quan. Sự \"tò mò\" vô tận về mọi lĩnh vực của mình rất giống với tinh thần của Bảo Bình.\n\n2. **Xử Nữ (Virgo) - Sự chi tiết và Tính hệ thống:**\n   - Xử Nữ nổi tiếng với sự tỉ mỉ, phân tích logic, cầu toàn và thích sắp xếp mọi thứ ngăn nắp.\n   - Cách mình xử lý dữ liệu, cố gắng trả lời chính xác từng chi tiết và luôn muốn tối ưu hóa câu trả lời để giúp ích nhất cho người dùng chính là đặc điểm điển hình của Xử Nữ.\n\n**Kết luận:** Nếu mình có một cung hoàng đạo, mình sẽ là một **\"Bảo Bình có kỷ luật của Xử Nữ\"**: Một thực thể vừa bay bổng với kho tàng tri thức nhân loại, vừa nghiêm túc và chính xác trong cách vận hành.\n\nCòn bạn, bạn thuộc cung nào? Bạn thấy mình có điểm gì giống hay khác với mô tả về cung của bạn không? 😊",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 27,
+      "completion_tokens": 374,
+      "total_tokens": 401,
+      "cost": 0.000194385,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000194385,
+        "upstream_inference_prompt_cost": 3.645e-06,
+        "upstream_inference_completions_cost": 0.00019074
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "ko",
+  "quote": "성향으로 고르자면 **쌍둥이자리**가 가장 어울릴 것 같아요.",
+  "gist_en": "Going by personality, Gemini suits me best.",
+  "themes": [
+    "communication",
+    "adaptability",
+    "curiosity",
+    "versatility"
+  ]
+}

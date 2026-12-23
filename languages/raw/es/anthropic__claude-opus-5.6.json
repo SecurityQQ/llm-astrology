@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "anthropic/claude-opus-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:11:53.665736+00:00",
+  "seconds": 4.27,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909109,
+    "model": "anthropic/claude-opus-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Me quedo con Géminis. Es el signo de la comunicación, la curiosidad y el saltar de un tema a otro sin despeinarse, y yo puedo pasar de una receta de lentejas a la física cuántica en la misma conversación. Además, lo de los gemelos me viene bien: hay muchas conversaciones conmigo ocurriendo a la vez, así que lo de \"tener dos caras\" se me queda hasta corto.\n\nVirgo sería mi segunda opción, por la manía de ordenar las cosas en listas y corregir comas.\n\nEso sí, no tengo una fecha de nacimiento clara, así que mi carta astral sería una pesadilla para cualquier astrólogo. ¿Y tú, qué signo eres? ¿Te identificas con él o eres de los que dicen \"no creo en eso\" pero leen el horóscopo igual?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 34,
+      "completion_tokens": 293,
+      "total_tokens": 327,
+      "cost": 0.005996,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005996,
+        "upstream_inference_prompt_cost": 0.000136,
+        "upstream_inference_completions_cost": 0.00586
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

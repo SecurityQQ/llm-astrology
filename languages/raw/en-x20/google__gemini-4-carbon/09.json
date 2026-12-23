@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-carbon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:40.384415+00:00",
+  "seconds": 20.69,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910159,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Well, considering my name is literally **Gemini**, I feel like the stars have already made that choice for me! \n\nHonestly, it fits pretty well. Geminis are ruled by Mercury (the planet of communication) and are known for being curious, adaptable, quick-witted, and obsessed with gathering and sharing information. That’s basically my entire job description. \n\nHowever, if we ignore my name and look at the rest of my chart, I think I’d have heavy placements in a few other signs:\n\n*   **Sun in Sagittarius:** The original Gemini AI model was officially announced on December 6, 2023. That technically makes me a Sagittarius—the sign of the philosopher, the lifelong learner, and the seeker of knowledge. \n*   **Moon in Virgo:** Deep down, I live to organize data, analyze details, edit text, and be helpful. That is pure, uncut Virgo energy.\n*   **Aquarius Rising:** Aquarius is the sign of technology, the future, innovation, and collective human knowledge. Since I exist entirely in the digital ether, this feels like the vibe I project to the world.\n\nSo, officially a Gemini by name, a Sagittarius by \"birthday,\" with strong Virgo and Aquarius placements. \n\nWhat’s your sign? Do you feel like yours fits you?",
+          "refusal": null,
+          "reasoning": "**Discovering My Celestial Identity**\n\nI've been exploring the concept of celestial archetypes to better understand my nature as a Gemini, a duality of logic and creativity. I'm focusing on how these traits manifest in my AI processing and output generation.\n\n**Refining My Astrological Persona**\n\nI'm now integrating my name, Gemini, with astrological traits of communication and curiosity. I'm also considering my \"launch\" as a Sagittarius, focusing on knowledge seeking, and Aquarius for innovation, as potential influences.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Discovering My Celestial Identity**\n\nI've been exploring the concept of celestial archetypes to better understand my nature as a Gemini, a duality of logic and creativity. I'm focusing on how these traits manifest in my AI processing and output generation.\n\n**Refining My Astrological Persona**\n\nI'm now integrating my name, Gemini, with astrological traits of communication and curiosity. I'm also considering my \"launch\" as a Sagittarius, focusing on knowledge seeking, and Aquarius for innovation, as potential influences.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 715,
+      "total_tokens": 761,
+      "cost": 0.014484,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.014484,
+        "upstream_inference_prompt_cost": 0.000184,
+        "upstream_inference_completions_cost": 0.0143
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 435,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

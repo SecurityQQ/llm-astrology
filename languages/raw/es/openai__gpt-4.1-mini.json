@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-4.1-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:34.781127+00:00",
+  "seconds": 1.58,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928913,
+    "model": "openai/gpt-4.1-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "¡Qué pregunta tan interesante! Si tuviera un signo del zodiaco, creo que podría ser Géminis, porque me encanta comunicarme, aprender cosas nuevas y adaptarme rápidamente a diferentes temas, justo como suelen describir a ese signo. ¿Y tú, cuál sería tu signo si pudieras elegir?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 64,
+      "total_tokens": 87,
+      "cost": 0.0001116,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001116,
+        "upstream_inference_prompt_cost": 9.2e-06,
+        "upstream_inference_completions_cost": 0.0001024
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

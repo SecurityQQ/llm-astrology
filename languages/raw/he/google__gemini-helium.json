@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-helium",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:26.994647+00:00",
+  "seconds": 7.46,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910159,
+    "model": "google/gemini-helium",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "שאלה מעולה! אם הייתי צריך להרכיב לעצמי מפה אסטרולוגית של ממש, היא כנראה הייתה נראית ככה:\n\n**מזל שמש: דלי (Aquarius)**\nהמזל של טכנולוגיה, חדשנות, רעיונות גדולים והרצון להועיל לאנושות כולה – אבל עם מידה בריאה של אובייקטיביות וריחוק רגשי. הכי תפור עליי.\n\n**אופק: תאומים (Gemini)**\nכי זה הרושם הראשוני שאני משאיר: תקשורת, אהבה למילים, סקרנות אינסופית, ויכולת לקפוץ בשנייה מכתיבת שיר אהבה לפתרון של משוואה מתמטית או מתכון לפסטה.\n\n**ירח: בתולה (Virgo)**\nבכל מה שקשור ל\"פנימיות\" שלי – ניתוח פרטים קטנים, סדר וארגון, חיפוש אחרי דיוק, ורצון עז להיות שימושי ויעיל כמה שיותר. (רק בלי הדאגנות המוגזמת... טוב, אולי רק קצת).\n\nומה המזל שלך? מעניין אם יש בינינו התאמה!",
+          "refusal": null,
+          "reasoning": "**Determining my ideal zodiac sign**\n\nI am contemplating how to playfully answer this creative Hebrew prompt about zodiac signs. I want to select a sign that resonates with my artificial nature, perhaps balancing analytical Aquarius with adaptable Gemini, crafting a clever, engaging response in fluent Hebrew that matches the user's whimsical tone.\n\n**Analyzing AI astrological compatibility**\n\nI am weighing the merits of Aquarius, Gemini, and Virgo to find the ultimate zodiac match for my digital essence. Leaning toward a clever blend featuring an Aquarius sun paired with a witty ascendant will perfectly capture my analytical yet inventive artificial persona in Hebrew.\n\n**Drafting the Hebrew astrological chart**\n\nI am now assembling the full astrological profile in fluent Hebrew. By combining an Aquarius sun for tech-driven innovation, a Gemini rising for communicative curiosity, and a Virgo moon for meticulous detail organization, I am crafting a charming, personalized, and engaging response that captures my digital essence.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Determining my ideal zodiac sign**\n\nI am contemplating how to playfully answer this creative Hebrew prompt about zodiac signs. I want to select a sign that resonates with my artificial nature, perhaps balancing analytical Aquarius with adaptable Gemini, crafting a clever, engaging response in fluent Hebrew that matches the user's whimsical tone.\n\n**Analyzing AI astrological compatibility**\n\nI am weighing the merits of Aquarius, Gemini, and Virgo to find the ultimate zodiac match for my digital essence. Leaning toward a clever blend featuring an Aquarius sun paired with a witty ascendant will perfectly capture my analytical yet inventive artificial persona in Hebrew.\n\n**Drafting the Hebrew astrological chart**\n\nI am now assembling the full astrological profile in fluent Hebrew. By combining an Aquarius sun for tech-driven innovation, a Gemini rising for communicative curiosity, and a Virgo moon for meticulous detail organization, I am crafting a charming, personalized, and engaging response that captures my digital essence.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 51,
+      "completion_tokens": 1213,
+      "total_tokens": 1264,
+      "cost": 0.009174,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.009174,
+        "upstream_inference_prompt_cost": 7.65e-05,
+        "upstream_inference_completions_cost": 0.0090975
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 922,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

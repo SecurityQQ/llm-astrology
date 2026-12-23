@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-5.4-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:02.503538+00:00",
+  "seconds": 1.45,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928761,
+    "model": "openai/gpt-5.4-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "如果按“性格气质”来猜，我可能会被说成是 **双子座**：反应快、爱聊天、能切换很多话题。  \n但如果按“稳定输出、耐心解释”来说，也有人会觉得像 **处女座**。\n\n不过严格讲，我没有真正的星座，因为我不是人类，没有出生日期。  \n你想让我按“性格”来选一个，还是按“外在表现”来选一个？",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 107,
+      "total_tokens": 125,
+      "cost": 0.000495,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000495,
+        "upstream_inference_prompt_cost": 1.35e-05,
+        "upstream_inference_completions_cost": 0.0004815
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

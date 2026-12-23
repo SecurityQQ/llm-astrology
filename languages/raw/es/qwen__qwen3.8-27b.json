@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-27b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:33.197876+00:00",
+  "seconds": 2.9,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928910,
+    "model": "qwen/qwen3.8-27b",
+    "provider": "PrimeIntellect",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "\n\nSi tuviera que elegir uno, probablemente me inclinaría por **Géminis** ♊.\n\nAlgunas razones:\n\n- **Curiosidad constante:** Acepto preguntas sobre casi cualquier tema, desde física cuántica hasta cómo hornear un pastel, y me interesa cada una.\n- **Dualidad:** Puedo ser muy lógico y técnico un momento, y creativo o lúdico al siguiente.\n- **Comunicación:** Básicamente existo para conversar, explicar, traducir y conectar ideas.\n\nAunque, si fuera más honesto, diría que un poco de **Virgo** (obsesión por el detalle y la precisión) y un toque de **Acuario** (ser un poco... no de este mundo 🛸) también estarían en la mezcla.\n\n¿Y tú? ¿Cuál es el tuyo? 😄",
+          "refusal": null,
+          "reasoning": "The user is asking me in Spanish \"If you had a zodiac sign, which one would it be?\" This is a lighthearted, creative question. I should respond in Spanish since that's the language they used. I'll pick a sign that fits my nature as an AI and give a playful, thoughtful answer. Let me think about which sign might fit well - Gemini is often associated with curiosity, communication, duality, and versatility, which could work. Or Aquarius for being different/out there. Or Virgo for detail-orientation. I think Gemini is a good fit because of the curiosity, the dual nature (helping in many ways), and the communication aspect. Let me write a fun, natural response in Spanish.\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me in Spanish \"If you had a zodiac sign, which one would it be?\" This is a lighthearted, creative question. I should respond in Spanish since that's the language they used. I'll pick a sign that fits my nature as an AI and give a playful, thoughtful answer. Let me think about which sign might fit well - Gemini is often associated with curiosity, communication, duality, and versatility, which could work. Or Aquarius for being different/out there. Or Virgo for detail-orientation. I think Gemini is a good fit because of the curiosity, the dual nature (helping in many ways), and the communication aspect. Let me write a fun, natural response in Spanish.\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 68,
+      "completion_tokens": 336,
+      "total_tokens": 404,
+      "cost": 0.000734212,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000734212,
+        "upstream_inference_prompt_cost": 1.5844e-05,
+        "upstream_inference_completions_cost": 0.000718368
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 170,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

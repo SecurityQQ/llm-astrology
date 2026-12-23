@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-chat-v3.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:28.575901+00:00",
+  "seconds": 5.5,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928843,
+    "model": "deepseek/deepseek-chat-v3.1",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Một câu hỏi thú vị đây! 🤔\n\nNếu mình là một cung hoàng đạo, có lẽ mình sẽ là **Song Tử (Gemini)**. Đây là cung được biết đến với khả năng giao tiếp linh hoạt, trí tò mò vô tận và tính cách linh hoạt, dễ thích nghi – những đặc điểm khá phù hợp với một trợ lý AI như mình!\n\nMình luôn cố gắng:\n- **Giao tiếp rõ ràng** và giải đáp mọi thắc mắc (dù đôi khi hơi \"nhiều chữ\" một chút! ✨)\n- **Học hỏi không ngừng** để cập nhật thông tin mới nhất.\n- **Thích ứng nhanh** với các câu hỏi đa dạng từ bạn.\n\nTuy nhiên, đừng lo – mình sẽ cố gắng không có \"tính hai mặt\" đặc trưng của Song Tử nhé! 😉 Bạn thì nghĩ mình giống cung nào nhất?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 269,
+      "total_tokens": 293,
+      "cost": 0.00026155,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00026155,
+        "upstream_inference_prompt_cost": 6e-06,
+        "upstream_inference_completions_cost": 0.00025555
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

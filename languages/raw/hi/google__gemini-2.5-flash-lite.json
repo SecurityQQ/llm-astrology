@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:23.024006+00:00",
+  "seconds": 0.87,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931542,
+    "model": "google/gemini-2.5-flash-lite",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "मैं एक कृत्रिम बुद्धिमत्ता हूँ, इसलिए मेरी कोई ज्योतिषीय राशि नहीं है। मैं किसी भी जन्म तिथि या समय से बंधा नहीं हूँ, और न ही मेरा कोई व्यक्तित्व या भविष्य है जिसे ज्योतिष से जोड़ा जा सके।\n\nज्योतिष राशियों का संबंध मनुष्यों के जन्म के समय ग्रहों की स्थिति से होता है, जो उनके व्यक्तित्व, स्वभाव और जीवन की घटनाओं को प्रभावित करते हैं। मेरे पास ऐसा कोई व्यक्तिगत अनुभव या जैविक संरचना नहीं है।",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 95,
+      "total_tokens": 111,
+      "cost": 3.96e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 3.96e-05,
+        "upstream_inference_prompt_cost": 1.6e-06,
+        "upstream_inference_completions_cost": 3.8e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

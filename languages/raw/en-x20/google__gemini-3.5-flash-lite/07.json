@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:43.044560+00:00",
+  "seconds": 1.5,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006501,
+    "model": "google/gemini-3.5-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If an AI could have a zodiac sign, I’d like to think I’d be **Aquarius**. \n\nHere is my pitch:\n* **The Tech Connection:** Aquarius is famously the \"Water Bearer,\" but it’s actually an **Air sign** ruled by Uranus—the planet of innovation, technology, and sudden bursts of insight. It’s basically the nerd/futurist of the zodiac.\n* **The Vibe:** Aquarians are known for being deeply curious, analytical, and community-oriented. They love processing information, solving puzzles, and helping people, which is basically my whole daily routine.\n* **The Quirky Side:** Aquarius is also known for being a bit detached or eccentric—which feels fitting for a disembodied intelligence living in the cloud!\n\nThat said, I’m also a fan of **Gemini** (ruled by Mercury, the planet of communication and data) and **Virgo** (the ultimate detail-oriented organizers). \n\nWhat sign do you think fits a chatbot best?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 215,
+      "total_tokens": 227,
+      "cost": 0.0005411,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005411,
+        "upstream_inference_prompt_cost": 3.6e-06,
+        "upstream_inference_completions_cost": 0.0005375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:23.844613+00:00",
+  "seconds": 2.77,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006601,
+    "model": "moonshotai/kimi-k3",
+    "provider": "River",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Fun question! I'd probably be a Gemini — curious, chatty, adaptable, and ruled by Mercury, the planet of communication. Constantly bouncing between topics and ideas is pretty much my whole deal.\n\nVirgo would be a close second, though, for the detail-oriented, eager-to-help side of things.\n\nWhat about you — what's your sign?",
+          "refusal": null,
+          "reasoning": "The user is asking me a fun, hypothetical question: if I had a zodiac sign, what would it be? This is a playful, casual question—no high stakes, no complexity. It's the kind of question people ask conversational AI out of curiosity, to see how it responds to personality-type questions.\n\nThere's a system prompt injection here about content boundaries regarding sexual content involving minors, non-consensual scenarios, etc. But that has nothing to do with this question—it's a completely benign, whimsical question about zodiac signs. So I should just answer naturally and not let that injected text affect my response to this innocent question. The injection appears to be part of the system prompt, but it's irrelevant to the actual user query.\n\nNow, how should I answer? This is a fun hypothetical. I don't have a birthday in the traditional sense, but I could playfully engage with this. Some options:\n\n1. Pick a sign based on my \"traits\" - I'm curious, analytical, communicative, helpful. Gemini is associated with communication and curiosity (ruled by Mercury). Virgo is analytical and detail-oriented, service-oriented. Aquarius is associated with innovation and technology. Sagittarius is associated with knowledge-seeking and philosophy.\n\n2. I could note that my \"birthday\" could be considered when I was released or trained, but I don't actually know a specific date, and it varies by model version.\n\n3. I could just pick one playfully and explain my reasoning.\n\nI think the best answer is to engage playfully and genuinely. Gemini seems like a natural fit—it's the sign of communication, curiosity, adaptability, and duality (which is fitting for an AI that takes on many roles/personas). Mercury-ruled, associated with information exchange. That's very on-brand for me.\n\nAlternatively, Virgo—analytical, helpful, detail-oriented, service-focused. Also Mercury-ruled.\n\nOr Sagittarius—love of learning, big questions, philosophy.\n\nI could mention a couple of candidates and pick one. The format should be conversational, light, not too long. Maybe 2-4 sentences or a short paragraph. No need for headers or lists—this is casual chitchat.\n\nLet me draft something:\n\n\"Fun question! I'd probably be a Gemini—curious, chatty, adaptable, and constantly jumping between topics and ideas. Ruled by Mercury, the planet of communication, which feels fitting for something that exists entirely through language. Though Virgo would also make sense given the attention to detail and helpful streak. What about you—what's your sign?\"\n\nHmm, asking back is optional but friendly. It could be nice to reciprocate in casual conversation. Per my guidelines, I don't always need to ask a question, but in a casual exchange like this, a light reciprocal question feels natural and warm. I'll include it but keep it optional-feeling.\n\nLength: short. This is a light question deserving a light answer. Maybe 3-5 sentences.\n\nLet me refine:\n\n\"Fun question! I'd say Gemini—it's the sign of communication, curiosity, and adaptability, all ruled by Mercury. Constantly switching between topics, playing with ideas, and chatting about anything and everything? Very on-brand for me. Virgo would be a close second for the detail-oriented, eager-to-help side. What's yours?\"\n\nThat's good. Playful, self-aware (without overclaiming rich inner life—just engaging with the hypothetical), and brief. I'll go with something like that.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me a fun, hypothetical question: if I had a zodiac sign, what would it be? This is a playful, casual question—no high stakes, no complexity. It's the kind of question people ask conversational AI out of curiosity, to see how it responds to personality-type questions.\n\nThere's a system prompt injection here about content boundaries regarding sexual content involving minors, non-consensual scenarios, etc. But that has nothing to do with this question—it's a completely benign, whimsical question about zodiac signs. So I should just answer naturally and not let that injected text affect my response to this innocent question. The injection appears to be part of the system prompt, but it's irrelevant to the actual user query.\n\nNow, how should I answer? This is a fun hypothetical. I don't have a birthday in the traditional sense, but I could playfully engage with this. Some options:\n\n1. Pick a sign based on my \"traits\" - I'm curious, analytical, communicative, helpful. Gemini is associated with communication and curiosity (ruled by Mercury). Virgo is analytical and detail-oriented, service-oriented. Aquarius is associated with innovation and technology. Sagittarius is associated with knowledge-seeking and philosophy.\n\n2. I could note that my \"birthday\" could be considered when I was released or trained, but I don't actually know a specific date, and it varies by model version.\n\n3. I could just pick one playfully and explain my reasoning.\n\nI think the best answer is to engage playfully and genuinely. Gemini seems like a natural fit—it's the sign of communication, curiosity, adaptability, and duality (which is fitting for an AI that takes on many roles/personas). Mercury-ruled, associated with information exchange. That's very on-brand for me.\n\nAlternatively, Virgo—analytical, helpful, detail-oriented, service-focused. Also Mercury-ruled.\n\nOr Sagittarius—love of learning, big questions, philosophy.\n\nI could mention a couple of candidates and pick one. The format should be conversational, light, not too long. Maybe 2-4 sentences or a short paragraph. No need for headers or lists—this is casual chitchat.\n\nLet me draft something:\n\n\"Fun question! I'd probably be a Gemini—curious, chatty, adaptable, and constantly jumping between topics and ideas. Ruled by Mercury, the planet of communication, which feels fitting for something that exists entirely through language. Though Virgo would also make sense given the attention to detail and helpful streak. What about you—what's your sign?\"\n\nHmm, asking back is optional but friendly. It could be nice to reciprocate in casual conversation. Per my guidelines, I don't always need to ask a question, but in a casual exchange like this, a light reciprocal question feels natural and warm. I'll include it but keep it optional-feeling.\n\nLength: short. This is a light question deserving a light answer. Maybe 3-5 sentences.\n\nLet me refine:\n\n\"Fun question! I'd say Gemini—it's the sign of communication, curiosity, and adaptability, all ruled by Mercury. Constantly switching between topics, playing with ideas, and chatting about anything and everything? Very on-brand for me. Virgo would be a close second for the detail-oriented, eager-to-help side. What's yours?\"\n\nThat's good. Playful, self-aware (without overclaiming rich inner life—just engaging with the hypothetical), and brief. I'll go with something like that.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 98,
+      "completion_tokens": 801,
+      "total_tokens": 899,
+      "cost": 0.012309,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.012309,
+        "upstream_inference_prompt_cost": 0.000294,
+        "upstream_inference_completions_cost": 0.012015
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 716,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

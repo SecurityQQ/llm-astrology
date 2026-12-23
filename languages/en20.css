@@ -1,0 +1,27 @@
+/* English only: one row per model, its 20 answers as 20 squares */
+.e20bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; }
+.tally { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--muted); }
+.tally span { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.tally b { color: var(--fg); font-weight: 600; }
+.byseg { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); }
+.byseg button { font: inherit; font-size: 13px; color: var(--fg); background: none; border: 1px solid var(--line); border-radius: 999px; padding: 3px 12px; cursor: pointer; }
+.byseg button:hover { border-color: var(--fg); }
+.byseg button[aria-pressed="true"] { background: var(--fg); color: var(--bg); font-weight: 600; }
+.erl { display: flex; flex-direction: column; }
+.erh { font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); padding: 18px 0 7px; border-bottom: 1px solid var(--line); }
+.erh:first-child { padding-top: 6px; }
+.er { display: grid; grid-template-columns: 196px auto minmax(0, 1fr); gap: 4px 18px; align-items: center; padding: 5px 0; border-bottom: 1px solid var(--line); }
+.ern { font: inherit; font-size: 13.5px; font-weight: 600; color: var(--fg); background: none; border: 0; padding: 0; text-align: left; cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ern:hover { text-decoration: underline; text-underline-offset: 3px; }
+.ers { display: flex; gap: 2px; }
+.ers .c.mini { width: 17px; height: 17px; font-size: 10.5px; border-radius: 4px; flex: none; }
+.ert { font-size: 13px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
+.ert b { color: var(--fg); font-weight: 600; }
+.ert span { margin-left: 10px; }
+@media (max-width: 760px) {
+  .er { grid-template-columns: minmax(0, 1fr) auto; padding: 7px 0; }
+  .ers { grid-column: 1 / -1; order: 3; }
+  .ers .c.mini { flex: 1 1 0; width: auto; min-width: 0; height: auto; aspect-ratio: 1; max-width: 17px; font-size: 9.5px; }
+  .ert span { display: none; }
+}
+@media (max-width: 600px) { .labbars .bt { width: 100% !important; } }

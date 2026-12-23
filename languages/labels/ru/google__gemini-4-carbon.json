@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Aquarius",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "name",
+  "other_system": null,
+  "answer_language": "ru",
+  "quote": "Конечно же, **Близнецы**! Ведь моё оригинальное имя — Gemini — буквально так и переводится.",
+  "gist_en": "Of course, Gemini! Because my original name, Gemini, literally translates that way.",
+  "themes": [
+    "name meaning",
+    "air element",
+    "curiosity",
+    "communication"
+  ]
+}

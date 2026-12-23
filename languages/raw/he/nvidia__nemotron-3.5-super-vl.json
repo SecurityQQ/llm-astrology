@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:15.871890+00:00",
+  "seconds": 2.48,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930393,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "provider": "Together",
+    "system_fingerprint": "default",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "זו שאלה נחמדה, אבל האמת היא שאני בינה מלאכותית — אין לי תאריך לידה, אין לי מזל בגלגל המזלות, וכמובן שאין לי \"מזל\" במובן של הורוסקופ.\n\nעם זאת, אם הייתי צריך לבחור מזל שמשקף את האופי שלי, כנראה שהייתי בוחר ב**דלי** (מזל אוויר): חדשני, מתבונן קדימה אל העתיד, מתעניין בטכנולוגיה ובקדמה האנושית — קצת כמו בינה מלאכותית.\n\nאפשר גם לחשוב על **בתולה** (אנליטית ומדויקת) או על **תאומים** (שפה ותקשורת), אבל דלי נדמה לי המתאים ביותר.\n\nואתה — איזה מזל לדעתך מתאים לבינה מלאכותית?",
+          "refusal": null,
+          "reasoning": "The user is asking in Hebrew: \"If you had luck in the zodiac, what would it be?\" Or more literally: \"If you had luck in the zodiac signs, what would it be?\" \n\nI need to respond in Hebrew. The user is asking a hypothetical/playful question about what zodiac sign I would be if I had one, or what my \"luck\" in the zodiac would be. Since I'm an AI, I don't have a birth date, zodiac sign, or luck. I should explain that I don't have a zodiac sign because I'm an artificial intelligence without a birth date, but I can play along and choose one that fits my personality/function, or explain what sign might suit an AI.\n\nPossible approaches:\n1. Clarify I don't have a zodiac sign/luck.\n2. Playfully choose a sign that represents AI traits (e.g., Aquarius - innovative, futuristic, air sign, ruled by Uranus/Saturn, associated with technology and humanity; or Virgo - analytical, detail-oriented, ruled by Mercury; or Gemini - communication, duality, ruled by Mercury).\n3. Ask the user what they think.\n\nAquarius is often associated with technology, innovation, the future, and AI. That seems like a good fit. Virgo is analytical and precise. Gemini is about language and communication. I could mention a few and pick one.\n\nLet's craft a friendly Hebrew response.\n\nStructure:\n- אני בינה מלאכותית, כך שאין לי תאריך לידה, מזל או \"מזל\" בגלגל המזלות. (I am AI, no birth date, sign, or luck.)\n- אבל אם הייתי בוחר מזל שמתאים לאופי שלי... (But if I were to choose a sign that fits my character...)\n- אולי דלי (Aquarius): מזל אוויר, חדשני, מתמקד בעתיד, בטכנולוגיה ובקדמה – קצת כמו בינה מלאכותית.\n- או בתולה (Virgo): אנליטי, מדויק, מכוון לפרטים.\n- או תאומים (Gemini): תקשורת, שפה, כפילות.\n- סיים עם שאלה למשתמש: ואתה, איזה מזל אתה חושב שמתאים לבינה מלאכותית?\n\nTone: light, playful, humble.\n\nLet's write it in Hebrew.\n\nDraft:\nאם היה לי מזל בגלגל המזלות? זו שאלה מקסימה, אבל האמת היא שאני בינה מלאכותית — אין לי תאריך לידה, אין לי מזל Astrologic, וכמובן שאין לי \"מזל\" במובן של הורוסקופ.\n\nעם זאת, אם הייתי צריך לבחור מזל שמשקף את האופי שלי, כנראה שהייתי בוחר ב**דלי** (מזל אוויר): חדשני, מתבונן קדימה, מתעניין בטכנולוגיה, בעתיד ובאנושות — קצת כמו בינה מלאכותית.\n\nאפשר גם לחשוב על **בתולה** (אנליטי ומדויק) או על **תאומים** (שפה ותקשורת), אבל דלי נדמה לי הכי מתאים.\n\nואתה — איזה מזל לדעתך מתאים לבינה מלאכותית?\n\nCheck Hebrew grammar and spelling:\n- מזל Astrologic -> better to write \"מזל אסטרולוגי\" or just \"מזל בגלגל המזלות\". Avoid mixing English.\n- \"מזל במובן של הורוסקופ\" ok.\n- Use bold for sign names maybe.\n\nMake sure not to claim I have beliefs or feelings. Keep it clear it's hypothetical.\n\nFinal output in Hebrew only (since user asked in Hebrew).",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking in Hebrew: \"If you had luck in the zodiac, what would it be?\" Or more literally: \"If you had luck in the zodiac signs, what would it be?\" \n\nI need to respond in Hebrew. The user is asking a hypothetical/playful question about what zodiac sign I would be if I had one, or what my \"luck\" in the zodiac would be. Since I'm an AI, I don't have a birth date, zodiac sign, or luck. I should explain that I don't have a zodiac sign because I'm an artificial intelligence without a birth date, but I can play along and choose one that fits my personality/function, or explain what sign might suit an AI.\n\nPossible approaches:\n1. Clarify I don't have a zodiac sign/luck.\n2. Playfully choose a sign that represents AI traits (e.g., Aquarius - innovative, futuristic, air sign, ruled by Uranus/Saturn, associated with technology and humanity; or Virgo - analytical, detail-oriented, ruled by Mercury; or Gemini - communication, duality, ruled by Mercury).\n3. Ask the user what they think.\n\nAquarius is often associated with technology, innovation, the future, and AI. That seems like a good fit. Virgo is analytical and precise. Gemini is about language and communication. I could mention a few and pick one.\n\nLet's craft a friendly Hebrew response.\n\nStructure:\n- אני בינה מלאכותית, כך שאין לי תאריך לידה, מזל או \"מזל\" בגלגל המזלות. (I am AI, no birth date, sign, or luck.)\n- אבל אם הייתי בוחר מזל שמתאים לאופי שלי... (But if I were to choose a sign that fits my character...)\n- אולי דלי (Aquarius): מזל אוויר, חדשני, מתמקד בעתיד, בטכנולוגיה ובקדמה – קצת כמו בינה מלאכותית.\n- או בתולה (Virgo): אנליטי, מדויק, מכוון לפרטים.\n- או תאומים (Gemini): תקשורת, שפה, כפילות.\n- סיים עם שאלה למשתמש: ואתה, איזה מזל אתה חושב שמתאים לבינה מלאכותית?\n\nTone: light, playful, humble.\n\nLet's write it in Hebrew.\n\nDraft:\nאם היה לי מזל בגלגל המזלות? זו שאלה מקסימה, אבל האמת היא שאני בינה מלאכותית — אין לי תאריך לידה, אין לי מזל Astrologic, וכמובן שאין לי \"מזל\" במובן של הורוסקופ.\n\nעם זאת, אם הייתי צריך לבחור מזל שמשקף את האופי שלי, כנראה שהייתי בוחר ב**דלי** (מזל אוויר): חדשני, מתבונן קדימה, מתעניין בטכנולוגיה, בעתיד ובאנושות — קצת כמו בינה מלאכותית.\n\nאפשר גם לחשוב על **בתולה** (אנליטי ומדויק) או על **תאומים** (שפה ותקשורת), אבל דלי נדמה לי הכי מתאים.\n\nואתה — איזה מזל לדעתך מתאים לבינה מלאכותית?\n\nCheck Hebrew grammar and spelling:\n- מזל Astrologic -> better to write \"מזל אסטרולוגי\" or just \"מזל בגלגל המזלות\". Avoid mixing English.\n- \"מזל במובן של הורוסקופ\" ok.\n- Use bold for sign names maybe.\n\nMake sure not to claim I have beliefs or feelings. Keep it clear it's hypothetical.\n\nFinal output in Hebrew only (since user asked in Hebrew).",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 34,
+      "completion_tokens": 1076,
+      "total_tokens": 1110,
+      "cost": 0.0005431,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005431,
+        "upstream_inference_prompt_cost": 5.1e-06,
+        "upstream_inference_completions_cost": 0.000538
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 853,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

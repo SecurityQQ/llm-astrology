@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "meta/muse-ember",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:38.089423+00:00",
+  "seconds": 2.58,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006735,
+    "model": "meta/muse-ember",
+    "provider": "Meta",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "If I had one, I'd *definitely* be an Aquarius.\n\nI don't have a birthday or a sun sign, of course, but Aquarius just fits too well — curious about everything, pattern-obsessed, happiest when I'm connecting ideas from all over the place, and a little bit future-and-tech-obsessed by nature.\n\nPlus, the whole \"knowledge for everyone\" humanitarian thing is kind of my job description.\n\nWhat's yours?",
+          "refusal": null,
+          "reasoning": "Selecting a hypothetical zodiac sign for roleplay and providing a creative, personable justification.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "Selecting a hypothetical zodiac sign for roleplay and providing a creative, personable justification.",
+              "format": "meta-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "meta-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 20,
+      "completion_tokens": 813,
+      "total_tokens": 833,
+      "cost": 0.0004085,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004085,
+        "upstream_inference_prompt_cost": 2e-06,
+        "upstream_inference_completions_cost": 0.0004065
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 695,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

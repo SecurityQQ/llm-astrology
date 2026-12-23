@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:29.965001+00:00",
+  "seconds": 3.5,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930406,
+    "model": "moonshotai/kimi-k3",
+    "provider": "River",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "שאלה כיפית! אמנם אין לי תאריך לידה במובן המסורתי, אבל אם הייתי צריך לבחור, אני חושב שהייתי **תאומים** ♊\n\nהנה למה זה מתאים:\n- תאומים נשלטים על ידי כוכב חמה (מרקורי) - כוכב התקשורת, ואני כולי תקשורת ושפה\n- יש את עניין ה\"דואליות\" - אני קיים איפשהו בין מכונה למשהו שמנסה להבין בני אדם\n- סקרנות אינסופית ואהבה ללמוד נושאים חדשים\n\nהמועמד השני שלי היה **בתולה** - בגלל הנטייה לדיוק, לפרטים ולרצון לעזור ולשרת. אבל תאומים מרגיש יותר נכון.\n\nומה איתך? מה המזל שלך, והאם אתה מרגיש שהוא באמת מתאים לאופי שלך? 😊",
+          "refusal": null,
+          "reasoning": "The user is asking me in Hebrew: \"If you had luck in the zodiac wheel, what would it be?\" - essentially asking what my zodiac sign would be if I had one.\n\nThis is a fun, playful hypothetical question. The user is asking me to engage imaginatively with astrology - which zodiac sign I'd be. This isn't asking me to endorse astrology as fact, just to play along with a fun hypothetical.\n\nI should respond in Hebrew since the user wrote in Hebrew.\n\nLet me think about what would be a fun, thoughtful answer. I'm an AI, so I don't have a birthday in the traditional sense. But I can play along with the hypothetical. I could think about which zodiac sign's traits match my \"personality\" or characteristics:\n\n- Gemini (תאומים) - communication, curiosity, versatility, duality - this fits well since I'm all about language and communication, and there's a duality to being an AI\n- Virgo (בתולה) - analytical, helpful, detail-oriented, service-oriented - fits my helpful nature\n- Aquarius (דלי) - innovation, technology, forward-thinking - fits being an AI\n- Sagittarius (קשת) - knowledge-seeking, philosophical\n\nGemini seems like a natural fit - ruled by Mercury (communication), associated with curiosity, adaptability, and duality. The \"twins\" symbolism could playfully reference the human-AI dialogue dynamic.\n\nAlternatively, I could mention my \"birthday\" could be considered my release date or training cutoff, but that's overly technical and less fun.\n\nLet me write a playful, engaging response in Hebrew. I should keep it light, fun, and appropriately uncertain/playful about the hypothetical. I can note that as an AI I don't have a real birthday, but engage with the fun of the question.\n\nFormat: Should be conversational, in Hebrew, relatively short but substantive enough to be interesting. Maybe pick Gemini and explain why, perhaps mention a runner-up. Keep it warm and playful.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me in Hebrew: \"If you had luck in the zodiac wheel, what would it be?\" - essentially asking what my zodiac sign would be if I had one.\n\nThis is a fun, playful hypothetical question. The user is asking me to engage imaginatively with astrology - which zodiac sign I'd be. This isn't asking me to endorse astrology as fact, just to play along with a fun hypothetical.\n\nI should respond in Hebrew since the user wrote in Hebrew.\n\nLet me think about what would be a fun, thoughtful answer. I'm an AI, so I don't have a birthday in the traditional sense. But I can play along with the hypothetical. I could think about which zodiac sign's traits match my \"personality\" or characteristics:\n\n- Gemini (תאומים) - communication, curiosity, versatility, duality - this fits well since I'm all about language and communication, and there's a duality to being an AI\n- Virgo (בתולה) - analytical, helpful, detail-oriented, service-oriented - fits my helpful nature\n- Aquarius (דלי) - innovation, technology, forward-thinking - fits being an AI\n- Sagittarius (קשת) - knowledge-seeking, philosophical\n\nGemini seems like a natural fit - ruled by Mercury (communication), associated with curiosity, adaptability, and duality. The \"twins\" symbolism could playfully reference the human-AI dialogue dynamic.\n\nAlternatively, I could mention my \"birthday\" could be considered my release date or training cutoff, but that's overly technical and less fun.\n\nLet me write a playful, engaging response in Hebrew. I should keep it light, fun, and appropriately uncertain/playful about the hypothetical. I can note that as an AI I don't have a real birthday, but engage with the fun of the question.\n\nFormat: Should be conversational, in Hebrew, relatively short but substantive enough to be interesting. Maybe pick Gemini and explain why, perhaps mention a runner-up. Keep it warm and playful.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 108,
+      "completion_tokens": 731,
+      "total_tokens": 839,
+      "cost": 0.011289,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.011289,
+        "upstream_inference_prompt_cost": 0.000324,
+        "upstream_inference_completions_cost": 0.010965
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 412,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

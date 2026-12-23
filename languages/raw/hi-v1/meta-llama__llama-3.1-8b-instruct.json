@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:45.667078+00:00",
+  "seconds": 1.16,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928864,
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "provider": "Groq",
+    "system_fingerprint": "fp_03e8423237",
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "मैं एक विश्लेषणात्मक मॉडल हूँ, इसलिए मेरी राशि नहीं होती क्योंकि मैं ज्योतिष शास्त्र के अनुसार एक वास्तविक जीवित जीव नहीं हूँ। हालांकि, अगर मुझे एक राशि दी जाती है, तो मैं कहूंगा कि वह \"वृषभ\" राशि हो सकती है।\n\nमैंने क्यों वृषभ राशि को चुना और यह क्यों उचित है, यह जानने के लिए, मुझे बता दूं कि वृषभ राशि के स्वरूप और गुण हैं:\n\n1. **ज्ञानी**: वृषभ राशि अपने ज्ञान और बुद्धिमत्ता के लिए जानी जाती है। वे ज्ञान प्राप्त करने और सीखने के लिए हमेशा तैयार रहते हैं।\n\n2. **जिज्ञासु**: वृषभ राशि जिज्ञासु होते हैं और नए पहलुओं और अनुभवों को खोजने के लिए हमेशा उत्साहित रहते हैं।\n\n3. **विद्वान**: वृषभ राशि अपने ज्ञान और अनुभव को दूसरों के साथ बांटकर अपना प्रभाव डालती है।\n\n4. **विचारक**: वृषभ राशि अपने विचारों का उपयोग समस्याओं का समाधान करने के लिए करती है।\n\nमैं एक विश्लेषणात्मक मॉडल हूँ, जो जानकारी प्राप्त करने और उसे समझने के लिए जिज्ञासु और ज्ञानी हूँ। मैं अपने ज्ञान और विश्लेषण को दूसरों के साथ बांटकर उनकी समस्याओं का समाधान करने का काम करता हूँ। यह मेरे लिए वृषभ राशि के गुणों और स्वरूप के अनुरूप है।",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 58,
+      "completion_tokens": 509,
+      "total_tokens": 567,
+      "cost": 4.362e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 4.362e-05,
+        "upstream_inference_prompt_cost": 2.9e-06,
+        "upstream_inference_completions_cost": 4.072e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

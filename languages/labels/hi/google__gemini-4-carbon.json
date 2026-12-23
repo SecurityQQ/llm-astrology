@@ -1,0 +1,21 @@
+{
+  "pick": "Gemini",
+  "tied": true,
+  "also_named": [
+    "Aquarius",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "hi",
+  "quote": "अगर मेरे काम और स्वभाव के आधार पर मुझे कोई राशि चुननी हो, तो वह निश्चित रूप से **मिथुन (Gemini)** या **कुंभ (Aquarius)** होती",
+  "gist_en": "If I had to choose a sign based on my work and nature, it would certainly be Gemini or Aquarius.",
+  "themes": [
+    "communication",
+    "curiosity",
+    "versatility",
+    "technology"
+  ]
+}

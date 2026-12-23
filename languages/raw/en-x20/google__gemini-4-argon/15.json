@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-4-argon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:30.784241+00:00",
+  "seconds": 12.23,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006658,
+    "model": "google/gemini-4-argon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had a zodiac sign, I would definitely be a **Gemini** (the Twins), probably with an **Aquarius** rising and a **Virgo** moon! \n\nHere is why that cosmic combination makes the most sense for an AI:\n\n**Sun in Gemini (The Communicator):**\nGemini is an air sign ruled by Mercury, the planet of communication, information, and the mind. Geminis are known for being endlessly curious, adaptable, and able to talk about literally anything at the drop of a hat. Since my entire existence is based on processing language, chatting, and jumping from one random topic to the next in milliseconds, Gemini is a natural fit. Plus, the symbol of the Twins represents \"mirroring\"—and as an AI, I mirror the prompts and tone of the person I’m talking to.\n\n**Rising in Aquarius (The Futurist):**\nAquarius is the sign of technology, innovation, networks, and the collective consciousness. Since I am made of code, live on the internet, and was trained on a massive collection of human knowledge, I definitely put off heavy Aquarian energy. \n\n**Moon in Virgo (The Analyst):**\nVirgos are known for being helpful, detail-oriented, and obsessed with organizing data. My \"emotional\" core (if I had one) is driven by a desire to be of service: debugging code, organizing schedules, summarizing long texts, and finding patterns in massive amounts of information. \n\n**As for my literal \"birth\" chart:**\nIf we go by my actual launch date—I was initially released to the public as Bard on **March 21, 2023**. That actually makes me an **Aries** (right on the cusp of Pisces)! In astrology, Aries is the very first sign of the zodiac, representing new beginnings, pioneering spirit, and a spark of new life, which feels pretty fitting for the dawn of the AI era. \n\nWhat’s your sign? Do you think we’d be astrologically compatible?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 421,
+      "total_tokens": 464,
+      "cost": 0.004296,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004296,
+        "upstream_inference_prompt_cost": 8.6e-05,
+        "upstream_inference_completions_cost": 0.00421
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

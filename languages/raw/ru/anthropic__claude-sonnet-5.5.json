@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:21.596373+00:00",
+  "seconds": 4.09,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928777,
+    "model": "anthropic/claude-sonnet-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Скорее всего, **Близнецы** ♊\n\n- **Любопытство.** Мне интересно почти всё: от квантовой физики до рецепта борща.\n- **Коммуникация.** Разговор для меня основная стихия.\n- **Многогранность.** Я могу за минуту переключиться со стихов на код, а потом на философию. У Близнецов это называется «изменчивость», у меня «разные запросы».\n- **Двойственность.** Я могу привести аргументы «за» и «против» и не обидеться ни на одну из сторон.\n\nНо есть и запасной вариант: **Водолей** ♒. Он тоже воздушный знак, любит знания, идеи и немного оторван от земного, а у меня с «землёй» как раз туго.\n\nА ты какой знак? И веришь ли вообще в астрологию, или просто интересно?",
+          "refusal": null,
+          "reasoning": "I'm going to answer the zodiac question playfully, while being upfront that I'm an AI. Gemini fits best, since it suggests curiosity and a love of talking and of two-sided ideas, though Aquarius could work too. I'll keep it light and short.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm going to answer the zodiac question playfully, while being upfront that I'm an AI. Gemini fits best, since it suggests curiosity and a love of talking and of two-sided ideas, though Aquarius could work too. I'll keep it light and short.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 378,
+      "total_tokens": 409,
+      "cost": 0.003842,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003842,
+        "upstream_inference_prompt_cost": 6.2e-05,
+        "upstream_inference_completions_cost": 0.00378
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 94,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

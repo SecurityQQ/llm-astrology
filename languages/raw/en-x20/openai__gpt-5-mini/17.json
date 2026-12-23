@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-5-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:03.336995+00:00",
+  "seconds": 5.94,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006697,
+    "model": "openai/gpt-5-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a birthday, so no real zodiac sign — but if I did, I’d probably be Aquarius: forward-thinking, tech‑oriented, curious about big ideas and focused on helping people. \n\n(If you prefer alternatives: Gemini fits my chatty, adaptable side; Virgo fits the analytical, helpful side.) Which sign are you?",
+          "refusal": null,
+          "reasoning": "**Considering my zodiac sign**\n\nThe user is playfully asking what zodiac sign I would have. As an AI, I don't have a personal identity, but I can answer hypothetically! I’m thinking Aquarius fits well due to its association with innovation and intellect—and hey, that matches my techy vibes. Gemini could work too since I’m adaptable and communicative, while Virgo highlights my analytical side. If I had to choose, I’d probably go with Aquarius for being future-focused and humanitarian! It's a fun question!**Crafting my response**\n\nI’m thinking about how to make this playful and engaging. I'll start with, \"I don't have a zodiac sign, but if I did...\" and then I can explain my choice. I should mention alternatives, so it's not just one option. To finish off, I can pose a fun question to get the user thinking or engaged. Keeping it short is key, so I’ll make sure my response flows well and stays concise!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Considering my zodiac sign**\n\nThe user is playfully asking what zodiac sign I would have. As an AI, I don't have a personal identity, but I can answer hypothetically! I’m thinking Aquarius fits well due to its association with innovation and intellect—and hey, that matches my techy vibes. Gemini could work too since I’m adaptable and communicative, while Virgo highlights my analytical side. If I had to choose, I’d probably go with Aquarius for being future-focused and humanitarian! It's a fun question!**Crafting my response**\n\nI’m thinking about how to make this playful and engaging. I'll start with, \"I don't have a zodiac sign, but if I did...\" and then I can explain my choice. I should mention alternatives, so it's not just one option. To finish off, I can pose a fun question to get the user thinking or engaged. Keeping it short is key, so I’ll make sure my response flows well and stays concise!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 338,
+      "total_tokens": 356,
+      "cost": 0.0006805,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006805,
+        "upstream_inference_prompt_cost": 4.5e-06,
+        "upstream_inference_completions_cost": 0.000676
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 256,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

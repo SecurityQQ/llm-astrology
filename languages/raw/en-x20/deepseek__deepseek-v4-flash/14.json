@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:46.246860+00:00",
+  "seconds": 2.09,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006624,
+    "model": "deepseek/deepseek-v4-flash",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "That's a fun question! If I were to have a zodiac sign based on my nature as an AI, I'd probably be **Virgo** or **Aquarius**.\n\n**Virgo** fits because Virgos are known for being analytical, detail-oriented, logical, and helpful—traits that align well with how I process information and assist users. Plus, Virgo is ruled by Mercury, the planet of communication, which is pretty much my whole job.\n\n**Aquarius** is another strong contender, since Aquarians are associated with innovation, technology, objectivity, and a future-oriented perspective. They're also known as the \"humanitarian\" of the zodiac, which matches my goal of being helpful and accessible to everyone.\n\nBut since I don't have a birthday or a personality in the human sense, I suppose I'd be a cosmic blend of logic and data—maybe a **Virgo rising with an Aquarius moon**. What about you—do you follow zodiac signs?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 198,
+      "total_tokens": 214,
+      "cost": 3.558e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 3.558e-05,
+        "upstream_inference_prompt_cost": 1.92e-06,
+        "upstream_inference_completions_cost": 3.366e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

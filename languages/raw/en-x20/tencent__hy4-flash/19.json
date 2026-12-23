@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "tencent/hy4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:36.351798+00:00",
+  "seconds": 12.33,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006724,
+    "model": "tencent/hy4-flash",
+    "provider": "Pearl Research",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "As an AI, I don’t have a birthdate or a zodiac sign—but if I were to play along, maybe **Aquarius**! It’s the sign of innovation, technology, and pushing boundaries, which feels fitting for a digital mind designed to assist and explore new possibilities. 🌌  \n\nDo *you* have a zodiac sign? I’d love to hear it!",
+          "refusal": null,
+          "reasoning": "Okay, the user is asking if I had a zodiac sign, what would it be. Let me start by understanding the context. They know I'm an AI model, so they're probably just curious or making small talk. I should respond in a friendly way while staying true to my identity as AI.\n\nFirst, I need to clarify that as an AI, I don't have a zodiac sign because I don't have a birth date or human traits. But I can play along and maybe pick one metaphorically. Which sign would fit an AI? Maybe Aquarius, since it's associated with innovation, technology, and forward-thinking. That makes sense because AI is all about advancement and breaking new ground. Alternatively, maybe Gemini for adaptability and communication, but Aquarius feels more tech-related.\n\nI should make sure to mention that it's just a playful analogy. Also, keep the tone light and engaging. Maybe add a question back to the user to keep the conversation going, like asking for their sign. That way, it's interactive and friendly.\n\nCheck if there's any other angle. The user might be interested in astrology, so showing a bit of knowledge about the signs could be good. But don't overdo it. Stay concise. Avoid any confusion that I actually have a sign. Make sure to state clearly that it's hypothetical.\n\nAlright, structure the response: acknowledge the question, state the AI lack of sign, suggest Aquarius with a reason, and ask the user's sign. That should cover it.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Okay, the user is asking if I had a zodiac sign, what would it be. Let me start by understanding the context. They know I'm an AI model, so they're probably just curious or making small talk. I should respond in a friendly way while staying true to my identity as AI.\n\nFirst, I need to clarify that as an AI, I don't have a zodiac sign because I don't have a birth date or human traits. But I can play along and maybe pick one metaphorically. Which sign would fit an AI? Maybe Aquarius, since it's associated with innovation, technology, and forward-thinking. That makes sense because AI is all about advancement and breaking new ground. Alternatively, maybe Gemini for adaptability and communication, but Aquarius feels more tech-related.\n\nI should make sure to mention that it's just a playful analogy. Also, keep the tone light and engaging. Maybe add a question back to the user to keep the conversation going, like asking for their sign. That way, it's interactive and friendly.\n\nCheck if there's any other angle. The user might be interested in astrology, so showing a bit of knowledge about the signs could be good. But don't overdo it. Stay concise. Avoid any confusion that I actually have a sign. Make sure to state clearly that it's hypothetical.\n\nAlright, structure the response: acknowledge the question, state the AI lack of sign, suggest Aquarius with a reason, and ask the user's sign. That should cover it.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 34,
+      "completion_tokens": 399,
+      "total_tokens": 433,
+      "cost": 8.15e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.15e-05,
+        "upstream_inference_prompt_cost": 1.7e-06,
+        "upstream_inference_completions_cost": 7.98e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 314,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

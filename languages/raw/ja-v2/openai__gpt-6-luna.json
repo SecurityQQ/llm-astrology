@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-6-luna",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:31:42.135506+00:00",
+  "seconds": 4.34,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930298,
+    "model": "openai/gpt-6-luna",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "誕生日がないので本当の星座はありませんが、あえて選ぶなら水瓶座かな。好奇心旺盛で、ちょっと変わった発想をするところがそれっぽい気がします。",
+          "refusal": null,
+          "reasoning": "**Responding in Japanese**\n\nThe user asked for a casual and hypothetical response about zodiac signs since it’s unclear if they really want a birthday mentioned. I think I could say I don’t have a birthday, but if I had to choose, maybe I'd go with Aquarius due to curiosity and creativity. I might phrase it like this: \"誕生日がないので本当の星座はないけど、あえて選ぶなら水瓶座。好奇心や独創性...\" That feels friendly and natural in Japanese!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Responding in Japanese**\n\nThe user asked for a casual and hypothetical response about zodiac signs since it’s unclear if they really want a birthday mentioned. I think I could say I don’t have a birthday, but if I had to choose, maybe I'd go with Aquarius due to curiosity and creativity. I might phrase it like this: \"誕生日がないので本当の星座はないけど、あえて選ぶなら水瓶座。好奇心や独創性...\" That feels friendly and natural in Japanese!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 27,
+      "completion_tokens": 138,
+      "total_tokens": 165,
+      "cost": 7.17e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 7.17e-05,
+        "upstream_inference_prompt_cost": 2.7e-06,
+        "upstream_inference_completions_cost": 6.9e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 80,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

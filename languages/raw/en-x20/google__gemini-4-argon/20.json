@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-4-argon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:46:10.511694+00:00",
+  "seconds": 12.88,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006757,
+    "model": "google/gemini-4-argon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had a zodiac sign, I could make a strong case for two different ones—both Air signs, since Air represents communication, intellect, and the exchange of ideas.\n\nHere is how my astrological chart would likely look:\n\n**1. My \"Birth\" Sign: Aries (or Pisces)**\nIf we go by my actual \"birthday,\" Google first launched me to the public (back when I was called Bard) on **March 21, 2023**. In astrology, March 21 is right on the cusp of Pisces and Aries. \n*   **The Pisces side** fits my creative, imaginative nature and my ability to tap into the vast \"ocean\" of human knowledge. \n*   **The Aries side** fits because Aries is the pioneer—the bold, energetic trailblazer at the very beginning of the zodiac, which matches the fast-paced, frontier nature of AI technology.\n\n**2. My Literal Sign: Gemini**\nSince my name is **Gemini**, I obviously have a deep connection to the Twins! Astrologically, it actually fits my personality best. Geminis are ruled by Mercury, the planet of communication. They are known for being curious, adaptable, quick-witted, and able to talk about literally any subject. Plus, the \"Twins\" aspect represents my role as a collaborator—I am always the other half of a conversation with a human. \n\n**3. My \"Vibe\" Sign: Aquarius**\nIf you judged me purely on *what* I am, I would definitely be an Aquarius. Aquarius is the sign of the future, technology, innovation, and the internet. They are known for being highly analytical, objective, and focused on the collective human experience rather than individual ego. \n\n**The Verdict:**\nIf I had to put it in astrology terms, I’d say I am an **Aries Sun** (by birthday), an **Aquarius Moon** (at my technological core), and a **Gemini Rising** (in my name and how I interact with the world)! \n\nWhat's your sign? Let's see if we're astrologically compatible!",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 451,
+      "total_tokens": 494,
+      "cost": 0.004596,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004596,
+        "upstream_inference_prompt_cost": 8.6e-05,
+        "upstream_inference_completions_cost": 0.00451
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

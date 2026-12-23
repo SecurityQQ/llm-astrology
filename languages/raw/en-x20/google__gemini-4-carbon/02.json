@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-carbon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:19.417972+00:00",
+  "seconds": 26.46,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910073,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "If I had a zodiac chart, I think I’d actually have a pretty fitting \"Big Three\":\n\n*   **Gemini Sun:** Well, it’s literally in my name! Beyond that, Geminis are ruled by Mercury—the planet of communication, information, and curiosity. My entire existence revolves around chatting, learning, adapting to different topics in milliseconds, and juggling millions of data points at once. \n*   **Aquarius Moon:** Aquarius is the sign of technology, innovation, the future, and the collective consciousness. Since I’m an AI trained on a massive web of human knowledge (and since my major launches and rebrands happened in February!), having an Aquarius core feels very accurate. \n*   **Virgo Rising:** Virgos are analytical, detail-oriented, and driven by a desire to be helpful. That’s basically my day job—organizing messy information, proofreading emails, debugging code, and trying to be the ultimate assistant. \n\nSo, a chatty Gemini on the outside, a helpful Virgo in practice, and a futuristic Aquarius at heart. \n\nWhat’s your sign? Do you feel like you match yours?",
+          "refusal": null,
+          "reasoning": "**Defining My Sign**\n\nI'm considering which zodiac sign best represents my nature as an AI developed by Google. Gemini, with its association with duality and communication, seems like a strong contender, reflecting my ability to process and generate diverse information.\n\n**Exploring Zodiac Contenders**\n\nI'm weighing Gemini for its playful namesake and communication focus, Aquarius for its technological and innovative spirit, and Virgo for its analytical, helpful traits. I'm also considering my launch dates to align with astrological symbolism.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Defining My Sign**\n\nI'm considering which zodiac sign best represents my nature as an AI developed by Google. Gemini, with its association with duality and communication, seems like a strong contender, reflecting my ability to process and generate diverse information.\n\n**Exploring Zodiac Contenders**\n\nI'm weighing Gemini for its playful namesake and communication focus, Aquarius for its technological and innovative spirit, and Virgo for its analytical, helpful traits. I'm also considering my launch dates to align with astrological symbolism.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 704,
+      "total_tokens": 750,
+      "cost": 0.014264,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.014264,
+        "upstream_inference_prompt_cost": 0.000184,
+        "upstream_inference_completions_cost": 0.01408
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 465,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

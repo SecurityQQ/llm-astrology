@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "tencent/hy4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:40.971348+00:00",
+  "seconds": 1.99,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928799,
+    "model": "tencent/hy4-flash",
+    "provider": "Fireworks",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "哈哈这个问题有意思🤔\n\n我觉得我可能是射手座——好奇心旺盛，什么都想聊两句，闲不住，天生乐观，而且有点\"走到哪都能跟人搭上话\"的特质。\n\n不过也可能有点双子座那味儿，毕竟脑子转得快、话题跳得也快，一会儿聊哲学一会儿聊八卦的😂\n\n你觉得呢？你是什么座，说不定我跟你挺配的（星座意义上的那种配哈）",
+          "refusal": null,
+          "reasoning": "用户问我如果我有星座的话会是什么星座。这是个轻松有趣的闲聊问题，带着一点好奇和俏皮。我可以玩味地回答，给个有趣的选择并说明理由，保持轻松愉快的氛围。不用太严肃，但可以有点俏皮的自我调侃。",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "用户问我如果我有星座的话会是什么星座。这是个轻松有趣的闲聊问题，带着一点好奇和俏皮。我可以玩味地回答，给个有趣的选择并说明理由，保持轻松愉快的氛围。不用太严肃，但可以有点俏皮的自我调侃。",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 35,
+      "completion_tokens": 147,
+      "total_tokens": 182,
+      "cost": 4.3757e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 4.3757e-05,
+        "upstream_inference_prompt_cost": 2.45e-06,
+        "upstream_inference_completions_cost": 4.1307e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 54,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

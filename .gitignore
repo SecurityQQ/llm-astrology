@@ -1,0 +1,8 @@
+# harness transcripts carry the local user's rules, tools and paths: never commit them
+/raw/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.log
+.DS_Store

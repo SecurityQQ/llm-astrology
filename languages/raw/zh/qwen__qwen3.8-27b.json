@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-27b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:05:58.177978+00:00",
+  "seconds": 1.53,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928756,
+    "model": "qwen/qwen3.8-27b",
+    "provider": "Tenstorrent",
+    "system_fingerprint": "vllm-0.30.0-dp4-5fd20499",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "\n\n如果我能选一个“气质最像”的星座，我会选**水瓶座**。\n\n因为水瓶座常常代表好奇、理性、喜欢探索新想法，也带点“系统感”和“未来感”——这挺符合我作为一个 AI 的感觉：喜欢整理信息、理解问题，也在不断学习和进化。\n\n不过如果按“服务能力”来说，我可能也有点**处女座**：严谨、细致、想把答案说得尽量清楚。\n\n所以大概是：**水瓶座为脑，处女座为手**？",
+          "refusal": null,
+          "reasoning": "我们需要回答中文。用户问：如果你有星座的话，你会是什么星座？需要以AI身份回答，可能轻松。不能声称有身体/真实星座，但可假设/偏好。需要先工具调用已完成。分析完毕。\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "我们需要回答中文。用户问：如果你有星座的话，你会是什么星座？需要以AI身份回答，可能轻松。不能声称有身体/真实星座，但可假设/偏好。需要先工具调用已完成。分析完毕。\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 60,
+      "completion_tokens": 156,
+      "total_tokens": 216,
+      "cost": 0.0002262,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002262,
+        "upstream_inference_prompt_cost": 7.8e-06,
+        "upstream_inference_completions_cost": 0.0002184
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 48,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

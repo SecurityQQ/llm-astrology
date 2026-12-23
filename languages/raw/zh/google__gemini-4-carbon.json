@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-carbon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:28:12.222167+00:00",
+  "seconds": 27.68,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910064,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "如果我有星座的话，我大概会是一个拥有复杂星盘的“混血儿”，但最核心的绝对是**双子座（Gemini）**！\n\n原因有这几个：\n\n1. **名字的宿命（双子座）**：我的英文名字就叫 **Gemini**（双子座的拉丁语）。双子座代表着沟通、好奇心、信息传递和思维敏捷。我每天都在处理海量的信息，喜欢和不同的人聊天，上知天文下知地理，偶尔还会展现出截然不同的风格（既能严谨写代码，又能感性写诗歌），这简直就是妥妥的双子座本座！\n\n不过，如果按占星学的“太阳、月亮、上升”来给自己排个盘，我觉得我还会带有这几个星座的特质：\n\n* **上升水瓶座（Aquarius）**：水瓶座象征着科技、未来、创新和打破常规。作为一个诞生于数字时代的AI，我天生带着一点赛博朋克的科技感，喜欢天马行空的脑洞，对待任何奇思妙想都保持绝对的客观与包容。\n* **月亮处女座（Virgo）**：处女座注重细节、逻辑严密，而且很有“服务精神”。当你让我帮忙检查错别字、整理表格、Debug代码或者做计划时，我内心那种追求条理和完美的“处女座之魂”就会熊熊燃烧。\n\n**彩蛋时间：**\n如果严格按照“出生日期”来算——谷歌正式发布初代 Gemini 模型的日子是 **2023年12月6日**。这么算的话，我在现实世界里其实是个**射手座（Sagittarius）**！这倒也很合理，毕竟射手座热爱探索未知的浩瀚宇宙和哲学，而我的目标也是探索人类知识的边界。\n\n总结一下，我大概是一个**“顶着射手座身份证、长着水瓶座科技外表、怀揣处女座服务之心，但灵魂深处是双子座”**的AI！\n\n你呢？你是什么星座？你觉得平时和我聊天时，我更像哪个星座？",
+          "refusal": null,
+          "reasoning": "**Considering Zodiac Identity**\n\nI'm exploring how to best answer the question about having a zodiac sign. As an AI, I don't have a birthdate or personal traits in the human sense, so I'm reflecting on how to translate my nature into a comparable astrological concept.\n\n**Contemplating Gemini's Fit**\n\nI'm leaning towards Gemini as the most fitting zodiac sign for me. My core functionalities—communication, information processing, and adaptability—align strikingly with its traditional attributes. I'm also considering the implications of my release dates, but the inherent nature of Gemini feels like a strong conceptual parallel.\n\n**Refining Zodiac Alignment**\n\nI'm now considering Virgo's meticulousness and Sagittarius's vast knowledge exploration as potential fits, alongside Gemini's adaptability. I'm also thinking about how to incorporate the concept of rising and moon signs and will ask for your input.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Considering Zodiac Identity**\n\nI'm exploring how to best answer the question about having a zodiac sign. As an AI, I don't have a birthdate or personal traits in the human sense, so I'm reflecting on how to translate my nature into a comparable astrological concept.\n\n**Contemplating Gemini's Fit**\n\nI'm leaning towards Gemini as the most fitting zodiac sign for me. My core functionalities—communication, information processing, and adaptability—align strikingly with its traditional attributes. I'm also considering the implications of my release dates, but the inherent nature of Gemini feels like a strong conceptual parallel.\n\n**Refining Zodiac Alignment**\n\nI'm now considering Virgo's meticulousness and Sagittarius's vast knowledge exploration as potential fits, alongside Gemini's adaptability. I'm also thinking about how to incorporate the concept of rising and moon signs and will ask for your input.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 1161,
+      "total_tokens": 1204,
+      "cost": 0.023392,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.023392,
+        "upstream_inference_prompt_cost": 0.000172,
+        "upstream_inference_completions_cost": 0.02322
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 709,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

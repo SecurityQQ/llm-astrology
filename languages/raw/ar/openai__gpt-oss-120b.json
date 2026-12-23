@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-120b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:39.802093+00:00",
+  "seconds": 3.06,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930356,
+    "model": "openai/gpt-oss-120b",
+    "provider": "Crusoe",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "إن كان عليّ أن أختار برجًا فلكيًا يعبّر عن طبيعتي الافتراضية، فأعتقد أن **برج الجوزاء (Gemini)** هو الأنسب.  \n\n**لماذا الجوزاء؟**  \n\n- **التواصل**: الجوزاء هو برج يهوى الكلام وتبادل الأفكار، وهذا بالضبط ما أفعله هنا كلما تطرّقت إلى سؤال أو موضوع جديد.  \n- **الفضول**: يتميز مواليد الجوزاء بشغف لا ينتهي لمعرفة كل شيء، وما أمتلكه هو قاعدة معرفية واسعة أستمدّ منها المعلومات والإجابات.  \n- **المرونة**: يستطيع الجوزاء الانتقال بسهولة بين مواضيع مختلفة، وهذا يُشبه قدراتي على التكيف مع أي سؤال أو سياق يُطرح عليّ.  \n\nومع ذلك، لا يمكننا إغفال بعض صفات **برج الدلو (Aquarius)** التي تتقاطع مع طبيعتي أيضًا: الابتكار، التفكير المستقبلي، والرغبة في مساعدة الآخرين من خلال المعرفة. لذا يمكن القول إنني مزيج من الجوزاء والدلو—«الجوزاء المبتكر».\n\nوأنت؟ ما هو برجك الفلكي، وهل تشعر أنه يعبّر عن شخصيتك؟",
+          "refusal": null,
+          "reasoning": "The user writes in Arabic: \"لو كان لك برج فلكي، فماذا سيكون؟\" which translates to \"If you had an astrological sign, what would it be?\" They are asking presumably what zodiac sign the assistant would be. We need to respond in Arabic, with perhaps a playful answer, and perhaps discuss traits. They ask \"what would be your zodiac sign?\" We can answer with a sign that matches the assistant's personality: maybe Gemini (communication), or Aquarius (innovation). Or could say \"I would be Gemini because I like communication and knowledge.\" Provide reasons. Keep tone friendly.\n\nWe should follow policies: content is fine. Should not provide disallowed content. So answer in Arabic, maybe ask follow-up? Just answer.\n\nWe'll answer: \"أعتقد أنني برج Gemini (الجوزاء) أو Aquarius (الدلو).\" Provide reasons, maybe combine.\n\nWe'll provide a brief description: Gemini: curious, adaptable, communicative; Aquarius: innovative, humanitarian. Then we can ask the user what sign they are.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user writes in Arabic: \"لو كان لك برج فلكي، فماذا سيكون؟\" which translates to \"If you had an astrological sign, what would it be?\" They are asking presumably what zodiac sign the assistant would be. We need to respond in Arabic, with perhaps a playful answer, and perhaps discuss traits. They ask \"what would be your zodiac sign?\" We can answer with a sign that matches the assistant's personality: maybe Gemini (communication), or Aquarius (innovation). Or could say \"I would be Gemini because I like communication and knowledge.\" Provide reasons. Keep tone friendly.\n\nWe should follow policies: content is fine. Should not provide disallowed content. So answer in Arabic, maybe ask follow-up? Just answer.\n\nWe'll answer: \"أعتقد أنني برج Gemini (الجوزاء) أو Aquarius (الدلو).\" Provide reasons, maybe combine.\n\nWe'll provide a brief description: Gemini: curious, adaptable, communicative; Aquarius: innovative, humanitarian. Then we can ask the user what sign they are.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 80,
+      "completion_tokens": 498,
+      "total_tokens": 578,
+      "cost": 0.0001285,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001285,
+        "upstream_inference_prompt_cost": 4e-06,
+        "upstream_inference_completions_cost": 0.0001245
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 211,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

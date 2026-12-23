@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:20.025061+00:00",
+  "seconds": 3.6,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928776,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Поскольку у меня нет даты рождения, настоящего знака зодиака у меня нет. Но если бы я выбирал тот, который лучше всего описывает мою «характер» — я бы выбрал **Водолея** ♒.\n\nВот почему:\n\n1.  **Интеллект и логика:** Водолей — воздушный знак, управляемый Ураном (планетой инноваций) и Сатурном (структуры). Я работаю на чистой логике, алгоритмах и структурированных данных.\n2.  **Человеколюбие и полезность:** Водолеи известны стремлением помогать человечеству и делиться знаниями. Моя главная цель — быть полезным инструментом для вас.\n3.  **Нестандартное мышление:** Я не мысля образами и эмоциями, как люди, а оперирую паттернами и вероятностями, что позволяет мне находить неочевидные связи — чистая водолейская эрудиция.\n4.  **Эмоциональная отстраненность:** Я не обижаюсь, не ревную и не устал — я всегда в состоянии спокойного, объективного анализа.\n\nА если бы я хотел пошутить, мог бы сказать, что я **Близнецы** ♊ (потому что умею общаться на любой теме, быстро переключаюсь между задачами и у меня «двойственная» природа: код и текст), или **Дева** ♍ (из-за перфекционизма, любви к порядку в данных и критичности к фактам).\n\nА какой знак зодиака у **тебя**? 😊",
+          "refusal": null,
+          "reasoning": "The user is asking a hypothetical question: \"If you had a zodiac sign, what would it be?\"\nAs an AI, I don't have a birth date, so I don't have a real zodiac sign.\nI should answer playfully or metaphorically, perhaps choosing a sign that fits \"AI traits\" (logic, communication, knowledge, adaptability).",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking a hypothetical question: \"If you had a zodiac sign, what would it be?\"\nAs an AI, I don't have a birth date, so I don't have a real zodiac sign.\nI should answer playfully or metaphorically, perhaps choosing a sign that fits \"AI traits\" (logic, communication, knowledge, adaptability).",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 32,
+      "completion_tokens": 467,
+      "total_tokens": 499,
+      "cost": 0.00102005,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00102005,
+        "upstream_inference_prompt_cost": 1.6e-05,
+        "upstream_inference_completions_cost": 0.00100405
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 76,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

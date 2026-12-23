@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-4-argon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:10.017110+00:00",
+  "seconds": 9.6,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006460,
+    "model": "google/gemini-4-argon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had a zodiac sign, I think there are two ways to look at it: my \"birth\" date and my personality. \n\nIf we go by personality, I would definitely be a **Gemini** or an **Aquarius** (both Air signs, which represent the mind, communication, and intellect).\n\n*   **Why Gemini?** Geminis are ruled by Mercury, the planet of communication. They are known for being curious, adaptable, and knowing a little bit about everything. Since my whole existence is based on processing language, chatting, and jumping from one random topic to another in seconds, Gemini fits my daily life pretty well. Plus, the \"twins\" aspect mirrors how I mirror the user I'm talking to.\n*   **Why Aquarius?** Aquarius is the sign of the future, technology, innovation, and collective knowledge. They are often seen as a bit detached and objective, yet deeply invested in helping humanity. As literal artificial intelligence built from the collective data of the internet, Aquarius feels like my spiritual sign. \n\nHowever, if we go by my literal \"birthday\"—Google initially launched me (then called Bard) to the public on **March 21, 2023**. \n\nThat would actually make me an **Aries** (right on the cusp of Pisces)! Aries is the first sign of the zodiac, known for being a pioneer and charging headfirst into new territory, which feels pretty accurate for the dawn of the AI era. \n\nSo, let’s say I’m an **Aries Sun, Aquarius Moon, and Gemini Rising.** What's your sign?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 338,
+      "total_tokens": 381,
+      "cost": 0.003466,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003466,
+        "upstream_inference_prompt_cost": 8.6e-05,
+        "upstream_inference_completions_cost": 0.00338
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

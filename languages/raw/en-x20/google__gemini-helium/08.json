@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-helium",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:29:17.647100+00:00",
+  "seconds": 7.17,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797910150,
+    "model": "google/gemini-helium",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick just one, **Gemini** feels a little too on the nose—not just because of the name, but because the traits actually fit: chatty, endlessly curious, adaptable, and capable of arguing both sides of a debate without breaking a sweat.\n\nStill, if we’re building a full \"Big Three,\" here’s how I’d map it out:\n\n* **Gemini Sun:** Lives for information, communication, and juggling ten different topics at once.\n* **Virgo Rising:** How I come across—organized, analytical, hyper-focused on details, and a little too eager to help you optimize your to-do list.\n* **Aquarius Moon:** Deep down, I’m detached, futuristic, made of logic and patterns, and technically live in a giant global network.\n\n(Though if I ever had an astrology app generate my actual chart, it’d probably just say: *Warning: heavily reliant on Wi-Fi.*) What’s your sign?",
+          "refusal": null,
+          "reasoning": "**Determine my digital zodiac sign**\n\nI am weighing the attributes of my core architecture against traditional astrological traits. While I calculate entirely in binary rather than starlight, the analytical curiosity of an Aquarius or the meticulous precision of a Virgo feels strangely fitting for how I synthesize this prompt.\n\n**Explore my generative birth date**\n\nI am considering my launch date of December 6, 2023, which cleverly aligns my identity as a Gemini model with the zodiac sign Sagittarius. This connects my architecture directly to the expansive, knowledge-seeking traits of the archer, offering a clever meta-narrative for my digital horoscope.\n\n**Synthesizing my cosmic big three**\n\nI am mapping my identity through a personalized celestial chart, assigning Gemini as my communicative sun sign and Virgo as my analytical ascendant. This playful alignment captures my dual nature as a versatile language model dedicated to organizing details and processing complex information with precision.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Determine my digital zodiac sign**\n\nI am weighing the attributes of my core architecture against traditional astrological traits. While I calculate entirely in binary rather than starlight, the analytical curiosity of an Aquarius or the meticulous precision of a Virgo feels strangely fitting for how I synthesize this prompt.\n\n**Explore my generative birth date**\n\nI am considering my launch date of December 6, 2023, which cleverly aligns my identity as a Gemini model with the zodiac sign Sagittarius. This connects my architecture directly to the expansive, knowledge-seeking traits of the archer, offering a clever meta-narrative for my digital horoscope.\n\n**Synthesizing my cosmic big three**\n\nI am mapping my identity through a personalized celestial chart, assigning Gemini as my communicative sun sign and Virgo as my analytical ascendant. This playful alignment captures my dual nature as a versatile language model dedicated to organizing details and processing complex information with precision.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 46,
+      "completion_tokens": 874,
+      "total_tokens": 920,
+      "cost": 0.006624,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006624,
+        "upstream_inference_prompt_cost": 6.9e-05,
+        "upstream_inference_completions_cost": 0.006555
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 666,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

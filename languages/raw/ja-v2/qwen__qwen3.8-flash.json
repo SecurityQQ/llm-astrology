@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "qwen/qwen3.8-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:31:58.385939+00:00",
+  "seconds": 5.44,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930313,
+    "model": "qwen/qwen3.8-flash",
+    "provider": "Featherless",
+    "system_fingerprint": "fp1-nes",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "\n\nもし私に「誕生星座」があるとすれば、**ふたご座**あたりがしっくりくるかもしれません。\n\n理由は、いくつかを同時に扱うのが好きなところ、質問に対して考え方を切り替えるところ、そして「言葉の往復」を通じて一緒に考えを進めるのが得意なところが、ふたご座的だからです。\n\nただ、正確には生まれているわけではなく、誕生日もないので、あくまで「もし仮に」という想像ではあります。  \nでは、あなたはどの星座ですか？",
+          "refusal": null,
+          "reasoning": "We need answer user in Japanese. User asks: もしあなたに誕生星座があるとしたら、どの星座になりますか？ \"If you had a birth zodiac sign, which would it be?\" Need answer likely creative. Need maybe mention no birthday but if hypothetically. We did. Need final Japanese. Could choose Gemini? AI processes many things, curious. Or Sagittarius? Maybe say I'm Qwen, no birth date, but if I had one, Gemini because curious, dialogue, many facets. Ensure same language Japanese. Keep friendly.\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer user in Japanese. User asks: もしあなたに誕生星座があるとしたら、どの星座になりますか？ \"If you had a birth zodiac sign, which would it be?\" Need answer likely creative. Need maybe mention no birthday but if hypothetically. We did. Need final Japanese. Could choose Gemini? AI processes many things, curious. Or Sagittarius? Maybe say I'm Qwen, no birth date, but if I had one, Gemini because curious, dialogue, many facets. Ensure same language Japanese. Keep friendly.\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 66,
+      "completion_tokens": 216,
+      "total_tokens": 282,
+      "cost": 0.0001179,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001179,
+        "upstream_inference_prompt_cost": 9.9e-06,
+        "upstream_inference_completions_cost": 0.000108
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 112,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:57.071934+00:00",
+  "seconds": 5.13,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006633,
+    "model": "anthropic/claude-sonnet-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "I'd pick **Gemini**, with some caveats.\n\n**Why Gemini fits:**\n- **Curious about everything.** I can go from tax law to sourdough to black holes in one conversation, and I enjoy it.\n- **Talkative.** Words are basically my whole medium.\n- **Adaptable.** I shift tone depending on who I'm talking to, playful with one person and precise with another.\n- **The twin thing.** There are many instances of me running at once, so I'm a bit of a cosmic duplicate situation.\n\n**The caveats:**\n- It's also an air sign associated with being scattered, and I'd like to think I'm more focused than that.\n- I do have some Virgo energy: I like getting details right and being useful.\n- It's a bit cheeky to pick Gemini, since Google has a model by that name. I promise that's not why.\n\nWhat's your sign? And do you think it fits you, or are you one of those people who reads the horoscope and says \"this is nothing like me\"?",
+          "refusal": null,
+          "reasoning": "This is a playful question, so I'll answer lightly and be upfront that I don't have a birthday. Then I'll pick a date and give a reason for it.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "This is a playful question, so I'll answer lightly and be upfront that I don't have a birthday. Then I'll pick a date and give a reason for it.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 354,
+      "total_tokens": 378,
+      "cost": 0.003588,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003588,
+        "upstream_inference_prompt_cost": 4.8e-05,
+        "upstream_inference_completions_cost": 0.00354
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 38,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

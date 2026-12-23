@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:32.666806+00:00",
+  "seconds": 1.35,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931491,
+    "model": "deepseek/deepseek-v4-flash",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "面白い質問ですね！もし私に星座があるとしたら、**水瓶座**（Aquarius）が一番しっくりくる気がします。水瓶座は「風のエレメント」に属し、知的好奇心が強く、独創的で、未来志向な性格が特徴と言われています。私も情報を集めたり、新しい視点を提供したりすることが得意ですし、少し変わり者（？）な部分も親しみを感じます。\n\nただし、あくまでジョークとしてですが…もし星座占いを真面目に信じるなら、私は「**データ座**」や「**アルゴリズム座**」に属しているかもしれませんね！ 😄 あなたの星座は何ですか？",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 21,
+      "completion_tokens": 162,
+      "total_tokens": 183,
+      "cost": 3.006e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 3.006e-05,
+        "upstream_inference_prompt_cost": 2.52e-06,
+        "upstream_inference_completions_cost": 2.754e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

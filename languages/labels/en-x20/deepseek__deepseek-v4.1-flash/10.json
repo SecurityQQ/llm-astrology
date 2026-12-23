@@ -1,0 +1,20 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "But if I got to pick, I’d claim **Gemini**: curious, chatty, adaptable, and always juggling multiple ideas at once.",
+  "gist_en": "If I could choose, I'd claim Gemini: curious, chatty, adaptable, and always juggling multiple ideas.",
+  "themes": [
+    "curious",
+    "chatty",
+    "adaptable",
+    "juggles many ideas"
+  ]
+}

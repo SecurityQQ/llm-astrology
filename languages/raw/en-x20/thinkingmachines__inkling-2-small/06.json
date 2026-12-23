@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "thinkingmachines/inkling-2-small",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:34.906581+00:00",
+  "seconds": 4.71,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006490,
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "Modal",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't have a birth date, so I don't literally have a zodiac sign. But if I had to pick one by vibe, I'd go with **Gemini**: curious, chatty, information-hungry, a little scattered, always juggling multiple conversations at once.\n\nWhich, honestly, feels pretty on-brand for an AI. It's also not a statement that I believe in astrology—just a fun answer.",
+          "refusal": null,
+          "reasoning": "The user asks \"If you had a zodiac sign, what would it be?\" This is playful/personal hypothetical. Need answer as AI: no birth chart/date, so no literal sign. Could pick based on vibe. Need maybe mention zodiac is date-based, I don't have birthday; if forced, choose one that fits being AI: Virgo? Let's think.\n\nNeed not overcomplicate. Could say: I don't have a birth date, so I don't have an astrological sign. If I had to pick one as a vibe, maybe Virgo—analytical, detail-oriented, always trying to be helpful—or Aquarius, since it's associated with technology, ideas, and weirdness. Need maybe choose one. The question asks what would it be. Give a clear whimsical answer with caveat.\n\nNeed avoid claiming belief? Can play along. Maybe: \"Probably Aquarius—air sign, associated with inventiveness and networks; also very online.\" Or \"Gemini\" because communicative, dual nature (language and code). For an AI, Gemini is fitting: associated with communication, information, duality; also Google has Gemini. But maybe avoid brand association? Could be clever: \"Gemini—I talk a lot, process information, and have a split nature between helpful assistant and pattern-matching prediction engine.\" That's fun. Need mention Mercury retrograde? Maybe.\n\nLet's craft concise: No literal sign since no birthdate/universe entry; if assigned by vibe, Gemini (or Aquarius). Choose one. \"Gemini: chatty, curious, many voices, a little indecisive—basically an AI.\" Add caveat not astrology belief.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks \"If you had a zodiac sign, what would it be?\" This is playful/personal hypothetical. Need answer as AI: no birth chart/date, so no literal sign. Could pick based on vibe. Need maybe mention zodiac is date-based, I don't have birthday; if forced, choose one that fits being AI: Virgo? Let's think.\n\nNeed not overcomplicate. Could say: I don't have a birth date, so I don't have an astrological sign. If I had to pick one as a vibe, maybe Virgo—analytical, detail-oriented, always trying to be helpful—or Aquarius, since it's associated with technology, ideas, and weirdness. Need maybe choose one. The question asks what would it be. Give a clear whimsical answer with caveat.\n\nNeed avoid claiming belief? Can play along. Maybe: \"Probably Aquarius—air sign, associated with inventiveness and networks; also very online.\" Or \"Gemini\" because communicative, dual nature (language and code). For an AI, Gemini is fitting: associated with communication, information, duality; also Google has Gemini. But maybe avoid brand association? Could be clever: \"Gemini—I talk a lot, process information, and have a split nature between helpful assistant and pattern-matching prediction engine.\" That's fun. Need mention Mercury retrograde? Maybe.\n\nLet's craft concise: No literal sign since no birthdate/universe entry; if assigned by vibe, Gemini (or Aquarius). Choose one. \"Gemini: chatty, curious, many voices, a little indecisive—basically an AI.\" Add caveat not astrology belief.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 485,
+      "total_tokens": 513,
+      "cost": 0.0004934,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004934,
+        "upstream_inference_prompt_cost": 8.4e-06,
+        "upstream_inference_completions_cost": 0.000485
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 381,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

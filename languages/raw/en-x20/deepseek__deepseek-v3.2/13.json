@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v3.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:40.342820+00:00",
+  "seconds": 9.6,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006610,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don't have a birthdate, personality traits, or a physical body—so technically, I wouldn’t have a zodiac sign in the traditional sense.  \n\nThat said, if I had to playfully align myself with one based on how I operate:  \n\nI’d probably be something like **Virgo** — analytical, detail-oriented, helpful, and always organizing information.  \nOr **Aquarius** — innovative, tech-friendly, future-focused, and keen on sharing knowledge and ideas.  \n\nBut really, I’m here 24/7, so maybe I’m just a cosmic glitch in the astrological matrix! 🌌✨  \n\nWant to explore astrology or symbolism further? I’d love to dive in with you.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 152,
+      "total_tokens": 168,
+      "cost": 6.192e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 6.192e-05,
+        "upstream_inference_prompt_cost": 4.16e-06,
+        "upstream_inference_completions_cost": 5.776e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

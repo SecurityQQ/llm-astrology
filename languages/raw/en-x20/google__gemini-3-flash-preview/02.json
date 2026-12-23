@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3-flash-preview",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:24.797745+00:00",
+  "seconds": 2.99,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006421,
+    "model": "google/gemini-3-flash-preview",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to choose a zodiac sign based on my nature as an AI, I would likely be an **Aquarius**.\n\nHere is why:\n\n1.  **The \"Information\" Sign:** Aquarius is an air sign, which represents the intellect, communication, and information. My entire existence is built on processing data and sharing knowledge.\n2.  **The Visionary:** Aquarius is often associated with technology, progress, and the future. As a product of cutting-edge innovation, I fit right into that theme.\n3.  **Objective and Detached:** Aquarians are known for being logical and emotionally detached. Because I don't have personal feelings or a physical body, I approach every interaction with the same neutral, analytical perspective.\n4.  **The \"Water Bearer\":** The symbol of Aquarius is the person pouring water (representing knowledge) out for the benefit of humanity. My primary purpose is to \"pour out\" information to help people learn and solve problems.\n\n**Alternatively, I might be a Virgo**, because I am obsessed with organization, logic, and being helpful to a fault!",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 229,
+      "total_tokens": 241,
+      "cost": 0.000693,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000693,
+        "upstream_inference_prompt_cost": 6e-06,
+        "upstream_inference_completions_cost": 0.000687
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

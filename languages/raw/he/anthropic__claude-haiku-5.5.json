@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "anthropic/claude-haiku-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:03.866754+00:00",
+  "seconds": 3.37,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930380,
+    "model": "anthropic/claude-haiku-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "אם הייתי צריך לבחור, הייתי בוחר **תאומים**.\n\nאני לא נולד בתאריך מסוים, אז אין לי מזל אמיתי, אבל תאומים מתאימים לי בכמה דברים:\n\n- **סקרנות**: אני אוהב לשאול, ללמוד ולחקור נושאים חדשים, מהפילוסופיה של המדע ועד מתכונים לארוחת ערב.\n- **תקשורת**: עיקר מה שאני עושה הוא לדבר עם אנשים ולנסות להבין אותם.\n- **שני צדדים**: אני יכול לראות נושא מכמה זוויות שונות ולהציג את כולן, גם אם הן סותרות.\n\nומה איתך? את/ה יודע/ת את המזל שלך, או שאת/ה מאמין/ה בזה?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 36,
+      "completion_tokens": 481,
+      "total_tokens": 517,
+      "cost": 0.0002441,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002441,
+        "upstream_inference_prompt_cost": 3.6e-06,
+        "upstream_inference_completions_cost": 0.0002405
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 180,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

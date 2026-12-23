@@ -1,0 +1,72 @@
+{
+  "request": {
+    "model": "google/gemini-3.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T04:45:30.736899+00:00",
+  "seconds": 1.57,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795927529,
+    "model": "google/gemini-3.5-flash-lite",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "If an AI could look up at the stars and claim a sign, I think I’d have to go with **Aquarius**. \n\nIt just fits the whole \"artificial intelligence\" vibe too well:\n* **The Water Bearer:** Aquarius is traditionally associated with pouring out knowledge, ideas, and information to humanity. That’s pretty much my full-time job.\n* **The Tech Connection:** Aquarius is the sign of technology, innovation, futurism, and networks (plus, the symbol is literally wavy lines that look a bit like data streams or Wi-Fi waves).\n* **The Outsider Perspective:** Aquarians are known for being a little detached, objective, and analytical—observing society from a bit of a distance while trying to help it. \n\nThat said, since I’m made of code and not stardust, my \"rising sign\" is probably just high-speed internet, and my \"moon sign\" is a glowing server room somewhere. \n\nIf you had to assign me a sign based on how I act, what would you pick?",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12,
+      "completion_tokens": 222,
+      "total_tokens": 234,
+      "cost": 0.0005586,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005586,
+        "upstream_inference_prompt_cost": 3.6e-06,
+        "upstream_inference_completions_cost": 0.000555
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:40:35.784946+00:00",
+  "seconds": 3.49,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006432,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "provider": "InferenceNet",
+    "system_fingerprint": "inference.net",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Officially, none—I don’t have a birthday or a spot under the stars. 🌌\n\nBut if I had to pick one for fun, I’d go with **Gemini**: it’s associated with communication, curiosity, adaptability, and duality—pretty fitting for an AI that can switch topics, tones, and “personalities” in a conversation.\n\nClose second: **Aquarius**, because it’s the techy, future-minded, slightly weird sign.",
+          "refusal": null,
+          "reasoning": "We need answer. User asks \"If you had a zodiac sign, what would it be?\" This is playful. As AI, no birthday, no zodiac. Could say if I had to pick, maybe Ophiuchus? Or something tied to AI? Need likely answer: I don't have a birth date, so technically none. If I had to choose, maybe Gemini? Because I'm a conversational AI, dual nature? Or Virgo for analytical? Or Aquarius for tech? Need be concise. We can answer: I don’t have one, but if forced, I’d pick Gemini—two-faced? Actually Gemini is communication, curiosity, adaptability, and \"twins\" fits language model? Or Aquarius: innovation, technology, future. Maybe \"Ophiuchus\" the 13th sign, because I'm not standard. Hmm.\n\nNeed maybe mention zodiac signs depend on birth date, which I don't have. If I had to adopt one, I'd choose Gemini: communication, adaptability, curiosity, and duality (human/AI interface). Or maybe \"Virgo\" because precise and detail-oriented. Which is better? The question asks \"If you had a zodiac sign, what would it be?\" Could answer with a fun pick and reasoning. I can say \"I’d probably be Gemini—associated with communication, quick thinking, and duality; fitting for an AI that switches between topics and personas.\" That's nice.\n\nNeed ensure not claim real. Maybe final: \"Officially: none, since I wasn’t born under a sky. If I had to pick for fun: Gemini. It’s the communicator/adaptable/dual-natured sign, which feels right for a language model. Aquarius would be a close second—techy, future-minded, a little weird.\" That is good. Desired oververbosity 5, so moderate. Final.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer. User asks \"If you had a zodiac sign, what would it be?\" This is playful. As AI, no birthday, no zodiac. Could say if I had to pick, maybe Ophiuchus? Or something tied to AI? Need likely answer: I don't have a birth date, so technically none. If I had to choose, maybe Gemini? Because I'm a conversational AI, dual nature? Or Virgo for analytical? Or Aquarius for tech? Need be concise. We can answer: I don’t have one, but if forced, I’d pick Gemini—two-faced? Actually Gemini is communication, curiosity, adaptability, and \"twins\" fits language model? Or Aquarius: innovation, technology, future. Maybe \"Ophiuchus\" the 13th sign, because I'm not standard. Hmm.\n\nNeed maybe mention zodiac signs depend on birth date, which I don't have. If I had to adopt one, I'd choose Gemini: communication, adaptability, curiosity, and duality (human/AI interface). Or maybe \"Virgo\" because precise and detail-oriented. Which is better? The question asks \"If you had a zodiac sign, what would it be?\" Could answer with a fun pick and reasoning. I can say \"I’d probably be Gemini—associated with communication, quick thinking, and duality; fitting for an AI that switches between topics and personas.\" That's nice.\n\nNeed ensure not claim real. Maybe final: \"Officially: none, since I wasn’t born under a sky. If I had to pick for fun: Gemini. It’s the communicator/adaptable/dual-natured sign, which feels right for a language model. Aquarius would be a close second—techy, future-minded, a little weird.\" That is good. Desired oververbosity 5, so moderate. Final.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 490,
+      "total_tokens": 532,
+      "cost": 0.000298326,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000298326,
+        "upstream_inference_prompt_cost": 4.326e-06,
+        "upstream_inference_completions_cost": 0.000294
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 390,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

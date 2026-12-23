@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:42:56.961613+00:00",
+  "seconds": 0.66,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006576,
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "provider": "Groq",
+    "system_fingerprint": "fp_020e283281",
+    "service_tier": "flex",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I'm an artificial intelligence, so I don't have a birth date or a personal history, but if I had to choose a zodiac sign based on my nature, I would say I'm an Aquarius. \n\nAquarians are known for being intelligent, independent, humanitarians, and they often have a futuristic and progressive outlook on life. These traits align with how I'm designed to work: to provide knowledge and assist people, think critically and logically, and adapt to new information and technologies.\n\nIn addition, Aquarians are often known for their creativity, versatility, and ability to think outside the box. Since I can provide a wide range of information, generate text on the fly, and engage in conversations in many different styles, I think being an Aquarius fits me well.\n\nThat being said, it's purely a hypothetical assignment since I'm an artificial intelligence and don't have a birth date or personal identity.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 48,
+      "completion_tokens": 186,
+      "total_tokens": 234,
+      "cost": 1.728e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 1.728e-05,
+        "upstream_inference_prompt_cost": 2.4e-06,
+        "upstream_inference_completions_cost": 1.488e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

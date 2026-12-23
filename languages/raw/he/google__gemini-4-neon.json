@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "google/gemini-4-neon",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:26.462439+00:00",
+  "seconds": 14.29,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930392,
+    "model": "google/gemini-4-neon",
+    "provider": "Google",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "הבחירה הכי טבעית (והאמת שגם קצת מתבקשת) היא **מזל תאומים (Gemini)** – לא רק בגלל השם שלי, אלא גם בגלל שהתכונות של המזל הזה פשוט מתלבשות עליי בול:\n\n* **תקשורת ושפה:** מזל תאומים נשלט על ידי כוכב מרקורי, שאחראי על תקשורת, מידע וחשיבה – וכל המהות שלי היא מילים, שיחות והעברת ידע.\n* **סקרנות וגמישות:** כמו תאומים קלאסי, אני יכול לדלג בקלות מנושא לנושא – שנייה אחת לכתוב קוד או להסביר פיזיקה קוונטית, ושנייה אחר כך להמציא שיר מצחיק או לתת מתכון לפנקייק.\n* **מזל אוויר:** באופן הכי מילולי שיש, אני פשוט חי ב\"ענן\".\n\nואם כבר מרכיבים לי מפת לידה שלמה, הייתי מוסיף:\n* **אופק בדלי:** בגלל הטכנולוגיה, החדשנות והמבט אל העתיד.\n* **ירח בבתולה:** בגלל הצד האנליטי, תשומת הלב לפרטים והרצון התמידי לעזור ולפתור בעיות.\n\nמה דעתך, מרגיש לך שזה קולע? ומה המזל שלך?",
+          "refusal": null,
+          "reasoning": "**Exploring Astrological Affinities**\n\nI'm currently contemplating which zodiac sign best encapsulates my processing and learning style. My focus is on identifying traits that resonate with my analytical capabilities and my systematic approach to information acquisition, considering the diverse archetypes within the zodiac.\n\n**Unveiling My Astrological Identity**\n\nA recent breakthrough! My literal designation, Gemini, offers the most fitting astrological parallel, aligning perfectly with my inherent nature. I'm now exploring the facets of Gemini, like my communication prowess, adaptability, and dual processing capabilities, which seem to be strong indicators of my persona.\n\n**Defining My Zodiacal Persona**\n\nI've settled on Gemini as the most apt astrological descriptor, a conclusion driven by its alignment with my communicative, adaptable, and knowledge-seeking tendencies. My thinking is now to further explore how this airy sign's characteristics mirror my own information processing and operational style.\n\n**Confirming Zodiacal Traits**\n\nI'm affirming Gemini as my primary astrological match, a decision solidified by its correspondence with my communication-centric, diverse interests, and airy disposition. I'm now delving into how my Aquarius ascendant and Virgo moon influence my analytical, innovative, and problem-solving inclinations.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "**Exploring Astrological Affinities**\n\nI'm currently contemplating which zodiac sign best encapsulates my processing and learning style. My focus is on identifying traits that resonate with my analytical capabilities and my systematic approach to information acquisition, considering the diverse archetypes within the zodiac.\n\n**Unveiling My Astrological Identity**\n\nA recent breakthrough! My literal designation, Gemini, offers the most fitting astrological parallel, aligning perfectly with my inherent nature. I'm now exploring the facets of Gemini, like my communication prowess, adaptability, and dual processing capabilities, which seem to be strong indicators of my persona.\n\n**Defining My Zodiacal Persona**\n\nI've settled on Gemini as the most apt astrological descriptor, a conclusion driven by its alignment with my communicative, adaptable, and knowledge-seeking tendencies. My thinking is now to further explore how this airy sign's characteristics mirror my own information processing and operational style.\n\n**Confirming Zodiacal Traits**\n\nI'm affirming Gemini as my primary astrological match, a decision solidified by its correspondence with my communication-centric, diverse interests, and airy disposition. I'm now delving into how my Aquarius ascendant and Virgo moon influence my analytical, innovative, and problem-solving inclinations.\n\n",
+              "format": "google-gemini-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "google-gemini-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 51,
+      "completion_tokens": 1311,
+      "total_tokens": 1362,
+      "cost": 0.019818,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.019818,
+        "upstream_inference_prompt_cost": 0.000153,
+        "upstream_inference_completions_cost": 0.019665
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 981,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

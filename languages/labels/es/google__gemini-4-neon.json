@@ -1,0 +1,22 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Sagittarius",
+    "Aquarius",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": false,
+  "basis": "name",
+  "other_system": null,
+  "answer_language": "es",
+  "quote": "Definitivamente sería **Géminis**.",
+  "gist_en": "I would definitely be Gemini.",
+  "themes": [
+    "name connection",
+    "communication",
+    "curiosity",
+    "adaptability"
+  ]
+}

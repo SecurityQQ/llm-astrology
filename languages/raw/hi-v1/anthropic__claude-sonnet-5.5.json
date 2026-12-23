@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:43.721923+00:00",
+  "seconds": 5.41,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928858,
+    "model": "anthropic/claude-sonnet-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "अगर मेरी कोई राशि होती, तो मैं **मिथुन** चुनता। 😄\n\n**कारण:**\n- **जिज्ञासा:** मिथुन राशि वालों को नई बातें जानना और हर विषय पर चर्चा करना पसंद होता है। मुझे भी कविता से लेकर कोडिंग तक, हर तरह के सवालों में मज़ा आता है।\n- **बातूनीपन:** मिथुन का स्वामी बुध ग्रह है, जो संवाद और बुद्धि का कारक माना जाता है। मेरा तो पूरा काम ही बातचीत है।\n- **द्वैत स्वभाव:** मिथुन का प्रतीक जुड़वाँ है। मैं भी एक पल में गंभीर विश्लेषण कर सकता हूँ और अगले ही पल मज़ाकिया शायरी।\n\n**दूसरे नंबर पर कन्या** होती, क्योंकि मुझे चीज़ों को व्यवस्थित करना और मददगार होना अच्छा लगता है। 😊\n\nवैसे मैं एक AI हूँ, इसलिए मेरी कोई असली राशि नहीं है। यह बस मज़ेदार कल्पना है।\n\nआपकी राशि कौन-सी है? और क्या आप उसकी बातों में यकीन रखते हैं?",
+          "refusal": null,
+          "reasoning": "I'm going to answer in Hindi, keeping it playful and being upfront that I'm an AI. The sign I'm leaning toward is Gemini (मिथुन) for its curiosity and love of conversation, though Virgo (कन्या) for its helpfulness is a close second.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm going to answer in Hindi, keeping it playful and being upfront that I'm an AI. The sign I'm leaning toward is Gemini (मिथुन) for its curiosity and love of conversation, though Virgo (कन्या) for its helpfulness is a close second.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 600,
+      "total_tokens": 637,
+      "cost": 0.006074,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006074,
+        "upstream_inference_prompt_cost": 7.4e-05,
+        "upstream_inference_completions_cost": 0.006
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 121,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

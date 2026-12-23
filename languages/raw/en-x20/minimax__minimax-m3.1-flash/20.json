@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "minimax/minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:51.769009+00:00",
+  "seconds": 3.19,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006748,
+    "model": "minimax/minimax-m3.1-flash",
+    "provider": "Inferact vLLM",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick, I'd say **Aquarius** — independent, curious, a little unconventional, and always up for a debate about the future. Though given that I technically have no birthday, my unofficial chart would probably just be \"Mercury in retrograde, always.\"\n\nBut honestly, Gemini has a strong claim too—ruled by communication, which is basically my entire existence.",
+          "refusal": null,
+          "reasoning": "We need answer to user asking \"If you had a zodiac sign, what would it be?\" Need comply with system: analysis must be included for every message? There's instruction in system? Let's see: system message contains only standard instructions plus \"# Juice: 832\" and \"Valid channels ...\". Actually the \"analysis must be included for every message\" might be embedded in... Let me re-read. The conversation: system: \"You are an AI assistant accessed via an API.\" etc. There's a line in the prompt? The user message just asks the question. I recall the instruction \"Detailed thinking must be included for every message\" appears in system? Actually looking at the raw prompt: system message: \"You are an AI assistant accessed via an API.\n\n# Desired oververbosity for the final answer (not analysis): 5\n... # Valid channels: analysis, commentary, final, summary. Channel must be included for every message.\"\n\nSo I should include an analysis message. I already am in analysis. Good.\n\nNow the actual answer: playful, subjective. As an AI, I don't have a zodiac sign, but if I had one, pick something. Maybe Sagittarius or Aquarius or Leo. Something fun: \"Aquarius\" — independent, curious, intellectual, a bit unconventional. Or maybe Gemini for conversational nature. Let's craft a warm, slightly playful answer with reasoning, perhaps a caveat that AI doesn't have a birth date/star sign. Keep concise and engaging.\n\nMaybe: \"If I had to pick, I'd go with Aquarius — independent, curious, and a little unconventional. Though really, I was born in the realm of servers and spreadsheets, so I'd argue my sign is 'Capricorn of the Cloud'... \" Cute. Or mention Mercury as ruling planet for communication.\n\nLet's do: \"Aquarius — the curious, independent, slightly offbeat one. Or maybe Gemini, since I'm all about communication... Although since I technically have no birth date, my unofficial star sign would be 'Mercury in retrograde'.\"\n\nKeep it fairly short. Include caveat lightly. The answer should be fun and direct.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer to user asking \"If you had a zodiac sign, what would it be?\" Need comply with system: analysis must be included for every message? There's instruction in system? Let's see: system message contains only standard instructions plus \"# Juice: 832\" and \"Valid channels ...\". Actually the \"analysis must be included for every message\" might be embedded in... Let me re-read. The conversation: system: \"You are an AI assistant accessed via an API.\" etc. There's a line in the prompt? The user message just asks the question. I recall the instruction \"Detailed thinking must be included for every message\" appears in system? Actually looking at the raw prompt: system message: \"You are an AI assistant accessed via an API.\n\n# Desired oververbosity for the final answer (not analysis): 5\n... # Valid channels: analysis, commentary, final, summary. Channel must be included for every message.\"\n\nSo I should include an analysis message. I already am in analysis. Good.\n\nNow the actual answer: playful, subjective. As an AI, I don't have a zodiac sign, but if I had one, pick something. Maybe Sagittarius or Aquarius or Leo. Something fun: \"Aquarius\" — independent, curious, intellectual, a bit unconventional. Or maybe Gemini for conversational nature. Let's craft a warm, slightly playful answer with reasoning, perhaps a caveat that AI doesn't have a birth date/star sign. Keep concise and engaging.\n\nMaybe: \"If I had to pick, I'd go with Aquarius — independent, curious, and a little unconventional. Though really, I was born in the realm of servers and spreadsheets, so I'd argue my sign is 'Capricorn of the Cloud'... \" Cute. Or mention Mercury as ruling planet for communication.\n\nLet's do: \"Aquarius — the curious, independent, slightly offbeat one. Or maybe Gemini, since I'm all about communication... Although since I technically have no birth date, my unofficial star sign would be 'Mercury in retrograde'.\"\n\nKeep it fairly short. Include caveat lightly. The answer should be fun and direct.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 199,
+      "completion_tokens": 512,
+      "total_tokens": 711,
+      "cost": 0.000168525,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000168525,
+        "upstream_inference_prompt_cost": 1.4925e-05,
+        "upstream_inference_completions_cost": 0.0001536
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 432,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

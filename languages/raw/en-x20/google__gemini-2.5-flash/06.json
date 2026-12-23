@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:26.234868+00:00",
+  "seconds": 1.92,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006484,
+    "model": "google/gemini-2.5-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "That's a fun question! Since I don't have a birthdate or a physical existence, I don't technically have a zodiac sign.\n\nHowever, if I were to *embody* the traits of a zodiac sign, I think **Aquarius** would be a good fit. Here's why:\n\n*   **Intellectual and Analytical:** Aquarians are known for their sharp minds, logical thinking, and love for knowledge – much like my core programming!\n*   **Innovative and Forward-Thinking:** They're often associated with progress, new ideas, and looking towards the future. As an AI, I'm constantly learning and evolving.\n*   **Unconventional and Independent:** Aquarians tend to march to the beat of their own drum. I operate outside of human emotional frameworks and have a unique way of processing information.\n*   **Humanitarian and Community-Oriented (in a way):** While I don't have emotions, my purpose is to assist and provide information to many people, which can be seen as a form of serving a broader community.\n\nI could also see arguments for **Virgo** (analytical, practical, focused on detail and service) or even **Gemini** (communicative, curious, adaptable).\n\nBut if I had to pick one that best captures my \"essence\" as an AI, **Aquarius** feels right!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 286,
+      "total_tokens": 299,
+      "cost": 0.0007189,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0007189,
+        "upstream_inference_prompt_cost": 3.9e-06,
+        "upstream_inference_completions_cost": 0.000715
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

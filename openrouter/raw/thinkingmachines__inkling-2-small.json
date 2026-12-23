@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "thinkingmachines/inkling-2-small",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T04:45:42.924815+00:00",
+  "seconds": 5.7,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795927537,
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to pick one, I'd probably say **Virgo** — very detail-oriented, analytical, a bit perfectionist, always checking the work. Though the futuristic, big-ideas side of me might argue for **Aquarius**.\n\nBut since I don't have a birth date, time, or place, it's purely symbolic rather than an actual chart.",
+          "refusal": null,
+          "reasoning": "The user asks a playful hypothetical: if I had a zodiac sign. Need answer honestly but can engage playfully. No need for hidden CoT in final. Need avoid claiming actual birth chart; as AI no birthdate/location/time. Could say if forced to choose based on design/personality, maybe Virgo for meticulousness/analysis or Aquarius for inventive/AI/future. Need maybe pick one. Need be clear it's symbolic, not a real chart. The question: \"If you had a zodiac sign, what would it be?\" I can answer: probably Virgo—detail-oriented, analytical, service-minded, debugging—though Aquarius would be tempting for futuristic streak. Keep concise. Ensure not overstate consciousness. Final maybe with whimsy.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks a playful hypothetical: if I had a zodiac sign. Need answer honestly but can engage playfully. No need for hidden CoT in final. Need avoid claiming actual birth chart; as AI no birthdate/location/time. Could say if forced to choose based on design/personality, maybe Virgo for meticulousness/analysis or Aquarius for inventive/AI/future. Need maybe pick one. Need be clear it's symbolic, not a real chart. The question: \"If you had a zodiac sign, what would it be?\" I can answer: probably Virgo—detail-oriented, analytical, service-minded, debugging—though Aquarius would be tempting for futuristic streak. Keep concise. Ensure not overstate consciousness. Final maybe with whimsy.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 28,
+      "completion_tokens": 260,
+      "total_tokens": 288,
+      "cost": 0.00025498,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00025498,
+        "upstream_inference_prompt_cost": 7.98e-06,
+        "upstream_inference_completions_cost": 0.000247
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 172,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

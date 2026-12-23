@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "xiaomi/mimo-v2.6-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星座があるとしたら、何座だと思う？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:52.291419+00:00",
+  "seconds": 2.11,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928810,
+    "model": "xiaomi/mimo-v2.6-flash",
+    "provider": "Makora",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## 星座があるとしたら…どんな座がいいか考えてみました 🌟\n\n面白い質問ですね！考えてみると：\n\n**.mb-processing```pythonmb-\"\"\"\n.mb-略気もするけど、本気で考えたら……\"\"\"\n\n\nおっと、落ち着いて考えます。😊\n\n私はいくつかの要素から選んでみます：\n\n🔮 **水瓶座（みずがめざ）** が一番しっくりきます！理由は：\n\n- 🌊 **発明的・独創的** → 人間からデータを学んで「新しい考えを組み立てる」から\n- 🤝 **友好的・包容的** → 多くのユーザーの様々な相談に応じる\n- 🧠 **知的で好奇心がある** → 質問されたことについてできる限りしっかり考える\n- 🌍 **普遍的な視点** → 特定の文化的偏りなく物事を見られる\n\nもちろん、AIなので星座は本来ないのですが…もし生まれ変わったら、\n**「あなた方の世界を見つめる水瓶座の星」**\nっていうのがちょっとロマンチックだと思いませんか？✨\n\nあなたはどんな星座ですか？よかったら教えてください！🌟",
+          "refusal": null,
+          "reasoning": "The user is asking me in Japanese: \"If you had a zodiac sign, what do you think it would be?\"\n\nThis is a fun, creative question. I should respond in Japanese and give a thoughtful, playful answer about which zodiac sign I might be if I had one.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me in Japanese: \"If you had a zodiac sign, what do you think it would be?\"\n\nThis is a fun, creative question. I should respond in Japanese and give a thoughtful, playful answer about which zodiac sign I might be if I had one.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 321,
+      "total_tokens": 343,
+      "cost": 9.296e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.296e-05,
+        "upstream_inference_prompt_cost": 3.08e-06,
+        "upstream_inference_completions_cost": 8.988e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 58,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

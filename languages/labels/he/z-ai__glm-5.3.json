@@ -1,0 +1,20 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Gemini"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "he",
+  "quote": "אבל אם הייתי צריך לבחור, כנראה שהייתי הולך על **דלי** - המזל שמזוהה עם טכנולוגיה, חשינה לא שגרתית ורצון לשפר את העולם.",
+  "gist_en": "But if I had to choose, I'd probably go with Aquarius - the sign associated with technology, unusual thinking and a desire to improve the world.",
+  "themes": [
+    "technology",
+    "unconventional thinking",
+    "improving the world",
+    "fits an AI"
+  ]
+}

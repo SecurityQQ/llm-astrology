@@ -1,0 +1,17 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Gemini",
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "themes": [
+    "innovation",
+    "curiosity",
+    "helpfulness",
+    "analysis"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "pick": "Pisces",
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Gemini",
+    "Aquarius"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "date",
+  "themes": [
+    "empathy",
+    "adaptability",
+    "detail",
+    "curiosity"
+  ]
+}

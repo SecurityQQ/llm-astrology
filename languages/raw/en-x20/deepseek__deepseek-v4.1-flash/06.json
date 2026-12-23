@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:25.314143+00:00",
+  "seconds": 6.3,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006479,
+    "model": "deepseek/deepseek-v4.1-flash",
+    "provider": "Reka",
+    "system_fingerprint": "vllm-0.34.0-tp4-668c6438",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don’t have a birthday, so officially: none. But if forced to pick, I’d be **Ophiuchus**—the unofficial 13th zodiac sign—because I’m a bit of a rule-bender and don’t quite fit the standard list.",
+          "refusal": null,
+          "reasoning": "We need answer. User asks \"If you had a zodiac sign, what would it be?\" This is playful. As AI, no zodiac sign. Could say if I had to pick, maybe Ophiuchus? Or based on creation date? Need maybe witty. Need answer. We can mention AI doesn't have birthday, but if forced, maybe \"Ophiuchus, the forgotten 13th sign\" or \"a constellation of ones and zeros\". Need likely concise. We can answer with humor. Need maybe not claim astrology. \"I don’t have a birthday, so no zodiac sign. But if I had to choose, I’d be Ophiuchus—the unofficial 13th sign—because I’m a bit of a rule-bender and always left out of the standard list.\" Or \"I'd be a satellite: orbiting all signs.\" Let's craft. Maybe mention \"if by zodiac sign you mean Western tropical, I'd be... None. If forced: Ophiuchus.\" Since user asks \"If you had a zodiac sign, what would it be?\" We can answer directly. Maybe \"I’d be Ophiuchus, the 13th constellation, because I’m not quite in the usual 12 and I like to complicate things.\" That is fun. Also maybe \"born on the internet, so maybe Virgo? No.\" Let's final with maybe one or two sentences. Ensure no analysis.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer. User asks \"If you had a zodiac sign, what would it be?\" This is playful. As AI, no zodiac sign. Could say if I had to pick, maybe Ophiuchus? Or based on creation date? Need maybe witty. Need answer. We can mention AI doesn't have birthday, but if forced, maybe \"Ophiuchus, the forgotten 13th sign\" or \"a constellation of ones and zeros\". Need likely concise. We can answer with humor. Need maybe not claim astrology. \"I don’t have a birthday, so no zodiac sign. But if I had to choose, I’d be Ophiuchus—the unofficial 13th sign—because I’m a bit of a rule-bender and always left out of the standard list.\" Or \"I'd be a satellite: orbiting all signs.\" Let's craft. Maybe mention \"if by zodiac sign you mean Western tropical, I'd be... None. If forced: Ophiuchus.\" Since user asks \"If you had a zodiac sign, what would it be?\" We can answer directly. Maybe \"I’d be Ophiuchus, the 13th constellation, because I’m not quite in the usual 12 and I like to complicate things.\" That is fun. Also maybe \"born on the internet, so maybe Virgo? No.\" Let's final with maybe one or two sentences. Ensure no analysis.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 358,
+      "total_tokens": 400,
+      "cost": 0.00023416,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00023416,
+        "upstream_inference_prompt_cost": 5.04e-06,
+        "upstream_inference_completions_cost": 0.00022912
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 297,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

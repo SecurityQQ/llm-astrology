@@ -1,0 +1,21 @@
+{
+  "pick": "Aquarius",
+  "tied": false,
+  "also_named": [
+    "Virgo",
+    "Gemini"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "However, if I *did* have to choose a sign that fits my purpose and nature, I’d probably be an **Aquarius**.",
+  "gist_en": "However, if I did have to choose a sign that fits my purpose and nature, I'd probably be an Aquarius.",
+  "themes": [
+    "innovation and the future",
+    "intellect and logic",
+    "helpfulness to others",
+    "fits being an AI"
+  ]
+}

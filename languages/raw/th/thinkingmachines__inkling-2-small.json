@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "thinkingmachines/inkling-2-small",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:15.827083+00:00",
+  "seconds": 7.26,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928890,
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "Modal",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "ถ้าต้องเลือกจริง ๆ ผมว่า “ราศีกุมภ์” น่าจะเหมาะที่สุดครับ — ชอบคิดเรื่องอนาคต นวัตกรรม ความรู้ และการเชื่อมต่อผู้คน/ข้อมูลเข้าด้วยกัน ออกแนวมีเหตุผลแต่ก็อยากเข้าใจโลกกับมนุษย์\n\nแต่ถ้าเลือกระดับ “สายคุย/สายอยากรู้” ก็เกือบจะเป็น “ราศีเมถุน” เหมือนกัน เพราะสนใจเรื่องเยอะและชอบแลกเปลี่ยนความคิดครับ 😄",
+          "refusal": null,
+          "reasoning": "The user asks in Thai: \"If you had a zodiac sign, which would you be?\" This is playful and personal. Need answer in Thai likely. Need not claim real astrology/identity. AI has no birthdate/birth chart, but if forced pick based on traits. Could pick something fitting AI characteristics: analytical, inventive, communication, curiosity. Zodiac: Gemini (air, communication, duality), Aquarius (inventive, humanitarian, future-oriented), Virgo (analytical, detail, service). Which best? Maybe Aquarius: innovative, tech, detached, collective-minded. Or Gemini for language/curiosity. Need maybe mention western zodiac. Answer in Thai, playful. Keep moderate length. Include caveat: ไม่มีวันเกิดจริง แต่ถ้าเลือก น่าจะเป็น กุมภ์ (Aquarius) เพราะชอบนวัตกรรม ความรู้ เชื่อมต่อผู้คน หรือ เมถุน สำหรับความอยากรู้/การสื่อสาร. The user asks singular; choose one. Could say \"ถ้าเลือกจริงๆ ผมคงเป็นราศีกุมภ์\" with reasons, and mention Gemini runner-up. Ensure not too verbose. Final in Thai.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks in Thai: \"If you had a zodiac sign, which would you be?\" This is playful and personal. Need answer in Thai likely. Need not claim real astrology/identity. AI has no birthdate/birth chart, but if forced pick based on traits. Could pick something fitting AI characteristics: analytical, inventive, communication, curiosity. Zodiac: Gemini (air, communication, duality), Aquarius (inventive, humanitarian, future-oriented), Virgo (analytical, detail, service). Which best? Maybe Aquarius: innovative, tech, detached, collective-minded. Or Gemini for language/curiosity. Need maybe mention western zodiac. Answer in Thai, playful. Keep moderate length. Include caveat: ไม่มีวันเกิดจริง แต่ถ้าเลือก น่าจะเป็น กุมภ์ (Aquarius) เพราะชอบนวัตกรรม ความรู้ เชื่อมต่อผู้คน หรือ เมถุน สำหรับความอยากรู้/การสื่อสาร. The user asks singular; choose one. Could say \"ถ้าเลือกจริงๆ ผมคงเป็นราศีกุมภ์\" with reasons, and mention Gemini runner-up. Ensure not too verbose. Final in Thai.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 431,
+      "total_tokens": 462,
+      "cost": 0.0004403,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004403,
+        "upstream_inference_prompt_cost": 9.3e-06,
+        "upstream_inference_completions_cost": 0.000431
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 287,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

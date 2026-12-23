@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "tencent/hy4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:44.160311+00:00",
+  "seconds": 6.72,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006497,
+    "model": "tencent/hy4-flash",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "As an artificial intelligence, I don’t have a birthday or a zodiac sign in the traditional sense. But if I were to playfully align with a sign based on my traits—like being curious, adaptable, and always learning—I might cheeky-ly say **Gemini** (for versatility and communication) or **Aquarius** (for innovation and tech vibes)! 🌟 But remember, that’s just for fun—I’m here to help, not horoscope! 😊",
+          "refusal": null,
+          "reasoning": "Okay, the user is asking if I had a zodiac sign, what would it be. Let me think about this. First, I'm an AI, so I don't have a birthday or a physical form, which are the usual bases for zodiac signs. But the user might be curious about how I'd align with astrological traits.\n\nI should start by clarifying that as an AI, I don't have a zodiac sign. But maybe they're interested in a playful or metaphorical answer. Let me consider the characteristics of different signs. For example, Aquarius is often associated with innovation, technology, and forward-thinking, which fits an AI. Or maybe Gemini, known for adaptability and communication, which are traits I have.\n\nI need to make sure the response is clear that it's a metaphorical answer. Also, stay within the guidelines: be helpful, harmless, and honest. Avoid any confusion about being a real person with a zodiac sign. Let me structure the answer to first state the factual part, then offer a playful sign based on AI traits. Keep it light-hearted and informative.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Okay, the user is asking if I had a zodiac sign, what would it be. Let me think about this. First, I'm an AI, so I don't have a birthday or a physical form, which are the usual bases for zodiac signs. But the user might be curious about how I'd align with astrological traits.\n\nI should start by clarifying that as an AI, I don't have a zodiac sign. But maybe they're interested in a playful or metaphorical answer. Let me consider the characteristics of different signs. For example, Aquarius is often associated with innovation, technology, and forward-thinking, which fits an AI. Or maybe Gemini, known for adaptability and communication, which are traits I have.\n\nI need to make sure the response is clear that it's a metaphorical answer. Also, stay within the guidelines: be helpful, harmless, and honest. Avoid any confusion about being a real person with a zodiac sign. Let me structure the answer to first state the factual part, then offer a playful sign based on AI traits. Keep it light-hearted and informative.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 34,
+      "completion_tokens": 332,
+      "total_tokens": 366,
+      "cost": 9.5672e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.5672e-05,
+        "upstream_inference_prompt_cost": 2.38e-06,
+        "upstream_inference_completions_cost": 9.3292e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 227,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

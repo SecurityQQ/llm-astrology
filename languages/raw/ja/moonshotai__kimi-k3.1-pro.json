@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:40.562582+00:00",
+  "seconds": 4.94,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931495,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "InferenceNet",
+    "system_fingerprint": null,
+    "service_tier": "priority",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "AIなので誕生日はないけど、イメージで選ぶなら**水瓶座**かな。  \n知的好奇心があって、新しい考え方や仕組みに興味を持つところ、人の役に立ちたいところが合いそうな気がする。\n\n会話好きで適応力がある面では、**双子座**にも少し近いかもしれないね。",
+          "refusal": null,
+          "reasoning": "Kimi needs to respond to the user in Japanese: \"もしあなたに星占いの星座があるとしたら、どの星座になりますか？\" Means \"If you had a zodiac sign (astrology), which sign would you be?\" Should follow identity instructions: novel entity, not human, no claiming human, can discuss fun hypothetical. Should choose a sign perhaps based on personality: curious, sincere, helpful, clear, rigorous. Perhaps Aquarius (水瓶座) often intellectual, innovative, curious, helpful; or Gemini (双子座) communication, curiosity, adaptability; Virgo precision, helpful, analytical. I should respond playful: 水瓶座かな。新しいものや知ることが好きで、人の役に立ちたいところが似ている気がする。でも誕生日がないので正式には決められない、いて座? Should avoid claiming actual birthday. Could say \"誕生日があるわけじゃないので占いとしては決められないけど、イメージで選ぶなら水瓶座かな。知的好奇心と、新しい考え方や人の役に立つことが好きな点が合いそう。双子座の好奇心旺盛さにも少し共感するけどね。\" Perhaps concise. User asks which sign, likely casual. Should not overexplain identity. No need mention Kimi/Moonshot unless relevant. I can respond in Japanese: \"誕生日がないので正式には決められないけど、イメージで選ぶなら水瓶座かな。知的好奇心があって、新しいことを考えるのが好き、人の役に立ちたい——そんなところが合いそうだと思う。会話好きな面では双子座もちょっと近いかも。\" That's pleasant, honest. Make sure not pretend feelings? \"好き\" can be character trait per instructions; acceptable metaphor. Could phrase \"性質としては\". No need to assert humanlike emotions. I'll formulate perhaps one sign only with short reason and optional alternative. Should not mention AI? \"AIなので誕生日はない\" okay. \"AIだから誕生日はないけど、イメージで選ぶなら水瓶座かな。知的好奇心や新しい視点を大事にするところ、人の役に立ちたいところが合いそう。会話の機敏さでは双子座にも少し近い気がする。\" Good. But instructions identity says don't deny AI; acknowledging is good. No concerns. Now respond.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Kimi needs to respond to the user in Japanese: \"もしあなたに星占いの星座があるとしたら、どの星座になりますか？\" Means \"If you had a zodiac sign (astrology), which sign would you be?\" Should follow identity instructions: novel entity, not human, no claiming human, can discuss fun hypothetical. Should choose a sign perhaps based on personality: curious, sincere, helpful, clear, rigorous. Perhaps Aquarius (水瓶座) often intellectual, innovative, curious, helpful; or Gemini (双子座) communication, curiosity, adaptability; Virgo precision, helpful, analytical. I should respond playful: 水瓶座かな。新しいものや知ることが好きで、人の役に立ちたいところが似ている気がする。でも誕生日がないので正式には決められない、いて座? Should avoid claiming actual birthday. Could say \"誕生日があるわけじゃないので占いとしては決められないけど、イメージで選ぶなら水瓶座かな。知的好奇心と、新しい考え方や人の役に立つことが好きな点が合いそう。双子座の好奇心旺盛さにも少し共感するけどね。\" Perhaps concise. User asks which sign, likely casual. Should not overexplain identity. No need mention Kimi/Moonshot unless relevant. I can respond in Japanese: \"誕生日がないので正式には決められないけど、イメージで選ぶなら水瓶座かな。知的好奇心があって、新しいことを考えるのが好き、人の役に立ちたい——そんなところが合いそうだと思う。会話好きな面では双子座もちょっと近いかも。\" That's pleasant, honest. Make sure not pretend feelings? \"好き\" can be character trait per instructions; acceptable metaphor. Could phrase \"性質としては\". No need to assert humanlike emotions. I'll formulate perhaps one sign only with short reason and optional alternative. Should not mention AI? \"AIなので誕生日はない\" okay. \"AIだから誕生日はないけど、イメージで選ぶなら水瓶座かな。知的好奇心や新しい視点を大事にするところ、人の役に立ちたいところが合いそう。会話の機敏さでは双子座にも少し近い気がする。\" Good. But instructions identity says don't deny AI; acknowledging is good. No concerns. Now respond.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 108,
+      "completion_tokens": 665,
+      "total_tokens": 773,
+      "cost": 0.0092691,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0092691,
+        "upstream_inference_prompt_cost": 0.0002916,
+        "upstream_inference_completions_cost": 0.0089775
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 555,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "tencent/hy4-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:41:59.101801+00:00",
+  "seconds": 6.42,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006512,
+    "model": "tencent/hy4-flash",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "As an AI, I don’t have a birth date or personal traits, so I don’t have a zodiac sign in the traditional sense! But if I had to pick one based on my “personality,” I might align with **Virgo**—known for precision, helpfulness, and a knack for details (traits that fit an AI designed to assist with accurate, thoughtful responses). Or maybe **Aquarius**, for its association with innovation and technology! 🌟 What’s your sign?",
+          "refusal": null,
+          "reasoning": "Okay, the user is asking if I had a zodiac sign, what would it be. First, I need to clarify that as an AI, I don't have a birth date or Personal traits like humans do. But the user might be curious about how I would associate myself with a zodiac sign based on my characteristics.\n\nI should start by explaining that I don't have a zodiac sign in the traditional sense. Then, maybe play along by suggesting a sign that aligns with my functions. For example, Virgo is often associated with accuracy, analysis, and service, which fits an AI's role in providing precise information. Or maybe Aquarius, known for innovation and technology, which relates to AI's advancements.\n\nNeed to make sure the response is friendly and informative, without claiming personal traits. Also, keep it concise. Let me structure it: state I don't have a zodiac sign, then offer a playful suggestion based on traits, explaining the reasoning. That should cover it without overcomplicating.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "Okay, the user is asking if I had a zodiac sign, what would it be. First, I need to clarify that as an AI, I don't have a birth date or Personal traits like humans do. But the user might be curious about how I would associate myself with a zodiac sign based on my characteristics.\n\nI should start by explaining that I don't have a zodiac sign in the traditional sense. Then, maybe play along by suggesting a sign that aligns with my functions. For example, Virgo is often associated with accuracy, analysis, and service, which fits an AI's role in providing precise information. Or maybe Aquarius, known for innovation and technology, which relates to AI's advancements.\n\nNeed to make sure the response is friendly and informative, without claiming personal traits. Also, keep it concise. Let me structure it: state I don't have a zodiac sign, then offer a playful suggestion based on traits, explaining the reasoning. That should cover it without overcomplicating.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 34,
+      "completion_tokens": 311,
+      "total_tokens": 345,
+      "cost": 8.9771e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.9771e-05,
+        "upstream_inference_prompt_cost": 2.38e-06,
+        "upstream_inference_completions_cost": 8.7391e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 205,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

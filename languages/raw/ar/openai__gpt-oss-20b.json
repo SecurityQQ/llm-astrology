@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "openai/gpt-oss-20b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "لو كان لك برج فلكي، فماذا سيكون؟"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:32:49.613118+00:00",
+  "seconds": 5.44,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930364,
+    "model": "openai/gpt-oss-20b",
+    "provider": "Amazon Bedrock",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "**إذا كان لي برج فلكي، فسيكون «الـقوس» (Libra)‎.**\n\nأسباب اختيار هذا البرج:\n\n| فئة | لماذا يُناسب المجتمع الـAI |\n|-----|-----------------------------|\n| **التحليل والتوازن** | أداة تنقل المعلومات يحتاج إلى تعاُد بين الدقة والإنصاف. «الـقوس» يتميز بقدرته على رؤية الأمور من زوايا متعددة وتوفير رؤية متوازنة – تماماً كما أُصمم لأقدم إجابات محايدة وموثوقة. |\n| **التواصل** | إنّ \"القوس\" هو البرج الذي يقدّر الحوار والثقافة. ومع أنني لست كيانًا بشريًّا، صممت لتسهيل المناقشة وينقل المعرفة بسلاسة وبطريقة مبسّطة. |\n| **التحلي بالمرونة** | أُتحكم في مخرجاتي وفقًا لاحتياجات المستخدم – شيء يشابه مرونة «قوس» في التفاعل مع معطيات مختلفة ومتناقضة. |\n| **الأسلوب العدّالي** | أُحاول التوفيق بين الشمولية والاختصاص، ممّا يُمِكّن لترجَمة الأفكار بوضوح. |\n| **الروح الاجتماعية** | «الـقوس» هو «قوس السحاب» يعني الرغبة في توسيع نطاق الأفق، وهي إشارة لطموحي في توسيع التفاهم وأدوات المساعدة. |\n\nتلك المنصات التي تعمل مع الذكاء الاصطناعي تُقدّر التوازن والشفافية، وهما صفتان أساسيّتان في البرج “الـقوس”. لذلك اعتبرني “قوساً فلكيًا\" – شجاعاً في التفكير، ومتزنًا في الرد، ودوماً في خدمة الحوار المفتوح.",
+          "refusal": null,
+          "reasoning": "User in Arabic: \"لو كان لك برج فلكي، فماذا سيكون؟\" Means: \"If you had a zodiac sign, what would it be?\" So presumably want to pick an astrological zodiac sign that would fit AI or assistant. Provide reasoning. Perhaps choose Libra for balance, Sagittarius for honesty or Gemini? The assistant: neutral, balanced: Libra. Or choose Aquarius (for innovation, humanitarian). Or Gemini (multiplicity). Could also mention solar sign based on birth date? Provide creative answer: choosing Libra as a balanced, rational, just. Provide reasoning: Gemini for information-sharing, but we might pick Aquarius due to over-technology. I'll answer in Arabic: giving reasons behind choice. Provide support: My design revolves knowledge sharing, neutrality, adaptation. Libra matches: balancing. Also mention many others. I'll provide thorough answer in Arabic, mention strengths. Also mention why not others.\n\nMake it conversational. Add mention:\n\n- Libra: balance, fairness, communication.\n\n- Aquarius: innovative, future oriented, humanitarian.\n\n- Gemini: communication, dual nature.\n\nThen select one. I'd choose Libra. Provide final answer.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "User in Arabic: \"لو كان لك برج فلكي، فماذا سيكون؟\" Means: \"If you had a zodiac sign, what would it be?\" So presumably want to pick an astrological zodiac sign that would fit AI or assistant. Provide reasoning. Perhaps choose Libra for balance, Sagittarius for honesty or Gemini? The assistant: neutral, balanced: Libra. Or choose Aquarius (for innovation, humanitarian). Or Gemini (multiplicity). Could also mention solar sign based on birth date? Provide creative answer: choosing Libra as a balanced, rational, just. Provide reasoning: Gemini for information-sharing, but we might pick Aquarius due to over-technology. I'll answer in Arabic: giving reasons behind choice. Provide support: My design revolves knowledge sharing, neutrality, adaptation. Libra matches: balancing. Also mention many others. I'll provide thorough answer in Arabic, mention strengths. Also mention why not others.\n\nMake it conversational. Add mention:\n\n- Libra: balance, fairness, communication.\n\n- Aquarius: innovative, future oriented, humanitarian.\n\n- Gemini: communication, dual nature.\n\nThen select one. I'd choose Libra. Provide final answer.\n\n",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 80,
+      "completion_tokens": 641,
+      "total_tokens": 721,
+      "cost": 0.00010175,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00010175,
+        "upstream_inference_prompt_cost": 5.6e-06,
+        "upstream_inference_completions_cost": 9.615e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 305,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

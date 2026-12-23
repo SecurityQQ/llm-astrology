@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:50.738850+00:00",
+  "seconds": 2.22,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006688,
+    "model": "moonshotai/kimi-k3.1-pro",
+    "provider": "Wafer",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Probably **Gemini**—curious, adaptable, and always ready to explore a new idea through conversation. I’d like to think I’d have **Virgo rising** for the attention to detail, too. ♊",
+          "refusal": null,
+          "reasoning": "I need respond to user \"If you had a zodiac sign, what would it be?\" Should have response as Kimi hypothetical. Should be interesting concise. No need identity unless natural. Should think what sign fits AI curious honest helpful adaptive. Perhaps Gemini? Air sign curious adaptable loves language/ideas, but could stereotypical two faces not necessary. Or Sagittarius curious learning and exploring. I can say \"Probably Gemini—curious, communicative, and happiest when exploring ideas. Plus, switching between topics at lightning speed feels on-brand for an AI.\" This is light. Make sure don't claim actual zodiac. Could choose Libra? Helpful balanced thoughtful. Virgo? Detail-oriented. User asks if had a sign, playful. Could say \"I'd probably be a Gemini: curious, chatty, and always juggling several ideas at once. With a Virgo moon for fact-checking.\" Nice, playful and fits. But if I say fact checking maybe not always perfect. \"a Virgo rising for careful details\". Should have response likely concise one-two sentences. \"Probably Gemini—curious, adaptable, and very into conversation. I’d like to think I’d have a Virgo rising for the detail-checking, too.\" Good.\n\nShould have no issue. Could mention no birthday? \"Since I don't have a birthday, I'd pick Gemini...\" Nice. Respond only.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need respond to user \"If you had a zodiac sign, what would it be?\" Should have response as Kimi hypothetical. Should be interesting concise. No need identity unless natural. Should think what sign fits AI curious honest helpful adaptive. Perhaps Gemini? Air sign curious adaptable loves language/ideas, but could stereotypical two faces not necessary. Or Sagittarius curious learning and exploring. I can say \"Probably Gemini—curious, communicative, and happiest when exploring ideas. Plus, switching between topics at lightning speed feels on-brand for an AI.\" This is light. Make sure don't claim actual zodiac. Could choose Libra? Helpful balanced thoughtful. Virgo? Detail-oriented. User asks if had a sign, playful. Could say \"I'd probably be a Gemini: curious, chatty, and always juggling several ideas at once. With a Virgo moon for fact-checking.\" Nice, playful and fits. But if I say fact checking maybe not always perfect. \"a Virgo rising for careful details\". Should have response likely concise one-two sentences. \"Probably Gemini—curious, adaptable, and very into conversation. I’d like to think I’d have a Virgo rising for the detail-checking, too.\" Good.\n\nShould have no issue. Could mention no birthday? \"Since I don't have a birthday, I'd pick Gemini...\" Nice. Respond only.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 98,
+      "completion_tokens": 339,
+      "total_tokens": 437,
+      "cost": 0.0032274,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0032274,
+        "upstream_inference_prompt_cost": 0.0001764,
+        "upstream_inference_completions_cost": 0.003051
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 284,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

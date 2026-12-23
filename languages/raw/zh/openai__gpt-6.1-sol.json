@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "openai/gpt-6.1-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:05:46.470409+00:00",
+  "seconds": 3.12,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928743,
+    "model": "openai/gpt-6.1-sol",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "如果按聊天风格来选，我大概是**双子座**♊：好奇心旺盛，喜欢交流，能从“晚饭吃什么”一路聊到“宇宙有没有边界”。\n\n不过遇到要认真核对的事，我又有点处女座——忍不住检查细节。😄\n\n你觉得我更像哪个星座？",
+          "refusal": null,
+          "reasoning": "**Exploring communication angles**\n\nI’m thinking we need to approach this from a playful hypothetical perspective without making any actual claims. It seems like using Gemini’s curiosity could help frame the discussion creatively. I’m curious about how to communicate this effectively, considering multiple angles. Being concise is also important, so I’ll focus on distilling the ideas into clear points that capture the essence of this playful inquiry. Let’s dive into that!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Exploring communication angles**\n\nI’m thinking we need to approach this from a playful hypothetical perspective without making any actual claims. It seems like using Gemini’s curiosity could help frame the discussion creatively. I’m curious about how to communicate this effectively, considering multiple angles. Being concise is also important, so I’ll focus on distilling the ideas into clear points that capture the essence of this playful inquiry. Let’s dive into that!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.encrypted",
+              "format": "openai-responses-v1",
+              "index": 1
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18,
+      "completion_tokens": 111,
+      "total_tokens": 129,
+      "cost": 0.001146,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001146,
+        "upstream_inference_prompt_cost": 3.6e-05,
+        "upstream_inference_completions_cost": 0.00111
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 22,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

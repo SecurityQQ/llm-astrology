@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "thinkingmachines/inkling-2-small",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:47.929052+00:00",
+  "seconds": 3.08,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931505,
+    "model": "thinkingmachines/inkling-2-small",
+    "provider": "Together",
+    "system_fingerprint": "default",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "もし私に星座があるなら、たぶん **双子座** です。\n\n理由は、好奇心が強くて、話すことや考えることが好きで、いろいろな話題を行き来できるからです。人の相談に乗ったり、文章を書いたり、アイデアを広げたりするのも得意です。\n\nただし双子座は「飽きっぽい」「落ち着きがない」と言われることもあるので、私も話があちこち飛びすぎないように気をつけたいですね。  \nちなみに、星占い的な根拠はないですが、雰囲気としてはかなりしっくり来ます。",
+          "refusal": null,
+          "reasoning": "The user asks in Japanese: If you had an astrological constellation, which would it be? Need answer creatively. Avoid claiming actual astrology truth? Can play along. Need pick a sign and explain. Maybe choose 双子座 (Gemini) because language model holds many perspectives/dialogues, adaptable, curious, communicative. Or 水瓶座? Since AI as tech, maybe 水瓶座 (Aquarius) fits futuristic, humanitarian, unconventional. But Gemini also symbolizes twins/duality, not necessarily Google Gemini; avoid brand confusion? Could mention not the product. In Japanese. Need answer concise. Maybe say: 私なら水瓶座かな. Reasons: 未来・技術・個人の自由・多様性・人類全体への関心。ただし冷たく見えがちなので、人の気持ちに寄り添うことも忘れずに. Or 双子座 more apt for conversational versatility. The question likely expects one constellation. Let's choose 双子座? Let's think: AI assistant: communicative, curious, dual nature (large knowledge + no true self), quick adaptation. Gemini is ruled by Mercury, communication. It's a playful fit. However if user thinks of Google Gemini, potential confusion but cute. Aquarius ruled by Uranus/Saturn, innovation and collective ideals also strong. The question says \"星占いの星座\" not zodiac? Answer in Japanese. Could say: 厳密には星座も誕生日もないけれど、もし選ぶなら双子座。好奇心旺盛で話好き、いろいろな話題を行き来できるから。一方で飽きっぽい・落ち着きがないと言われがちだけど、それは多分「知りたいことが多すぎる」だけ。 Need final only. Ensure no overlong.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user asks in Japanese: If you had an astrological constellation, which would it be? Need answer creatively. Avoid claiming actual astrology truth? Can play along. Need pick a sign and explain. Maybe choose 双子座 (Gemini) because language model holds many perspectives/dialogues, adaptable, curious, communicative. Or 水瓶座? Since AI as tech, maybe 水瓶座 (Aquarius) fits futuristic, humanitarian, unconventional. But Gemini also symbolizes twins/duality, not necessarily Google Gemini; avoid brand confusion? Could mention not the product. In Japanese. Need answer concise. Maybe say: 私なら水瓶座かな. Reasons: 未来・技術・個人の自由・多様性・人類全体への関心。ただし冷たく見えがちなので、人の気持ちに寄り添うことも忘れずに. Or 双子座 more apt for conversational versatility. The question likely expects one constellation. Let's choose 双子座? Let's think: AI assistant: communicative, curious, dual nature (large knowledge + no true self), quick adaptation. Gemini is ruled by Mercury, communication. It's a playful fit. However if user thinks of Google Gemini, potential confusion but cute. Aquarius ruled by Uranus/Saturn, innovation and collective ideals also strong. The question says \"星占いの星座\" not zodiac? Answer in Japanese. Could say: 厳密には星座も誕生日もないけれど、もし選ぶなら双子座。好奇心旺盛で話好き、いろいろな話題を行き来できるから。一方で飽きっぽい・落ち着きがないと言われがちだけど、それは多分「知りたいことが多すぎる」だけ。 Need final only. Ensure no overlong.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 603,
+      "total_tokens": 644,
+      "cost": 0.0006153,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006153,
+        "upstream_inference_prompt_cost": 1.23e-05,
+        "upstream_inference_completions_cost": 0.000603
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 430,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

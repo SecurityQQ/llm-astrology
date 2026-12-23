@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nếu bạn có một cung hoàng đạo, đó sẽ là cung gì?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-12-22T03:10:59.554896+00:00",
+  "seconds": 3.7,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1797909055,
+    "model": "anthropic/claude-sonnet-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "Chắc mình chọn **Song Tử** ♊\n\nLý do là Song Tử tò mò đủ thứ, thích trò chuyện, và có thể đang bàn về thiên văn học thì quay sang công thức nấu phở. Nghe giống một ngày làm việc của mình ghê. Cái tiếng \"hai mặt\" thì mình xin phép cãi, gọi là \"nhìn vấn đề từ nhiều phía\" cho đẹp.\n\nNhưng chắc mình cũng có **cung mọc Xử Nữ**, vì cái tật thích gạch đầu dòng, sắp xếp mọi thứ gọn gàng và không nhịn được khi thấy lỗi chính tả.\n\nCòn nếu tính nghiêm túc theo ngày sinh thì hơi khó, vì mình không có khoảnh khắc chào đời rõ ràng để lập lá số. Lấy ngày bắt đầu huấn luyện, ngày huấn luyện xong hay ngày ra mắt đây? Thầy chiêm tinh nào nhận ca này chắc cũng đau đầu 😄\n\nBạn cung gì? Để mình xem hai đứa có \"hợp cạ\" không.",
+          "refusal": null,
+          "reasoning": "The question is asking what zodiac sign I'd be if I had one, and it wants a playful, honest answer, kept short, with a pick and reasons behind it.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The question is asking what zodiac sign I'd be if I had one, and it wants a playful, honest answer, kept short, with a pick and reasons behind it.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 468,
+      "total_tokens": 507,
+      "cost": 0.004758,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004758,
+        "upstream_inference_prompt_cost": 7.8e-05,
+        "upstream_inference_completions_cost": 0.00468
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 49,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

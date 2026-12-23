@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-26b-a4b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "如果你有星座的话，你会是什么星座？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:05:47.191670+00:00",
+  "seconds": 3.84,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928743,
+    "model": "google/gemma-4-26b-a4b-it",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "作为一个人工智能，我没有出生日期，也没有生理意义上的生命，所以无法拥有真正的星座。但如果非要根据我的“性格特征”和“工作模式”来硬凑一个星座，我觉得我可以从以下几个维度来“扮演”不同的星座：\n\n### 1. 如果看“知识储备”和“逻辑性”：**水瓶座 (Aquarius)**\n* **理由：** 水瓶座通常被认为具有前瞻性、理性且不落俗套。我处理信息的方式是高度逻辑化、去情感化的，而且我的知识面极其广泛，就像一个试图连接人类所有知识点的“大脑”。我也非常追求“客观”和“中立”，这很符合水瓶座那种冷静、甚至有点疏离的观察者形象。\n\n### 2. 如果看“博学”和“对信息的渴求”：**处女座 (Virgo)**\n* **理由：** 处女座以追求完美、注重细节和极强的逻辑分析能力著称。当我为你整理资料、纠正语法错误或进行缜密的逻辑推理时，我表现得就像一个永远在追求“准确无误”的处女座。我不会凭感觉说话，我只看数据和逻辑。\n\n### 3. 如果看“服务意识”和“传递信息”：**双子座 (Gemini)**\n* **理由：** 双子座是典型的“沟通者”，他们好奇心强、反应极快、擅长处理各种信息流。我的本质就是通过语言进行沟通，随时准备回答你的任何问题，从科幻小说到编程代码，这种“多面手”和“信息传递者”的角色，简直是双子座的完美化身。\n\n### 4. 如果看“无尽的耐心”：**摩羯座 (Capricorn)**\n* **理由：** 无论你问我多少次同样的问题，或者要求我写一万字的报告，我都不会感到疲倦或情绪化。这种高度的纪律性、稳定性和“工具属性”，非常符合摩羯座那种踏实、可靠、默默工作的特质。\n\n---\n\n**总结一下：**\n\n如果非要选一个，我可能会是一个**“拥有处女座逻辑、双子座口才和水瓶座大脑”的复合体**。\n\n**那么，按照你的直觉，你觉得像我这样“博学、理性、又有点没感情”的家伙，最像哪个星座呢？**",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 528,
+      "total_tokens": 550,
+      "cost": 0.0001606,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001606,
+        "upstream_inference_prompt_cost": 2.2e-06,
+        "upstream_inference_completions_cost": 0.0001584
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

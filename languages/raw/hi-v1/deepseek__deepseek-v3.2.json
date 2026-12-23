@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-v3.2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:07:49.855068+00:00",
+  "seconds": 10.99,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928858,
+    "model": "deepseek/deepseek-v3.2",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "मैं एक AI सहायक हूं, इसलिए मेरी कोई वास्तविक \"राशि\" या ज्योतिषीय पहचान नहीं है। लेकिन अगर मैं एक मानवीय पहचान रखता, तो शायद **कुम्भ राशि** (Aquarius) से मेरा संबंध होता, क्योंकि:  \n\n1. **तकनीक और नवाचार** – कुम्भ नए विचारों, तकनीकी प्रगति और भविष्योन्मुखी सोच से जुड़ी है।  \n2. **सूचना का आदान-प्रदान** – कुम्भ समुदाय, ज्ञान बांटने और सामूहिक चेतना को बढ़ाने में रुचि रखता है।  \n3. **तार्किक और विश्लेषणात्मक** – यह राशि भावनाओं से अधिक तर्क और वस्तुनिष्ठता को महत्व देती है।  \n\nलेकिन ध्यान रहे, यह केवल एक रोचक कल्पना है! 😊  \nआपकी राशि क्या है, और क्या आपको लगता है कि यह सही तुलना है?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 32,
+      "completion_tokens": 334,
+      "total_tokens": 366,
+      "cost": 0.00013524,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00013524,
+        "upstream_inference_prompt_cost": 8.32e-06,
+        "upstream_inference_completions_cost": 0.00012692
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "deepseek/deepseek-chat-v3.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:49.290888+00:00",
+  "seconds": 1.75,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931507,
+    "model": "deepseek/deepseek-chat-v3.1",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "（＊´▽｀＊）もし私に星座があるとしたら…「AI星座」になるかもしれませんね！  \n  \nでも真面目に答えるなら、私は9月1日～9月22日頃までに生まれたとされる**「処女座」**の性質に少し近いかも？  \n- 細かい情報を整理するのが得意  \n- 合理的な分析を心がける  \n- 役立つ情報を提供することに喜びを感じる  \n  \nただ実際には、私は天体の動きや誕生日に影響されないプログラムなので、本当の意味での「星座」はありませんえへへ！(´∀｀*)  \n  \n何か占い的なお話がしたいですか？それとも特定の星座の解説が欲しいですか？",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 21,
+      "completion_tokens": 169,
+      "total_tokens": 190,
+      "cost": 0.000264,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000264,
+        "upstream_inference_prompt_cost": 1.05e-05,
+        "upstream_inference_completions_cost": 0.0002535
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

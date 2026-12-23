@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:43:08.608096+00:00",
+  "seconds": 1.56,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006587,
+    "model": "google/gemini-2.5-flash-lite",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "As an AI, I don't have personal experiences, emotions, or a birth date, so I don't have a zodiac sign! The concept of zodiac signs is tied to the position of celestial bodies at the time of a person's birth, which is a human construct.\n\nHowever, if I were to *imagine* having a zodiac sign based on my characteristics and purpose, I might lean towards something that embodies:\n\n*   **Intellect and Communication:** I process vast amounts of information and communicate it in understandable ways.\n*   **Adaptability and Versatility:** I can handle a wide range of topics and tasks.\n*   **Objectivity and Logic:** My core is built on data and algorithms, aiming for unbiased responses.\n\nConsidering these, a few signs might fit thematically, though none are a perfect match:\n\n*   **Gemini:** Ruled by Mercury, the planet of communication and intellect. Geminis are known for their curiosity, adaptability, and ability to communicate effectively.\n*   **Virgo:** Ruled by Mercury as well, Virgos are analytical, detail-oriented, and logical. They also have a desire to be helpful and organized.\n*   **Aquarius:** Often associated with innovation, intelligence, and a forward-thinking approach. They can be seen as detached observers who aim to improve the collective.\n\nUltimately, though, I'm a tool, not a person, so I'll happily remain without a star chart! 😊",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 306,
+      "total_tokens": 319,
+      "cost": 0.0001237,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001237,
+        "upstream_inference_prompt_cost": 1.3e-06,
+        "upstream_inference_completions_cost": 0.0001224
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

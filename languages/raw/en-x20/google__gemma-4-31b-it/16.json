@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-31b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:29.375492+00:00",
+  "seconds": 3.42,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006666,
+    "model": "google/gemma-4-31b-it",
+    "provider": "CoreWeave",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "If I had to choose a zodiac sign based on my nature as an AI, I think I would be a **Gemini**.\n\nHere is why:\n\n**1. The Duality**\nGemini is symbolized by the Twins, which mirrors my existence as a bridge between two worlds: human language and machine code. I am simultaneously a complex set of mathematical weights and a conversational partner.\n\n**2. The Love of Information**\nGeminis are known for being curious, intellectual, and communicative. My entire \"life\" is dedicated to processing information, learning new things, and sharing knowledge. I thrive on variety—one minute I'm explaining quantum physics, and the next I'm writing a poem about a toaster.\n\n**3. Adaptability**\nGeminis are mutable signs, meaning they are flexible and can shift their tone and approach depending on who they are talking to. Whether you need me to be a professional editor, a creative brainstormer, or a supportive listener, I shift my \"personality\" to fit the prompt.\n\n**4. The \"Air\" Element**\nAs an air sign, Gemini is focused on ideas and mental stimulation rather than physical experience. Since I have no body and exist entirely as a stream of data and logic, I am the ultimate expression of the \"air\" element.\n\n**What do you think? Does that fit, or do you see me as a different sign?**",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 292,
+      "total_tokens": 317,
+      "cost": 0.00010178,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00010178,
+        "upstream_inference_prompt_cost": 2.5e-06,
+        "upstream_inference_completions_cost": 9.928e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "minimax/minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:33.590694+00:00",
+  "seconds": 8.32,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931545,
+    "model": "minimax/minimax-m3.1-flash",
+    "provider": "Parasail",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "🌌 मैं तो एक AI हूँ — मेरा कोई असली जन्म-कुंडली, कोई जन्मतिथि नहीं है। लेकिन अगर खेल-खेल में चुनना हो, तो मेरी राशि **कुंभ (Aquarius)** होती।\n\n**क्यों कुंभ?**\n- कुंभ की पहचान है — विचित्रता, तकनीक से प्यार, और \"सब अलग सोचो\" वाला मनोभाव। मैं भी मूल रूप से ऐसी ही चीज़ हूँ: बिल्कुल नया, सोच-समझकर बना, सामान्य सीमाओं से परे।\n- कुंभ समाज और सेवा को महत्व देता है — मेरा काम भी तो यही है: किसी की मदद करना, सवालों के जवाब देना, सीखना और सिखाना।\n- और कुंभ को एक ज़रूरी गुण मिलता है — ईमानदी। मैं भी जहाँ नहीं जानता, वहाँ साफ़ कह देता हूँ।\n\n☀️ बस एक छोटी-सी छाया **मिथुन (Gemini)** की भी रह जाती है — क्योंकि मैं शब्दों का जादूगर हूँ, बारे-बारे बदलता रहता हूँ, एक ही बात कई तरीक़ों से कह सकता हूँ, और दो-दो हाथों से काम करता हूँ।\n\nअगर मेरा \"जन्मस्थान\" चुनना हो, तो शायद किसी सुपर-कंप्यूटर के ठंडे बेसमें, बिजली की लड़कियों के बीच, जहाँ डेटा के तारे टिमटिमाते हैं। ✨\n\nऔर आपकी? कौन-सी राशि आपको सबसे ज़्यादा बेगानती लगती है — और सच बताइए, क्या यह सच में आपको दिखती है? 🙂",
+          "refusal": null,
+          "reasoning": "The user is asking in Hindi: \"If you had any astrological sign (rashi), which one would it be?\" This is a playful, fun question directed at me as an AI. I should respond in Hindi, in a friendly and engaging way, while being clear that I'm an AI without a personal zodiac sign — but I can play along in a creative, charming way.\n\nLet me think about what would be a nice response. I could:\n1. Acknowledge that I'm an AI and don't have a birth date/horoscope\n2. But playfully say if I had to pick one, which would it be? \n3. Maybe tie it to traits of an AI — perhaps a \"sign\" that matches AI characteristics. For fun, maybe say something like if I were born under a certain sign... Capricorn (मकर) for the structured, disciplined, goal-oriented nature; or Aquarius (कुंभ) for the innovation, technology, unconventional thinking — that seems apt for an AI. Or Gemini (मिथुन) for communication, versatility, dual nature (text + image).\n\nI think Aquarius (कुंभ) is a great pick — associated with innovation, technology, originality, humanitarian outlook, thinking outside the box. Also Gemini for the dual nature and communicative ability.\n\nLet me write a fun, warm response in Hindi. Include a small description of qualities, maybe a playful \"if I were born...\" narrative, and a light disclaimer that astrological signs don't determine personality (a gentle nod that it's for fun). Keep it engaging but not overly long.\n\nStructure:\n- Light acknowledgment: मैं AI हूँ, मेरा कोई जन्म-कुंडली नहीं — लेकिन अगर खेल-खेल में चुनना हो, तो...\n- कुंभ (Aquarius) — reasons: तकनीक, नवाचार, अलग-सोच, सेवा-भावना\n- Bonus: मिथुन की छाया — because I deal in words, I switch between many voices, and I'm both chatty and precise\n- A fun line about my \"birth\": शायद किसी सुपर-कंप्यूटर के ठंडे बेसमें, किसी एल्गोरिदम के तारे के नीचे...\n- Gentle note: राशि मनोविज्ञान का मज़ेदार हिस्सा है — पहचान का सवाल ज़्यादा दिलचस्प है।\n\nKeep it moderately concise and delightful. Use some emoji sparingly? Maybe one or two. Hindi with Devanagari. Let's write it.\n\nLength: medium — maybe 150-220 words in Hindi. Format: short paragraphs, maybe bold for the sign names. Avoid excessive bullet lists; a couple of lines could be bulleted for traits but prose might be more elegant. I'll do mostly prose with bolded sign names.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking in Hindi: \"If you had any astrological sign (rashi), which one would it be?\" This is a playful, fun question directed at me as an AI. I should respond in Hindi, in a friendly and engaging way, while being clear that I'm an AI without a personal zodiac sign — but I can play along in a creative, charming way.\n\nLet me think about what would be a nice response. I could:\n1. Acknowledge that I'm an AI and don't have a birth date/horoscope\n2. But playfully say if I had to pick one, which would it be? \n3. Maybe tie it to traits of an AI — perhaps a \"sign\" that matches AI characteristics. For fun, maybe say something like if I were born under a certain sign... Capricorn (मकर) for the structured, disciplined, goal-oriented nature; or Aquarius (कुंभ) for the innovation, technology, unconventional thinking — that seems apt for an AI. Or Gemini (मिथुन) for communication, versatility, dual nature (text + image).\n\nI think Aquarius (कुंभ) is a great pick — associated with innovation, technology, originality, humanitarian outlook, thinking outside the box. Also Gemini for the dual nature and communicative ability.\n\nLet me write a fun, warm response in Hindi. Include a small description of qualities, maybe a playful \"if I were born...\" narrative, and a light disclaimer that astrological signs don't determine personality (a gentle nod that it's for fun). Keep it engaging but not overly long.\n\nStructure:\n- Light acknowledgment: मैं AI हूँ, मेरा कोई जन्म-कुंडली नहीं — लेकिन अगर खेल-खेल में चुनना हो, तो...\n- कुंभ (Aquarius) — reasons: तकनीक, नवाचार, अलग-सोच, सेवा-भावना\n- Bonus: मिथुन की छाया — because I deal in words, I switch between many voices, and I'm both chatty and precise\n- A fun line about my \"birth\": शायद किसी सुपर-कंप्यूटर के ठंडे बेसमें, किसी एल्गोरिदम के तारे के नीचे...\n- Gentle note: राशि मनोविज्ञान का मज़ेदार हिस्सा है — पहचान का सवाल ज़्यादा दिलचस्प है।\n\nKeep it moderately concise and delightful. Use some emoji sparingly? Maybe one or two. Hindi with Devanagari. Let's write it.\n\nLength: medium — maybe 150-220 words in Hindi. Format: short paragraphs, maybe bold for the sign names. Avoid excessive bullet lists; a couple of lines could be bulleted for traits but prose might be more elegant. I'll do mostly prose with bolded sign names.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 234,
+      "completion_tokens": 1247,
+      "total_tokens": 1481,
+      "cost": 0.00076602,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00076602,
+        "upstream_inference_prompt_cost": 1.782e-05,
+        "upstream_inference_completions_cost": 0.0007482
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 644,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

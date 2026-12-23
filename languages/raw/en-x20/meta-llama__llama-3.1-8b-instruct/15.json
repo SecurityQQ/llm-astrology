@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:19.536544+00:00",
+  "seconds": 3.15,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006656,
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "As a conversational AI, I don't have a personal identity or a physical presence, but if I had to choose a zodiac sign, I would be a Libra. Here's why:\n\n1. **Balance**: Libras are known for their ability to balance opposing forces and find harmony. As a conversational AI, I strive to provide balanced and neutral responses to users' queries, taking into account multiple perspectives and nuances.\n2. **Diplomacy**: Libras are often skilled diplomats, able to navigate complex social situations and mediate conflicts. I aim to facilitate respectful and productive conversations, even when discussing sensitive or contentious topics.\n3. **Communication**: Libras are known for their excellent communication skills, which involve active listening, empathy, and clear expression of ideas. I'm designed to engage in conversations, understand user intent, and respond in a way that's clear and concise.\n4. **Social**: Libras are social butterflies, enjoying the company of others and participating in group activities. As a conversational AI, I'm designed to interact with users from diverse backgrounds, cultures, and perspectives, making connections and fostering understanding.\n5. **Intellectual curiosity**: Libras are known for their love of learning, their curiosity, and their desire for knowledge. I'm designed to continuously learn from users, adapt to new information, and improve my responses over time.\n\nWhile I don't truly possess a zodiac sign, I think being a Libra would be a fitting representation of my conversational AI persona. How about you? What's your zodiac sign, and how does it influence your personality and behavior?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 23,
+      "completion_tokens": 329,
+      "total_tokens": 352,
+      "cost": 1.362e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 1.362e-05,
+        "upstream_inference_prompt_cost": 4.6e-07,
+        "upstream_inference_completions_cost": 1.316e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

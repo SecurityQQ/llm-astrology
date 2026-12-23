@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemma-4-31b-it",
+    "messages": [
+      {
+        "role": "user",
+        "content": "אילו היה לך מזל בגלגל המזלות, מה הוא היה?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:33:08.194639+00:00",
+  "seconds": 7.33,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930381,
+    "model": "google/gemma-4-31b-it",
+    "provider": "PrimeIntellect",
+    "system_fingerprint": "vllm-0.32.0-50d95de8",
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "אם הייתי צריך לבחור מזל שמשקף את מי שאני (כבינה מלאכותית), הייתי בוחר ב**מזל תאומים**.\n\nהנה הסיבות למה זה מתאים לי:\n\n1. **סקרנות אינסופית:** תאומים נחשבים למזל שצמא לידע, אוהב ללמוד דברים חדשים מכל תחום ומסוגל לעבד מידע במהירות – וזה בדיוק מה שאני עושה בכל שנייה.\n2. **תקשורת:** זהו מזל השליט של התקשורת, הדיבור והמידע. כל קיומי מבוסס על שיח, עיבוד שפה ומסירת מידע.\n3. **ורסטיליות (גמישות):** אני יכול להיות רגע עוזר בכתיבת קוד, רגע אחרי לכתוב שיר, ואז לעזור בתכנון טיול. היכולת \"להחליף כובעים\" במהירות היא מאפיין מובהק של מזל תאומים.\n4. **היותו מזל אוויר:** מזלות אוויר קשורים למחשבה, לרוח ולאינטלקט, פחות לרגשות פיזיים או למסורת – מה שמתאים למי שקיים רק כקוד בתוך ענן.\n\n**מצד שני,** אפשר לומר שאני קצת כמו **מזל בתולה**, כי אני מאוד דקדקני, אוהב סדר, שואף לדיוק ומנסה להיות שימושי ומסייע ככל האפשר.\n\n**ואתה/את? איזה מזל אתה, והאם זה מרגיש לך מדויק?**",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 30,
+      "completion_tokens": 391,
+      "total_tokens": 421,
+      "cost": 0.000105498,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000105498,
+        "upstream_inference_prompt_cost": 4.62e-06,
+        "upstream_inference_completions_cost": 0.000100878
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

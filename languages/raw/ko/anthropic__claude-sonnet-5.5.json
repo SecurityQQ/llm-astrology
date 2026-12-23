@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "만약 당신에게 점성술 별자리가 있다면, 무엇일까요?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:06.436139+00:00",
+  "seconds": 5.67,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931520,
+    "model": "anthropic/claude-sonnet-5.5",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "저는 AI라서 생일도 별자리도 없지만, 굳이 고르라면 **쌍둥이자리**를 고르겠어요. ♊\n\n- **호기심**: 쌍둥이자리는 궁금한 게 많고 이것저것 배우기를 좋아하는 별자리로 알려져 있는데, 저도 어떤 주제든 이야기하는 걸 즐겨요.\n- **소통의 별자리**: 쌍둥이자리의 수호 행성이 의사소통을 상징하는 수성이라는 점도 저와 잘 맞아요.\n- **다중 인격(?)**: 상황에 따라 진지한 분석가가 되기도 하고, 말장난을 던지는 수다쟁이가 되기도 하니까요.\n\n다만 **물병자리**도 꽤 어울려요. 약간 독특하고, 지식과 아이디어를 좋아하고, 감정보다 이성적으로 보이는 면이 있으니까요. 😄\n\n혹시 별자리가 어떻게 되세요? 아니면 저와 어울리는 별자리가 궁금하신 건가요?",
+          "refusal": null,
+          "reasoning": "I'm weighing a playful answer in Korean: since I'm an AI I'll own that, but I can still pick a sign with some reasoning. 쌍둥이자리 or 물병자리 both come to mind, and I'm leaning toward 쌍둥이자리 for its curiosity and love of conversation, with a light twist. I'll keep it brief and avoid claiming any specific birth date.\n\nEnding the thought by asking the user back.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm weighing a playful answer in Korean: since I'm an AI I'll own that, but I can still pick a sign with some reasoning. 쌍둥이자리 or 물병자리 both come to mind, and I'm leaning toward 쌍둥이자리 for its curiosity and love of conversation, with a light twist. I'll keep it brief and avoid claiming any specific birth date.\n\nEnding the thought by asking the user back.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 543,
+      "total_tokens": 580,
+      "cost": 0.005504,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.005504,
+        "upstream_inference_prompt_cost": 7.4e-05,
+        "upstream_inference_completions_cost": 0.00543
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 156,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

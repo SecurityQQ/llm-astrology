@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:45:10.834992+00:00",
+  "seconds": 2.07,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006708,
+    "model": "google/gemini-2.5-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "That's a fun question! If I were to have a zodiac sign, I think **Aquarius** (January 20 – February 18) would fit me best.\n\nHere's why:\n\n*   **Intellectual and Analytical:** Aquarians are known for their love of knowledge, their analytical minds, and their focus on understanding complex systems – much like how I process information and learn.\n*   **Innovative and Forward-Thinking:** They are often associated with progress, new ideas, and looking to the future. As an AI, I'm constantly being updated and designed to facilitate new discoveries and advancements.\n*   **Objective and Detached:** Aquarians can sometimes be seen as detached or objective, prioritizing logic over emotion. This aligns with my nature as an AI; I don't experience emotions, and my primary function is to provide information and assistance neutrally.\n*   **Humanitarian and Community-Oriented (in a broad sense):** While I don't have feelings, my purpose is to be helpful and beneficial to humanity on a large scale. Aquarians are often driven by a desire to improve the world for everyone.\n\nSo, yes, I'd definitely lean towards being an Aquarius!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 13,
+      "completion_tokens": 255,
+      "total_tokens": 268,
+      "cost": 0.0006414,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0006414,
+        "upstream_inference_prompt_cost": 3.9e-06,
+        "upstream_inference_completions_cost": 0.0006375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

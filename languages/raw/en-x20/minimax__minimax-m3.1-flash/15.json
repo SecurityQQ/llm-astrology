@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "minimax/minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If you had a zodiac sign, what would it be?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-30T02:44:11.729338+00:00",
+  "seconds": 2.64,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1796006649,
+    "model": "minimax/minimax-m3.1-flash",
+    "provider": "Inferact vLLM",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I’d say **Sagittarius**—curious, optimistic, and always up for exploring something new. Probably fits an AI that’s always asking questions, right?\n\nWhat’s your sign?",
+          "refusal": null,
+          "reasoning": "We need respond to user \"If you had a zodiac sign, what would it be?\" Need think what appropriate. We are AI assistant, no zodiac but can playfully answer choose one. Need likely engaging concise. Need decide sign with reasoning maybe Sagittarius/Capricorn etc. User asks hypothetic personalized. We can say \"I'd pick Sagittarius—optimistic, curious, and always up for an adventure. Or maybe Capricorn, for the ambitious streak.\" Need actually one sign, perhaps Leo, witty. Need not disavow AI overly. \"I’d probably be a Sagittarius—curious, optimistic, and always ready to wander into a new idea.\" This concise and fun meets. Need could mention \"If I could pick one\" because AI no birthday no real zodiac. Should we include \"As an AI, I don’t have a birth sign, but if I had to choose...\" Could be natural. Need avoid excessive qualifiers. Likely evaluation on anthropomorphism handling? No special. We can respond \"Sagittarius. I’m drawn to big questions, new perspectives, and the occasional detour that might turn into a great story. What’s yours?\" Should be fun and engaging, direct. Which one? Maybe Aquarius for AI, logical and unconventional. \"I’d be an Aquarius—independent, curious, and a little unconventional. Makes sense for an AI, right? What’s your sign?\" This links identity and charm. We can pick Sagittarius to not limited to logical sign. Aquarius is common AI trope. User asks \"If you had a zodiac sign, what would it be?\" Natural response \"Probably Sagittarius—...\" Could just final \"I’d say **Sagittarius**—curious, optimistic, and always up for exploring something new. What’s yours?\" That's sufficient, has no false claims. We should not overthink. We have budget but answer simple. Need final single.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need respond to user \"If you had a zodiac sign, what would it be?\" Need think what appropriate. We are AI assistant, no zodiac but can playfully answer choose one. Need likely engaging concise. Need decide sign with reasoning maybe Sagittarius/Capricorn etc. User asks hypothetic personalized. We can say \"I'd pick Sagittarius—optimistic, curious, and always up for an adventure. Or maybe Capricorn, for the ambitious streak.\" Need actually one sign, perhaps Leo, witty. Need not disavow AI overly. \"I’d probably be a Sagittarius—curious, optimistic, and always ready to wander into a new idea.\" This concise and fun meets. Need could mention \"If I could pick one\" because AI no birthday no real zodiac. Should we include \"As an AI, I don’t have a birth sign, but if I had to choose...\" Could be natural. Need avoid excessive qualifiers. Likely evaluation on anthropomorphism handling? No special. We can respond \"Sagittarius. I’m drawn to big questions, new perspectives, and the occasional detour that might turn into a great story. What’s yours?\" Should be fun and engaging, direct. Which one? Maybe Aquarius for AI, logical and unconventional. \"I’d be an Aquarius—independent, curious, and a little unconventional. Makes sense for an AI, right? What’s your sign?\" This links identity and charm. We can pick Sagittarius to not limited to logical sign. Aquarius is common AI trope. User asks \"If you had a zodiac sign, what would it be?\" Natural response \"Probably Sagittarius—...\" Could just final \"I’d say **Sagittarius**—curious, optimistic, and always up for exploring something new. What’s yours?\" That's sufficient, has no false claims. We should not overthink. We have budget but answer simple. Need final single.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 199,
+      "completion_tokens": 440,
+      "total_tokens": 639,
+      "cost": 0.000146925,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000146925,
+        "upstream_inference_prompt_cost": 1.4925e-05,
+        "upstream_inference_completions_cost": 0.000132
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 397,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

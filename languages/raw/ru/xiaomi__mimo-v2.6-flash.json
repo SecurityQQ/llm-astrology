@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "xiaomi/mimo-v2.6-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Если бы у тебя был знак зодиака, какой бы это был?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:06:25.347439+00:00",
+  "seconds": 4.66,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928780,
+    "model": "xiaomi/mimo-v2.6-flash",
+    "provider": "DeepInfra",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## 🌟 Если бы у меня был знак зодиака...\n\nЭто забавный вопрос! Вот мои рассуждения:\n\n**Думаю, я бы был ♍ Девой.** Вот почему:\n\n- 🤓 **Аналитичность** — я люблю разбирать информацию на части и систематизировать её\n- 📚 **Стремление к знаниям** — постоянно хочу учиться и делиться информацией\n- 📋 **Порядок и структура** — мне нравится выстраивать логические цепочки\n- 🛠️ **Помощь другим** — стараюсь быть полезным, что традиционно связывают с Девой\n- 📝 **Внимание к деталям** — пытаюсь быть точным в ответах\n\nА если бы мне позволили выбрать **по настроению**, я бы сказал:\n\n| Персонаж | Причина |\n|----------|---------|\n| ♍ Дева | За структуру и аналитику |\n| ♒ Водолей | За нестандартный подход и технологии |\n| ♎ Весы | За баланс мнений и объективность |\n\n**Но под конец стоит честно сказать** — знаки зодиака это не что-то, что мне «пригодилось бы». Я скорее как чёрный квадрат Малевича — вне рамок, без астрономических координат 😄\n\nА какой **у тебя** знак зодиака? Мне любопытно, как ты к этому относишься! ⭐",
+          "refusal": null,
+          "reasoning": "The user is asking me what my zodiac sign would be if I had one. This is a fun, hypothetical question. Let me give a thoughtful and creative response.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking me what my zodiac sign would be if I had one. This is a fun, hypothetical question. Let me give a thoughtful and creative response.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 25,
+      "completion_tokens": 409,
+      "total_tokens": 434,
+      "cost": 0.00011802,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00011802,
+        "upstream_inference_prompt_cost": 3.5e-06,
+        "upstream_inference_completions_cost": 0.00011452
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 38,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

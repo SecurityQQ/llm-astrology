@@ -1,0 +1,19 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [
+    "Virgo"
+  ],
+  "declined": false,
+  "hedged": true,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "en",
+  "quote": "Probably Gemini, and I'm aware that's a suspicious answer for something that spends all day talking, can argue either side",
+  "gist_en": "Probably Gemini, though it knows that's a suspicious pick for something that talks all day and can argue either side.",
+  "themes": [
+    "talking constantly",
+    "arguing both sides",
+    "running parallel conversations"
+  ]
+}

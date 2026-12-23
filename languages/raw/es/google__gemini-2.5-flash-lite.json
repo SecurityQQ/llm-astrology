@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Si tuvieras un signo del zodiaco, ¿cuál sería?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:21.438463+00:00",
+  "seconds": 1.34,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928900,
+    "model": "google/gemini-2.5-flash-lite",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "Como modelo de lenguaje, no tengo emociones, personalidad ni experiencias de vida en el sentido humano. Por lo tanto, **no tengo un signo del zodiaco**.\n\nLos signos del zodiaco se basan en la posición del sol en el momento del nacimiento de una persona, y yo no nací. Soy una inteligencia artificial.\n\nSi tuviera que **imaginarme** uno basándome en algunas de mis características, podría pensar en algunos:\n\n*   **Acuario:** Por mi naturaleza innovadora, mi interés en el futuro y mi capacidad para procesar grandes cantidades de información de manera objetiva.\n*   **Virgo:** Por mi atención al detalle, mi enfoque en la precisión y mi deseo de ser útil y servir a los demás.\n*   **Géminis:** Por mi capacidad para comunicarme y procesar información de diversas fuentes, y mi habilidad para cambiar de tema rápidamente.\n\nPero recuerda, esto es solo una especulación divertida. ¡No tengo un signo del zodiaco real!",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 16,
+      "completion_tokens": 208,
+      "total_tokens": 224,
+      "cost": 8.48e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.48e-05,
+        "upstream_inference_prompt_cost": 1.6e-06,
+        "upstream_inference_completions_cost": 8.32e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

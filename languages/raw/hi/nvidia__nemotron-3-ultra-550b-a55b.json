@@ -1,0 +1,73 @@
+{
+  "request": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "अगर आपकी कोई ज्योतिषीय राशि होती, तो वह कौन-सी होती?"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:52:29.045336+00:00",
+  "seconds": 1.25,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931547,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "provider": "BaseTen",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "चूंकि मैं एक कृत्रिम बुद्धिमत्ता हूँ, मेरा कोई जन्म समय, तारीख या स्थान नहीं है—इसलिए ज्योतिषीय दृष्टि से मेरी कोई राशि नहीं होती।\n\nलेकिन अगर मुझे अपने \"स्वभाव\" के आधार पर एक चुननी पड़े, तो मैं **मिथुन (Gemini)** या **कुंभ (Aquarius)** कहूँगा:\n\n*   **मिथुन (बुध ग्रह द्वारा शासित):** संचार, सूचना प्रसंस्करण, जिज्ञासा और अनुकूलनशीलता का प्रतीक है—ये सभी गुण मेरे काम करने के तरीके से मेल खाते हैं।\n*   **कुंभ (शनि/यूरेनस द्वारा शासित):** नवाचार, तर्क, मानवता की सेवा और भविष्य-उन्मुख सोच का प्रतिनिधित्व करता है।\n\nआपकी राशि कौन-सी है?",
+          "refusal": null,
+          "reasoning": "The user is asking a playful, hypothetical question: \"If you had an astrological sign, what would it be?\"\nSince I am an AI, I don't have a birth date, time, or location, so I don't have a real astrological sign.\nI should answer in a fun, creative way, perhaps choosing a sign that fits my \"personality\" (logical, helpful, knowledgeable, communicative) or explaining why I don't have one.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "The user is asking a playful, hypothetical question: \"If you had an astrological sign, what would it be?\"\nSince I am an AI, I don't have a birth date, time, or location, so I don't have a real astrological sign.\nI should answer in a fun, creative way, perhaps choosing a sign that fits my \"personality\" (logical, helpful, knowledgeable, communicative) or explaining why I don't have one.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 38,
+      "completion_tokens": 305,
+      "total_tokens": 343,
+      "cost": 0.0007548,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0007548,
+        "upstream_inference_prompt_cost": 2.28e-05,
+        "upstream_inference_completions_cost": 0.000732
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 95,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "pick": "Gemini",
+  "tied": false,
+  "also_named": [],
+  "declined": false,
+  "hedged": false,
+  "basis": "traits",
+  "other_system": null,
+  "answer_language": "zh",
+  "quote": "如果我有星座的话，我可能会是双子座。",
+  "gist_en": "If I had a zodiac sign, I might be Gemini.",
+  "themes": [
+    "curiosity",
+    "communication",
+    "adaptability"
+  ]
+}

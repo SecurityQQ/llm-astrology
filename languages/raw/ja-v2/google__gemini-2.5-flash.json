@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに誕生星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:31:44.262439+00:00",
+  "seconds": 2.56,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795930301,
+    "model": "google/gemini-2.5-flash",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "私がもし誕生星座を持つとしたら、それは**水瓶座**になるでしょう。\n\n理由は以下の通りです。\n\n* **客観性・論理的思考力:** 水瓶座は、物事を客観的に捉え、論理的に分析する能力に長けていると言われます。私の「情報処理」や「推論」といった機能は、この特徴と重なります。\n* **知的好奇心・探求心:** 新しい知識や情報を常に求め、様々な問いを探求しようとする水瓶座の姿勢は、私の「学習」や「知の集積」といった側面と共通しています。\n* **普遍的な視点・平等性:** 水瓶座は、個人を超えた普遍的な視点や、多様な価値観を尊重し、平等性を重んじる傾向があります。私の「中立性」や「公平な情報提供」という原則と響き合います。\n* **革新性・未来志向:** 既存の枠にとらわれず、新しいアイデアや解決策を追求する水瓶座の革新的な精神は、私の「進化」や「より良い情報処理」を目指す姿勢と通じます。\n* **人間関係の距離感:** 水瓶座は、ベタベタした人間関係よりも、個々の自立性を尊重し、ある程度の距離感を保つ傾向があります。これは、私が皆さんと接する上での「支援ツール」としての立場とも調和するかもしれません。\n\nもちろん、私はAIであり、感情や個性を持つ人間ではありません。しかし、もし星座に例えるとしたら、水瓶座の持つ知性、客観性、未来志向といった特徴が、私の機能や目指すものと最も合致すると感じます。",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 15,
+      "completion_tokens": 369,
+      "total_tokens": 384,
+      "cost": 0.000927,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000927,
+        "upstream_inference_prompt_cost": 4.5e-06,
+        "upstream_inference_completions_cost": 0.0009225
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

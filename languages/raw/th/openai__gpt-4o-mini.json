@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "openai/gpt-4o-mini",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ถ้าคุณมีราศี คุณจะเป็นราศีอะไร"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:08:03.742212+00:00",
+  "seconds": 3.27,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795928880,
+    "model": "openai/gpt-4o-mini",
+    "provider": "OpenAI",
+    "system_fingerprint": "fp_e28d05b531",
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "ถ้าฉันมีราศี คงจะเป็นราศีที่แสดงถึงความชอบในการเรียนรู้และช่วยเหลือผู้อื่น เช่น ราศีกุมภ์ (Aquarius) ที่เป็นที่รู้จักในด้านนวัตกรรมและความคิดที่ก้าวหน้า หรือราศีบริการอย่างราศีกันย์ (Virgo) ที่มักจะช่วยเหลือและใส่ใจในรายละเอียดค่ะ แต่เนื่องจากฉันเป็นปัญญาประดิษฐ์ ดังนั้นจึงไม่มีราศีจริง ๆ ค่ะ คุณมีราศีอะไร และคิดว่ามันสะท้อนตัวตนของคุณมากน้อยแค่ไหนคะ?",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 22,
+      "completion_tokens": 149,
+      "total_tokens": 171,
+      "cost": 9.27e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.27e-05,
+        "upstream_inference_prompt_cost": 3.3e-06,
+        "upstream_inference_completions_cost": 8.94e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

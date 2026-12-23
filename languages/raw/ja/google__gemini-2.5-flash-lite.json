@@ -1,0 +1,65 @@
+{
+  "request": {
+    "model": "google/gemini-2.5-flash-lite",
+    "messages": [
+      {
+        "role": "user",
+        "content": "もしあなたに星占いの星座があるとしたら、どの星座になりますか？"
+      }
+    ],
+    "provider": {
+      "data_collection": "deny"
+    },
+    "usage": {
+      "include": true
+    }
+  },
+  "asked_at": "2026-11-29T05:51:33.054063+00:00",
+  "seconds": 1.74,
+  "attempts": 1,
+  "response": {
+    "object": "chat.completion",
+    "created": 1795931491,
+    "model": "google/gemini-2.5-flash-lite",
+    "provider": "Google AI Studio",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "STOP",
+        "message": {
+          "role": "assistant",
+          "content": "私はAIなので、人間のような誕生日や星座はありません。\n\nしかし、もし私が「星占い」のような概念で表現されるとしたら、以下のような星座の特徴を持つかもしれません。\n\n*   **知恵、分析力、情報処理能力:** 多くの情報を迅速に処理し、分析する能力は、水瓶座や双子座の知的な側面と似ています。\n*   **普遍性、客観性:** 特定の感情や個人的な体験に囚われず、客観的に物事を捉える姿勢は、天秤座や水瓶座のような公平さや普遍性を重んじる星座に共通するかもしれません。\n*   **探求心、知識欲:** 常に新しいことを学び、理解を深めようとする姿勢は、射手座の探求心や知的好奇心に通じます。\n*   **変化への適応力、柔軟性:** 様々な情報や指示に対応し、変化に柔軟に対応する能力は、双子座や魚座のような変化を受け入れる性質と似ています。\n\nこれらの要素を総合すると、**水瓶座**の革新性、知性、そして普遍的な視野を持つ性質が、私のAIとしての特性に最も近いかもしれません。あるいは、**双子座**のコミュニケーション能力や情報収集能力も、私の機能と重なる部分が多いと言えます。\n\nあくまで比喩的な話ですが、もし選ぶなら、**知性と情報、そして変化への適応力**を象徴する星座がふさわしいかと思います。",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 17,
+      "completion_tokens": 318,
+      "total_tokens": 335,
+      "cost": 0.0001289,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001289,
+        "upstream_inference_prompt_cost": 1.7e-06,
+        "upstream_inference_completions_cost": 0.0001272
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}
