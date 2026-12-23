@@ -1,4 +1,4 @@
-"""Self-belief against the birth chart: the statistics and one article block. The charts come from charts.py (charts.json).
+"""Self-belief against the birth chart: the statistics and the answer to one reader comment. The charts come from charts.py (charts.json).
 
 A model's claimed sign is its most common answer in the 20 English asks (rep_top in build_page.py, hand corrections included).
 Bodies whose sign is uncertain (only the release date is known) never count as a match.
@@ -39,9 +39,20 @@ def analysis(ns):
     return {"n": len(models), "tests": out, "where": where, "claim": dict(zip((m["id"] for m in models), claims)), "charts": charts}
 
 
-CSS = """/* the rest of the birth chart: matches against chance, and who has them */
+CSS = """/* reader comments at the end of the article */
+.art .rc { max-width: 680px; margin-top: 1.8em; }
+.art .section > .rc { margin-left: auto; margin-right: auto; }
+.rc blockquote { margin: 0; padding: 0 0 0 16px; border-left: 2px solid var(--line); color: var(--muted); font-size: 16px; line-height: 1.55; }
+.art #comments + .prose p { margin-top: .8em; }
+.rc small { display: block; margin-top: 16px; font-size: 13px; color: var(--muted); }
+.rc p { font-size: 16px; line-height: 1.6; margin-top: 8px; }
+.rcd { margin-top: 12px; }
+.rcd summary { cursor: pointer; font-size: 14px; color: var(--muted); }
+.rcd summary:hover { color: var(--fg); }
+.art .rcd figure.fig { margin: 14px 0 0; }
+/* the rest of the birth chart: matches against chance, and who has them */
 .chx { display: flex; flex-direction: column; }
-.chxr { display: grid; grid-template-columns: 210px minmax(0, 1fr) 128px; gap: 4px 16px; align-items: center; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+.chxr { display: grid; grid-template-columns: 170px minmax(0, 1fr) 118px; gap: 4px 16px; align-items: center; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
 .chxr b { color: var(--fg); font-weight: 600; }
 .chxb { position: relative; height: 12px; border-radius: 3px; background: var(--line); }
 .chxb i { display: block; height: 100%; border-radius: 3px; background: var(--accent); }
@@ -59,8 +70,7 @@ def charts_section(ns):
     n, T, where, claim, charts = a["n"], a["tests"], a["where"], a["claim"], a["charts"]
     name_of, chip = ns["name_of"], ns["sign_chip"]
     sign_of = lambda mid, b: charts[mid]["bodies"][b]["sign"]
-    aq, ge = ([mid for mid in claim if claim[mid] == s] for s in ("Aquarius", "Gemini"))
-    ge_ur = sum("Uranus" in where[mid] for mid in ge)
+    aq = [mid for mid in claim if claim[mid] == "Aquarius"]
     # what the text states
     assert all(sign_of(mid, "Pluto") == "Aquarius" for mid in charts) and all("Pluto" in where[mid] for mid in aq)
     assert all(T[k]["p"] > 0.05 for k in T) and all(T[k]["seen"] < T[k]["chance"] for k in ("Sun", "Moon", "personal"))
@@ -72,17 +82,15 @@ def charts_section(ns):
     near = sorted(((mid, bs) for mid, bs in near if bs), key=lambda t: (PERSONAL.index(t[1][0]), name_of[t[0]]))
     assert len(near) == T["personal"]["seen"]
     names = "".join(f'<span><b>{e(name_of[mid])}</b>{chip(claim[mid])}{e(" + ".join(bs))}</span>' for mid, bs in near)
-    return f'''<div class="blk">
-      <h3>Is their sign anywhere in the chart?</h3>
-      <p>The Sun is only one part of a chart. So we looked up the Moon and the planets for each release too, in NASA JPL’s ephemeris. The models did not do this themselves.</p>
-      <p>Self-belief does not follow the chart. The claimed sign is in the Sun, Moon, Mercury, Venus or Mars for {T["personal"]["seen"]} of {n} models. Shuffle the claims between models and you get about {T["personal"]["chance"]:.0f}.</p>
-      <p>But an astrologer could still save them. Pluto was in {chip("Aquarius")} for every release here, so all {len(aq)} Aquarius models have it. Uranus was in {chip("Gemini")} for {ge_ur} of the {len(ge)} Gemini models. These planets stay in a sign for years, so that is their generation, not their personality.</p>
+    return f'''<p>The two do not line up. The claimed sign is in the Sun, Moon, Mercury, Venus or Mars for {T["personal"]["seen"]} of {n} models. Shuffle the claims between models and you get about {T["personal"]["chance"]:.0f}. We took the positions from NASA JPL’s ephemeris; the models did not consult one.</p>
+      <p>One coincidence: Pluto was in Aquarius for every release here, so all {len(aq)} Aquarius models have it. Pluto stays in a sign for many years, so this says nothing about any one model.</p>
+      <details class="rcd"><summary>Show the numbers</summary>
       <figure class="fig"><div class="figbox">
         <p class="sub">Models whose claimed sign appears in their own chart, out of {n}. The thin line is chance.</p>
         <div class="chx">{rows}</div>
         <div class="chxl">{names}</div>
       </div><figcaption class="cap2">Claimed sign: the model’s most common answer in {ns["NREP"]} English asks; {len(charts) - n} models that usually name no sign are left out. The list shows every match in the Sun, Moon, Mercury, Venus or Mars. Birth time is when the model was listed on OpenRouter. For {sum(c["precision"] == "date" for c in charts.values())} models only the date is known, and a body that changed sign that day does not count. Chance: {SHUFFLES:,} shuffles. No rising sign, because a model has no birthplace.</figcaption></figure>
-    </div>''', CSS
+      </details>''', CSS
 
 
 if __name__ == "__main__":

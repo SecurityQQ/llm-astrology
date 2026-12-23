@@ -256,15 +256,13 @@ ul.lim {{ margin: 0; padding-left: 20px; display: flex; flex-direction: column; 
     </div>
 
     <div class="blk">
-      <h3>Their real sign vs. the sign they claim</h3>
+      <h3 id="real">Their real sign vs. the sign they claim</h3>
       <p>A reader pointed out that an astrologer would not ask the model. They would cast a chart from its release date. We had not done that, so here it is.</p>
       <p>Only {len(sun_hits)} of {NM} models claim their real sun sign: {e(and_join(sun_hits))}. Handing out the same claims at random would give about {sun_chance:.0f}.</p>
       <p>{claim_n["Aquarius"]} models say they are Aquarius. None of them was released under Aquarius.</p>
       <p>Fable 5.2 is a Scorpio who always says Gemini. Opus 5.6 and Sonnet 5.6 are both Sagittarius, about two and a half hours before Capricorn began.</p>
       <figure class="fig"><div class="figbox">{sun_html}</div><figcaption class="cap2">Real sign: where the Sun was when the model was listed on OpenRouter, which can differ from the lab’s own announcement. For {sum(not r[3] for r in _rel)} models only the date is known, and the Sun stayed in one sign all that day. Claims to be: the model’s most common answer in {NREP} English asks. We never gave the models their release date, and only {len(by_date)} of the {len(REP):,} answers picked a sign from a date.</figcaption></figure>
     </div>
-
-    {charts_html}
 
     <div class="blk">
       <h3>Do labs lean the same way?</h3>
@@ -332,6 +330,21 @@ ul.lim {{ margin: 0; padding-left: 20px; display: flex; flex-direction: column; 
       <li><strong>One ask per model in ten of the languages.</strong> Two English asks to the same model give the same sign only {ee_same:.0%} of the time. An English ask matches the same model’s answer in another language {ex_same:.0%} of the time. So most of the switching between languages is a second roll of the dice, and the language itself adds about {gap * 100:.0f} points.</li>
       <li><strong>Words carry more than one meaning.</strong> <span lang="ja">星座</span> and <span lang="ko">별자리</span> also mean “constellation”, <span lang="hi">राशि</span> “amount”, <bdi lang="he">מזל</bdi> “luck” and <bdi lang="ar">برج</bdi> “tower”.</li>
     </ul>
+  </section>
+
+  <section class="section narrow" aria-labelledby="comments">
+    <h2 id="comments">Reader comments, answered by AI</h2>
+    <div class="prose"><p>These answers were written by AI (Claude Opus 5.6), not by the author.</p></div>
+    <div class="rc">
+      <blockquote>“An astrologer would use the date of model release (or another date related to model creation) to cast a chart rather than asking the AI to decide on its own sign, was that a component of this?”</blockquote>
+      <small>AI answer</small>
+      <p>Not at first. It is now: see <a href="#real">their real sign vs. the sign they claim</a>.</p>
+    </div>
+    <div class="rc">
+      <blockquote>“I’d love to see an analysis of their self belief vs their charts based on model release”</blockquote>
+      <small>AI answer</small>
+      {charts_html}
+    </div>
   </section>
 
   <section class="section narrow" aria-labelledby="ref">
