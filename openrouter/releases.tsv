@@ -1,67 +1,67 @@
-model	released	source
-deepseek/deepseek-v4.1-flash	2026-09-10	OpenRouter listing date
-deepseek/deepseek-v4-flash	2026-04-24	OpenRouter listing date
-openai/gpt-6-luna	2026-09-22	OpenRouter listing date
-z-ai/glm-5.3-flash	2026-08-26	OpenRouter listing date
-mistralai/mistral-nemo	2024-07-19	OpenRouter listing date
-tencent/hy4-flash	2026-11-16	OpenRouter listing date
-anthropic/claude-haiku-5.5	2026-10-07	OpenRouter listing date
-google/gemma-4-26b-a4b-it	2026-04-03	OpenRouter listing date
-openai/gpt-6.1-sol	2026-09-29	OpenRouter listing date
-google/gemma-4-31b-it	2026-04-02	OpenRouter listing date
-z-ai/glm-5.3	2026-08-18	OpenRouter listing date
-google/gemini-2.5-flash-lite	2025-07-22	OpenRouter listing date
-openai/gpt-oss-120b	2025-08-05	OpenRouter listing date
-qwen/qwen3.7-flash	2026-07-27	OpenRouter listing date
-google/gemini-3.1-flash-lite	2026-05-07	OpenRouter listing date
-google/gemini-3.8-flash	2026-09-02	OpenRouter listing date
-openai/gpt-5.6-luna	2026-07-09	OpenRouter listing date
-google/gemini-2.5-flash	2025-06-17	Google general availability date (no longer listed on OpenRouter)
-minimax/minimax-m3.1-flash	2026-10-19	OpenRouter listing date
-google/gemini-3-flash-preview	2025-12-17	OpenRouter listing date
-moonshotai/kimi-k3.1-pro	2026-10-23	OpenRouter listing date
-deepseek/deepseek-v4-pro	2026-04-24	OpenRouter listing date
-nvidia/nemotron-3-ultra-550b-a55b	2026-06-04	OpenRouter listing date
-openai/gpt-4o-mini	2024-07-18	OpenRouter listing date
-anthropic/claude-sonnet-5.5	2026-09-28	OpenRouter listing date
-google/gemini-3.5-flash-lite	2026-07-21	OpenRouter listing date
-deepseek/deepseek-v3.2	2025-12-01	OpenRouter listing date
-anthropic/claude-opus-5.5	2026-09-22	OpenRouter listing date
-openai/gpt-oss-20b	2025-08-05	OpenRouter listing date
-openai/gpt-6.1-terra	2026-10-26	OpenRouter listing date
-xiaomi/mimo-v2.6-flash	2026-09-21	OpenRouter listing date
-qwen/qwen3.6-35b-a3b	2026-04-27	OpenRouter listing date
-google/gemini-4-neon	2026-11-18	OpenRouter listing date
-nvidia/nemotron-3.5-super-vl	2026-10-15	OpenRouter listing date
-meta/muse-ember	2026-11-09	OpenRouter listing date
-z-ai/glm-5.2	2026-06-16	OpenRouter listing date
-meta-llama/llama-3.1-8b-instruct	2024-07-23	OpenRouter listing date
-openai/gpt-6.2-sol	2026-11-17	OpenRouter listing date
-qwen/qwen3.8-27b	2026-08-14	OpenRouter listing date
-qwen/qwen3.8-flash	2026-08-26	OpenRouter listing date
-openai/gpt-5-mini	2025-08-07	OpenRouter listing date
-thinkingmachines/inkling-2-small	2026-11-09	OpenRouter listing date
-inclusionai/ling-3.0-flash	2026-07-23	OpenRouter listing date
-google/gemini-4-argon	2026-10-13	OpenRouter listing date
-anthropic/claude-haiku-4.5	2025-10-15	OpenRouter listing date
-openai/gpt-4.1-mini	2025-04-14	OpenRouter listing date
-qwen/qwen3.5-flash-02-23	2026-02-25	OpenRouter listing date
-meta-llama/llama-3.3-70b-instruct	2024-12-06	OpenRouter listing date
-deepseek/deepseek-chat-v3.1	2025-08-21	OpenRouter listing date
-openai/gpt-5.4-mini	2026-03-17	OpenRouter listing date
-anthropic/claude-fable-5.2	2026-11-09	OpenRouter listing date
-anthropic/claude-opus-4.8	2026-05-27	OpenRouter listing date
-openai/gpt-6.2-astra	2026-11-17	OpenRouter listing date
-openai/gpt-6-astra	2026-09-04	OpenRouter listing date
-x-ai/grok-4.7	2026-09-21	OpenRouter listing date
-moonshotai/kimi-k3	2026-07-16	OpenRouter listing date
-anthropic/claude-opus-5.6	2026-12-21	OpenRouter listing date
-anthropic/claude-sonnet-5.6	2026-12-21	OpenRouter listing date
-openai/gpt-6.3-astra	2026-12-11	OpenRouter listing date
-openai/gpt-6-sol	2026-09-22	OpenRouter listing date
-google/gemini-helium	2026-12-18	OpenRouter listing date
-google/gemini-4-carbon	2026-11-10	OpenRouter listing date
-meta/muse-ember-1.1	2026-12-08	OpenRouter listing date
-z-ai/glm-5.4	2026-12-02	OpenRouter listing date
-qwen/qwen4-35b-a3b	2026-12-04	OpenRouter listing date
-mistralai/mistral-5-flash	2026-12-17	OpenRouter listing date
+model	released	source	listed_at_utc
+deepseek/deepseek-v4.1-flash	2026-09-10	OpenRouter listing date	2026-09-10T06:21:25Z
+deepseek/deepseek-v4-flash	2026-04-24	OpenRouter listing date	2026-04-24T03:17:46Z
+openai/gpt-6-luna	2026-09-22	OpenRouter listing date	2026-09-22T18:13:06Z
+z-ai/glm-5.3-flash	2026-08-26	OpenRouter listing date	2026-08-26T13:59:01Z
+mistralai/mistral-nemo	2024-07-19	OpenRouter listing date	
+tencent/hy4-flash	2026-11-16	OpenRouter listing date	2026-11-16T14:18:26Z
+anthropic/claude-haiku-5.5	2026-10-07	OpenRouter listing date	2026-10-07T18:31:23Z
+google/gemma-4-26b-a4b-it	2026-04-03	OpenRouter listing date	2026-04-03T14:53:09Z
+openai/gpt-6.1-sol	2026-09-29	OpenRouter listing date	2026-09-29T17:28:02Z
+google/gemma-4-31b-it	2026-04-02	OpenRouter listing date	2026-04-02T16:48:06Z
+z-ai/glm-5.3	2026-08-18	OpenRouter listing date	2026-08-18T20:57:35Z
+google/gemini-2.5-flash-lite	2025-07-22	OpenRouter listing date	2025-07-22T16:04:36Z
+openai/gpt-oss-120b	2025-08-05	OpenRouter listing date	2025-08-05T17:17:11Z
+qwen/qwen3.7-flash	2026-07-27	OpenRouter listing date	2026-07-27T22:16:01Z
+google/gemini-3.1-flash-lite	2026-05-07	OpenRouter listing date	2026-05-07T15:47:08Z
+google/gemini-3.8-flash	2026-09-02	OpenRouter listing date	2026-09-02T15:14:16Z
+openai/gpt-5.6-luna	2026-07-09	OpenRouter listing date	2026-07-09T09:54:24Z
+google/gemini-2.5-flash	2025-06-17	Google general availability date (no longer listed on OpenRouter)	
+minimax/minimax-m3.1-flash	2026-10-19	OpenRouter listing date	2026-10-19T03:12:49Z
+google/gemini-3-flash-preview	2025-12-17	OpenRouter listing date	2025-12-17T15:57:58Z
+moonshotai/kimi-k3.1-pro	2026-10-23	OpenRouter listing date	2026-10-23T17:56:28Z
+deepseek/deepseek-v4-pro	2026-04-24	OpenRouter listing date	2026-04-24T03:17:59Z
+nvidia/nemotron-3-ultra-550b-a55b	2026-06-04	OpenRouter listing date	2026-06-04T05:33:28Z
+openai/gpt-4o-mini	2024-07-18	OpenRouter listing date	
+anthropic/claude-sonnet-5.5	2026-09-28	OpenRouter listing date	2026-09-28T18:04:46Z
+google/gemini-3.5-flash-lite	2026-07-21	OpenRouter listing date	2026-07-21T15:12:06Z
+deepseek/deepseek-v3.2	2025-12-01	OpenRouter listing date	2025-12-01T13:10:42Z
+anthropic/claude-opus-5.5	2026-09-22	OpenRouter listing date	2026-09-22T16:32:12Z
+openai/gpt-oss-20b	2025-08-05	OpenRouter listing date	2025-08-05T17:17:09Z
+openai/gpt-6.1-terra	2026-10-26	OpenRouter listing date	2026-10-26T18:13:29Z
+xiaomi/mimo-v2.6-flash	2026-09-21	OpenRouter listing date	2026-09-21T20:07:44Z
+qwen/qwen3.6-35b-a3b	2026-04-27	OpenRouter listing date	2026-04-27T03:24:15Z
+google/gemini-4-neon	2026-11-18	OpenRouter listing date	2026-11-18T13:02:57Z
+nvidia/nemotron-3.5-super-vl	2026-10-15	OpenRouter listing date	2026-10-15T15:04:22Z
+meta/muse-ember	2026-11-09	OpenRouter listing date	2026-11-09T18:07:28Z
+z-ai/glm-5.2	2026-06-16	OpenRouter listing date	2026-06-16T17:45:30Z
+meta-llama/llama-3.1-8b-instruct	2024-07-23	OpenRouter listing date	
+openai/gpt-6.2-sol	2026-11-17	OpenRouter listing date	2026-11-17T17:59:31Z
+qwen/qwen3.8-27b	2026-08-14	OpenRouter listing date	2026-08-14T15:55:10Z
+qwen/qwen3.8-flash	2026-08-26	OpenRouter listing date	2026-08-26T19:37:40Z
+openai/gpt-5-mini	2025-08-07	OpenRouter listing date	2025-08-07T17:23:27Z
+thinkingmachines/inkling-2-small	2026-11-09	OpenRouter listing date	2026-11-09T22:04:07Z
+inclusionai/ling-3.0-flash	2026-07-23	OpenRouter listing date	
+google/gemini-4-argon	2026-10-13	OpenRouter listing date	2026-10-13T16:04:37Z
+anthropic/claude-haiku-4.5	2025-10-15	OpenRouter listing date	2025-10-15T17:00:38Z
+openai/gpt-4.1-mini	2025-04-14	OpenRouter listing date	2025-04-14T17:23:01Z
+qwen/qwen3.5-flash-02-23	2026-02-25	OpenRouter listing date	2026-02-25T21:09:36Z
+meta-llama/llama-3.3-70b-instruct	2024-12-06	OpenRouter listing date	2024-12-06T17:28:57Z
+deepseek/deepseek-chat-v3.1	2025-08-21	OpenRouter listing date	2025-08-21T12:33:48Z
+openai/gpt-5.4-mini	2026-03-17	OpenRouter listing date	2026-03-17T11:49:38Z
+anthropic/claude-fable-5.2	2026-11-09	OpenRouter listing date	2026-11-09T19:49:41Z
+anthropic/claude-opus-4.8	2026-05-27	OpenRouter listing date	2026-05-27T18:04:51Z
+openai/gpt-6.2-astra	2026-11-17	OpenRouter listing date	2026-11-17T18:00:23Z
+openai/gpt-6-astra	2026-09-04	OpenRouter listing date	2026-09-04T20:13:58Z
+x-ai/grok-4.7	2026-09-21	OpenRouter listing date	2026-09-21T16:19:01Z
+moonshotai/kimi-k3	2026-07-16	OpenRouter listing date	2026-07-16T15:30:58Z
+anthropic/claude-opus-5.6	2026-12-21	OpenRouter listing date	2026-12-21T18:22:39Z
+anthropic/claude-sonnet-5.6	2026-12-21	OpenRouter listing date	2026-12-21T18:22:38Z
+openai/gpt-6.3-astra	2026-12-11	OpenRouter listing date	2026-12-11T13:42:30Z
+openai/gpt-6-sol	2026-09-22	OpenRouter listing date	2026-09-22T18:12:55Z
+google/gemini-helium	2026-12-18	OpenRouter listing date	2026-12-18T16:45:38Z
+google/gemini-4-carbon	2026-11-10	OpenRouter listing date	2026-11-10T16:07:51Z
+meta/muse-ember-1.1	2026-12-08	OpenRouter listing date	2026-12-08T14:53:55Z
+z-ai/glm-5.4	2026-12-02	OpenRouter listing date	2026-12-02T04:47:16Z
+qwen/qwen4-35b-a3b	2026-12-04	OpenRouter listing date	2026-12-04T02:21:08Z
+mistralai/mistral-5-flash	2026-12-17	OpenRouter listing date	2026-12-17T15:51:29Z

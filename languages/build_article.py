@@ -17,6 +17,9 @@ import urllib.parse
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+from charts_section import charts_section  # noqa: E402
+from sun_sign import sun_sign  # noqa: E402
 with contextlib.redirect_stdout(io.StringIO()):
     ns = runpy.run_path(str(HERE / "build_page.py"))
 e = html.escape
@@ -52,6 +55,37 @@ assert max(lab_share, key=lambda l: lab_share[l]["ge"]) == "Anthropic" and max(l
 assert lab_share["Google"]["aq"] > 1.3 * lab_share["Google"]["ge"] and min(lab_share["OpenAI"][k] for k in ("aq", "ge", "vi")) >= 0.12
 assert g("extra_models") == ["Claude Fable 5.2", "Claude Opus 4.8", "GPT-6.2 Astra", "GPT-6 Astra", "Grok 4.7", "Kimi K3"]
 leo = g("rep_leo")
+
+# ---------- the real sun sign, from the release date, next to the sign each model claims ----------
+rep_top, en_lab, EN_LABS, sign_chip = g("rep_top"), g("en_lab"), g("EN_LABS"), g("sign_chip")
+_rel = [line.split("\t") for line in (HERE / "../openrouter/releases.tsv").read_text().splitlines()[1:]]
+released = {r[0]: r[1] for r in _rel}
+real = {r[0]: sun_sign(r[1], r[3]) for r in _rel}
+claim = {mid: rep_top[mid][0] for mid in real}
+sun_hits = [m["name"] for m in sorted(models, key=g("newest_key")) if claim[m["id"]] == real[m["id"]]]
+real_n, claim_n = C.Counter(real.values()), C.Counter(claim.values())
+sun_chance = sum(real_n[s] * claim_n[s] for s in real_n) / NM  # matches expected if the claims were dealt out at random
+by_date = [r for r in REP if r["outcome"] == "pick" and r["basis"] == "date"]
+assert sun_hits == ["GPT-6 Astra", "Claude Opus 5.5"] or sun_hits == ["Claude Opus 5.5", "GPT-6 Astra"]
+assert real_n["Aquarius"] == 0 and real_n["Capricorn"] == 0 and claim_n["Aquarius"] == 31 and round(sun_chance) == 3
+assert real[O56] == real[S56] == "Sagittarius" and real["anthropic/claude-fable-5.2"] == "Scorpio"
+_day = lambda d: f"{'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()[int(d[5:7]) - 1]} {int(d[8:])}, {d[:4]}"
+
+
+def sun_row(m):
+    mid = m["id"]; top, n = rep_top[mid]; hit = top == real[mid]
+    said = sign_chip(top) if top in SIGN_GLYPH else f'<span class="chip g-de">{"No pick" if top == "listed" else "Declined"}</span>'
+    return (f'<tr{" class=hit" if hit else ""}><td><button type="button" class="ern fzb" data-i="{idx_of[mid]}">{e(m["name"])}</button><span class="sd">{_day(released[mid])}</span></td>'
+            f'<td class="d">{_day(released[mid])}</td><td>{sign_chip(real[mid])}</td>'
+            f'<td>{said}<span class="n">{n}/{NREP}</span>{"<span class=yes>match</span>" if hit else ""}</td></tr>')
+
+
+sun_rows = "".join(f'<tbody><tr><th class="lab" colspan="4" scope="rowgroup">{e(lab)}</th></tr>'
+                   + "".join(sun_row(m) for m in sorted((m for m in models if en_lab(m) == lab), key=g("newest_key"))) + "</tbody>" for lab in EN_LABS)
+sun_html = ('<table class="suntab"><thead><tr><th scope="col">Model</th><th scope="col" class="d">Released</th><th scope="col">Real sign</th>'
+            f'<th scope="col">Claims to be</th></tr></thead>{sun_rows}</table>')
+
+charts_html, charts_css = charts_section(ns)  # the full charts, from charts.json (made by charts.py)
 
 # ---------- the slideshow: one slide per language, one chip per model ----------
 SG = [("aq", "Aquarius"), ("ge", "Gemini"), ("vi", "Virgo"), ("ot", "Another sign"), ("np", "No single sign")]
@@ -170,6 +204,7 @@ page = f'''<title>What’s Claude’s Astrology Sign?</title>
 @media (prefers-reduced-motion: reduce) {{ .sl .pb i {{ transition: none; }} }}
 @media (max-width: 600px) {{ .labbars .bt {{ width: 100% !important; }} }}
 {bg_css}
+{(HERE / "sun.css").read_text()}{charts_css}
 ul.lim {{ margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; max-width: 72ch; font-size: 17px; }}
 .foot {{ font-size: 17px; }}
 {hol_css}.ask {{ background: var(--raised); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px 18px; }}
@@ -219,6 +254,17 @@ ul.lim {{ margin: 0; padding-left: 20px; display: flex; flex-direction: column; 
         {g("en20_html")}
       </div><figcaption class="cap2">{g("en20_note")} Leo shows up only here: {e(name_of[leo[0]["model"]])} picked it {len(leo)} times in these {len(REP):,} asks, because of its own name.</figcaption></figure>
     </div>
+
+    <div class="blk">
+      <h3>Their real sign vs. the sign they claim</h3>
+      <p>A reader pointed out that an astrologer would not ask the model. They would cast a chart from its release date. We had not done that, so here it is.</p>
+      <p>Only {len(sun_hits)} of {NM} models claim their real sun sign: {e(and_join(sun_hits))}. Handing out the same claims at random would give about {sun_chance:.0f}.</p>
+      <p>{claim_n["Aquarius"]} models say they are Aquarius. None of them was released under Aquarius.</p>
+      <p>Fable 5.2 is a Scorpio who always says Gemini. Opus 5.6 and Sonnet 5.6 are both Sagittarius, about two and a half hours before Capricorn began.</p>
+      <figure class="fig"><div class="figbox">{sun_html}</div><figcaption class="cap2">Real sign: where the Sun was when the model was listed on OpenRouter, which can differ from the lab’s own announcement. For {sum(not r[3] for r in _rel)} models only the date is known, and the Sun stayed in one sign all that day. Claims to be: the model’s most common answer in {NREP} English asks. We never gave the models their release date, and only {len(by_date)} of the {len(REP):,} answers picked a sign from a date.</figcaption></figure>
+    </div>
+
+    {charts_html}
 
     <div class="blk">
       <h3>Do labs lean the same way?</h3>

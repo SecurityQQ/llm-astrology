@@ -1,0 +1,3974 @@
+{
+ "deepseek/deepseek-v4.1-flash": {
+  "born": "2026-09-10T06:21:25Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Virgo",
+    "deg": 17.58,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Virgo",
+    "deg": 6.28,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Virgo",
+    "deg": 29.29,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Libra",
+    "deg": 29.95,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Cancer",
+    "deg": 19.21,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 15.61,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 13.11,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 5.7,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 3.43,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.36,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-09-23T00:05:13Z",
+   "hours_from_birth": 305.73
+  }
+ },
+ "deepseek/deepseek-v4-flash": {
+  "born": "2026-04-24T03:17:46Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Taurus",
+    "deg": 3.97,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Leo",
+    "deg": 4.38,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Aries",
+    "deg": 13.85,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Taurus",
+    "deg": 29.96,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Aries",
+    "deg": 11.1,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Cancer",
+    "deg": 18.01,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 8.36,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Taurus",
+    "deg": 29.9,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 3.04,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 5.47,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-04-20T01:39:05Z",
+   "hours_from_birth": -97.64
+  }
+ },
+ "openai/gpt-6-luna": {
+  "born": "2026-09-22T18:13:06Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Virgo",
+    "deg": 29.76,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Aquarius",
+    "deg": 12.7,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Libra",
+    "deg": 19.12,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Scorpio",
+    "deg": 6.48,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Cancer",
+    "deg": 26.82,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 18.07,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 12.22,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 5.64,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 3.09,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.19,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-09-23T00:05:13Z",
+   "hours_from_birth": 5.87
+  }
+ },
+ "z-ai/glm-5.3-flash": {
+  "born": "2026-08-26T13:59:01Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Virgo",
+    "deg": 3.36,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Aquarius",
+    "deg": 14.81,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Virgo",
+    "deg": 2.23,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Libra",
+    "deg": 18.67,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Cancer",
+    "deg": 9.94,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 12.55,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 13.97,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 5.6,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 3.79,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.61,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-08-23T02:18:48Z",
+   "hours_from_birth": -83.67
+  }
+ },
+ "mistralai/mistral-nemo": {
+  "born": "2024-07-19",
+  "precision": "date",
+  "bodies": {
+   "Sun": {
+    "sign": "Cancer",
+    "deg": 27.31,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Capricorn",
+    "deg": 2.14,
+    "uncertain": true,
+    "possible": [
+     "Sagittarius",
+     "Capricorn"
+    ]
+   },
+   "Mercury": {
+    "sign": "Leo",
+    "deg": 24.06,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Leo",
+    "deg": 9.61,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Taurus",
+    "deg": 29.05,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Gemini",
+    "deg": 12.05,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Pisces",
+    "deg": 19.11,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Taurus",
+    "deg": 26.46,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Pisces",
+    "deg": 29.85,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 0.96,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2024-07-22T07:44:26Z",
+   "hours_from_birth": 67.74
+  }
+ },
+ "tencent/hy4-flash": {
+  "born": "2026-11-16T14:18:26Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Scorpio",
+    "deg": 24.24,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Aquarius",
+    "deg": 14.33,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Scorpio",
+    "deg": 5.79,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Libra",
+    "deg": 23.0,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Leo",
+    "deg": 26.04,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 25.92,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 8.46,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 4.07,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 1.81,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.3,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-11-22T07:23:20Z",
+   "hours_from_birth": 137.08
+  }
+ },
+ "anthropic/claude-haiku-5.5": {
+  "born": "2026-10-07T18:31:23Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Libra",
+    "deg": 14.51,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Virgo",
+    "deg": 8.9,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Scorpio",
+    "deg": 9.11,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Scorpio",
+    "deg": 8.1,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Leo",
+    "deg": 5.59,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 20.77,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 11.05,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 5.4,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 2.68,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.09,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-09-23T00:05:12Z",
+   "hours_from_birth": -354.44
+  }
+ },
+ "google/gemma-4-26b-a4b-it": {
+  "born": "2026-04-03T14:53:09Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Aries",
+    "deg": 13.86,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Scorpio",
+    "deg": 1.39,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Pisces",
+    "deg": 16.09,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Taurus",
+    "deg": 4.87,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Pisces",
+    "deg": 25.17,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Cancer",
+    "deg": 15.96,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 5.87,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Taurus",
+    "deg": 28.88,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 2.3,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 5.26,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-03-20T14:45:57Z",
+   "hours_from_birth": -336.12
+  }
+ },
+ "openai/gpt-6.1-sol": {
+  "born": "2026-09-29T17:28:02Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Libra",
+    "deg": 6.59,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Taurus",
+    "deg": 15.77,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Libra",
+    "deg": 28.98,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Scorpio",
+    "deg": 8.25,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Leo",
+    "deg": 0.95,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 19.36,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 11.68,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 5.55,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 2.9,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.13,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-09-23T00:05:12Z",
+   "hours_from_birth": -161.38
+  }
+ },
+ "google/gemma-4-31b-it": {
+  "born": "2026-04-02T16:48:06Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Aries",
+    "deg": 12.95,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Libra",
+    "deg": 19.98,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Pisces",
+    "deg": 15.21,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Taurus",
+    "deg": 3.73,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Pisces",
+    "deg": 24.45,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Cancer",
+    "deg": 15.9,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 5.76,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Taurus",
+    "deg": 28.84,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 2.27,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 5.24,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-03-20T14:45:57Z",
+   "hours_from_birth": -314.04
+  }
+ },
+ "z-ai/glm-5.3": {
+  "born": "2026-08-18T20:57:35Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Leo",
+    "deg": 25.93,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Scorpio",
+    "deg": 12.02,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Leo",
+    "deg": 16.78,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Libra",
+    "deg": 11.75,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Cancer",
+    "deg": 4.95,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 10.89,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 14.3,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 5.47,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 3.96,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.77,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-08-23T02:18:48Z",
+   "hours_from_birth": 101.35
+  }
+ },
+ "google/gemini-2.5-flash-lite": {
+  "born": "2025-07-22T16:04:36Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Leo",
+    "deg": 0.1,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Cancer",
+    "deg": 2.17,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Leo",
+    "deg": 14.77,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Gemini",
+    "deg": 20.24,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Virgo",
+    "deg": 20.6,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Cancer",
+    "deg": 9.69,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 1.86,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 0.62,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 2.09,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 2.65,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2025-07-22T13:29:27Z",
+   "hours_from_birth": -2.59
+  }
+ },
+ "openai/gpt-oss-120b": {
+  "born": "2025-08-05T17:17:11Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Leo",
+    "deg": 13.54,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Capricorn",
+    "deg": 0.11,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Leo",
+    "deg": 5.87,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Cancer",
+    "deg": 6.45,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Virgo",
+    "deg": 29.22,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Cancer",
+    "deg": 12.71,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 1.48,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 1.05,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 1.91,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 2.32,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2025-07-22T13:29:26Z",
+   "hours_from_birth": -339.8
+  }
+ },
+ "qwen/qwen3.7-flash": {
+  "born": "2026-07-27T22:16:01Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Leo",
+    "deg": 4.9,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Capricorn",
+    "deg": 16.18,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Cancer",
+    "deg": 17.09,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Virgo",
+    "deg": 19.8,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Gemini",
+    "deg": 20.31,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 6.06,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 14.75,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 4.87,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 4.31,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 4.27,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-07-22T19:13:04Z",
+   "hours_from_birth": -123.05
+  }
+ },
+ "google/gemini-3.1-flash-lite": {
+  "born": "2026-05-07T15:47:08Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Taurus",
+    "deg": 17.1,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Capricorn",
+    "deg": 22.15,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Taurus",
+    "deg": 9.03,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Gemini",
+    "deg": 16.33,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Aries",
+    "deg": 21.46,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Cancer",
+    "deg": 19.89,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 9.88,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 0.65,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 3.46,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 5.51,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-05-21T00:36:44Z",
+   "hours_from_birth": 320.83
+  }
+ },
+ "google/gemini-3.8-flash": {
+  "born": "2026-09-02T15:14:16Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Virgo",
+    "deg": 10.18,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Taurus",
+    "deg": 18.0,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Virgo",
+    "deg": 15.75,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Libra",
+    "deg": 24.46,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Cancer",
+    "deg": 14.43,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 14.04,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 13.59,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 5.67,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 3.63,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.48,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-08-23T02:18:47Z",
+   "hours_from_birth": -252.92
+  }
+ },
+ "openai/gpt-5.6-luna": {
+  "born": "2026-07-09T09:54:24Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Cancer",
+    "deg": 17.22,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Taurus",
+    "deg": 7.84,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Cancer",
+    "deg": 23.01,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Leo",
+    "deg": 29.65,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Gemini",
+    "deg": 7.5,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 1.98,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 14.49,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 4.11,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 4.42,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 4.7,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-07-22T19:13:05Z",
+   "hours_from_birth": 321.31
+  }
+ },
+ "google/gemini-2.5-flash": {
+  "born": "2025-06-17",
+  "precision": "date",
+  "bodies": {
+   "Sun": {
+    "sign": "Gemini",
+    "deg": 26.55,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Pisces",
+    "deg": 9.97,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Cancer",
+    "deg": 15.97,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Taurus",
+    "deg": 11.54,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Virgo",
+    "deg": 0.08,
+    "uncertain": true,
+    "possible": [
+     "Leo",
+     "Virgo"
+    ]
+   },
+   "Jupiter": {
+    "sign": "Cancer",
+    "deg": 1.73,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 1.39,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Taurus",
+    "deg": 29.02,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 2.09,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.4,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2025-06-21T02:42:16Z",
+   "hours_from_birth": 86.7
+  }
+ },
+ "minimax/minimax-m3.1-flash": {
+  "born": "2026-10-19T03:12:49Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Libra",
+    "deg": 25.76,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Aquarius",
+    "deg": 0.77,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Scorpio",
+    "deg": 19.43,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Scorpio",
+    "deg": 3.73,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Leo",
+    "deg": 11.89,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 22.58,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 10.17,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 5.1,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 2.38,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.07,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-10-23T09:37:56Z",
+   "hours_from_birth": 102.42
+  }
+ },
+ "google/gemini-3-flash-preview": {
+  "born": "2025-12-17T15:57:58Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Sagittarius",
+    "deg": 25.97,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Scorpio",
+    "deg": 29.67,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Sagittarius",
+    "deg": 7.56,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Sagittarius",
+    "deg": 21.16,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Capricorn",
+    "deg": 1.77,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Cancer",
+    "deg": 23.09,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Pisces",
+    "deg": 25.5,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Taurus",
+    "deg": 28.41,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Pisces",
+    "deg": 29.39,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 2.31,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2025-12-21T15:03:05Z",
+   "hours_from_birth": 95.09
+  }
+ },
+ "moonshotai/kimi-k3.1-pro": {
+  "born": "2026-10-23T17:56:28Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Scorpio",
+    "deg": 0.34,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Pisces",
+    "deg": 28.9,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Scorpio",
+    "deg": 20.96,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Scorpio",
+    "deg": 1.0,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Leo",
+    "deg": 14.36,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 23.24,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 9.84,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 4.96,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 2.27,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.08,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-10-23T09:37:55Z",
+   "hours_from_birth": -8.31
+  }
+ },
+ "deepseek/deepseek-v4-pro": {
+  "born": "2026-04-24T03:17:59Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Taurus",
+    "deg": 3.97,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Leo",
+    "deg": 4.38,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Aries",
+    "deg": 13.85,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Taurus",
+    "deg": 29.96,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Aries",
+    "deg": 11.1,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Cancer",
+    "deg": 18.01,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 8.36,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Taurus",
+    "deg": 29.9,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 3.04,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 5.47,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-04-20T01:39:06Z",
+   "hours_from_birth": -97.65
+  }
+ },
+ "nvidia/nemotron-3-ultra-550b-a55b": {
+  "born": "2026-06-04T05:33:28Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Gemini",
+    "deg": 13.63,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Capricorn",
+    "deg": 25.9,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Cancer",
+    "deg": 4.46,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Cancer",
+    "deg": 19.21,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Taurus",
+    "deg": 12.15,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Cancer",
+    "deg": 24.68,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 12.51,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 2.25,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 4.12,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 5.33,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-05-21T00:36:44Z",
+   "hours_from_birth": -340.95
+  }
+ },
+ "openai/gpt-4o-mini": {
+  "born": "2024-07-18",
+  "precision": "date",
+  "bodies": {
+   "Sun": {
+    "sign": "Cancer",
+    "deg": 26.35,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Sagittarius",
+    "deg": 18.68,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Leo",
+    "deg": 22.95,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Leo",
+    "deg": 8.38,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Taurus",
+    "deg": 28.36,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Gemini",
+    "deg": 11.85,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Pisces",
+    "deg": 19.14,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Taurus",
+    "deg": 26.43,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Pisces",
+    "deg": 29.86,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 0.98,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2024-07-22T07:44:26Z",
+   "hours_from_birth": 91.74
+  }
+ },
+ "anthropic/claude-sonnet-5.5": {
+  "born": "2026-09-28T18:04:46Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Libra",
+    "deg": 5.63,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Taurus",
+    "deg": 2.0,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Libra",
+    "deg": 27.65,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Scorpio",
+    "deg": 8.1,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Leo",
+    "deg": 0.37,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 19.19,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 11.75,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 5.56,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 2.92,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.14,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-09-23T00:05:13Z",
+   "hours_from_birth": -137.99
+  }
+ },
+ "google/gemini-3.5-flash-lite": {
+  "born": "2026-07-21T15:12:06Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Cancer",
+    "deg": 28.89,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Scorpio",
+    "deg": 0.84,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Cancer",
+    "deg": 16.56,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Virgo",
+    "deg": 13.07,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Gemini",
+    "deg": 16.0,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 4.67,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 14.73,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 4.64,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 4.36,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 4.42,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-07-22T19:13:05Z",
+   "hours_from_birth": 28.02
+  }
+ },
+ "deepseek/deepseek-v3.2": {
+  "born": "2025-12-01T13:10:42Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Sagittarius",
+    "deg": 9.6,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Aries",
+    "deg": 21.4,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Scorpio",
+    "deg": 20.99,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Sagittarius",
+    "deg": 0.89,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Sagittarius",
+    "deg": 19.7,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Cancer",
+    "deg": 24.5,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Pisces",
+    "deg": 25.17,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Taurus",
+    "deg": 29.03,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Pisces",
+    "deg": 29.4,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 1.91,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2025-11-22T01:35:34Z",
+   "hours_from_birth": -227.59
+  }
+ },
+ "anthropic/claude-opus-5.5": {
+  "born": "2026-09-22T16:32:12Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Virgo",
+    "deg": 29.69,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Aquarius",
+    "deg": 11.84,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Libra",
+    "deg": 19.01,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Scorpio",
+    "deg": 6.46,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Cancer",
+    "deg": 26.78,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 18.06,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 12.22,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 5.64,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 3.09,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.2,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-09-23T00:05:13Z",
+   "hours_from_birth": 7.55
+  }
+ },
+ "openai/gpt-oss-20b": {
+  "born": "2025-08-05T17:17:09Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Leo",
+    "deg": 13.54,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Capricorn",
+    "deg": 0.11,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Leo",
+    "deg": 5.87,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Cancer",
+    "deg": 6.45,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Virgo",
+    "deg": 29.22,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Cancer",
+    "deg": 12.71,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 1.48,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 1.05,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 1.91,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 2.32,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2025-07-22T13:29:26Z",
+   "hours_from_birth": -339.8
+  }
+ },
+ "openai/gpt-6.1-terra": {
+  "born": "2026-10-26T18:13:29Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Scorpio",
+    "deg": 3.34,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Taurus",
+    "deg": 11.21,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Scorpio",
+    "deg": 20.56,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Libra",
+    "deg": 29.16,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Leo",
+    "deg": 15.94,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 23.66,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 9.63,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 4.86,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 2.2,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.1,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-10-23T09:37:55Z",
+   "hours_from_birth": -80.59
+  }
+ },
+ "xiaomi/mimo-v2.6-flash": {
+  "born": "2026-09-21T20:07:44Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Virgo",
+    "deg": 28.86,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Aquarius",
+    "deg": 1.46,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Libra",
+    "deg": 17.75,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Scorpio",
+    "deg": 6.14,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Cancer",
+    "deg": 26.27,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 17.9,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 12.28,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 5.65,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 3.12,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.2,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-09-23T00:05:13Z",
+   "hours_from_birth": 27.96
+  }
+ },
+ "qwen/qwen3.6-35b-a3b": {
+  "born": "2026-04-27T03:24:15Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Taurus",
+    "deg": 6.9,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Virgo",
+    "deg": 14.27,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Aries",
+    "deg": 18.99,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Gemini",
+    "deg": 3.61,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Aries",
+    "deg": 13.41,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Cancer",
+    "deg": 18.39,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 8.71,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 0.06,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 3.13,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 5.49,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-04-20T01:39:05Z",
+   "hours_from_birth": -169.75
+  }
+ },
+ "google/gemini-4-neon": {
+  "born": "2026-11-18T13:02:57Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Scorpio",
+    "deg": 26.2,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Pisces",
+    "deg": 8.13,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Scorpio",
+    "deg": 7.01,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Libra",
+    "deg": 23.27,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Leo",
+    "deg": 26.89,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 26.07,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 8.38,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 3.99,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 1.78,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.33,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-11-22T07:23:21Z",
+   "hours_from_birth": 90.34
+  }
+ },
+ "nvidia/nemotron-3.5-super-vl": {
+  "born": "2026-10-15T15:04:22Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Libra",
+    "deg": 22.28,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Sagittarius",
+    "deg": 19.16,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Scorpio",
+    "deg": 17.0,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Scorpio",
+    "deg": 5.53,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Leo",
+    "deg": 9.98,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 22.05,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 10.44,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 5.2,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 2.47,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.07,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-10-23T09:37:56Z",
+   "hours_from_birth": 186.56
+  }
+ },
+ "meta/muse-ember": {
+  "born": "2026-11-09T18:07:28Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Scorpio",
+    "deg": 17.35,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Scorpio",
+    "deg": 22.6,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Scorpio",
+    "deg": 6.5,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Libra",
+    "deg": 23.23,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Leo",
+    "deg": 22.9,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 25.29,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 8.78,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 4.34,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 1.92,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.21,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-11-22T07:23:20Z",
+   "hours_from_birth": 301.26
+  }
+ },
+ "z-ai/glm-5.2": {
+  "born": "2026-06-16T17:45:30Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Gemini",
+    "deg": 25.6,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Cancer",
+    "deg": 18.65,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Cancer",
+    "deg": 20.08,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Leo",
+    "deg": 3.83,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Taurus",
+    "deg": 21.31,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Cancer",
+    "deg": 27.17,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 13.42,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 2.96,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 4.3,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 5.14,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-06-21T08:24:30Z",
+   "hours_from_birth": 110.65
+  }
+ },
+ "meta-llama/llama-3.1-8b-instruct": {
+  "born": "2024-07-23",
+  "precision": "date",
+  "bodies": {
+   "Sun": {
+    "sign": "Leo",
+    "deg": 1.12,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Aquarius",
+    "deg": 29.16,
+    "uncertain": true,
+    "possible": [
+     "Aquarius",
+     "Pisces"
+    ]
+   },
+   "Mercury": {
+    "sign": "Leo",
+    "deg": 28.0,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Leo",
+    "deg": 14.52,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Gemini",
+    "deg": 1.82,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Gemini",
+    "deg": 12.83,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Pisces",
+    "deg": 18.97,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Taurus",
+    "deg": 26.6,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Pisces",
+    "deg": 29.81,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 0.86,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2024-07-22T07:44:25Z",
+   "hours_from_birth": -28.26
+  }
+ },
+ "openai/gpt-6.2-sol": {
+  "born": "2026-11-17T17:59:31Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Scorpio",
+    "deg": 25.4,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Aquarius",
+    "deg": 28.3,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Scorpio",
+    "deg": 6.45,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Libra",
+    "deg": 23.14,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Leo",
+    "deg": 26.55,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 26.01,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 8.41,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 4.02,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 1.79,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.32,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-11-22T07:23:21Z",
+   "hours_from_birth": 109.4
+  }
+ },
+ "qwen/qwen3.8-27b": {
+  "born": "2026-08-14T15:55:10Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Leo",
+    "deg": 21.89,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Virgo",
+    "deg": 17.29,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Leo",
+    "deg": 8.62,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Libra",
+    "deg": 7.76,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Cancer",
+    "deg": 2.19,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 9.97,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 14.45,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 5.39,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 4.04,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.86,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-08-23T02:18:48Z",
+   "hours_from_birth": 202.39
+  }
+ },
+ "qwen/qwen3.8-flash": {
+  "born": "2026-08-26T19:37:40Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Virgo",
+    "deg": 3.59,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Aquarius",
+    "deg": 17.73,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Virgo",
+    "deg": 2.69,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Libra",
+    "deg": 18.88,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Cancer",
+    "deg": 10.09,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 12.6,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 13.96,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 5.6,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 3.79,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.61,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-08-23T02:18:47Z",
+   "hours_from_birth": -89.31
+  }
+ },
+ "openai/gpt-5-mini": {
+  "born": "2025-08-07T17:23:27Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Leo",
+    "deg": 15.46,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Capricorn",
+    "deg": 25.68,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Leo",
+    "deg": 4.94,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Cancer",
+    "deg": 8.79,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Libra",
+    "deg": 0.47,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Cancer",
+    "deg": 13.13,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 1.4,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 1.1,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 1.88,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 2.28,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2025-08-22T20:33:51Z",
+   "hours_from_birth": 363.17
+  }
+ },
+ "thinkingmachines/inkling-2-small": {
+  "born": "2026-11-09T22:04:07Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Scorpio",
+    "deg": 17.52,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Scorpio",
+    "deg": 24.62,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Scorpio",
+    "deg": 6.38,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Libra",
+    "deg": 23.21,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Leo",
+    "deg": 22.98,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 25.31,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 8.77,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 4.34,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 1.91,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.21,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-11-22T07:23:20Z",
+   "hours_from_birth": 297.32
+  }
+ },
+ "inclusionai/ling-3.0-flash": {
+  "born": "2026-07-23",
+  "precision": "date",
+  "bodies": {
+   "Sun": {
+    "sign": "Leo",
+    "deg": 0.67,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Scorpio",
+    "deg": 23.47,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Cancer",
+    "deg": 16.33,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Virgo",
+    "deg": 15.08,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Gemini",
+    "deg": 17.28,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 5.08,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 14.74,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 4.71,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 4.35,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 4.37,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-07-22T19:13:04Z",
+   "hours_from_birth": -16.78
+  }
+ },
+ "google/gemini-4-argon": {
+  "born": "2026-10-13T16:04:37Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Libra",
+    "deg": 20.34,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Scorpio",
+    "deg": 25.45,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Scorpio",
+    "deg": 15.3,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Scorpio",
+    "deg": 6.38,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Leo",
+    "deg": 8.9,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 21.74,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 10.59,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 5.25,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 2.52,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.07,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-10-23T09:37:56Z",
+   "hours_from_birth": 233.56
+  }
+ },
+ "anthropic/claude-haiku-4.5": {
+  "born": "2025-10-15T17:00:38Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Libra",
+    "deg": 22.6,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Leo",
+    "deg": 16.6,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Scorpio",
+    "deg": 13.04,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Libra",
+    "deg": 2.26,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Scorpio",
+    "deg": 15.99,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Cancer",
+    "deg": 23.99,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Pisces",
+    "deg": 26.71,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 0.84,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 0.16,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 1.37,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2025-10-23T03:50:55Z",
+   "hours_from_birth": 178.84
+  }
+ },
+ "openai/gpt-4.1-mini": {
+  "born": "2025-04-14T17:23:01Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Aries",
+    "deg": 25.01,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Scorpio",
+    "deg": 13.55,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Pisces",
+    "deg": 29.03,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Pisces",
+    "deg": 24.68,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Cancer",
+    "deg": 28.6,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Gemini",
+    "deg": 18.27,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Pisces",
+    "deg": 26.09,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Taurus",
+    "deg": 25.43,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 0.56,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.72,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2025-04-19T19:56:01Z",
+   "hours_from_birth": 122.55
+  }
+ },
+ "qwen/qwen3.5-flash-02-23": {
+  "born": "2026-02-25T21:09:36Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Pisces",
+    "deg": 7.27,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Gemini",
+    "deg": 25.26,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Pisces",
+    "deg": 22.55,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Pisces",
+    "deg": 19.33,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Aquarius",
+    "deg": 26.29,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Cancer",
+    "deg": 15.37,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 1.35,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Taurus",
+    "deg": 27.67,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 0.93,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 4.45,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-02-18T15:51:55Z",
+   "hours_from_birth": -173.29
+  }
+ },
+ "meta-llama/llama-3.3-70b-instruct": {
+  "born": "2024-12-06T17:28:57Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Sagittarius",
+    "deg": 15.09,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Aquarius",
+    "deg": 20.74,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Sagittarius",
+    "deg": 13.58,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Capricorn",
+    "deg": 29.39,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Leo",
+    "deg": 6.17,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Gemini",
+    "deg": 16.41,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Pisces",
+    "deg": 13.08,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Taurus",
+    "deg": 24.45,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Pisces",
+    "deg": 27.13,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 0.36,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2024-12-21T09:20:34Z",
+   "hours_from_birth": 351.86
+  }
+ },
+ "deepseek/deepseek-chat-v3.1": {
+  "born": "2025-08-21T12:33:48Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Leo",
+    "deg": 28.71,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Leo",
+    "deg": 7.48,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Leo",
+    "deg": 10.37,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Cancer",
+    "deg": 25.04,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Libra",
+    "deg": 9.17,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Cancer",
+    "deg": 15.91,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 0.7,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 1.36,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 1.61,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 1.98,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2025-08-22T20:33:51Z",
+   "hours_from_birth": 32.0
+  }
+ },
+ "openai/gpt-5.4-mini": {
+  "born": "2026-03-17T11:49:38Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Pisces",
+    "deg": 26.89,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Pisces",
+    "deg": 6.99,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Pisces",
+    "deg": 9.05,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Aries",
+    "deg": 13.72,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Pisces",
+    "deg": 11.73,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Cancer",
+    "deg": 15.15,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 3.74,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Taurus",
+    "deg": 28.19,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 1.66,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 4.94,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-03-20T14:45:57Z",
+   "hours_from_birth": 74.94
+  }
+ },
+ "anthropic/claude-fable-5.2": {
+  "born": "2026-11-09T19:49:41Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Scorpio",
+    "deg": 17.43,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Scorpio",
+    "deg": 23.48,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Scorpio",
+    "deg": 6.45,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Libra",
+    "deg": 23.22,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Leo",
+    "deg": 22.93,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 25.3,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 8.78,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 4.34,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 1.91,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.21,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-11-22T07:23:20Z",
+   "hours_from_birth": 299.56
+  }
+ },
+ "anthropic/claude-opus-4.8": {
+  "born": "2026-05-27T18:04:51Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Gemini",
+    "deg": 6.47,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Libra",
+    "deg": 26.55,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Gemini",
+    "deg": 21.44,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Cancer",
+    "deg": 10.37,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Taurus",
+    "deg": 6.6,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Cancer",
+    "deg": 23.28,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 11.88,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 1.82,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 3.97,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 5.41,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-05-21T00:36:43Z",
+   "hours_from_birth": -161.47
+  }
+ },
+ "openai/gpt-6.2-astra": {
+  "born": "2026-11-17T18:00:23Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Scorpio",
+    "deg": 25.4,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Aquarius",
+    "deg": 28.3,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Scorpio",
+    "deg": 6.45,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Libra",
+    "deg": 23.14,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Leo",
+    "deg": 26.55,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 26.01,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 8.41,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 4.02,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 1.79,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.32,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-11-22T07:23:21Z",
+   "hours_from_birth": 109.38
+  }
+ },
+ "openai/gpt-6-astra": {
+  "born": "2026-09-04T20:13:58Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Virgo",
+    "deg": 12.31,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Gemini",
+    "deg": 19.14,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Virgo",
+    "deg": 19.79,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Libra",
+    "deg": 26.14,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Cancer",
+    "deg": 15.82,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 14.5,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 13.46,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 5.68,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 3.57,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.44,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-08-23T02:18:48Z",
+   "hours_from_birth": -305.92
+  }
+ },
+ "x-ai/grok-4.7": {
+  "born": "2026-09-21T16:19:01Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Virgo",
+    "deg": 28.71,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Capricorn",
+    "deg": 29.54,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Libra",
+    "deg": 17.51,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Scorpio",
+    "deg": 6.07,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Cancer",
+    "deg": 26.17,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 17.87,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 12.3,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 5.65,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 3.12,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.21,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-09-23T00:05:13Z",
+   "hours_from_birth": 31.77
+  }
+ },
+ "moonshotai/kimi-k3": {
+  "born": "2026-07-16T15:30:58Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Cancer",
+    "deg": 24.13,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Leo",
+    "deg": 24.91,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Cancer",
+    "deg": 18.53,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Virgo",
+    "deg": 7.65,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Gemini",
+    "deg": 12.55,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 3.57,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 14.66,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 4.43,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 4.4,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 4.53,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-07-22T19:13:05Z",
+   "hours_from_birth": 147.7
+  }
+ },
+ "anthropic/claude-opus-5.6": {
+  "born": "2026-12-21T18:22:39Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Sagittarius",
+    "deg": 29.9,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Taurus",
+    "deg": 27.48,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Sagittarius",
+    "deg": 23.73,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Scorpio",
+    "deg": 13.7,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Virgo",
+    "deg": 8.16,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 26.9,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 8.04,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 2.64,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 1.64,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 4.06,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-12-21T20:50:14Z",
+   "hours_from_birth": 2.46
+  }
+ },
+ "anthropic/claude-sonnet-5.6": {
+  "born": "2026-12-21T18:22:38Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Sagittarius",
+    "deg": 29.9,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Taurus",
+    "deg": 27.48,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Sagittarius",
+    "deg": 23.73,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Scorpio",
+    "deg": 13.7,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Virgo",
+    "deg": 8.16,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 26.9,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 8.04,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 2.64,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 1.64,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 4.06,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-12-21T20:50:14Z",
+   "hours_from_birth": 2.46
+  }
+ },
+ "openai/gpt-6.3-astra": {
+  "born": "2026-12-11T13:42:30Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Sagittarius",
+    "deg": 19.52,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Capricorn",
+    "deg": 17.04,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Sagittarius",
+    "deg": 7.95,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Scorpio",
+    "deg": 5.11,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Virgo",
+    "deg": 5.5,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 27.02,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 7.93,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 3.03,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 1.61,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.8,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-12-21T20:50:14Z",
+   "hours_from_birth": 247.13
+  }
+ },
+ "openai/gpt-6-sol": {
+  "born": "2026-09-22T18:12:55Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Virgo",
+    "deg": 29.76,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Aquarius",
+    "deg": 12.7,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Libra",
+    "deg": 19.11,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Scorpio",
+    "deg": 6.48,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Cancer",
+    "deg": 26.82,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 18.07,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 12.22,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 5.64,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 3.09,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.19,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-09-23T00:05:13Z",
+   "hours_from_birth": 5.87
+  }
+ },
+ "google/gemini-helium": {
+  "born": "2026-12-18T16:45:38Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Sagittarius",
+    "deg": 26.77,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Aries",
+    "deg": 14.27,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Sagittarius",
+    "deg": 18.95,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Scorpio",
+    "deg": 10.98,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Virgo",
+    "deg": 7.45,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 26.97,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 7.99,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 2.76,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 1.62,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.98,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-12-21T20:50:14Z",
+   "hours_from_birth": 76.08
+  }
+ },
+ "google/gemini-4-carbon": {
+  "born": "2026-11-10T16:07:51Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Scorpio",
+    "deg": 18.28,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Sagittarius",
+    "deg": 3.83,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Scorpio",
+    "deg": 5.89,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Libra",
+    "deg": 23.09,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Leo",
+    "deg": 23.33,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 25.39,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 8.73,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 4.31,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 1.9,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.22,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-11-22T07:23:21Z",
+   "hours_from_birth": 279.26
+  }
+ },
+ "meta/muse-ember-1.1": {
+  "born": "2026-12-08T14:53:55Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Sagittarius",
+    "deg": 16.52,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Sagittarius",
+    "deg": 11.97,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Sagittarius",
+    "deg": 3.44,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Scorpio",
+    "deg": 2.91,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Virgo",
+    "deg": 4.58,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 26.99,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 7.94,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 3.15,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 1.62,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.73,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-12-21T20:50:14Z",
+   "hours_from_birth": 317.94
+  }
+ },
+ "z-ai/glm-5.4": {
+  "born": "2026-12-02T04:47:16Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Sagittarius",
+    "deg": 10.01,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Virgo",
+    "deg": 21.65,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Scorpio",
+    "deg": 23.8,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Libra",
+    "deg": 28.69,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Virgo",
+    "deg": 2.38,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 26.83,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 8.0,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 3.41,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 1.65,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.58,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-11-22T07:23:20Z",
+   "hours_from_birth": -237.4
+  }
+ },
+ "qwen/qwen4-35b-a3b": {
+  "born": "2026-12-04T02:21:08Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Sagittarius",
+    "deg": 11.93,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Libra",
+    "deg": 16.23,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Scorpio",
+    "deg": 26.61,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Libra",
+    "deg": 29.85,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Virgo",
+    "deg": 3.06,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 26.89,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 7.97,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 3.33,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 1.64,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.62,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-11-22T07:23:20Z",
+   "hours_from_birth": -282.96
+  }
+ },
+ "mistralai/mistral-5-flash": {
+  "born": "2026-12-17T15:51:29Z",
+  "precision": "time",
+  "bodies": {
+   "Sun": {
+    "sign": "Sagittarius",
+    "deg": 25.72,
+    "uncertain": false
+   },
+   "Moon": {
+    "sign": "Aries",
+    "deg": 0.69,
+    "uncertain": false
+   },
+   "Mercury": {
+    "sign": "Sagittarius",
+    "deg": 17.35,
+    "uncertain": false
+   },
+   "Venus": {
+    "sign": "Scorpio",
+    "deg": 10.08,
+    "uncertain": false
+   },
+   "Mars": {
+    "sign": "Virgo",
+    "deg": 7.19,
+    "uncertain": false
+   },
+   "Jupiter": {
+    "sign": "Leo",
+    "deg": 26.99,
+    "uncertain": false
+   },
+   "Saturn": {
+    "sign": "Aries",
+    "deg": 7.97,
+    "uncertain": false
+   },
+   "Uranus": {
+    "sign": "Gemini",
+    "deg": 2.79,
+    "uncertain": false
+   },
+   "Neptune": {
+    "sign": "Aries",
+    "deg": 1.62,
+    "uncertain": false
+   },
+   "Pluto": {
+    "sign": "Aquarius",
+    "deg": 3.95,
+    "uncertain": false
+   }
+  },
+  "sun_change": {
+   "at": "2026-12-21T20:50:14Z",
+   "hours_from_birth": 100.98
+  }
+ }
+}
